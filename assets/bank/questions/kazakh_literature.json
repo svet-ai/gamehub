@@ -1,0 +1,298 @@
+[
+ {
+  "id": "169e4d4a-1ed7-5223-abeb-798bc9d4ae5c",
+  "subject_id": "kazakh_literature",
+  "topic_id": "kzlit_abai",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "«Қара сөздер» (Ғақлия) шығармасының авторы кім?",
+  "options": [
+   "Шәкәрім Құдайбердіұлы",
+   "Абай Құнанбайұлы",
+   "Ыбырай Алтынсарин",
+   "Шоқан Уәлиханов"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "«Қара сөздер» – Абай Құнанбайұлының 45 философиялық прозалық шығармасы.",
+  "points": 1,
+  "translation_group": "0df810be-506e-5fdf-9d07-32b9cb6ef406"
+ },
+ {
+  "id": "b619da16-b295-5661-8cbe-bf2682e40c8c",
+  "subject_id": "kazakh_literature",
+  "topic_id": "kzlit_modern",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "«Абай жолы» роман-эпопеясының авторы кім?",
+  "options": [
+   "Мұхтар Әуезов",
+   "Сәбит Мұқанов",
+   "Ғабит Мүсірепов",
+   "Ілияс Есенберлин"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Төрт кітаптан тұратын «Абай жолы» роман-эпопеясын Мұхтар Әуезов жазды.",
+  "points": 1,
+  "translation_group": "749ec26a-54f0-521f-aeee-9d0961b2b72d"
+ },
+ {
+  "id": "e24d1735-2e79-5878-a77f-5d577f8942ce",
+  "subject_id": "kazakh_literature",
+  "topic_id": "kzlit_classic",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "«Қыз Жібек» жыры жанры бойынша қай топқа жатады?",
+  "options": [
+   "Батырлық жыр",
+   "Тарихи жыр",
+   "Ғашықтық (лиро-эпостық) жыр",
+   "Шешендік сөз"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "«Қыз Жібек» – Төлеген мен Жібектің махаббаты туралы лиро-эпостық (ғашықтық) жыр.",
+  "points": 1,
+  "translation_group": "9ca209be-e634-5558-b937-5e8938b19784"
+ },
+ {
+  "id": "75239c1b-4d42-51ca-b233-870f1143fa5c",
+  "subject_id": "kazakh_literature",
+  "topic_id": "kzlit_classic",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "«Ер Тарғын» жыры қай жанрға жатады?",
+  "options": [
+   "Ғашықтық жыр",
+   "Мысал",
+   "Айтыс",
+   "Батырлық жыр"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "«Ер Тарғын» – батырдың ерлігін жырлайтын қаһармандық (батырлық) эпос.",
+  "points": 1,
+  "translation_group": "7a43cea1-3b2e-508e-93e3-0d76f12aa7ab"
+ },
+ {
+  "id": "c2f62140-33ad-56db-bc55-708abfeedce3",
+  "subject_id": "kazakh_literature",
+  "topic_id": "kzlit_classic",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "«Құтадғу біліг» дастанының авторы кім?",
+  "options": [
+   "Жүсіп Баласағұн",
+   "Махмұд Қашқари",
+   "Ахмет Иүгінеки",
+   "Қожа Ахмет Яссауи"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "«Құтадғу біліг» («Құтты білік») дастанын XI ғасырда Жүсіп Баласағұн жазды. Махмұд Қашқари – «Диуани лұғат ит-түрк» авторы.",
+  "points": 1,
+  "translation_group": "16313a27-b264-55fd-8e1e-54c0fc2f4401"
+ },
+ {
+  "id": "ed7e08dc-6f4d-50dd-93d0-2f31e8c4e9bd",
+  "subject_id": "kazakh_literature",
+  "topic_id": "kzlit_classic",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "«Диуани хикмет» кітабының авторы кім?",
+  "options": [
+   "Сүлейман Бақырғани",
+   "Қожа Ахмет Яссауи",
+   "Әл-Фараби",
+   "Асан Қайғы"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "«Диуани хикмет» («Даналық кітабы») – XII ғасырдағы ақын, сопы Қожа Ахмет Яссауидің шығармасы.",
+  "points": 1,
+  "translation_group": "3baa1a0c-848b-5cb0-867b-398a0cbfc759"
+ },
+ {
+  "id": "a141bb78-d3b1-5e9b-a996-3b52e4cb328d",
+  "subject_id": "kazakh_literature",
+  "topic_id": "kzlit_modern",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "«Қан мен тер» трилогиясының авторы кім?",
+  "options": [
+   "Әбіш Кекілбаев",
+   "Сәбит Мұқанов",
+   "Әбдіжәміл Нұрпейісов",
+   "Тахауи Ахтанов"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "«Қан мен тер» трилогиясын Әбдіжәміл Нұрпейісов жазды; трилогия Арал өңірі балықшыларының тағдырын бейнелейді.",
+  "points": 1,
+  "translation_group": "b38a55ea-8627-54c5-87ed-7c7d9ca9fb59"
+ },
+ {
+  "id": "cf308996-d8f5-592c-a794-a5bbd017026e",
+  "subject_id": "kazakh_literature",
+  "topic_id": "kzlit_abai",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "«Ақбілек» романының авторы кім?",
+  "options": [
+   "Міржақып Дулатұлы",
+   "Мағжан Жұмабаев",
+   "Бейімбет Майлин",
+   "Жүсіпбек Аймауытұлы"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "«Ақбілек» романын Алаш қайраткері Жүсіпбек Аймауытұлы жазды. Міржақып Дулатұлы – «Бақытсыз Жамал» романының авторы.",
+  "points": 1,
+  "translation_group": "37c787eb-6366-5e1d-be1a-cd0b6d7c9ac2"
+ },
+ {
+  "id": "1084215a-a663-58c9-ba26-403bcd883ac1",
+  "subject_id": "kazakh_literature",
+  "topic_id": "kzlit_modern",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "«Көшпенділер» тарихи трилогиясының авторы кім?",
+  "options": [
+   "Ілияс Есенберлин",
+   "Мұхтар Әуезов",
+   "Олжас Сүлейменов",
+   "Ғабит Мүсірепов"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "«Көшпенділер» трилогиясын («Алмас қылыш», «Жанталас», «Қаһар») Ілияс Есенберлин жазды.",
+  "points": 1,
+  "translation_group": "d965f4a1-e501-5617-a51a-7c055aaafb22"
+ },
+ {
+  "id": "7f63cc92-27c8-598f-9a11-5d0b298da1a9",
+  "subject_id": "kazakh_literature",
+  "topic_id": "kzlit_abai",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "«Кел, балалар, оқылық!» өлеңінің авторы кім?",
+  "options": [
+   "Абай Құнанбайұлы",
+   "Ыбырай Алтынсарин",
+   "Шәкәрім Құдайбердіұлы",
+   "Сұлтанмахмұт Торайғыров"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Бұл өлеңді ағартушы-педагог Ыбырай Алтынсарин жазды. Ол балаларды білім алуға шақырады.",
+  "points": 1,
+  "translation_group": "b7569000-ed5d-5c5f-a7c9-527c5d00cadd"
+ },
+ {
+  "id": "7412260b-748b-568e-8b28-0d322cc86da3",
+  "subject_id": "kazakh_literature",
+  "topic_id": "kzlit_abai",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "«Батыр Баян» поэмасының авторы кім?",
+  "options": [
+   "Ахмет Байтұрсынұлы",
+   "Сәкен Сейфуллин",
+   "Мағжан Жұмабаев",
+   "Ілияс Жансүгіров"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "«Батыр Баян» поэмасын Мағжан Жұмабаев 1923 жылы жазды; оқиға Абылай хан заманындағы Баян батыр туралы.",
+  "points": 1,
+  "translation_group": "db655908-fb9e-5329-8e4a-8b156cc6edae"
+ },
+ {
+  "id": "db68602d-338d-52db-81dc-37e96243229e",
+  "subject_id": "kazakh_literature",
+  "topic_id": "kzlit_abai",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "«Оян, қазақ!» өлеңдер жинағының авторы кім?",
+  "options": [
+   "Сұлтанмахмұт Торайғыров",
+   "Ахмет Байтұрсынұлы",
+   "Әлихан Бөкейхан",
+   "Міржақып Дулатұлы"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "«Оян, қазақ!» жинағын 1909 жылы Міржақып Дулатұлы шығарды; ол халықты оқу-білімге, оянуға шақырады.",
+  "points": 1,
+  "translation_group": "9ab5e0be-3e8a-542e-9acf-eeaf6e76fd12"
+ },
+ {
+  "id": "7a54d912-a964-5553-9c2f-b82e95b5f662",
+  "subject_id": "kazakh_literature",
+  "topic_id": "kzlit_abai",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "multiple",
+  "text": "Абай Құнанбайұлының шығармаларын таңдаңыз (бірнеше дұрыс жауап).",
+  "options": [
+   "«Қара сөздер»",
+   "«Жаз»",
+   "«Абай жолы»",
+   "«Ақбілек»"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "explanation": "«Қара сөздер» мен «Жаз» өлеңі – Абайдың туындылары. «Абай жолы» – М. Әуезовтің, «Ақбілек» – Ж. Аймауытұлының романы.",
+  "points": 2,
+  "translation_group": "b83a9411-9baa-526a-a137-d7a9303c2eb6"
+ },
+ {
+  "id": "1316a8b1-84af-5601-8ddc-f1129170d786",
+  "subject_id": "kazakh_literature",
+  "topic_id": "kzlit_abai",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "multiple",
+  "text": "Алаш қозғалысының қайраткер-ақындарын таңдаңыз (бірнеше дұрыс жауап).",
+  "options": [
+   "Ахмет Байтұрсынұлы",
+   "Мағжан Жұмабаев",
+   "Абай Құнанбайұлы",
+   "Бұқар жырау"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "explanation": "Ахмет Байтұрсынұлы мен Мағжан Жұмабаев – XX ғасыр басындағы Алаш қозғалысының өкілдері. Абай (1845–1904) мен Бұқар жырау (XVIII ғ.) бұл кезеңнен бұрын өмір сүрген.",
+  "points": 2,
+  "translation_group": "63017dec-2c07-54fc-badd-5f2217150b2c"
+ }
+]

@@ -1,0 +1,632 @@
+[
+ {
+  "id": "73c5090a-c5be-506f-bc88-7e9b05b9f649",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_details",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Мәтін: «Балқаш көлінің батыс бөлігінің суы тұщы, ал шығыс бөлігінің суы тұзды. Көлдің батысына суын мол Іле өзені құяды, ал шығысқа құятын өзендер әлдеқайда шағын. Екі бөлікті тар Ұзынарал бұғазы жалғайды.»\nСұрақ: Мәтін бойынша көлдің батыс бөлігі неге тұщы?",
+  "options": [
+   "Батыс бөлігі тереңірек болғандықтан",
+   "Оған суы мол Іле өзені құятындықтан",
+   "Бұғаз тұзды суды ұстап қалатындықтан",
+   "Онда жауын-шашын көп болатындықтан"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Мәтінде батыс бөлікке «суын мол Іле өзені құяды» делінген, яғни тұщы су ағыны көп. Басқа нұсқалар мәтінде айтылмаған.",
+  "points": 1,
+  "translation_group": "1272f609-a3fa-5509-9c50-14faec4a17b8"
+ },
+ {
+  "id": "c5450908-4939-54c0-b3ac-a4ec1eb1c7a5",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_details",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Текст: «Вода в западной части озера Балхаш пресная, а в восточной — солёная. В западную часть впадает полноводная река Или, а реки, впадающие в восточную часть, гораздо меньше. Две части соединяет узкий пролив Узынарал».\nВопрос: Почему, согласно тексту, западная часть озера пресная?",
+  "options": [
+   "Потому что западная часть глубже",
+   "Потому что в неё впадает полноводная река Или",
+   "Потому что пролив задерживает солёную воду",
+   "Потому что там выпадает больше осадков"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "В тексте сказано, что в западную часть «впадает полноводная река Или», то есть приток пресной воды велик. Остальные варианты в тексте не упоминаются.",
+  "points": 1,
+  "translation_group": "1272f609-a3fa-5509-9c50-14faec4a17b8"
+ },
+ {
+  "id": "3b874be8-fe9a-55b8-8056-3fe7a2c5baba",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_details",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Text: «The water in the western part of Lake Balkhash is fresh, while in the eastern part it is salty. The full-flowing Ili River enters the western part, while the rivers flowing into the eastern part are much smaller. The two parts are joined by the narrow Uzynaral strait.»\nQuestion: According to the text, why is the western part fresh?",
+  "options": [
+   "Because the western part is deeper",
+   "Because the full-flowing Ili River flows into it",
+   "Because the strait holds back salty water",
+   "Because it receives more rainfall"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "The text says the western part is fed by the «full-flowing Ili River», i.e. a large inflow of fresh water. The other options are not mentioned in the text.",
+  "points": 1,
+  "translation_group": "1272f609-a3fa-5509-9c50-14faec4a17b8"
+ },
+ {
+  "id": "be264e5c-1572-5e27-b463-04c5949e0c08",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_details",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Хабарландыру: «Мұражай сейсенбі–жексенбі күндері 10:00-ден 18:00-ге дейін жұмыс істейді. Билет кассасы 17:30-да жабылады. Дүйсенбі – демалыс күні.»\nСұрақ: Дүйсенбі күні сағат 12:00-де билет сатып алуға бола ма?",
+  "options": [
+   "Иә, касса 17:30-ға дейін ашық",
+   "Иә, бірақ тек 17:30-ға дейін",
+   "Тек топтық экскурсия үшін",
+   "Жоқ, дүйсенбі – демалыс күні"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Хабарландыруда дүйсенбі демалыс күні екені айтылған, сондықтан ол күні мұражай мен касса жұмыс істемейді.",
+  "points": 1,
+  "translation_group": "b401afdb-19e0-51e7-8907-d04a38de1a5e"
+ },
+ {
+  "id": "8869acc0-0f4a-588b-aa7e-03cf2b47ffa7",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_details",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Объявление: «Музей работает со вторника по воскресенье с 10:00 до 18:00. Касса закрывается в 17:30. Понедельник — выходной».\nВопрос: Можно ли купить билет в понедельник в 12:00?",
+  "options": [
+   "Да, касса открыта до 17:30",
+   "Да, но только до 17:30",
+   "Только для групповых экскурсий",
+   "Нет, понедельник — выходной день"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "В объявлении указано, что понедельник — выходной, поэтому в этот день не работают ни музей, ни касса.",
+  "points": 1,
+  "translation_group": "b401afdb-19e0-51e7-8907-d04a38de1a5e"
+ },
+ {
+  "id": "12a7d226-83db-5ffc-8b81-5f76bd96fa21",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_details",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Notice: «The museum is open Tuesday to Sunday from 10:00 to 18:00. The ticket desk closes at 17:30. Monday is a day off.»\nQuestion: Can you buy a ticket on Monday at 12:00?",
+  "options": [
+   "Yes, the desk is open until 17:30",
+   "Yes, but only until 17:30",
+   "Only for group tours",
+   "No, Monday is a day off"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "The notice states that Monday is a day off, so neither the museum nor the ticket desk works that day.",
+  "points": 1,
+  "translation_group": "b401afdb-19e0-51e7-8907-d04a38de1a5e"
+ },
+ {
+  "id": "bbdf516a-564f-5a3f-bc2e-498156d8de13",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_main_idea",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Мәтін: «Ғалымдардың зерттеуінше, ұйқы кезінде ми күні бойы алған ақпаратты реттеп, ұзақ мерзімді жадқа көшіреді. Емтихан алдында түні бойы ұйықтамай оқыған студенттер көбіне жақсы демалған құрдастарынан нашар нәтиже көрсетеді.»\nСұрақ: Мәтіннің негізгі ойы қандай?",
+  "options": [
+   "Жақсы ұйқы білімді есте сақтауға көмектеседі",
+   "Студенттер емтиханға дайындалмайды",
+   "Ми ұйқы кезінде мүлде жұмыс істемейді",
+   "Түнде оқу күндіз оқудан тиімді"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Мәтін ұйқы кезінде ақпарат жадқа бекитінін және ұйқысыз оқудың нәтижені төмендететінін көрсетеді. Демек, негізгі ой – ұйқының есте сақтауға пайдасы.",
+  "points": 1,
+  "translation_group": "f7dd1193-998b-5cc2-968e-4270d2071655"
+ },
+ {
+  "id": "b5068e64-fad5-5c37-9584-81c15d02809b",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_main_idea",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Текст: «По данным учёных, во время сна мозг упорядочивает полученную за день информацию и переносит её в долговременную память. Студенты, которые не спят всю ночь перед экзаменом, часто показывают худшие результаты, чем их отдохнувшие сверстники».\nВопрос: Какова основная мысль текста?",
+  "options": [
+   "Хороший сон помогает запоминать знания",
+   "Студенты не готовятся к экзаменам",
+   "Во время сна мозг совсем не работает",
+   "Учиться ночью эффективнее, чем днём"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Текст показывает, что во сне информация закрепляется в памяти, а бессонная подготовка снижает результат. Значит, основная мысль — польза сна для запоминания.",
+  "points": 1,
+  "translation_group": "f7dd1193-998b-5cc2-968e-4270d2071655"
+ },
+ {
+  "id": "d4aa2b5a-96ca-5937-b69b-4241c9cc36c5",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_main_idea",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Text: «According to scientists, during sleep the brain organises the information received during the day and moves it into long-term memory. Students who stay up all night before an exam often perform worse than their well-rested peers.»\nQuestion: What is the main idea of the text?",
+  "options": [
+   "Good sleep helps you retain knowledge",
+   "Students do not prepare for exams",
+   "The brain does not work at all during sleep",
+   "Studying at night is more effective than during the day"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "The text shows that information is consolidated during sleep and that sleepless cramming lowers results. So the main idea is that sleep helps memory.",
+  "points": 1,
+  "translation_group": "f7dd1193-998b-5cc2-968e-4270d2071655"
+ },
+ {
+  "id": "a2faaba7-5818-52f7-b4a4-83363c270da9",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_inference",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Мәтін: «Шоқан Уәлиханов 1858–1859 жылдары Қашғарияға саудагер кейпінде барды. Ол кезде бұл өлке шетелдіктер үшін жабық еді, ал ашық келген еуропалық саяхатшылардың бірі қаза тапқан болатын.»\nСұрақ: Мәтіннен Шоқанның саудагер кейпіне енуінің себебі туралы қандай қорытынды жасауға болады?",
+  "options": [
+   "Ол сауда жасап, байығысы келді",
+   "Ол саудагер болуды армандады",
+   "Ол жабық өлкеге қауіпсіз жету үшін бой тасалады",
+   "Оны саудагерлер жалдады"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Мәтінде өлкенің шетелдіктерге жабық екені және ашық келген саяхатшының қаза тапқаны айтылған. Бұдан кейіп өзгерту қауіпсіздік үшін қажет болғаны шығады.",
+  "points": 1,
+  "translation_group": "991f0f43-2f34-5d35-a177-3d02826c6ad1"
+ },
+ {
+  "id": "f03cc7d3-af70-563d-9247-7b43678a3f4c",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_inference",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Текст: «В 1858–1859 годах Чокан Валиханов отправился в Кашгарию под видом купца. В то время этот край был закрыт для иностранцев, а один из европейских путешественников, прибывший туда открыто, погиб».\nВопрос: Какой вывод о причине маскировки Чокана можно сделать из текста?",
+  "options": [
+   "Он хотел разбогатеть на торговле",
+   "Он мечтал стать купцом",
+   "Он скрывался, чтобы безопасно попасть в закрытый край",
+   "Его наняли купцы"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "В тексте сказано, что край был закрыт для иностранцев, а открыто прибывший путешественник погиб. Отсюда следует, что маскировка была нужна для безопасности.",
+  "points": 1,
+  "translation_group": "991f0f43-2f34-5d35-a177-3d02826c6ad1"
+ },
+ {
+  "id": "0ff91e83-4599-593d-9fc4-b4118add251e",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_inference",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Text: «In 1858–1859 Shokan Valikhanov travelled to Kashgaria disguised as a merchant. At that time the region was closed to foreigners, and a European traveller who had arrived there openly had been killed.»\nQuestion: What can be inferred about why Shokan disguised himself?",
+  "options": [
+   "He wanted to get rich through trade",
+   "He dreamed of becoming a merchant",
+   "He hid his identity to reach the closed region safely",
+   "Merchants had hired him"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "The text says the region was closed to foreigners and that an openly arriving traveller was killed. It follows that the disguise was needed for safety.",
+  "points": 1,
+  "translation_group": "991f0f43-2f34-5d35-a177-3d02826c6ad1"
+ },
+ {
+  "id": "cedf3fa2-fc37-511c-8a4d-cc4cab69e355",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_main_idea",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Мәтін: «Мектеп кітапханасы электронды кітаптарды енгізгеннен кейін бір айда кітап алу саны 30%-ға өсті. Оқушылар кітапты телефоннан кез келген уақытта оқи алатынын ұнатады. Кітапханашы енді оқушылармен бірге онлайн оқу клубын ұйымдастыруды жоспарлап отыр.»\nСұрақ: Мәтінге ең қолайлы тақырып қайсы?",
+  "options": [
+   "Кітапханашының демалысы",
+   "Электронды кітаптар оқырманды көбейтті",
+   "Телефонның зияны",
+   "Қағаз кітаптардың тарихы"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Мәтіннің барлық сөйлемдері электронды кітаптардың енгізілуі мен оның оқуға оң әсері туралы. Басқа тақырыптар мәтін мазмұнына сәйкес келмейді.",
+  "points": 1,
+  "translation_group": "109a661f-725c-575f-a055-f9cc850ecffd"
+ },
+ {
+  "id": "761726d8-0b36-5253-8694-7ac95b10f945",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_main_idea",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Текст: «После того как школьная библиотека ввела электронные книги, за месяц число выдач выросло на 30%. Ученикам нравится, что книгу можно читать с телефона в любое время. Теперь библиотекарь планирует организовать вместе с учениками онлайн-клуб чтения».\nВопрос: Какой заголовок лучше всего подходит к тексту?",
+  "options": [
+   "Отпуск библиотекаря",
+   "Электронные книги привлекли больше читателей",
+   "Вред телефонов",
+   "История бумажных книг"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Все предложения текста посвящены введению электронных книг и их положительному влиянию на чтение. Остальные заголовки не соответствуют содержанию.",
+  "points": 1,
+  "translation_group": "109a661f-725c-575f-a055-f9cc850ecffd"
+ },
+ {
+  "id": "b858a6bd-aa32-5730-ae93-0a97bef1c93f",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_main_idea",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Text: «After the school library introduced e-books, the number of loans rose by 30% in one month. Students like being able to read a book on their phone at any time. The librarian now plans to start an online reading club together with the students.»\nQuestion: Which title fits the text best?",
+  "options": [
+   "The librarian's holiday",
+   "E-books attracted more readers",
+   "The harm of phones",
+   "The history of paper books"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Every sentence is about introducing e-books and their positive effect on reading. The other titles do not match the content.",
+  "points": 1,
+  "translation_group": "109a661f-725c-575f-a055-f9cc850ecffd"
+ },
+ {
+  "id": "9aa10e71-0f9e-5f65-ba5a-3b5ab557f7d6",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_inference",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Төмендегі сөйлемдердің қайсысы факт емес, пікір болып табылады?",
+  "options": [
+   "Астанада 2017 жылы ЭКСПО көрмесі өтті",
+   "Қазақстанның аумағы 2,7 млн шаршы шақырымнан асады",
+   "Іле өзені Балқаш көліне құяды",
+   "Алматы – Қазақстандағы ең әдемі қала"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "«Ең әдемі қала» – жеке көзқарас, оны дәлелдеп тексеру мүмкін емес. Қалған сөйлемдер – тексеруге болатын деректер.",
+  "points": 1,
+  "translation_group": "aa338f52-9b4c-55a0-920b-5341fe303835"
+ },
+ {
+  "id": "f23ac47f-44d9-5e96-974d-910a1b30e4c8",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_inference",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Какое из предложений является мнением, а не фактом?",
+  "options": [
+   "В 2017 году в Астане прошла выставка ЭКСПО",
+   "Площадь Казахстана превышает 2,7 млн кв. км",
+   "Река Или впадает в озеро Балхаш",
+   "Алматы — самый красивый город Казахстана"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "«Самый красивый город» — личная оценка, её нельзя проверить. Остальные предложения — проверяемые факты.",
+  "points": 1,
+  "translation_group": "aa338f52-9b4c-55a0-920b-5341fe303835"
+ },
+ {
+  "id": "1ecd6054-4112-5851-a55a-6c2fa18495c1",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_inference",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Which of the sentences is an opinion rather than a fact?",
+  "options": [
+   "EXPO 2017 was held in Astana",
+   "Kazakhstan's area exceeds 2.7 million square kilometres",
+   "The Ili River flows into Lake Balkhash",
+   "Almaty is the most beautiful city in Kazakhstan"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "«The most beautiful city» is a personal judgement that cannot be verified. The other sentences are checkable facts.",
+  "points": 1,
+  "translation_group": "aa338f52-9b4c-55a0-920b-5341fe303835"
+ },
+ {
+  "id": "dc540dc4-6388-57bc-835e-842132ea0183",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_details",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Нұсқаулық: «Бөлме өсімдігін аптасына бір рет, топырақтың үстіңгі қабаты кепкенде суарыңыз. Қыста суаруды екі аптада бір ретке азайтыңыз. Өсімдікті тікелей күн сәулесіне қоймаңыз.»\nСұрақ: Қыс мезгілінде өсімдікті қаншалықты жиі суару керек?",
+  "options": [
+   "Екі аптада бір рет",
+   "Аптасына бір рет",
+   "Күн сайын",
+   "Айына бір рет"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Нұсқаулықта «қыста суаруды екі аптада бір ретке азайтыңыз» деп нақты жазылған.",
+  "points": 1,
+  "translation_group": "38074213-126b-51d2-8d76-db6df8ea2d3b"
+ },
+ {
+  "id": "dea53110-1498-55c7-84f7-616b800ebb94",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_details",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Инструкция: «Поливайте комнатное растение раз в неделю, когда верхний слой почвы подсохнет. Зимой сократите полив до одного раза в две недели. Не ставьте растение под прямые солнечные лучи».\nВопрос: Как часто нужно поливать растение зимой?",
+  "options": [
+   "Раз в две недели",
+   "Раз в неделю",
+   "Каждый день",
+   "Раз в месяц"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "В инструкции прямо сказано: «Зимой сократите полив до одного раза в две недели».",
+  "points": 1,
+  "translation_group": "38074213-126b-51d2-8d76-db6df8ea2d3b"
+ },
+ {
+  "id": "38a6e26c-7f9d-5bcc-aa49-4cd5cbc8ec45",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_details",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Instructions: «Water the house plant once a week, when the top layer of soil is dry. In winter, reduce watering to once every two weeks. Do not place the plant in direct sunlight.»\nQuestion: How often should the plant be watered in winter?",
+  "options": [
+   "Once every two weeks",
+   "Once a week",
+   "Every day",
+   "Once a month"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "The instructions state directly: «In winter, reduce watering to once every two weeks.»",
+  "points": 1,
+  "translation_group": "38074213-126b-51d2-8d76-db6df8ea2d3b"
+ },
+ {
+  "id": "094f41f4-b55a-504f-81eb-cc0057781674",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_inference",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Мәтін: «Пластик бөтелкелерді қайта өңдеу үшін оларды бөлек жинау қажет. Біздің ауданда арнайы контейнерлер орнатылғанына бір жыл болды, бірақ тұрғындардың көбі әлі де барлық қоқысты бір жәшікке салады. Әрқайсымыз бірнеше секунд уақыт бөлсек, қаламыз тазарар еді.»\nСұрақ: Автордың мақсаты қандай?",
+  "options": [
+   "Пластиктің химиялық құрамын түсіндіру",
+   "Оқырманды қоқысты сұрыптауға шақыру",
+   "Контейнерлердің бағасын айту",
+   "Ауданның тарихын баяндау"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Соңғы сөйлем оқырманға тікелей үндеу: «әрқайсымыз бірнеше секунд бөлсек». Бұл – сендіру мәтіні, мақсаты – қоқысты сұрыптауға шақыру.",
+  "points": 1,
+  "translation_group": "bae8c65a-e40d-541e-ad93-7247d0aeee94"
+ },
+ {
+  "id": "b6dbeda2-bdd7-54b9-a5fe-e7e88770c6ae",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_inference",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Текст: «Чтобы перерабатывать пластиковые бутылки, их нужно собирать отдельно. В нашем районе уже год как установлены специальные контейнеры, но многие жители по-прежнему складывают весь мусор в один бак. Если бы каждый из нас потратил несколько секунд, город стал бы чище».\nВопрос: Какова цель автора?",
+  "options": [
+   "Объяснить химический состав пластика",
+   "Призвать читателей сортировать мусор",
+   "Сообщить цену контейнеров",
+   "Рассказать историю района"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Последнее предложение — прямой призыв к читателю. Это убеждающий текст, его цель — побудить сортировать мусор.",
+  "points": 1,
+  "translation_group": "bae8c65a-e40d-541e-ad93-7247d0aeee94"
+ },
+ {
+  "id": "c0a9c8fb-1b9c-54af-b0f7-f51eb5e31ffe",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_inference",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Text: «To recycle plastic bottles, they must be collected separately. Special containers were installed in our district a year ago, yet many residents still put all their rubbish into one bin. If each of us spent just a few seconds, our city would be cleaner.»\nQuestion: What is the author's purpose?",
+  "options": [
+   "To explain the chemical composition of plastic",
+   "To urge readers to sort their rubbish",
+   "To report the price of the containers",
+   "To tell the history of the district"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "The last sentence is a direct appeal to the reader. This is a persuasive text whose aim is to get people to sort their rubbish.",
+  "points": 1,
+  "translation_group": "bae8c65a-e40d-541e-ad93-7247d0aeee94"
+ },
+ {
+  "id": "bc678444-8a78-51d2-b655-9a2568257579",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_details",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Кесте сипаттамасы: «Сыныптағы 25 оқушының 12-сі футболды, 8-і шахматты, 5-і жүзуді таңдады.»\nСұрақ: Қай тұжырым мәтінге сәйкес келеді?",
+  "options": [
+   "Оқушылардың жартысынан көбі футболды таңдады",
+   "Шахматты таңдағандар жүзуді таңдағандардан 2 есе көп",
+   "Футболды таңдағандар шахмат пен жүзуді таңдағандардың жиынынан аз",
+   "Жүзуді ешкім таңдамады"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Футбол – 12, шахмат пен жүзу бірге – 8 + 5 = 13. 12 < 13, сондықтан бұл тұжырым дұрыс. 12/25 жартыдан аз, ал 8 саны 5-тен 2 есе көп емес.",
+  "points": 1,
+  "translation_group": "831e4cdf-56df-5aa6-accd-6d9bdc96e136"
+ },
+ {
+  "id": "5e377659-7cab-5c73-85ed-da65530020bd",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_details",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Описание таблицы: «Из 25 учеников класса 12 выбрали футбол, 8 — шахматы, 5 — плавание».\nВопрос: Какое утверждение соответствует тексту?",
+  "options": [
+   "Больше половины учеников выбрали футбол",
+   "Шахматы выбрали в 2 раза больше учеников, чем плавание",
+   "Футбол выбрали меньше учеников, чем шахматы и плавание вместе",
+   "Плавание не выбрал никто"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Футбол — 12, шахматы и плавание вместе — 8 + 5 = 13. 12 < 13, поэтому утверждение верно. 12/25 меньше половины, а 8 не в 2 раза больше 5.",
+  "points": 1,
+  "translation_group": "831e4cdf-56df-5aa6-accd-6d9bdc96e136"
+ },
+ {
+  "id": "b2f2c47f-a08f-5aac-9ee0-b029287b4045",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_details",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Table description: «Of the 25 students in the class, 12 chose football, 8 chose chess and 5 chose swimming.»\nQuestion: Which statement matches the text?",
+  "options": [
+   "More than half of the students chose football",
+   "Twice as many students chose chess as swimming",
+   "Fewer students chose football than chess and swimming combined",
+   "Nobody chose swimming"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Football is 12, chess and swimming together are 8 + 5 = 13. Since 12 < 13 the statement is true. 12/25 is less than half, and 8 is not twice 5.",
+  "points": 1,
+  "translation_group": "831e4cdf-56df-5aa6-accd-6d9bdc96e136"
+ },
+ {
+  "id": "8ea1e47a-733f-5e4f-b8fa-1430dad7e29b",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_main_idea",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Мәтін: «Домбыраның екі ішегі бар. Ертеде ішекті малдың ішегінен иіріп жасаған, қазір көбіне балықшы жібі қолданылады. Домбыра үшін арнайы шығарылған күйлер халықтың тарихы мен көңіл күйін жеткізеді.»\nСұрақ: Мәтінде қай мәлімет айтылмаған?",
+  "options": [
+   "Домбыраның ішек саны",
+   "Ішектің бұрынғы жасалу жолы",
+   "Күйлердің мазмұны",
+   "Домбыраның бағасы"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Мәтінде ішек саны, оның жасалуы және күйлердің мазмұны айтылған, ал баға туралы ештеңе жоқ.",
+  "points": 1,
+  "translation_group": "d1ea8f81-1f5e-58fa-9391-197236b0482d"
+ },
+ {
+  "id": "88019c28-9769-5077-9957-03f9b31bf578",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_main_idea",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Текст: «У домбры две струны. Раньше струны скручивали из кишок животных, сейчас чаще используют рыболовную леску. Кюи, сочинённые для домбры, передают историю и настроение народа».\nВопрос: Какая информация в тексте НЕ упоминается?",
+  "options": [
+   "Количество струн домбры",
+   "Как раньше делали струны",
+   "Содержание кюев",
+   "Цена домбры"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "В тексте говорится о числе струн, их изготовлении и содержании кюев, но ничего не сказано о цене.",
+  "points": 1,
+  "translation_group": "d1ea8f81-1f5e-58fa-9391-197236b0482d"
+ },
+ {
+  "id": "1af65845-461c-510e-bb3d-9bb166e0d43f",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_main_idea",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Text: «The dombra has two strings. In the past the strings were twisted from animal gut; today fishing line is often used. Kuis composed for the dombra convey the history and mood of the people.»\nQuestion: Which information is NOT mentioned in the text?",
+  "options": [
+   "The number of dombra strings",
+   "How strings used to be made",
+   "What kuis express",
+   "The price of a dombra"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "The text mentions the number of strings, how they were made and what kuis express, but says nothing about price.",
+  "points": 1,
+  "translation_group": "d1ea8f81-1f5e-58fa-9391-197236b0482d"
+ }
+]

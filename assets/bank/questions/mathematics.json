@@ -1,0 +1,893 @@
+[
+ {
+  "id": "a5158f91-53e2-5647-9841-c88ede9fca48",
+  "subject_id": "mathematics",
+  "topic_id": "math_algebra",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "2x + 5 = 17 теңдеуін шешіңіз.",
+  "options": [
+   "x = 11",
+   "x = 4",
+   "x = 6",
+   "x = 8,5"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "2x = 17 − 5 = 12, демек x = 12 : 2 = 6.",
+  "points": 1,
+  "translation_group": "3e068446-313c-55dc-ad19-3405a88bd29c"
+ },
+ {
+  "id": "9b0da5ba-b4ea-58d9-8aec-58fa3e212711",
+  "subject_id": "mathematics",
+  "topic_id": "math_algebra",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Решите уравнение 2x + 5 = 17.",
+  "options": [
+   "x = 11",
+   "x = 4",
+   "x = 6",
+   "x = 8,5"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "2x = 17 − 5 = 12, значит x = 12 : 2 = 6.",
+  "points": 1,
+  "translation_group": "3e068446-313c-55dc-ad19-3405a88bd29c"
+ },
+ {
+  "id": "f5bed531-c114-5d3d-bc4f-e6f5a5871590",
+  "subject_id": "mathematics",
+  "topic_id": "math_algebra",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Solve the equation 2x + 5 = 17.",
+  "options": [
+   "x = 11",
+   "x = 4",
+   "x = 6",
+   "x = 8.5"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "2x = 17 − 5 = 12, so x = 12 ÷ 2 = 6.",
+  "points": 1,
+  "translation_group": "3e068446-313c-55dc-ad19-3405a88bd29c"
+ },
+ {
+  "id": "2a73b7ce-72c0-5eea-868b-6690bd752973",
+  "subject_id": "mathematics",
+  "topic_id": "math_algebra",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "x² − 5x + 6 = 0 теңдеуінің түбірлерін табыңыз.",
+  "options": [
+   "2 және 3",
+   "−2 және −3",
+   "1 және 6",
+   "−1 және 6"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Виет теоремасы бойынша x₁ + x₂ = 5, x₁ · x₂ = 6. Бұл шарттарды 2 мен 3 қанағаттандырады.",
+  "points": 1,
+  "translation_group": "026b45b1-57d8-5564-b379-871020b953d4"
+ },
+ {
+  "id": "2c4be018-7620-50da-a1b0-2d338be194a5",
+  "subject_id": "mathematics",
+  "topic_id": "math_algebra",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Найдите корни уравнения x² − 5x + 6 = 0.",
+  "options": [
+   "2 и 3",
+   "−2 и −3",
+   "1 и 6",
+   "−1 и 6"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "По теореме Виета x₁ + x₂ = 5, x₁ · x₂ = 6. Этим условиям удовлетворяют 2 и 3.",
+  "points": 1,
+  "translation_group": "026b45b1-57d8-5564-b379-871020b953d4"
+ },
+ {
+  "id": "a0c979d7-8fc2-5e0a-a207-620c1ef203dc",
+  "subject_id": "mathematics",
+  "topic_id": "math_algebra",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Find the roots of x² − 5x + 6 = 0.",
+  "options": [
+   "2 and 3",
+   "−2 and −3",
+   "1 and 6",
+   "−1 and 6"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "By Vieta's formulas x₁ + x₂ = 5 and x₁ · x₂ = 6, which is satisfied by 2 and 3.",
+  "points": 1,
+  "translation_group": "026b45b1-57d8-5564-b379-871020b953d4"
+ },
+ {
+  "id": "49901bfc-c118-5ce9-80b2-c092df20eb29",
+  "subject_id": "mathematics",
+  "topic_id": "math_algebra",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "log₂ 32 өрнегінің мәнін табыңыз.",
+  "options": [
+   "16",
+   "5",
+   "6",
+   "4"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "2⁵ = 32, сондықтан log₂ 32 = 5.",
+  "points": 1,
+  "translation_group": "6fd1c6c8-bec6-5390-9e40-b5f747480999"
+ },
+ {
+  "id": "c5b6b5f5-3bdb-5dc7-b013-c1750c62f024",
+  "subject_id": "mathematics",
+  "topic_id": "math_algebra",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Вычислите log₂ 32.",
+  "options": [
+   "16",
+   "5",
+   "6",
+   "4"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "2⁵ = 32, поэтому log₂ 32 = 5.",
+  "points": 1,
+  "translation_group": "6fd1c6c8-bec6-5390-9e40-b5f747480999"
+ },
+ {
+  "id": "6e106ba5-a282-546f-bc3c-654b752b4638",
+  "subject_id": "mathematics",
+  "topic_id": "math_algebra",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Evaluate log₂ 32.",
+  "options": [
+   "16",
+   "5",
+   "6",
+   "4"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "2⁵ = 32, so log₂ 32 = 5.",
+  "points": 1,
+  "translation_group": "6fd1c6c8-bec6-5390-9e40-b5f747480999"
+ },
+ {
+  "id": "7a1c4a1a-063f-53c9-8b95-c35312d1345a",
+  "subject_id": "mathematics",
+  "topic_id": "math_functions",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "f(x) = x³ функциясының туындысын табыңыз.",
+  "options": [
+   "x²",
+   "3x",
+   "x⁴/4",
+   "3x²"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "(xⁿ)′ = n·xⁿ⁻¹ ережесі бойынша (x³)′ = 3x².",
+  "points": 1,
+  "translation_group": "c93ff034-7d2e-501c-978d-9a32ca37d8ab"
+ },
+ {
+  "id": "e45be00a-d975-5eb0-82a2-47e76b93a438",
+  "subject_id": "mathematics",
+  "topic_id": "math_functions",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Найдите производную функции f(x) = x³.",
+  "options": [
+   "x²",
+   "3x",
+   "x⁴/4",
+   "3x²"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "По правилу (xⁿ)′ = n·xⁿ⁻¹ получаем (x³)′ = 3x².",
+  "points": 1,
+  "translation_group": "c93ff034-7d2e-501c-978d-9a32ca37d8ab"
+ },
+ {
+  "id": "c0f88160-02a8-5a19-bb2b-bbe06df54cf8",
+  "subject_id": "mathematics",
+  "topic_id": "math_functions",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Find the derivative of f(x) = x³.",
+  "options": [
+   "x²",
+   "3x",
+   "x⁴/4",
+   "3x²"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Using (xⁿ)′ = n·xⁿ⁻¹, (x³)′ = 3x².",
+  "points": 1,
+  "translation_group": "c93ff034-7d2e-501c-978d-9a32ca37d8ab"
+ },
+ {
+  "id": "9b1b4f35-e0ab-5213-a827-499ae334d671",
+  "subject_id": "mathematics",
+  "topic_id": "math_functions",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "∫₀² 2x dx интегралын есептеңіз.",
+  "options": [
+   "4",
+   "2",
+   "8",
+   "1"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "2x функциясының алғашқы функциясы x². x² |₀² = 4 − 0 = 4.",
+  "points": 1,
+  "translation_group": "b8f8c40b-f503-5328-a25f-a488567a0c03"
+ },
+ {
+  "id": "b4042cb6-2f4a-53bc-883e-6cbb264ef7c2",
+  "subject_id": "mathematics",
+  "topic_id": "math_functions",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Вычислите интеграл ∫₀² 2x dx.",
+  "options": [
+   "4",
+   "2",
+   "8",
+   "1"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Первообразная 2x равна x². x² |₀² = 4 − 0 = 4.",
+  "points": 1,
+  "translation_group": "b8f8c40b-f503-5328-a25f-a488567a0c03"
+ },
+ {
+  "id": "4466c8ca-e7ae-5be4-abb2-722a1e4fd8e9",
+  "subject_id": "mathematics",
+  "topic_id": "math_functions",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Evaluate ∫₀² 2x dx.",
+  "options": [
+   "4",
+   "2",
+   "8",
+   "1"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "An antiderivative of 2x is x². x² from 0 to 2 gives 4 − 0 = 4.",
+  "points": 1,
+  "translation_group": "b8f8c40b-f503-5328-a25f-a488567a0c03"
+ },
+ {
+  "id": "ebb8c051-c513-5a8f-970e-f24fa7683ed8",
+  "subject_id": "mathematics",
+  "topic_id": "math_algebra",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Арифметикалық прогрессияда a₁ = 3, d = 4. a₁₀ мүшесін табыңыз.",
+  "options": [
+   "43",
+   "40",
+   "39",
+   "35"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "aₙ = a₁ + (n − 1)d. a₁₀ = 3 + 9 · 4 = 39.",
+  "points": 1,
+  "translation_group": "25ef5835-d9fb-5474-a1dc-c77005d4c502"
+ },
+ {
+  "id": "be33530e-6f1a-584d-97ba-766773ce2fb2",
+  "subject_id": "mathematics",
+  "topic_id": "math_algebra",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "В арифметической прогрессии a₁ = 3, d = 4. Найдите a₁₀.",
+  "options": [
+   "43",
+   "40",
+   "39",
+   "35"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "aₙ = a₁ + (n − 1)d. a₁₀ = 3 + 9 · 4 = 39.",
+  "points": 1,
+  "translation_group": "25ef5835-d9fb-5474-a1dc-c77005d4c502"
+ },
+ {
+  "id": "879f06c2-441d-5f97-be13-ece99f8eb2ab",
+  "subject_id": "mathematics",
+  "topic_id": "math_algebra",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "In an arithmetic progression a₁ = 3 and d = 4. Find a₁₀.",
+  "options": [
+   "43",
+   "40",
+   "39",
+   "35"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "aₙ = a₁ + (n − 1)d, so a₁₀ = 3 + 9 × 4 = 39.",
+  "points": 1,
+  "translation_group": "25ef5835-d9fb-5474-a1dc-c77005d4c502"
+ },
+ {
+  "id": "fd57d858-72b2-5a13-bd3a-1ca1d405ef2f",
+  "subject_id": "mathematics",
+  "topic_id": "math_geometry",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Дөңес алтыбұрыштың ішкі бұрыштарының қосындысы неге тең?",
+  "options": [
+   "540°",
+   "720°",
+   "900°",
+   "360°"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "n-бұрыштың ішкі бұрыштарының қосындысы 180°·(n − 2). n = 6 үшін 180° · 4 = 720°.",
+  "points": 1,
+  "translation_group": "c6716765-1564-55ea-8acb-0965bdfb4c89"
+ },
+ {
+  "id": "9daaed7c-6ccd-5ffc-84bd-8e0d5f039f2f",
+  "subject_id": "mathematics",
+  "topic_id": "math_geometry",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Чему равна сумма внутренних углов выпуклого шестиугольника?",
+  "options": [
+   "540°",
+   "720°",
+   "900°",
+   "360°"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Сумма углов n-угольника 180°·(n − 2). Для n = 6: 180° · 4 = 720°.",
+  "points": 1,
+  "translation_group": "c6716765-1564-55ea-8acb-0965bdfb4c89"
+ },
+ {
+  "id": "8bd43d7e-7ad4-5459-b44c-0ab1184a398c",
+  "subject_id": "mathematics",
+  "topic_id": "math_geometry",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "What is the sum of the interior angles of a convex hexagon?",
+  "options": [
+   "540°",
+   "720°",
+   "900°",
+   "360°"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "The sum for an n-gon is 180°·(n − 2). For n = 6: 180° × 4 = 720°.",
+  "points": 1,
+  "translation_group": "c6716765-1564-55ea-8acb-0965bdfb4c89"
+ },
+ {
+  "id": "6e276d53-52c2-5ebf-ad39-77e794dfc93a",
+  "subject_id": "mathematics",
+  "topic_id": "math_geometry",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Радиусы 3 см шеңбермен шектелген дөңгелектің ауданын табыңыз.",
+  "options": [
+   "9π см²",
+   "6π см²",
+   "3π см²",
+   "18π см²"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "S = πr² = π · 3² = 9π см². 6π – шеңбердің ұзындығы.",
+  "points": 1,
+  "translation_group": "6d24ac9e-3c20-5af8-8610-47af85b98587"
+ },
+ {
+  "id": "0adbb1f1-8420-5386-9de4-b6a558367308",
+  "subject_id": "mathematics",
+  "topic_id": "math_geometry",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Найдите площадь круга радиусом 3 см.",
+  "options": [
+   "9π см²",
+   "6π см²",
+   "3π см²",
+   "18π см²"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "S = πr² = π · 3² = 9π см². 6π — это длина окружности.",
+  "points": 1,
+  "translation_group": "6d24ac9e-3c20-5af8-8610-47af85b98587"
+ },
+ {
+  "id": "0f723db7-66b7-5a10-babb-5be25e4d7c5d",
+  "subject_id": "mathematics",
+  "topic_id": "math_geometry",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Find the area of a circle with radius 3 cm.",
+  "options": [
+   "9π cm²",
+   "6π cm²",
+   "3π cm²",
+   "18π cm²"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "A = πr² = π × 3² = 9π cm². 6π is the circumference.",
+  "points": 1,
+  "translation_group": "6d24ac9e-3c20-5af8-8610-47af85b98587"
+ },
+ {
+  "id": "3091244e-e1f8-5da8-8a00-4c9d10b27f96",
+  "subject_id": "mathematics",
+  "topic_id": "math_geometry",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Тікбұрышты үшбұрыштың катеттері 6 және 8. Гипотенузасын табыңыз.",
+  "options": [
+   "14",
+   "12",
+   "7",
+   "10"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Пифагор теоремасы: c² = 6² + 8² = 36 + 64 = 100, c = 10.",
+  "points": 1,
+  "translation_group": "eab0ef23-3b2d-59e1-9e95-21f2ad45c39c"
+ },
+ {
+  "id": "7e09cac1-9747-5ad7-923b-1d9fb24f7494",
+  "subject_id": "mathematics",
+  "topic_id": "math_geometry",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Катеты прямоугольного треугольника равны 6 и 8. Найдите гипотенузу.",
+  "options": [
+   "14",
+   "12",
+   "7",
+   "10"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "По теореме Пифагора c² = 6² + 8² = 100, c = 10.",
+  "points": 1,
+  "translation_group": "eab0ef23-3b2d-59e1-9e95-21f2ad45c39c"
+ },
+ {
+  "id": "d45eaca1-386a-5875-b737-5e7c979de5f6",
+  "subject_id": "mathematics",
+  "topic_id": "math_geometry",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "The legs of a right triangle are 6 and 8. Find the hypotenuse.",
+  "options": [
+   "14",
+   "12",
+   "7",
+   "10"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "By Pythagoras, c² = 6² + 8² = 100, so c = 10.",
+  "points": 1,
+  "translation_group": "eab0ef23-3b2d-59e1-9e95-21f2ad45c39c"
+ },
+ {
+  "id": "7e2ad6bf-3161-5778-b2e5-295b1d09fadb",
+  "subject_id": "mathematics",
+  "topic_id": "math_algebra",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "3x − 2 > 7 теңсіздігін шешіңіз.",
+  "options": [
+   "x < 3",
+   "x > 3",
+   "x > 5/3",
+   "x > 9"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "3x > 9, екі жағын оң 3-ке бөлгенде таңба өзгермейді: x > 3.",
+  "points": 1,
+  "translation_group": "6357d76d-8820-5506-9eda-66f8a90951fb"
+ },
+ {
+  "id": "abaff2cd-a181-5c06-99f9-72558dc30b6a",
+  "subject_id": "mathematics",
+  "topic_id": "math_algebra",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Решите неравенство 3x − 2 > 7.",
+  "options": [
+   "x < 3",
+   "x > 3",
+   "x > 5/3",
+   "x > 9"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "3x > 9; при делении на положительное число 3 знак не меняется: x > 3.",
+  "points": 1,
+  "translation_group": "6357d76d-8820-5506-9eda-66f8a90951fb"
+ },
+ {
+  "id": "3d710ec4-59a6-5b95-8f28-bf7b475eb30d",
+  "subject_id": "mathematics",
+  "topic_id": "math_algebra",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Solve the inequality 3x − 2 > 7.",
+  "options": [
+   "x < 3",
+   "x > 3",
+   "x > 5/3",
+   "x > 9"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "3x > 9; dividing by the positive number 3 keeps the sign: x > 3.",
+  "points": 1,
+  "translation_group": "6357d76d-8820-5506-9eda-66f8a90951fb"
+ },
+ {
+  "id": "68a55a84-aa51-5b7a-b17f-b5ef2f41bd6d",
+  "subject_id": "mathematics",
+  "topic_id": "math_functions",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "sin 30° + cos 60° өрнегінің мәнін табыңыз.",
+  "options": [
+   "√3",
+   "1/2",
+   "1",
+   "√3/2"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "sin 30° = 1/2, cos 60° = 1/2. Қосындысы 1.",
+  "points": 1,
+  "translation_group": "1eef8574-247b-5e93-87f0-c26d4ec4636a"
+ },
+ {
+  "id": "c7151e85-e3c5-5565-92eb-ee9c44af9ea9",
+  "subject_id": "mathematics",
+  "topic_id": "math_functions",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Вычислите sin 30° + cos 60°.",
+  "options": [
+   "√3",
+   "1/2",
+   "1",
+   "√3/2"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "sin 30° = 1/2, cos 60° = 1/2. Сумма равна 1.",
+  "points": 1,
+  "translation_group": "1eef8574-247b-5e93-87f0-c26d4ec4636a"
+ },
+ {
+  "id": "93e1bd72-6ddc-5690-b5ec-f94044be32f5",
+  "subject_id": "mathematics",
+  "topic_id": "math_functions",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Evaluate sin 30° + cos 60°.",
+  "options": [
+   "√3",
+   "1/2",
+   "1",
+   "√3/2"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "sin 30° = 1/2 and cos 60° = 1/2, so the sum is 1.",
+  "points": 1,
+  "translation_group": "1eef8574-247b-5e93-87f0-c26d4ec4636a"
+ },
+ {
+  "id": "f25c400f-5b45-51b3-b2af-78ff5cd7b61d",
+  "subject_id": "mathematics",
+  "topic_id": "math_functions",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "y = √(x − 2) функциясының анықталу облысын табыңыз.",
+  "options": [
+   "[2; +∞)",
+   "(2; +∞)",
+   "(−∞; 2]",
+   "(−∞; +∞)"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Түбір астындағы өрнек теріс болмауы керек: x − 2 ≥ 0, яғни x ≥ 2.",
+  "points": 1,
+  "translation_group": "d7405c0a-dcc2-51a5-bc1d-5b88806a6807"
+ },
+ {
+  "id": "0d666f65-85ad-5002-a77a-5c495d6411b6",
+  "subject_id": "mathematics",
+  "topic_id": "math_functions",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Найдите область определения функции y = √(x − 2).",
+  "options": [
+   "[2; +∞)",
+   "(2; +∞)",
+   "(−∞; 2]",
+   "(−∞; +∞)"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Подкоренное выражение неотрицательно: x − 2 ≥ 0, то есть x ≥ 2.",
+  "points": 1,
+  "translation_group": "d7405c0a-dcc2-51a5-bc1d-5b88806a6807"
+ },
+ {
+  "id": "e535a12c-2a26-58b8-b395-4c5682b3d046",
+  "subject_id": "mathematics",
+  "topic_id": "math_functions",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Find the domain of y = √(x − 2).",
+  "options": [
+   "[2; +∞)",
+   "(2; +∞)",
+   "(−∞; 2]",
+   "(−∞; +∞)"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "The expression under the root must be non-negative: x − 2 ≥ 0, i.e. x ≥ 2.",
+  "points": 1,
+  "translation_group": "d7405c0a-dcc2-51a5-bc1d-5b88806a6807"
+ },
+ {
+  "id": "c53db000-8ece-5b6e-a4ea-999e0651ad24",
+  "subject_id": "mathematics",
+  "topic_id": "math_algebra",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "multiple",
+  "text": "x³ − x = 0 теңдеуінің түбірлерін таңдаңыз (бірнеше дұрыс жауап).",
+  "options": [
+   "2",
+   "−1",
+   "0",
+   "1"
+  ],
+  "correct": [
+   1,
+   2,
+   3
+  ],
+  "explanation": "x³ − x = x(x − 1)(x + 1) = 0, сондықтан түбірлері −1, 0 және 1.",
+  "points": 2,
+  "translation_group": "b181d5c9-ce3b-5cfd-868f-c78cb1fc4c59"
+ },
+ {
+  "id": "6312877e-def8-5fe0-8988-d65b9d0accd8",
+  "subject_id": "mathematics",
+  "topic_id": "math_algebra",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "multiple",
+  "text": "Выберите все корни уравнения x³ − x = 0 (несколько правильных ответов).",
+  "options": [
+   "2",
+   "−1",
+   "0",
+   "1"
+  ],
+  "correct": [
+   1,
+   2,
+   3
+  ],
+  "explanation": "x³ − x = x(x − 1)(x + 1) = 0, поэтому корни −1, 0 и 1.",
+  "points": 2,
+  "translation_group": "b181d5c9-ce3b-5cfd-868f-c78cb1fc4c59"
+ },
+ {
+  "id": "114e6283-3db2-55be-a125-0304e160fc4d",
+  "subject_id": "mathematics",
+  "topic_id": "math_algebra",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "multiple",
+  "text": "Select all roots of x³ − x = 0 (more than one answer is correct).",
+  "options": [
+   "2",
+   "−1",
+   "0",
+   "1"
+  ],
+  "correct": [
+   1,
+   2,
+   3
+  ],
+  "explanation": "x³ − x = x(x − 1)(x + 1) = 0, so the roots are −1, 0 and 1.",
+  "points": 2,
+  "translation_group": "b181d5c9-ce3b-5cfd-868f-c78cb1fc4c59"
+ },
+ {
+  "id": "1fe1a311-13e5-5d88-94ea-a447b1e47edf",
+  "subject_id": "mathematics",
+  "topic_id": "math_functions",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "multiple",
+  "text": "Жұп функцияларды таңдаңыз (бірнеше дұрыс жауап).",
+  "options": [
+   "y = x²",
+   "y = cos x",
+   "y = sin x",
+   "y = x³"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "explanation": "Жұп функция үшін f(−x) = f(x): (−x)² = x², cos(−x) = cos x. Ал sin x және x³ – тақ функциялар.",
+  "points": 2,
+  "translation_group": "32354102-fbba-5790-a9f3-2420b9bb5d18"
+ },
+ {
+  "id": "4385ffae-54b5-5ccd-a5b3-a2ccf255546b",
+  "subject_id": "mathematics",
+  "topic_id": "math_functions",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "multiple",
+  "text": "Выберите чётные функции (несколько правильных ответов).",
+  "options": [
+   "y = x²",
+   "y = cos x",
+   "y = sin x",
+   "y = x³"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "explanation": "Для чётной функции f(−x) = f(x): (−x)² = x², cos(−x) = cos x. sin x и x³ — нечётные.",
+  "points": 2,
+  "translation_group": "32354102-fbba-5790-a9f3-2420b9bb5d18"
+ },
+ {
+  "id": "d327d609-8fc0-5b73-8484-7c8033ab591d",
+  "subject_id": "mathematics",
+  "topic_id": "math_functions",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "multiple",
+  "text": "Select the even functions (more than one answer is correct).",
+  "options": [
+   "y = x²",
+   "y = cos x",
+   "y = sin x",
+   "y = x³"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "explanation": "An even function satisfies f(−x) = f(x): (−x)² = x² and cos(−x) = cos x. sin x and x³ are odd.",
+  "points": 2,
+  "translation_group": "32354102-fbba-5790-a9f3-2420b9bb5d18"
+ }
+]

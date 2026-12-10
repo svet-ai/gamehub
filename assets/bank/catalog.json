@@ -1,0 +1,1688 @@
+{
+ "exam": {
+  "duration_minutes": 240,
+  "max_score": 140,
+  "source": "National Testing Center of Kazakhstan (testcenter.kz), UNT 2026 format: 3 compulsory subjects + 2 profile subjects, 120 tasks, 140 points, 4 hours",
+  "profile_format": {
+   "single": 30,
+   "multiple": 10
+  }
+ },
+ "subjects": [
+  {
+   "id": "history_kz",
+   "kind": "compulsory",
+   "icon": "history_edu",
+   "color": "#F5B942",
+   "unt_questions": 20,
+   "unt_max_points": 20,
+   "languages": [
+    "kk",
+    "ru",
+    "en"
+   ],
+   "name": {
+    "kk": "Қазақстан тарихы",
+    "ru": "История Казахстана",
+    "en": "History of Kazakhstan"
+   },
+   "topics": [
+    {
+     "id": "hkz_ancient",
+     "name": {
+      "kk": "Ежелгі және ортағасырлық дәуір",
+      "ru": "Древность и Средневековье",
+      "en": "Ancient and medieval period"
+     }
+    },
+    {
+     "id": "hkz_khanate",
+     "name": {
+      "kk": "Қазақ хандығы",
+      "ru": "Казахское ханство",
+      "en": "The Kazakh Khanate"
+     }
+    },
+    {
+     "id": "hkz_modern",
+     "name": {
+      "kk": "XX ғасыр және Тәуелсіздік",
+      "ru": "XX век и Независимость",
+      "en": "20th century and Independence"
+     }
+    }
+   ]
+  },
+  {
+   "id": "reading_literacy",
+   "kind": "compulsory",
+   "icon": "menu_book",
+   "color": "#4FC3F7",
+   "unt_questions": 10,
+   "unt_max_points": 10,
+   "languages": [
+    "kk",
+    "ru",
+    "en"
+   ],
+   "name": {
+    "kk": "Оқу сауаттылығы",
+    "ru": "Грамотность чтения",
+    "en": "Reading Literacy"
+   },
+   "topics": [
+    {
+     "id": "rl_main_idea",
+     "name": {
+      "kk": "Негізгі ой",
+      "ru": "Основная мысль",
+      "en": "Main idea"
+     }
+    },
+    {
+     "id": "rl_details",
+     "name": {
+      "kk": "Мәтіндегі ақпарат",
+      "ru": "Информация в тексте",
+      "en": "Details and facts"
+     }
+    },
+    {
+     "id": "rl_inference",
+     "name": {
+      "kk": "Қорытынды жасау",
+      "ru": "Выводы и интерпретация",
+      "en": "Inference and interpretation"
+     }
+    }
+   ]
+  },
+  {
+   "id": "math_literacy",
+   "kind": "compulsory",
+   "icon": "calculate",
+   "color": "#7C4DFF",
+   "unt_questions": 10,
+   "unt_max_points": 10,
+   "languages": [
+    "kk",
+    "ru",
+    "en"
+   ],
+   "name": {
+    "kk": "Математикалық сауаттылық",
+    "ru": "Математическая грамотность",
+    "en": "Mathematical Literacy"
+   },
+   "topics": [
+    {
+     "id": "ml_percent",
+     "name": {
+      "kk": "Пайыз және қатынас",
+      "ru": "Проценты и отношения",
+      "en": "Percentages and ratios"
+     }
+    },
+    {
+     "id": "ml_data",
+     "name": {
+      "kk": "Деректер және ықтималдық",
+      "ru": "Данные и вероятность",
+      "en": "Data and probability"
+     }
+    },
+    {
+     "id": "ml_practical",
+     "name": {
+      "kk": "Практикалық есептер",
+      "ru": "Практические задачи",
+      "en": "Practical problems"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mathematics",
+   "kind": "profile",
+   "icon": "functions",
+   "color": "#536DFE",
+   "unt_questions": 40,
+   "unt_max_points": 50,
+   "languages": [
+    "kk",
+    "ru",
+    "en"
+   ],
+   "name": {
+    "kk": "Математика",
+    "ru": "Математика",
+    "en": "Mathematics"
+   },
+   "topics": [
+    {
+     "id": "math_algebra",
+     "name": {
+      "kk": "Алгебра және теңдеулер",
+      "ru": "Алгебра и уравнения",
+      "en": "Algebra and equations"
+     }
+    },
+    {
+     "id": "math_functions",
+     "name": {
+      "kk": "Функциялар және анализ",
+      "ru": "Функции и анализ",
+      "en": "Functions and calculus"
+     }
+    },
+    {
+     "id": "math_geometry",
+     "name": {
+      "kk": "Геометрия",
+      "ru": "Геометрия",
+      "en": "Geometry"
+     }
+    }
+   ]
+  },
+  {
+   "id": "physics",
+   "kind": "profile",
+   "icon": "bolt",
+   "color": "#00B0FF",
+   "unt_questions": 40,
+   "unt_max_points": 50,
+   "languages": [
+    "kk",
+    "ru",
+    "en"
+   ],
+   "name": {
+    "kk": "Физика",
+    "ru": "Физика",
+    "en": "Physics"
+   },
+   "topics": [
+    {
+     "id": "phys_mechanics",
+     "name": {
+      "kk": "Механика",
+      "ru": "Механика",
+      "en": "Mechanics"
+     }
+    },
+    {
+     "id": "phys_electricity",
+     "name": {
+      "kk": "Электр және магнетизм",
+      "ru": "Электричество и магнетизм",
+      "en": "Electricity and magnetism"
+     }
+    },
+    {
+     "id": "phys_thermo_optics",
+     "name": {
+      "kk": "Жылу, оптика, атом",
+      "ru": "Теплота, оптика, атом",
+      "en": "Heat, optics and atoms"
+     }
+    }
+   ]
+  },
+  {
+   "id": "chemistry",
+   "kind": "profile",
+   "icon": "science",
+   "color": "#00E5A0",
+   "unt_questions": 40,
+   "unt_max_points": 50,
+   "languages": [
+    "kk",
+    "ru",
+    "en"
+   ],
+   "name": {
+    "kk": "Химия",
+    "ru": "Химия",
+    "en": "Chemistry"
+   },
+   "topics": [
+    {
+     "id": "chem_general",
+     "name": {
+      "kk": "Жалпы химия",
+      "ru": "Общая химия",
+      "en": "General chemistry"
+     }
+    },
+    {
+     "id": "chem_inorganic",
+     "name": {
+      "kk": "Бейорганикалық химия",
+      "ru": "Неорганическая химия",
+      "en": "Inorganic chemistry"
+     }
+    },
+    {
+     "id": "chem_organic",
+     "name": {
+      "kk": "Органикалық химия",
+      "ru": "Органическая химия",
+      "en": "Organic chemistry"
+     }
+    }
+   ]
+  },
+  {
+   "id": "biology",
+   "kind": "profile",
+   "icon": "biotech",
+   "color": "#69F0AE",
+   "unt_questions": 40,
+   "unt_max_points": 50,
+   "languages": [
+    "kk",
+    "ru",
+    "en"
+   ],
+   "name": {
+    "kk": "Биология",
+    "ru": "Биология",
+    "en": "Biology"
+   },
+   "topics": [
+    {
+     "id": "bio_cell",
+     "name": {
+      "kk": "Жасуша және генетика",
+      "ru": "Клетка и генетика",
+      "en": "Cells and genetics"
+     }
+    },
+    {
+     "id": "bio_human",
+     "name": {
+      "kk": "Адам анатомиясы",
+      "ru": "Анатомия человека",
+      "en": "Human anatomy"
+     }
+    },
+    {
+     "id": "bio_ecology",
+     "name": {
+      "kk": "Экология және эволюция",
+      "ru": "Экология и эволюция",
+      "en": "Ecology and evolution"
+     }
+    }
+   ]
+  },
+  {
+   "id": "geography",
+   "kind": "profile",
+   "icon": "public",
+   "color": "#26C6DA",
+   "unt_questions": 40,
+   "unt_max_points": 50,
+   "languages": [
+    "kk",
+    "ru",
+    "en"
+   ],
+   "name": {
+    "kk": "География",
+    "ru": "География",
+    "en": "Geography"
+   },
+   "topics": [
+    {
+     "id": "geo_physical",
+     "name": {
+      "kk": "Физикалық география",
+      "ru": "Физическая география",
+      "en": "Physical geography"
+     }
+    },
+    {
+     "id": "geo_kazakhstan",
+     "name": {
+      "kk": "Қазақстан географиясы",
+      "ru": "География Казахстана",
+      "en": "Geography of Kazakhstan"
+     }
+    },
+    {
+     "id": "geo_world",
+     "name": {
+      "kk": "Әлем елдері мен экономикасы",
+      "ru": "Страны и экономика мира",
+      "en": "World countries and economy"
+     }
+    }
+   ]
+  },
+  {
+   "id": "world_history",
+   "kind": "profile",
+   "icon": "account_balance",
+   "color": "#FFB74D",
+   "unt_questions": 40,
+   "unt_max_points": 50,
+   "languages": [
+    "kk",
+    "ru",
+    "en"
+   ],
+   "name": {
+    "kk": "Дүниежүзі тарихы",
+    "ru": "Всемирная история",
+    "en": "World History"
+   },
+   "topics": [
+    {
+     "id": "wh_ancient",
+     "name": {
+      "kk": "Ежелгі дүние",
+      "ru": "Древний мир",
+      "en": "Ancient world"
+     }
+    },
+    {
+     "id": "wh_medieval_modern",
+     "name": {
+      "kk": "Орта ғасырлар және Жаңа заман",
+      "ru": "Средние века и Новое время",
+      "en": "Middle Ages and early modern era"
+     }
+    },
+    {
+     "id": "wh_contemporary",
+     "name": {
+      "kk": "Қазіргі заман",
+      "ru": "Новейшее время",
+      "en": "Contemporary history"
+     }
+    }
+   ]
+  },
+  {
+   "id": "law",
+   "kind": "profile",
+   "icon": "gavel",
+   "color": "#B388FF",
+   "unt_questions": 40,
+   "unt_max_points": 50,
+   "languages": [
+    "kk",
+    "ru",
+    "en"
+   ],
+   "name": {
+    "kk": "Құқық негіздері",
+    "ru": "Основы права",
+    "en": "Fundamentals of Law"
+   },
+   "topics": [
+    {
+     "id": "law_constitution",
+     "name": {
+      "kk": "Конституциялық құқық",
+      "ru": "Конституционное право",
+      "en": "Constitutional law"
+     }
+    },
+    {
+     "id": "law_civil_family",
+     "name": {
+      "kk": "Азаматтық және отбасы құқығы",
+      "ru": "Гражданское и семейное право",
+      "en": "Civil and family law"
+     }
+    },
+    {
+     "id": "law_labor_criminal",
+     "name": {
+      "kk": "Еңбек, әкімшілік және қылмыстық құқық",
+      "ru": "Трудовое, административное и уголовное право",
+      "en": "Labour, administrative and criminal law"
+     }
+    }
+   ]
+  },
+  {
+   "id": "informatics",
+   "kind": "profile",
+   "icon": "computer",
+   "color": "#40C4FF",
+   "unt_questions": 40,
+   "unt_max_points": 50,
+   "languages": [
+    "kk",
+    "ru",
+    "en"
+   ],
+   "name": {
+    "kk": "Информатика",
+    "ru": "Информатика",
+    "en": "Computer Science"
+   },
+   "topics": [
+    {
+     "id": "inf_data",
+     "name": {
+      "kk": "Ақпарат және санау жүйелері",
+      "ru": "Информация и системы счисления",
+      "en": "Information and number systems"
+     }
+    },
+    {
+     "id": "inf_algorithms",
+     "name": {
+      "kk": "Алгоритмдер және бағдарламалау",
+      "ru": "Алгоритмы и программирование",
+      "en": "Algorithms and programming"
+     }
+    },
+    {
+     "id": "inf_systems",
+     "name": {
+      "kk": "Компьютер, желі, деректер қоры",
+      "ru": "Компьютер, сети, базы данных",
+      "en": "Computers, networks and databases"
+     }
+    }
+   ]
+  },
+  {
+   "id": "english",
+   "kind": "profile",
+   "icon": "translate",
+   "color": "#FF80AB",
+   "unt_questions": 40,
+   "unt_max_points": 50,
+   "languages": [
+    "en"
+   ],
+   "name": {
+    "kk": "Шет тілі (ағылшын)",
+    "ru": "Иностранный язык (английский)",
+    "en": "Foreign Language (English)"
+   },
+   "topics": [
+    {
+     "id": "eng_grammar",
+     "name": {
+      "kk": "Грамматика",
+      "ru": "Грамматика",
+      "en": "Grammar"
+     }
+    },
+    {
+     "id": "eng_vocabulary",
+     "name": {
+      "kk": "Лексика",
+      "ru": "Лексика",
+      "en": "Vocabulary"
+     }
+    },
+    {
+     "id": "eng_reading",
+     "name": {
+      "kk": "Оқылым",
+      "ru": "Чтение",
+      "en": "Reading"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kazakh_language",
+   "kind": "profile",
+   "icon": "edit_note",
+   "color": "#00BFA5",
+   "unt_questions": 40,
+   "unt_max_points": 50,
+   "languages": [
+    "kk"
+   ],
+   "name": {
+    "kk": "Қазақ тілі",
+    "ru": "Казахский язык",
+    "en": "Kazakh Language"
+   },
+   "topics": [
+    {
+     "id": "kzl_phonetics",
+     "name": {
+      "kk": "Фонетика және лексика",
+      "ru": "Фонетика и лексика",
+      "en": "Phonetics and vocabulary"
+     }
+    },
+    {
+     "id": "kzl_morphology",
+     "name": {
+      "kk": "Морфология",
+      "ru": "Морфология",
+      "en": "Morphology"
+     }
+    },
+    {
+     "id": "kzl_syntax",
+     "name": {
+      "kk": "Синтаксис",
+      "ru": "Синтаксис",
+      "en": "Syntax"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kazakh_literature",
+   "kind": "profile",
+   "icon": "auto_stories",
+   "color": "#FFD54F",
+   "unt_questions": 40,
+   "unt_max_points": 50,
+   "languages": [
+    "kk"
+   ],
+   "name": {
+    "kk": "Қазақ әдебиеті",
+    "ru": "Казахская литература",
+    "en": "Kazakh Literature"
+   },
+   "topics": [
+    {
+     "id": "kzlit_classic",
+     "name": {
+      "kk": "Ежелгі және классикалық әдебиет",
+      "ru": "Древняя и классическая литература",
+      "en": "Early and classical literature"
+     }
+    },
+    {
+     "id": "kzlit_abai",
+     "name": {
+      "kk": "Абай және XIX–XX ғасыр басы",
+      "ru": "Абай и литература XIX – нач. XX в.",
+      "en": "Abai and 19th–early 20th c."
+     }
+    },
+    {
+     "id": "kzlit_modern",
+     "name": {
+      "kk": "Кеңестік және қазіргі әдебиет",
+      "ru": "Советская и современная литература",
+      "en": "Soviet and modern literature"
+     }
+    }
+   ]
+  },
+  {
+   "id": "russian_language",
+   "kind": "profile",
+   "icon": "spellcheck",
+   "color": "#82B1FF",
+   "unt_questions": 40,
+   "unt_max_points": 50,
+   "languages": [
+    "ru"
+   ],
+   "name": {
+    "kk": "Орыс тілі",
+    "ru": "Русский язык",
+    "en": "Russian Language"
+   },
+   "topics": [
+    {
+     "id": "rul_orthography",
+     "name": {
+      "kk": "Орфография және фонетика",
+      "ru": "Орфография и фонетика",
+      "en": "Spelling and phonetics"
+     }
+    },
+    {
+     "id": "rul_morphology",
+     "name": {
+      "kk": "Морфология",
+      "ru": "Морфология",
+      "en": "Morphology"
+     }
+    },
+    {
+     "id": "rul_syntax",
+     "name": {
+      "kk": "Синтаксис және пунктуация",
+      "ru": "Синтаксис и пунктуация",
+      "en": "Syntax and punctuation"
+     }
+    }
+   ]
+  },
+  {
+   "id": "russian_literature",
+   "kind": "profile",
+   "icon": "library_books",
+   "color": "#EA80FC",
+   "unt_questions": 40,
+   "unt_max_points": 50,
+   "languages": [
+    "ru"
+   ],
+   "name": {
+    "kk": "Орыс әдебиеті",
+    "ru": "Русская литература",
+    "en": "Russian Literature"
+   },
+   "topics": [
+    {
+     "id": "rulit_19",
+     "name": {
+      "kk": "XIX ғасыр",
+      "ru": "XIX век",
+      "en": "19th century"
+     }
+    },
+    {
+     "id": "rulit_20",
+     "name": {
+      "kk": "XX ғасыр",
+      "ru": "XX век",
+      "en": "20th century"
+     }
+    },
+    {
+     "id": "rulit_theory",
+     "name": {
+      "kk": "Әдебиет теориясы",
+      "ru": "Теория литературы",
+      "en": "Literary theory"
+     }
+    }
+   ]
+  }
+ ],
+ "combinations": [
+  {
+   "id": "math_physics",
+   "a": "mathematics",
+   "b": "physics",
+   "careers": [
+    {
+     "id": "engineering",
+     "name": {
+      "kk": "Инженерия және технология",
+      "ru": "Инженерия и технологии",
+      "en": "Engineering and technology"
+     },
+     "description": {
+      "kk": "Машина жасау, энергетика, құрылыс, көлік және автоматтандыру бағыттары.",
+      "ru": "Машиностроение, энергетика, строительство, транспорт и автоматизация.",
+      "en": "Mechanical, power, civil, transport and automation engineering programmes."
+     },
+     "professions": {
+      "kk": [
+       "Инженер-механик",
+       "Энергетик",
+       "Құрылыс инженері",
+       "Автоматтандыру маманы"
+      ],
+      "ru": [
+       "Инженер-механик",
+       "Энергетик",
+       "Инженер-строитель",
+       "Специалист по автоматизации"
+      ],
+      "en": [
+       "Mechanical engineer",
+       "Power engineer",
+       "Civil engineer",
+       "Automation specialist"
+      ]
+     }
+    },
+    {
+     "id": "teacher_math_physics",
+     "name": {
+      "kk": "Педагогика: математика және физика",
+      "ru": "Педагогика: математика и физика",
+      "en": "Teaching mathematics and physics"
+     },
+     "description": {
+      "kk": "Мектепте математика мен физика пәндерінің мұғалімдерін даярлау.",
+      "ru": "Подготовка учителей математики и физики.",
+      "en": "Training school teachers of mathematics and physics."
+     },
+     "professions": {
+      "kk": [
+       "Математика мұғалімі",
+       "Физика мұғалімі"
+      ],
+      "ru": [
+       "Учитель математики",
+       "Учитель физики"
+      ],
+      "en": [
+       "Mathematics teacher",
+       "Physics teacher"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "math_informatics",
+   "a": "mathematics",
+   "b": "informatics",
+   "careers": [
+    {
+     "id": "it",
+     "name": {
+      "kk": "Ақпараттық технологиялар",
+      "ru": "Информационные технологии",
+      "en": "Information technology"
+     },
+     "description": {
+      "kk": "Бағдарламалық инженерия, деректер талдауы, киберқауіпсіздік, жасанды интеллект.",
+      "ru": "Программная инженерия, анализ данных, кибербезопасность, искусственный интеллект.",
+      "en": "Software engineering, data analysis, cybersecurity and artificial intelligence."
+     },
+     "professions": {
+      "kk": [
+       "Бағдарламашы",
+       "Деректер талдаушысы",
+       "Киберқауіпсіздік маманы",
+       "Жүйелік әкімші"
+      ],
+      "ru": [
+       "Программист",
+       "Аналитик данных",
+       "Специалист по кибербезопасности",
+       "Системный администратор"
+      ],
+      "en": [
+       "Software developer",
+       "Data analyst",
+       "Cybersecurity specialist",
+       "System administrator"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "math_geography",
+   "a": "mathematics",
+   "b": "geography",
+   "careers": [
+    {
+     "id": "economics",
+     "name": {
+      "kk": "Экономика және бизнес",
+      "ru": "Экономика и бизнес",
+      "en": "Economics and business"
+     },
+     "description": {
+      "kk": "Экономика, қаржы, есеп және аудит, менеджмент, маркетинг, мемлекеттік басқару.",
+      "ru": "Экономика, финансы, учёт и аудит, менеджмент, маркетинг, госуправление.",
+      "en": "Economics, finance, accounting and audit, management, marketing, public administration."
+     },
+     "professions": {
+      "kk": [
+       "Экономист",
+       "Қаржыгер",
+       "Бухгалтер",
+       "Маркетолог"
+      ],
+      "ru": [
+       "Экономист",
+       "Финансист",
+       "Бухгалтер",
+       "Маркетолог"
+      ],
+      "en": [
+       "Economist",
+       "Financial analyst",
+       "Accountant",
+       "Marketing specialist"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "biology_chemistry",
+   "a": "biology",
+   "b": "chemistry",
+   "careers": [
+    {
+     "id": "medicine",
+     "name": {
+      "kk": "Медицина және денсаулық сақтау",
+      "ru": "Медицина и здравоохранение",
+      "en": "Medicine and healthcare"
+     },
+     "description": {
+      "kk": "Жалпы медицина, стоматология, фармация, қоғамдық денсаулық. Грант шегі – 70 балл.",
+      "ru": "Общая медицина, стоматология, фармация, общественное здоровье. Порог для медицины – 70 баллов.",
+      "en": "General medicine, dentistry, pharmacy, public health. The threshold for medicine is 70 points."
+     },
+     "professions": {
+      "kk": [
+       "Дәрігер",
+       "Стоматолог",
+       "Фармацевт",
+       "Мейіргер ісінің маманы"
+      ],
+      "ru": [
+       "Врач",
+       "Стоматолог",
+       "Фармацевт",
+       "Специалист сестринского дела"
+      ],
+      "en": [
+       "Physician",
+       "Dentist",
+       "Pharmacist",
+       "Nursing specialist"
+      ]
+     }
+    },
+    {
+     "id": "chem_bio_tech",
+     "name": {
+      "kk": "Химиялық және биотехнология",
+      "ru": "Химическая технология и биотехнология",
+      "en": "Chemical technology and biotechnology"
+     },
+     "description": {
+      "kk": "Биотехнология, химиялық технология, ветеринария, экология. 2028 жылдан химиялық инженерия да осы комбинацияға көшеді.",
+      "ru": "Биотехнология, химическая технология, ветеринария, экология. С 2028 года химическая инженерия переходит на эту комбинацию.",
+      "en": "Biotechnology, chemical technology, veterinary science, ecology. From 2028 chemical engineering also moves to this combination."
+     },
+     "professions": {
+      "kk": [
+       "Биотехнолог",
+       "Химик-технолог",
+       "Ветеринар",
+       "Эколог"
+      ],
+      "ru": [
+       "Биотехнолог",
+       "Химик-технолог",
+       "Ветеринарный врач",
+       "Эколог"
+      ],
+      "en": [
+       "Biotechnologist",
+       "Chemical technologist",
+       "Veterinarian",
+       "Ecologist"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "biology_geography",
+   "a": "biology",
+   "b": "geography",
+   "careers": [
+    {
+     "id": "agro_ecology",
+     "name": {
+      "kk": "Агрономия, экология, орман шаруашылығы",
+      "ru": "Агрономия, экология, лесное хозяйство",
+      "en": "Agronomy, ecology and forestry"
+     },
+     "description": {
+      "kk": "Ауыл шаруашылығы, жерге орналастыру, экология және табиғатты пайдалану.",
+      "ru": "Сельское хозяйство, землеустройство, экология и природопользование.",
+      "en": "Agriculture, land management, ecology and environmental management."
+     },
+     "professions": {
+      "kk": [
+       "Агроном",
+       "Эколог",
+       "Орман шаруашылығы маманы",
+       "Биология-география мұғалімі"
+      ],
+      "ru": [
+       "Агроном",
+       "Эколог",
+       "Специалист лесного хозяйства",
+       "Учитель биологии и географии"
+      ],
+      "en": [
+       "Agronomist",
+       "Ecologist",
+       "Forestry specialist",
+       "Biology and geography teacher"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "chemistry_physics",
+   "a": "chemistry",
+   "b": "physics",
+   "note": {
+    "kk": "Өтпелі кезең: химиялық инженерия үшін 2027 жылы екі комбинация да жарамды, 2028 жылдан – химия–биология.",
+    "ru": "Переходный период: для химической инженерии в 2027 году допускаются обе комбинации, с 2028 года – химия–биология.",
+    "en": "Transition period: for chemical engineering both combinations are accepted in 2027; from 2028 it is chemistry–biology."
+   },
+   "careers": [
+    {
+     "id": "chem_engineering",
+     "name": {
+      "kk": "Химиялық инженерия, мұнай-газ, металлургия",
+      "ru": "Химическая инженерия, нефтегаз, металлургия",
+      "en": "Chemical, oil and gas engineering, metallurgy"
+     },
+     "description": {
+      "kk": "Химиялық процестер, мұнай-газ ісі, металлургия және материалтану.",
+      "ru": "Химические процессы, нефтегазовое дело, металлургия и материаловедение.",
+      "en": "Chemical processes, petroleum engineering, metallurgy and materials science."
+     },
+     "professions": {
+      "kk": [
+       "Химиялық инженер",
+       "Мұнай-газ инженері",
+       "Металлург"
+      ],
+      "ru": [
+       "Инженер-химик",
+       "Инженер нефтегазового дела",
+       "Металлург"
+      ],
+      "en": [
+       "Chemical engineer",
+       "Petroleum engineer",
+       "Metallurgist"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "world_history_geography",
+   "a": "world_history",
+   "b": "geography",
+   "careers": [
+    {
+     "id": "tourism_history",
+     "name": {
+      "kk": "Туризм, мұражай ісі, тарих педагогикасы",
+      "ru": "Туризм, музейное дело, педагогика истории",
+      "en": "Tourism, museum studies, history teaching"
+     },
+     "description": {
+      "kk": "Туризм, мәдени мұра, археология және тарих мұғалімдерін даярлау.",
+      "ru": "Туризм, культурное наследие, археология, подготовка учителей истории.",
+      "en": "Tourism, cultural heritage, archaeology and training history teachers."
+     },
+     "professions": {
+      "kk": [
+       "Туризм менеджері",
+       "Тарих мұғалімі",
+       "Археолог"
+      ],
+      "ru": [
+       "Менеджер туризма",
+       "Учитель истории",
+       "Археолог"
+      ],
+      "en": [
+       "Tourism manager",
+       "History teacher",
+       "Archaeologist"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "english_world_history",
+   "a": "english",
+   "b": "world_history",
+   "careers": [
+    {
+     "id": "international",
+     "name": {
+      "kk": "Халықаралық қатынастар және аударма ісі",
+      "ru": "Международные отношения и переводческое дело",
+      "en": "International relations and translation"
+     },
+     "description": {
+      "kk": "Дипломатия, халықаралық құқық негіздері, аударма, шет тілі педагогикасы.",
+      "ru": "Дипломатия, регионоведение, перевод, педагогика иностранного языка.",
+      "en": "Diplomacy, regional studies, translation and foreign-language teaching."
+     },
+     "professions": {
+      "kk": [
+       "Дипломат",
+       "Аудармашы",
+       "Ағылшын тілі мұғалімі"
+      ],
+      "ru": [
+       "Дипломат",
+       "Переводчик",
+       "Учитель английского языка"
+      ],
+      "en": [
+       "Diplomat",
+       "Translator",
+       "English teacher"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "geography_english",
+   "a": "geography",
+   "b": "english",
+   "careers": [
+    {
+     "id": "tourism_hospitality",
+     "name": {
+      "kk": "Туризм және қонақжайлылық",
+      "ru": "Туризм и гостеприимство",
+      "en": "Tourism and hospitality"
+     },
+     "description": {
+      "kk": "Халықаралық туризм, қонақ үй бизнесі, логистика.",
+      "ru": "Международный туризм, гостиничный бизнес, логистика.",
+      "en": "International tourism, hotel business and logistics."
+     },
+     "professions": {
+      "kk": [
+       "Гид-аудармашы",
+       "Қонақ үй менеджері",
+       "Логист"
+      ],
+      "ru": [
+       "Гид-переводчик",
+       "Менеджер гостиницы",
+       "Логист"
+      ],
+      "en": [
+       "Tour guide-interpreter",
+       "Hotel manager",
+       "Logistics specialist"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "world_history_law",
+   "a": "world_history",
+   "b": "law",
+   "careers": [
+    {
+     "id": "jurisprudence",
+     "name": {
+      "kk": "Құқықтану",
+      "ru": "Юриспруденция",
+      "en": "Law"
+     },
+     "description": {
+      "kk": "Құқықтану, құқық қорғау қызметі, халықаралық құқық. Шекті балл – 75.",
+      "ru": "Юриспруденция, правоохранительная деятельность, международное право. Порог – 75 баллов.",
+      "en": "Law, law enforcement and international law. The threshold is 75 points."
+     },
+     "professions": {
+      "kk": [
+       "Заңгер",
+       "Прокурор",
+       "Судья",
+       "Нотариус"
+      ],
+      "ru": [
+       "Юрист",
+       "Прокурор",
+       "Судья",
+       "Нотариус"
+      ],
+      "en": [
+       "Lawyer",
+       "Prosecutor",
+       "Judge",
+       "Notary"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "kazakh_lang_lit",
+   "a": "kazakh_language",
+   "b": "kazakh_literature",
+   "careers": [
+    {
+     "id": "kazakh_philology",
+     "name": {
+      "kk": "Қазақ филологиясы және журналистика",
+      "ru": "Казахская филология и журналистика",
+      "en": "Kazakh philology and journalism"
+     },
+     "description": {
+      "kk": "Қазақ тілі мен әдебиеті мұғалімі, журналистика, баспа ісі.",
+      "ru": "Учитель казахского языка и литературы, журналистика, издательское дело.",
+      "en": "Kazakh language and literature teaching, journalism and publishing."
+     },
+     "professions": {
+      "kk": [
+       "Қазақ тілі мұғалімі",
+       "Журналист",
+       "Редактор"
+      ],
+      "ru": [
+       "Учитель казахского языка",
+       "Журналист",
+       "Редактор"
+      ],
+      "en": [
+       "Kazakh language teacher",
+       "Journalist",
+       "Editor"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "russian_lang_lit",
+   "a": "russian_language",
+   "b": "russian_literature",
+   "careers": [
+    {
+     "id": "russian_philology",
+     "name": {
+      "kk": "Орыс филологиясы және журналистика",
+      "ru": "Русская филология и журналистика",
+      "en": "Russian philology and journalism"
+     },
+     "description": {
+      "kk": "Орыс тілі мен әдебиеті мұғалімі, журналистика, баспа ісі.",
+      "ru": "Учитель русского языка и литературы, журналистика, издательское дело.",
+      "en": "Russian language and literature teaching, journalism and publishing."
+     },
+     "professions": {
+      "kk": [
+       "Орыс тілі мұғалімі",
+       "Журналист",
+       "Редактор"
+      ],
+      "ru": [
+       "Учитель русского языка",
+       "Журналист",
+       "Редактор"
+      ],
+      "en": [
+       "Russian language teacher",
+       "Journalist",
+       "Editor"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "20367b91-ffd1-56e0-9812-959a046d0029",
+   "subject_id": "history_kz",
+   "topic_id": "hkz_khanate",
+   "lang": "kk",
+   "title": "Қазақ хандығының құрылуы және нығаюы",
+   "body": "• 1465 ж. шамасында Керей мен Жәнібек Шу мен Талас өңірінде Қазақ хандығын құрды.\n• Қасым хан (1511–1521) тұсында хандық күшейіп, «Қасым ханның қасқа жолы» заңы қалыптасты.\n• Есім хан «Есім ханның ескі жолы» заңымен танымал.\n• Тәуке хан «Жеті жарғыны» қабылдап, би-шешендер кеңесіне сүйенді.\n• 1723 ж. «Ақтабан шұбырынды», 1730 ж. Аңырақай жеңісі – жоңғарларға қарсы күрестің шешуші кезеңдері.",
+   "sort_order": 0
+  },
+  {
+   "id": "96330f91-2d4a-5b17-98f6-55261becf4d5",
+   "subject_id": "history_kz",
+   "topic_id": "hkz_khanate",
+   "lang": "ru",
+   "title": "Образование и укрепление Казахского ханства",
+   "body": "• Около 1465 г. Керей и Жанибек основали Казахское ханство в долинах Чу и Таласа.\n• При Касым-хане (1511–1521) ханство усилилось, сложился закон «Касым ханның қасқа жолы».\n• Есим-хан известен сводом «Есім ханның ескі жолы».\n• Тауке-хан принял «Жеті жарғы» и опирался на совет биев.\n• 1723 г. — «Годы великого бедствия», 1730 г. — победа при Анракае: ключевые этапы борьбы с джунгарами.",
+   "sort_order": 0
+  },
+  {
+   "id": "4637c2ca-7a18-5d1d-aebd-43458789a54d",
+   "subject_id": "history_kz",
+   "topic_id": "hkz_khanate",
+   "lang": "en",
+   "title": "Rise of the Kazakh Khanate",
+   "body": "• Around 1465 Kerey and Zhanibek founded the Kazakh Khanate in the Chu and Talas valleys.\n• Under Kasym Khan (1511–1521) the khanate grew strong and the law «Kasym Khan's Bright Path» took shape.\n• Esim Khan is known for «Esim Khan's Old Path».\n• Tauke Khan adopted «Zheti Zhargy» and relied on the council of biys.\n• 1723, the Years of Great Disaster, and 1730, the victory at Anyrakay, were turning points in the struggle against the Dzungars.",
+   "sort_order": 0
+  },
+  {
+   "id": "b4dc764c-0844-5476-9ced-9c5de55bc492",
+   "subject_id": "history_kz",
+   "topic_id": "hkz_modern",
+   "lang": "kk",
+   "title": "Тәуелсіз Қазақстанның негізгі даталары",
+   "body": "• 25.10.1990 – Мемлекеттік егемендік туралы Декларация.\n• 16.12.1991 – Мемлекеттік тәуелсіздік туралы Конституциялық заң.\n• 15.11.1993 – ұлттық валюта теңге енгізілді.\n• 30.08.1995 – қазіргі Конституция референдумда қабылданды.\n• 10.12.1997 – астана Ақмолаға көшірілді (1998 жылдан – Астана).",
+   "sort_order": 1
+  },
+  {
+   "id": "36d2446c-2ec7-5dc1-926b-ee5cd689c0c4",
+   "subject_id": "history_kz",
+   "topic_id": "hkz_modern",
+   "lang": "ru",
+   "title": "Ключевые даты независимого Казахстана",
+   "body": "• 25.10.1990 — Декларация о государственном суверенитете.\n• 16.12.1991 — Конституционный закон о государственной независимости.\n• 15.11.1993 — введена национальная валюта тенге.\n• 30.08.1995 — на референдуме принята действующая Конституция.\n• 10.12.1997 — столица перенесена в Акмолу (с 1998 г. — Астана).",
+   "sort_order": 1
+  },
+  {
+   "id": "0b60d2be-fc38-577b-ad14-a4b8d844cd2f",
+   "subject_id": "history_kz",
+   "topic_id": "hkz_modern",
+   "lang": "en",
+   "title": "Key dates of independent Kazakhstan",
+   "body": "• 25.10.1990 — Declaration of State Sovereignty.\n• 16.12.1991 — Constitutional Law on State Independence.\n• 15.11.1993 — the national currency, tenge, introduced.\n• 30.08.1995 — current Constitution adopted by referendum.\n• 10.12.1997 — capital moved to Akmola (named Astana from 1998).",
+   "sort_order": 1
+  },
+  {
+   "id": "43c58134-ac26-574f-ab5c-9de93a492117",
+   "subject_id": "reading_literacy",
+   "topic_id": "rl_main_idea",
+   "lang": "kk",
+   "title": "Мәтінмен жұмыс стратегиясы",
+   "body": "• Алдымен сұрақты оқып, не іздеу керегін анықтаңыз.\n• Негізгі ой – мәтіннің барлық бөлігін біріктіретін ой; ол көбіне бірінші немесе соңғы сөйлемде болады.\n• Факт – тексеруге болатын мәлімет, пікір – жеке баға («ең әдемі», «менің ойымша»).\n• Жауапты тек мәтіндегі ақпаратқа сүйеніп таңдаңыз, өз біліміңізбен толықтырмаңыз.\n• Қорытынды сұрақтарында мәтінде тікелей айтылмаған, бірақ одан логикалық түрде шығатын тұжырымды іздеңіз.",
+   "sort_order": 2
+  },
+  {
+   "id": "a932d8ad-3906-5262-955e-6b2454e04774",
+   "subject_id": "reading_literacy",
+   "topic_id": "rl_main_idea",
+   "lang": "ru",
+   "title": "Стратегия работы с текстом",
+   "body": "• Сначала прочитайте вопрос и определите, что нужно найти.\n• Основная мысль объединяет все части текста; часто она в первом или последнем предложении.\n• Факт можно проверить, мнение — личная оценка («самый красивый», «по-моему»).\n• Отвечайте только на основе текста, не дополняя его своими знаниями.\n• В вопросах на вывод ищите то, что прямо не сказано, но логически следует из текста.",
+   "sort_order": 2
+  },
+  {
+   "id": "38b5a86f-23c2-502e-9505-5937d94fd548",
+   "subject_id": "reading_literacy",
+   "topic_id": "rl_main_idea",
+   "lang": "en",
+   "title": "Strategy for working with texts",
+   "body": "• Read the question first and decide what you are looking for.\n• The main idea connects all parts of the text; it is often in the first or last sentence.\n• A fact can be checked; an opinion is a personal judgement («the most beautiful», «I think»).\n• Answer only from the text — do not add outside knowledge.\n• For inference questions, look for what is not stated directly but follows logically.",
+   "sort_order": 2
+  },
+  {
+   "id": "108ad7a4-8e63-5a9a-9842-4f3d6e719cf3",
+   "subject_id": "math_literacy",
+   "topic_id": "ml_percent",
+   "lang": "kk",
+   "title": "Пайыз бен орта мәндер",
+   "body": "• a санының p%-ы: a · p / 100.\n• p%-ға арзандау: a · (1 − p/100); қымбаттау: a · (1 + p/100).\n• Тізбектей өзгерістер көбейтіледі: +10%, кейін −10% → 1,1 · 0,9 = 0,99.\n• Күрделі пайыз: S = S₀ · (1 + r)ⁿ.\n• Орташа мән – қосынды/саны; медиана – реттелген қатардың ортасы; мода – жиі кездесетін мән.",
+   "sort_order": 3
+  },
+  {
+   "id": "68899dad-6c60-5272-89ca-94da24962d28",
+   "subject_id": "math_literacy",
+   "topic_id": "ml_percent",
+   "lang": "ru",
+   "title": "Проценты и средние величины",
+   "body": "• p% от числа a: a · p / 100.\n• Скидка p%: a · (1 − p/100); наценка: a · (1 + p/100).\n• Последовательные изменения перемножаются: +10%, затем −10% → 1,1 · 0,9 = 0,99.\n• Сложные проценты: S = S₀ · (1 + r)ⁿ.\n• Среднее — сумма/количество; медиана — середина упорядоченного ряда; мода — самое частое значение.",
+   "sort_order": 3
+  },
+  {
+   "id": "0e5af9a7-23a8-58ff-9992-4e8eba4a40d3",
+   "subject_id": "math_literacy",
+   "topic_id": "ml_percent",
+   "lang": "en",
+   "title": "Percentages and averages",
+   "body": "• p% of a is a · p / 100.\n• A p% discount: a · (1 − p/100); a p% increase: a · (1 + p/100).\n• Successive changes multiply: +10% then −10% → 1.1 × 0.9 = 0.99.\n• Compound interest: S = S₀ · (1 + r)ⁿ.\n• Mean = sum ÷ count; median = middle of the ordered list; mode = most frequent value.",
+   "sort_order": 3
+  },
+  {
+   "id": "6ef97a3d-27ae-5edb-96fe-9a213074e14a",
+   "subject_id": "mathematics",
+   "topic_id": "math_algebra",
+   "lang": "kk",
+   "title": "Квадрат теңдеулер",
+   "body": "• Жалпы түрі: ax² + bx + c = 0, a ≠ 0.\n• Дискриминант: D = b² − 4ac. D > 0 – екі түбір, D = 0 – бір түбір, D < 0 – нақты түбір жоқ.\n• Түбірлер: x = (−b ± √D) / 2a.\n• Виет теоремасы (a = 1): x₁ + x₂ = −b, x₁ · x₂ = c.\n• Мысал: x² − 5x + 6 = 0 → 2 және 3.",
+   "sort_order": 4
+  },
+  {
+   "id": "dedf0ad8-9c53-52fd-a2e3-7808199a789a",
+   "subject_id": "mathematics",
+   "topic_id": "math_algebra",
+   "lang": "ru",
+   "title": "Квадратные уравнения",
+   "body": "• Общий вид: ax² + bx + c = 0, a ≠ 0.\n• Дискриминант: D = b² − 4ac. D > 0 — два корня, D = 0 — один, D < 0 — действительных корней нет.\n• Корни: x = (−b ± √D) / 2a.\n• Теорема Виета (a = 1): x₁ + x₂ = −b, x₁ · x₂ = c.\n• Пример: x² − 5x + 6 = 0 → 2 и 3.",
+   "sort_order": 4
+  },
+  {
+   "id": "3ac764c7-a29d-5ed8-b4e3-2c04c055d0de",
+   "subject_id": "mathematics",
+   "topic_id": "math_algebra",
+   "lang": "en",
+   "title": "Quadratic equations",
+   "body": "• General form: ax² + bx + c = 0, a ≠ 0.\n• Discriminant: D = b² − 4ac. D > 0 — two roots, D = 0 — one root, D < 0 — no real roots.\n• Roots: x = (−b ± √D) / 2a.\n• Vieta (a = 1): x₁ + x₂ = −b, x₁ · x₂ = c.\n• Example: x² − 5x + 6 = 0 → 2 and 3.",
+   "sort_order": 4
+  },
+  {
+   "id": "c9702fb8-7ae3-5638-9c18-8fad407a6bd6",
+   "subject_id": "mathematics",
+   "topic_id": "math_functions",
+   "lang": "kk",
+   "title": "Туынды және интеграл",
+   "body": "• (xⁿ)′ = n·xⁿ⁻¹; (sin x)′ = cos x; (cos x)′ = −sin x; (eˣ)′ = eˣ.\n• Туынды нүктедегі жанаманың еңісі мен лездік жылдамдықты береді.\n• f′(x) > 0 болса, функция өседі; f′(x) = 0 – экстремумға күдікті нүкте.\n• ∫xⁿ dx = xⁿ⁺¹/(n + 1) + C.\n• Ньютон–Лейбниц: ∫ₐᵇ f(x) dx = F(b) − F(a).",
+   "sort_order": 5
+  },
+  {
+   "id": "2f886693-e1ba-5916-aeeb-8a04b2bc0fbb",
+   "subject_id": "mathematics",
+   "topic_id": "math_functions",
+   "lang": "ru",
+   "title": "Производная и интеграл",
+   "body": "• (xⁿ)′ = n·xⁿ⁻¹; (sin x)′ = cos x; (cos x)′ = −sin x; (eˣ)′ = eˣ.\n• Производная — угловой коэффициент касательной и мгновенная скорость.\n• Если f′(x) > 0, функция возрастает; f′(x) = 0 — точка, подозрительная на экстремум.\n• ∫xⁿ dx = xⁿ⁺¹/(n + 1) + C.\n• Ньютон–Лейбниц: ∫ₐᵇ f(x) dx = F(b) − F(a).",
+   "sort_order": 5
+  },
+  {
+   "id": "952d5c12-db93-56e4-83e7-559afd9e997c",
+   "subject_id": "mathematics",
+   "topic_id": "math_functions",
+   "lang": "en",
+   "title": "Derivatives and integrals",
+   "body": "• (xⁿ)′ = n·xⁿ⁻¹; (sin x)′ = cos x; (cos x)′ = −sin x; (eˣ)′ = eˣ.\n• The derivative is the slope of the tangent and the instantaneous rate of change.\n• If f′(x) > 0 the function increases; f′(x) = 0 marks a possible extremum.\n• ∫xⁿ dx = xⁿ⁺¹/(n + 1) + C.\n• Newton–Leibniz: ∫ₐᵇ f(x) dx = F(b) − F(a).",
+   "sort_order": 5
+  },
+  {
+   "id": "a5dc391d-304c-5385-9494-6c1bcf51f50c",
+   "subject_id": "physics",
+   "topic_id": "phys_mechanics",
+   "lang": "kk",
+   "title": "Ньютон заңдары және энергия",
+   "body": "• I заң: әсер болмаса, дене тыныштықта не бірқалыпты түзу сызықты қозғалыста болады.\n• II заң: F = ma.\n• III заң: F₁₂ = −F₂₁.\n• Кинетикалық энергия Eₖ = mv²/2, потенциалдық энергия Eₚ = mgh.\n• Импульс p = mv; тұйық жүйеде импульс сақталады.",
+   "sort_order": 6
+  },
+  {
+   "id": "637417c4-7be7-5246-b999-5a97aef4afac",
+   "subject_id": "physics",
+   "topic_id": "phys_mechanics",
+   "lang": "ru",
+   "title": "Законы Ньютона и энергия",
+   "body": "• I закон: без воздействий тело покоится или движется равномерно и прямолинейно.\n• II закон: F = ma.\n• III закон: F₁₂ = −F₂₁.\n• Кинетическая энергия Eₖ = mv²/2, потенциальная Eₚ = mgh.\n• Импульс p = mv; в замкнутой системе импульс сохраняется.",
+   "sort_order": 6
+  },
+  {
+   "id": "f7a43e7f-b1be-5ba0-819b-573b2bc2c27f",
+   "subject_id": "physics",
+   "topic_id": "phys_mechanics",
+   "lang": "en",
+   "title": "Newton's laws and energy",
+   "body": "• First law: with no net force a body stays at rest or moves uniformly in a straight line.\n• Second law: F = ma.\n• Third law: F₁₂ = −F₂₁.\n• Kinetic energy Eₖ = mv²/2; potential energy Eₚ = mgh.\n• Momentum p = mv is conserved in a closed system.",
+   "sort_order": 6
+  },
+  {
+   "id": "25f747d0-c290-5b11-96da-202940a99a3a",
+   "subject_id": "physics",
+   "topic_id": "phys_electricity",
+   "lang": "kk",
+   "title": "Ом заңы және тізбектер",
+   "body": "• Ом заңы: I = U/R.\n• Тізбектей жалғау: R = R₁ + R₂, ток бірдей.\n• Параллель жалғау: 1/R = 1/R₁ + 1/R₂, кернеу бірдей.\n• Ток қуаты: P = UI = I²R.\n• Джоуль–Ленц заңы: Q = I²Rt.",
+   "sort_order": 7
+  },
+  {
+   "id": "9752e4d7-a0b0-50e6-8397-57b8e3dddbb0",
+   "subject_id": "physics",
+   "topic_id": "phys_electricity",
+   "lang": "ru",
+   "title": "Закон Ома и цепи",
+   "body": "• Закон Ома: I = U/R.\n• Последовательное соединение: R = R₁ + R₂, ток одинаков.\n• Параллельное соединение: 1/R = 1/R₁ + 1/R₂, напряжение одинаково.\n• Мощность тока: P = UI = I²R.\n• Закон Джоуля–Ленца: Q = I²Rt.",
+   "sort_order": 7
+  },
+  {
+   "id": "0816302f-2a24-56c0-8ce6-ddf9eaeab8cd",
+   "subject_id": "physics",
+   "topic_id": "phys_electricity",
+   "lang": "en",
+   "title": "Ohm's law and circuits",
+   "body": "• Ohm's law: I = U/R.\n• Series: R = R₁ + R₂; the current is the same.\n• Parallel: 1/R = 1/R₁ + 1/R₂; the voltage is the same.\n• Power: P = UI = I²R.\n• Joule–Lenz law: Q = I²Rt.",
+   "sort_order": 7
+  },
+  {
+   "id": "5199080d-2940-590f-8056-f810b9dc8673",
+   "subject_id": "chemistry",
+   "topic_id": "chem_general",
+   "lang": "kk",
+   "title": "Зат мөлшері және моль",
+   "body": "• n = m / M, мұндағы M – молярлық масса (г/моль).\n• N = n · Nₐ, Nₐ ≈ 6,02·10²³ моль⁻¹.\n• Қалыпты жағдайда газдың молярлық көлемі Vₘ = 22,4 л/моль.\n• Тотығу дәрежелерінің қосындысы бейтарап молекулада 0-ге тең.\n• pH < 7 – қышқыл, pH = 7 – бейтарап, pH > 7 – сілтілік орта.",
+   "sort_order": 8
+  },
+  {
+   "id": "cfa0c0e9-e6fe-5155-b4eb-71d97c02c6a3",
+   "subject_id": "chemistry",
+   "topic_id": "chem_general",
+   "lang": "ru",
+   "title": "Количество вещества и моль",
+   "body": "• n = m / M, где M — молярная масса (г/моль).\n• N = n · Nₐ, Nₐ ≈ 6,02·10²³ моль⁻¹.\n• Молярный объём газа при н.у. Vₘ = 22,4 л/моль.\n• Сумма степеней окисления в нейтральной молекуле равна 0.\n• pH < 7 — кислая, pH = 7 — нейтральная, pH > 7 — щелочная среда.",
+   "sort_order": 8
+  },
+  {
+   "id": "52b12cc6-2046-59cf-b80d-ad49f9b543b7",
+   "subject_id": "chemistry",
+   "topic_id": "chem_general",
+   "lang": "en",
+   "title": "Amount of substance and the mole",
+   "body": "• n = m / M, where M is molar mass (g/mol).\n• N = n · Nₐ, Nₐ ≈ 6.02·10²³ mol⁻¹.\n• Molar volume of a gas at STP: Vₘ = 22.4 L/mol.\n• Oxidation states in a neutral molecule add up to 0.\n• pH < 7 acidic, pH = 7 neutral, pH > 7 basic.",
+   "sort_order": 8
+  },
+  {
+   "id": "f0ac5de3-60c9-5647-8ca8-780c674cb1ae",
+   "subject_id": "chemistry",
+   "topic_id": "chem_organic",
+   "lang": "kk",
+   "title": "Көмірсутектердің кластары",
+   "body": "• Алкандар CₙH₂ₙ₊₂ – тек дара байланыс (метан CH₄).\n• Алкендер CₙH₂ₙ – бір қос байланыс (этилен C₂H₄).\n• Алкиндер CₙH₂ₙ₋₂ – үш еселі байланыс (ацетилен C₂H₂).\n• Арендер CₙH₂ₙ₋₆ – бензол сақинасы (C₆H₆).\n• Спирттердің тобы –OH, карбон қышқылдарының тобы –COOH.",
+   "sort_order": 9
+  },
+  {
+   "id": "7530c0e2-47c3-519c-b1ad-808b39e97541",
+   "subject_id": "chemistry",
+   "topic_id": "chem_organic",
+   "lang": "ru",
+   "title": "Классы углеводородов",
+   "body": "• Алканы CₙH₂ₙ₊₂ — только одинарные связи (метан CH₄).\n• Алкены CₙH₂ₙ — одна двойная связь (этилен C₂H₄).\n• Алкины CₙH₂ₙ₋₂ — тройная связь (ацетилен C₂H₂).\n• Арены CₙH₂ₙ₋₆ — бензольное кольцо (C₆H₆).\n• Группа спиртов –OH, карбоновых кислот –COOH.",
+   "sort_order": 9
+  },
+  {
+   "id": "81905091-0433-59e5-ba31-cb3472570978",
+   "subject_id": "chemistry",
+   "topic_id": "chem_organic",
+   "lang": "en",
+   "title": "Classes of hydrocarbons",
+   "body": "• Alkanes CₙH₂ₙ₊₂ — single bonds only (methane CH₄).\n• Alkenes CₙH₂ₙ — one double bond (ethene C₂H₄).\n• Alkynes CₙH₂ₙ₋₂ — a triple bond (ethyne C₂H₂).\n• Arenes CₙH₂ₙ₋₆ — a benzene ring (C₆H₆).\n• Alcohols contain –OH; carboxylic acids contain –COOH.",
+   "sort_order": 9
+  },
+  {
+   "id": "c457e30a-2f25-5acd-ba42-5f88d3809fc2",
+   "subject_id": "biology",
+   "topic_id": "bio_cell",
+   "lang": "kk",
+   "title": "Жасуша және тұқым қуалаушылық",
+   "body": "• Митохондрия – АТФ синтезі, хлоропласт – фотосинтез, рибосома – ақуыз синтезі.\n• ДНҚ-да комплементарлық: А–Т, Г–Ц; РНҚ-да Т-ның орнына У.\n• Митоз: 2 диплоидты жасуша; мейоз: 4 гаплоидты жасуша.\n• Адамда 46 хромосома (23 жұп).\n• Мендельдің ажырау заңы: Aa × Aa → фенотип бойынша 3 : 1.",
+   "sort_order": 10
+  },
+  {
+   "id": "4e09d7d0-b797-5571-bb03-8b9092fb599d",
+   "subject_id": "biology",
+   "topic_id": "bio_cell",
+   "lang": "ru",
+   "title": "Клетка и наследственность",
+   "body": "• Митохондрии — синтез АТФ, хлоропласты — фотосинтез, рибосомы — синтез белка.\n• Комплементарность в ДНК: А–Т, Г–Ц; в РНК вместо Т — У.\n• Митоз: 2 диплоидные клетки; мейоз: 4 гаплоидные клетки.\n• У человека 46 хромосом (23 пары).\n• Закон расщепления Менделя: Aa × Aa → по фенотипу 3 : 1.",
+   "sort_order": 10
+  },
+  {
+   "id": "2a1928ef-c515-5041-bfca-a954064b8f03",
+   "subject_id": "biology",
+   "topic_id": "bio_cell",
+   "lang": "en",
+   "title": "Cells and heredity",
+   "body": "• Mitochondria — ATP synthesis; chloroplasts — photosynthesis; ribosomes — protein synthesis.\n• DNA pairing: A–T, G–C; RNA uses U instead of T.\n• Mitosis gives 2 diploid cells; meiosis gives 4 haploid cells.\n• Humans have 46 chromosomes (23 pairs).\n• Mendel's segregation: Aa × Aa → 3 : 1 phenotype ratio.",
+   "sort_order": 10
+  },
+  {
+   "id": "b8c97b4e-373f-5ae0-bb52-33f1ce0b24fa",
+   "subject_id": "geography",
+   "topic_id": "geo_kazakhstan",
+   "lang": "kk",
+   "title": "Қазақстанның физикалық-географиялық ерекшеліктері",
+   "body": "• Аумағы 2 724,9 мың км² – әлемде 9-орын, теңізге шыға алмайтын ең үлкен ел.\n• Ең биік нүкте – Хан Тәңірі, ең төмен нүкте – Қарақия ойысы (−132 м).\n• Климаты күрт континентті.\n• Ірі өзендер: Ертіс, Есіл, Тобыл, Сырдария, Іле, Жайық.\n• Көршілері: Ресей, Қытай, Қырғызстан, Өзбекстан, Түрікменстан.",
+   "sort_order": 11
+  },
+  {
+   "id": "fe174013-2936-5207-91cd-d5172d32a6d9",
+   "subject_id": "geography",
+   "topic_id": "geo_kazakhstan",
+   "lang": "ru",
+   "title": "Физико-географические особенности Казахстана",
+   "body": "• Площадь 2 724,9 тыс. км² — 9-е место в мире, крупнейшая страна без выхода к океану.\n• Высшая точка — Хан-Тенгри, низшая — впадина Карагие (−132 м).\n• Климат резко континентальный.\n• Крупные реки: Иртыш, Ишим, Тобол, Сырдарья, Или, Урал.\n• Соседи: Россия, Китай, Кыргызстан, Узбекистан, Туркменистан.",
+   "sort_order": 11
+  },
+  {
+   "id": "aba6045a-1e74-5d0d-bb60-a77c3cb42bca",
+   "subject_id": "geography",
+   "topic_id": "geo_kazakhstan",
+   "lang": "en",
+   "title": "Physical geography of Kazakhstan",
+   "body": "• Area 2,724,900 km² — 9th in the world and the largest landlocked country.\n• Highest point: Khan Tengri; lowest: Karagiye Depression (−132 m).\n• Sharply continental climate.\n• Major rivers: Irtysh, Ishim, Tobol, Syr Darya, Ili, Ural.\n• Neighbours: Russia, China, Kyrgyzstan, Uzbekistan, Turkmenistan.",
+   "sort_order": 11
+  },
+  {
+   "id": "e339ed7a-d027-5a1b-b58d-1d75f8fe705c",
+   "subject_id": "world_history",
+   "topic_id": "wh_contemporary",
+   "lang": "kk",
+   "title": "XX ғасырдың негізгі оқиғалары",
+   "body": "• 1914–1918 – Бірінші дүниежүзілік соғыс.\n• 1939–1945 – Екінші дүниежүзілік соғыс; «Ось» – Германия, Италия, Жапония.\n• 1945 – БҰҰ құрылды.\n• 1961 – Берлин қабырғасы салынды, 1989 – құлады.\n• 1991 – КСРО ыдырады, жаңа тәуелсіз мемлекеттер пайда болды.",
+   "sort_order": 12
+  },
+  {
+   "id": "ccef2f02-46c3-5b9c-af43-cfb540365aa9",
+   "subject_id": "world_history",
+   "topic_id": "wh_contemporary",
+   "lang": "ru",
+   "title": "Ключевые события XX века",
+   "body": "• 1914–1918 — Первая мировая война.\n• 1939–1945 — Вторая мировая война; «Ось» — Германия, Италия, Япония.\n• 1945 — создана ООН.\n• 1961 — построена Берлинская стена, 1989 — её падение.\n• 1991 — распад СССР, появление новых независимых государств.",
+   "sort_order": 12
+  },
+  {
+   "id": "5c2b415e-5620-53ee-8ce4-4a16204d54dd",
+   "subject_id": "world_history",
+   "topic_id": "wh_contemporary",
+   "lang": "en",
+   "title": "Key events of the 20th century",
+   "body": "• 1914–1918 — First World War.\n• 1939–1945 — Second World War; the Axis: Germany, Italy, Japan.\n• 1945 — the United Nations founded.\n• 1961 — Berlin Wall built; 1989 — it fell.\n• 1991 — the USSR dissolved and new independent states emerged.",
+   "sort_order": 12
+  },
+  {
+   "id": "6fb7addb-cc0f-56e7-be69-53d4c868f4d9",
+   "subject_id": "law",
+   "topic_id": "law_constitution",
+   "lang": "kk",
+   "title": "ҚР Конституциясының негіздері",
+   "body": "• Конституция 1995 ж. 30 тамызда қабылданды, ең жоғары заңды күші бар.\n• Билік заң шығарушы, атқарушы және сот тармақтарына бөлінеді.\n• Президент 7 жылға бір мерзімге сайланады.\n• Парламент: Сенат (6 жыл) және Мәжіліс (5 жыл).\n• 2023 жылдан Конституциялық Сот жұмыс істейді.",
+   "sort_order": 13
+  },
+  {
+   "id": "9cb2019b-bf8f-5514-b473-1044c441e48f",
+   "subject_id": "law",
+   "topic_id": "law_constitution",
+   "lang": "ru",
+   "title": "Основы Конституции РК",
+   "body": "• Конституция принята 30 августа 1995 года и обладает высшей юридической силой.\n• Власть разделена на законодательную, исполнительную и судебную ветви.\n• Президент избирается на один 7-летний срок.\n• Парламент: Сенат (6 лет) и Мажилис (5 лет).\n• С 2023 года действует Конституционный Суд.",
+   "sort_order": 13
+  },
+  {
+   "id": "65fe0e5e-e8ff-53ad-be50-3d0f099e59f6",
+   "subject_id": "law",
+   "topic_id": "law_constitution",
+   "lang": "en",
+   "title": "Basics of the Constitution of Kazakhstan",
+   "body": "• Adopted on 30 August 1995; it has the highest legal force.\n• Power is split into legislative, executive and judicial branches.\n• The President serves a single 7-year term.\n• Parliament: Senate (6 years) and Mazhilis (5 years).\n• The Constitutional Court has operated since 2023.",
+   "sort_order": 13
+  },
+  {
+   "id": "59b31a97-d78a-5345-b015-d36f12e15716",
+   "subject_id": "informatics",
+   "topic_id": "inf_data",
+   "lang": "kk",
+   "title": "Санау жүйелері",
+   "body": "• Екілік → ондық: разрядтарды 2-нің дәрежелеріне көбейтіп қосамыз: 1011₂ = 8 + 2 + 1 = 11.\n• Ондық → екілік: 2-ге қалдықпен бөліп, қалдықтарды кері тәртіпте жазамыз.\n• Он алтылық жүйеде A = 10 … F = 15; бір он алтылық цифр = 4 бит.\n• 1 байт = 8 бит, 1 КБ = 1024 байт.\n• Логика: AND – екеуі де 1, OR – кемінде біреуі 1, NOT – инверсия.",
+   "sort_order": 14
+  },
+  {
+   "id": "68336aae-8a07-59e3-b337-1f91a1d4ac98",
+   "subject_id": "informatics",
+   "topic_id": "inf_data",
+   "lang": "ru",
+   "title": "Системы счисления",
+   "body": "• Двоичное → десятичное: умножаем разряды на степени 2 и складываем: 1011₂ = 8 + 2 + 1 = 11.\n• Десятичное → двоичное: делим на 2 с остатком и записываем остатки в обратном порядке.\n• В шестнадцатеричной системе A = 10 … F = 15; одна цифра = 4 бита.\n• 1 байт = 8 бит, 1 КБ = 1024 байта.\n• Логика: AND — оба 1, OR — хотя бы один 1, NOT — инверсия.",
+   "sort_order": 14
+  },
+  {
+   "id": "f0379d53-5f26-59e3-a0e0-33029704ad52",
+   "subject_id": "informatics",
+   "topic_id": "inf_data",
+   "lang": "en",
+   "title": "Number systems",
+   "body": "• Binary → decimal: multiply digits by powers of 2 and add: 1011₂ = 8 + 2 + 1 = 11.\n• Decimal → binary: divide by 2, write remainders in reverse order.\n• In hexadecimal A = 10 … F = 15; one hex digit = 4 bits.\n• 1 byte = 8 bits, 1 KB = 1024 bytes.\n• Logic: AND — both 1, OR — at least one 1, NOT — inversion.",
+   "sort_order": 14
+  },
+  {
+   "id": "4efe1c58-8e71-5cea-80ff-85b37f0fbf6f",
+   "subject_id": "english",
+   "topic_id": "eng_grammar",
+   "lang": "en",
+   "title": "Tenses you must know",
+   "body": "• Present Simple — habits: She goes to school every day.\n• Present Perfect — past action linked to now: I have lived here since 2015 / for ten years.\n• Past Simple — finished past time: The letter was sent yesterday.\n• Past Perfect — before another past action: The film had started before we arrived.\n• Second conditional: If I were rich, I would travel.",
+   "sort_order": 15
+  },
+  {
+   "id": "af0993b2-4241-51fb-b078-62945441e742",
+   "subject_id": "kazakh_language",
+   "topic_id": "kzl_morphology",
+   "lang": "kk",
+   "title": "Септіктер жүйесі",
+   "body": "• Атау: кім? не? – жалғаусыз.\n• Ілік: кімнің? ненің? – -ның/-нің, -дың/-дің, -тың/-тің.\n• Барыс: кімге? неге? қайда? – -ға/-ге, -қа/-ке, -а/-е.\n• Табыс: кімді? нені? – -ны/-ні, -ды/-ді, -ты/-ті, -н.\n• Жатыс: кімде? неде? қайда? – -да/-де, -та/-те; Шығыс: кімнен? неден? – -нан/-нен, -дан/-ден, -тан/-тен; Көмектес: кіммен? немен? – -мен/-бен/-пен.",
+   "sort_order": 16
+  },
+  {
+   "id": "9102db10-cf09-50d8-b021-5ac0288418a9",
+   "subject_id": "kazakh_literature",
+   "topic_id": "kzlit_abai",
+   "lang": "kk",
+   "title": "Абай және Алаш әдебиеті",
+   "body": "• Абай Құнанбайұлы (1845–1904) – қазақ жазба әдебиетінің негізін қалаушы; «Қара сөздер», «Жаз», «Ғылым таппай мақтанба».\n• М. Әуезовтің «Абай жолы» роман-эпопеясы – ақын өмірі туралы.\n• Алаш ақын-жазушылары: А. Байтұрсынұлы («Маса»), М. Дулатұлы («Оян, қазақ!»), М. Жұмабаев («Батыр Баян»), Ж. Аймауытұлы («Ақбілек»).\n• Олардың басты тақырыбы – ұлттың оянуы, білім мен азаттық.",
+   "sort_order": 17
+  },
+  {
+   "id": "629607ba-1f8d-5b0a-93ee-80c3d8bb1189",
+   "subject_id": "russian_language",
+   "topic_id": "rul_orthography",
+   "lang": "ru",
+   "title": "Трудные орфограммы",
+   "body": "• ЖИ–ШИ пиши с буквой И: жизнь, шина.\n• НЕ с глаголами — раздельно: не знал (но: ненавидеть, негодовать).\n• ПРЕ- = «очень» или «пере-» (прекрасный, преградить); ПРИ- = приближение, присоединение, неполнота действия (приехать, пришить, приоткрыть).\n• -Н- в прилагательных с -ан-, -ян-, -ин- (кожаный), исключения: стеклянный, оловянный, деревянный.\n• Ударение: звонИт, каталОг, свЁкла, тОрты.",
+   "sort_order": 18
+  },
+  {
+   "id": "94ec28b4-ea42-5bf1-b237-01208b0b1642",
+   "subject_id": "russian_literature",
+   "topic_id": "rulit_theory",
+   "lang": "ru",
+   "title": "Тропы и стихотворные размеры",
+   "body": "• Эпитет — образное определение: «золотая осень».\n• Метафора — скрытое сравнение: «горит восток зарёю новой».\n• Олицетворение — перенос свойств живого на неживое.\n• Двусложные размеры: хорей (ТА-та), ямб (та-ТА).\n• Трёхсложные: дактиль (ТА-та-та), амфибрахий (та-ТА-та), анапест (та-та-ТА).",
+   "sort_order": 19
+  }
+ ]
+}

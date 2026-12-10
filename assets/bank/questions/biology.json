@@ -1,0 +1,890 @@
+[
+ {
+  "id": "2eba3ffe-6e42-5666-a188-85c8b6c73b8a",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Жасушаның «энергетикалық станциясы» деп қай органоидты атайды?",
+  "options": [
+   "Рибосома",
+   "Митохондрия",
+   "Гольджи аппараты",
+   "Лизосома"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Митохондрияда жасушалық тыныс алу жүріп, АТФ синтезделеді. Сондықтан оны жасушаның энергетикалық станциясы дейді.",
+  "points": 1,
+  "translation_group": "d75dcef2-1f77-5cdf-9c00-aa7ba0f1099e"
+ },
+ {
+  "id": "05dad31e-bf7d-52b7-bd3a-1b375871584f",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Какой органоид называют «энергетической станцией» клетки?",
+  "options": [
+   "Рибосома",
+   "Митохондрия",
+   "Аппарат Гольджи",
+   "Лизосома"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "В митохондриях идёт клеточное дыхание и синтезируется АТФ, поэтому их называют энергетическими станциями клетки.",
+  "points": 1,
+  "translation_group": "d75dcef2-1f77-5cdf-9c00-aa7ba0f1099e"
+ },
+ {
+  "id": "3c53eed6-4685-5fa6-a353-7ec5af38be83",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Which organelle is called the «power station» of the cell?",
+  "options": [
+   "Ribosome",
+   "Mitochondrion",
+   "Golgi apparatus",
+   "Lysosome"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Cellular respiration and ATP synthesis take place in mitochondria, which is why they are called the cell's power stations.",
+  "points": 1,
+  "translation_group": "d75dcef2-1f77-5cdf-9c00-aa7ba0f1099e"
+ },
+ {
+  "id": "db81d687-729c-5d7d-8e91-1c89dbaee91c",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Фотосинтез өсімдік жасушасының қай органоидында жүреді?",
+  "options": [
+   "Хлоропласт",
+   "Ядро",
+   "Вакуоль",
+   "Митохондрия"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Хлоропласттағы хлорофилл жарық энергиясын сіңіріп, CO₂ мен судан глюкоза түзеді.",
+  "points": 1,
+  "translation_group": "3de490d8-8ba2-52cd-87fc-d0f3aee7d159"
+ },
+ {
+  "id": "b044bf33-96dd-5dd1-9415-07acf8a902d3",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "В каком органоиде растительной клетки происходит фотосинтез?",
+  "options": [
+   "Хлоропласт",
+   "Ядро",
+   "Вакуоль",
+   "Митохондрия"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Хлорофилл хлоропластов поглощает энергию света, и из CO₂ и воды образуется глюкоза.",
+  "points": 1,
+  "translation_group": "3de490d8-8ba2-52cd-87fc-d0f3aee7d159"
+ },
+ {
+  "id": "cffb7bc8-c9b3-5b99-8167-fe787f3ac2d0",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "In which organelle of a plant cell does photosynthesis take place?",
+  "options": [
+   "Chloroplast",
+   "Nucleus",
+   "Vacuole",
+   "Mitochondrion"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Chlorophyll in chloroplasts absorbs light energy, and glucose is made from CO₂ and water.",
+  "points": 1,
+  "translation_group": "3de490d8-8ba2-52cd-87fc-d0f3aee7d159"
+ },
+ {
+  "id": "df13f33b-0940-5a9f-971f-ab1408ffefc6",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Адамның дене (соматикалық) жасушасында неше хромосома бар?",
+  "options": [
+   "23",
+   "44",
+   "46",
+   "48"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Адамның соматикалық жасушасында 46 хромосома (23 жұп) бар. Жыныс жасушаларында – 23.",
+  "points": 1,
+  "translation_group": "d6bc03d7-9e95-5cf8-890e-ec33dc512d9b"
+ },
+ {
+  "id": "bc56ef42-99ec-5f0a-b38d-7c9953b7b5ac",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Сколько хромосом в соматической клетке человека?",
+  "options": [
+   "23",
+   "44",
+   "46",
+   "48"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "В соматической клетке человека 46 хромосом (23 пары), в половых клетках — 23.",
+  "points": 1,
+  "translation_group": "d6bc03d7-9e95-5cf8-890e-ec33dc512d9b"
+ },
+ {
+  "id": "213b5388-765d-559e-959a-0e596564e645",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "How many chromosomes are in a human somatic cell?",
+  "options": [
+   "23",
+   "44",
+   "46",
+   "48"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Human somatic cells have 46 chromosomes (23 pairs); sex cells have 23.",
+  "points": 1,
+  "translation_group": "d6bc03d7-9e95-5cf8-890e-ec33dc512d9b"
+ },
+ {
+  "id": "8d9bd847-9896-5472-b41a-94f6c127dc22",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "ДНҚ молекуласында аденин қай нуклеотидпен комплементарлы жұп түзеді?",
+  "options": [
+   "Гуанин",
+   "Цитозин",
+   "Урацил",
+   "Тимин"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Комплементарлық ереже: А–Т, Г–Ц. Урацил ДНҚ-да емес, РНҚ-да кездеседі.",
+  "points": 1,
+  "translation_group": "cd6b44ed-9c4a-5b27-b25f-aa72ea594822"
+ },
+ {
+  "id": "741e7d37-c581-53e3-a8d7-21bb4653d8d5",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "С каким нуклеотидом аденин образует комплементарную пару в ДНК?",
+  "options": [
+   "Гуанин",
+   "Цитозин",
+   "Урацил",
+   "Тимин"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Правило комплементарности: А–Т, Г–Ц. Урацил встречается в РНК, а не в ДНК.",
+  "points": 1,
+  "translation_group": "cd6b44ed-9c4a-5b27-b25f-aa72ea594822"
+ },
+ {
+  "id": "40ddd8dd-748a-5809-b9ce-cf02ad7a70a9",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Which nucleotide pairs with adenine in DNA?",
+  "options": [
+   "Guanine",
+   "Cytosine",
+   "Uracil",
+   "Thymine"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Complementary pairing: A–T and G–C. Uracil occurs in RNA, not DNA.",
+  "points": 1,
+  "translation_group": "cd6b44ed-9c4a-5b27-b25f-aa72ea594822"
+ },
+ {
+  "id": "ae3b0aeb-2df0-5710-9fc1-09e75a831ca9",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Aa × Aa будандастыруында (толық доминанттылық) ұрпақтағы фенотиптер арақатынасы қандай?",
+  "options": [
+   "1 : 1",
+   "3 : 1",
+   "1 : 2 : 1",
+   "9 : 3 : 3 : 1"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Генотиптер: 1 AA : 2 Aa : 1 aa. Доминантты белгі AA мен Aa-да көрінеді, сондықтан фенотип бойынша 3 : 1 (Мендельдің ажырау заңы).",
+  "points": 1,
+  "translation_group": "1bf4f751-a203-593b-9ba7-13655ed65d99"
+ },
+ {
+  "id": "722201d1-af5b-5c14-9622-1d1498575ea2",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Каково соотношение фенотипов в потомстве при скрещивании Aa × Aa (полное доминирование)?",
+  "options": [
+   "1 : 1",
+   "3 : 1",
+   "1 : 2 : 1",
+   "9 : 3 : 3 : 1"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Генотипы: 1 AA : 2 Aa : 1 aa. Доминантный признак проявляется у AA и Aa, поэтому по фенотипу 3 : 1 (закон расщепления Менделя).",
+  "points": 1,
+  "translation_group": "1bf4f751-a203-593b-9ba7-13655ed65d99"
+ },
+ {
+  "id": "ec163cbb-d692-57fe-ba8b-a43e4f015a11",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "In the cross Aa × Aa (complete dominance), what is the phenotype ratio of the offspring?",
+  "options": [
+   "1 : 1",
+   "3 : 1",
+   "1 : 2 : 1",
+   "9 : 3 : 3 : 1"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Genotypes are 1 AA : 2 Aa : 1 aa. The dominant trait shows in AA and Aa, giving a 3 : 1 phenotype ratio (Mendel's law of segregation).",
+  "points": 1,
+  "translation_group": "1bf4f751-a203-593b-9ba7-13655ed65d99"
+ },
+ {
+  "id": "3e933099-e8ab-5f87-af09-b27082b2011d",
+  "subject_id": "biology",
+  "topic_id": "bio_human",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Адам денесіндегі ең үлкен мүше қайсы?",
+  "options": [
+   "Тері",
+   "Бауыр",
+   "Өкпе",
+   "Ми"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Тері ауданы бойынша да (≈ 1,5–2 м²), массасы бойынша да ең үлкен мүше. Ішкі мүшелердің ішіндегі ең үлкені – бауыр.",
+  "points": 1,
+  "translation_group": "07b20bf3-4261-5777-8725-4aa8ffd26c90"
+ },
+ {
+  "id": "c880d2ab-f863-5317-b287-9fdb3a1262b7",
+  "subject_id": "biology",
+  "topic_id": "bio_human",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Какой орган человека самый большой?",
+  "options": [
+   "Кожа",
+   "Печень",
+   "Лёгкие",
+   "Мозг"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Кожа — самый большой орган и по площади (≈ 1,5–2 м²), и по массе. Самый большой внутренний орган — печень.",
+  "points": 1,
+  "translation_group": "07b20bf3-4261-5777-8725-4aa8ffd26c90"
+ },
+ {
+  "id": "bc8ac02c-8058-569a-8a90-519bf84e1827",
+  "subject_id": "biology",
+  "topic_id": "bio_human",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Which is the largest organ of the human body?",
+  "options": [
+   "Skin",
+   "Liver",
+   "Lungs",
+   "Brain"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "The skin is the largest organ by both area (≈ 1.5–2 m²) and mass. The largest internal organ is the liver.",
+  "points": 1,
+  "translation_group": "07b20bf3-4261-5777-8725-4aa8ffd26c90"
+ },
+ {
+  "id": "75e36387-3336-59bd-a440-3c986eca806a",
+  "subject_id": "biology",
+  "topic_id": "bio_human",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Инсулин гормонын қай без өндіреді?",
+  "options": [
+   "Қалқанша без",
+   "Бүйрек үсті безі",
+   "Гипофиз",
+   "Ұйқы безі"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Инсулинді ұйқы безінің Лангерганс аралшықтарындағы β-жасушалар өндіреді. Ол қандағы глюкоза деңгейін төмендетеді.",
+  "points": 1,
+  "translation_group": "a6af275c-b80f-5d70-bbc2-0e964e47164d"
+ },
+ {
+  "id": "4a7db19c-e329-5093-850b-b4f2b0fa8eae",
+  "subject_id": "biology",
+  "topic_id": "bio_human",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Какая железа вырабатывает инсулин?",
+  "options": [
+   "Щитовидная железа",
+   "Надпочечники",
+   "Гипофиз",
+   "Поджелудочная железа"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Инсулин вырабатывают β-клетки островков Лангерганса поджелудочной железы. Он снижает уровень глюкозы в крови.",
+  "points": 1,
+  "translation_group": "a6af275c-b80f-5d70-bbc2-0e964e47164d"
+ },
+ {
+  "id": "4ef2eed9-6cfc-5db1-9f97-5b23a3d6dccb",
+  "subject_id": "biology",
+  "topic_id": "bio_human",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Which gland produces insulin?",
+  "options": [
+   "Thyroid gland",
+   "Adrenal glands",
+   "Pituitary gland",
+   "Pancreas"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Insulin is produced by β-cells of the islets of Langerhans in the pancreas. It lowers blood glucose.",
+  "points": 1,
+  "translation_group": "a6af275c-b80f-5d70-bbc2-0e964e47164d"
+ },
+ {
+  "id": "58164696-de2f-599f-9b05-fb1fcd45f167",
+  "subject_id": "biology",
+  "topic_id": "bio_human",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Эритроциттерде оттекті тасымалдайтын зат қалай аталады?",
+  "options": [
+   "Хлорофилл",
+   "Фибриноген",
+   "Гемоглобин",
+   "Инсулин"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Құрамында темірі бар гемоглобин ақуызы өкпеде оттекпен байланысып, оны ұлпаларға жеткізеді.",
+  "points": 1,
+  "translation_group": "d1a3fa20-bec1-5c8d-82b7-0a327dd2c89b"
+ },
+ {
+  "id": "2b2add22-2e63-57ed-8e2c-fb00d2baf230",
+  "subject_id": "biology",
+  "topic_id": "bio_human",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Как называется вещество эритроцитов, переносящее кислород?",
+  "options": [
+   "Хлорофилл",
+   "Фибриноген",
+   "Гемоглобин",
+   "Инсулин"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Железосодержащий белок гемоглобин связывает кислород в лёгких и доставляет его к тканям.",
+  "points": 1,
+  "translation_group": "d1a3fa20-bec1-5c8d-82b7-0a327dd2c89b"
+ },
+ {
+  "id": "dab76641-ce7f-567d-8732-ecd72a135f6c",
+  "subject_id": "biology",
+  "topic_id": "bio_human",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "What is the substance in red blood cells that carries oxygen?",
+  "options": [
+   "Chlorophyll",
+   "Fibrinogen",
+   "Haemoglobin",
+   "Insulin"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "The iron-containing protein haemoglobin binds oxygen in the lungs and delivers it to the tissues.",
+  "points": 1,
+  "translation_group": "d1a3fa20-bec1-5c8d-82b7-0a327dd2c89b"
+ },
+ {
+  "id": "8fe34bfe-36c5-5256-87ee-65d3005c877f",
+  "subject_id": "biology",
+  "topic_id": "bio_human",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Адам жүрегі неше камерадан тұрады?",
+  "options": [
+   "2",
+   "4",
+   "3",
+   "5"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Адам жүрегі төрт камералы: екі жүрекше және екі қарынша.",
+  "points": 1,
+  "translation_group": "3a8ad839-985a-5e6a-9038-b4684dd4b1db"
+ },
+ {
+  "id": "a1b4d951-c3f4-5d62-8caf-897913814334",
+  "subject_id": "biology",
+  "topic_id": "bio_human",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Сколько камер в сердце человека?",
+  "options": [
+   "2",
+   "4",
+   "3",
+   "5"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Сердце человека четырёхкамерное: два предсердия и два желудочка.",
+  "points": 1,
+  "translation_group": "3a8ad839-985a-5e6a-9038-b4684dd4b1db"
+ },
+ {
+  "id": "ec0bb567-acc5-5498-bc11-49fc8ac66a17",
+  "subject_id": "biology",
+  "topic_id": "bio_human",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "How many chambers does the human heart have?",
+  "options": [
+   "2",
+   "4",
+   "3",
+   "5"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "The human heart has four chambers: two atria and two ventricles.",
+  "points": 1,
+  "translation_group": "3a8ad839-985a-5e6a-9038-b4684dd4b1db"
+ },
+ {
+  "id": "4b2bb999-c790-51ab-b496-f70cdf015197",
+  "subject_id": "biology",
+  "topic_id": "bio_ecology",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Қоректік тізбекте продуценттер рөлін кім атқарады?",
+  "options": [
+   "Жасыл өсімдіктер",
+   "Жыртқыштар",
+   "Саңырауқұлақтар",
+   "Шөпқоректілер"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Продуценттер фотосинтез арқылы бейорганикалық заттардан органикалық зат түзеді – бұл негізінен жасыл өсімдіктер.",
+  "points": 1,
+  "translation_group": "a10b637c-2ef8-5560-8403-c96238e77ffa"
+ },
+ {
+  "id": "37798dcc-0640-551d-b7c8-d9e2fc0411ba",
+  "subject_id": "biology",
+  "topic_id": "bio_ecology",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Кто выполняет роль продуцентов в пищевой цепи?",
+  "options": [
+   "Зелёные растения",
+   "Хищники",
+   "Грибы",
+   "Травоядные"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Продуценты создают органические вещества из неорганических путём фотосинтеза — это прежде всего зелёные растения.",
+  "points": 1,
+  "translation_group": "a10b637c-2ef8-5560-8403-c96238e77ffa"
+ },
+ {
+  "id": "3dcd8167-ca0b-5277-a59e-dbb9b9c5813f",
+  "subject_id": "biology",
+  "topic_id": "bio_ecology",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Which organisms are the producers in a food chain?",
+  "options": [
+   "Green plants",
+   "Predators",
+   "Fungi",
+   "Herbivores"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Producers make organic matter from inorganic substances by photosynthesis — mainly green plants.",
+  "points": 1,
+  "translation_group": "a10b637c-2ef8-5560-8403-c96238e77ffa"
+ },
+ {
+  "id": "e15cf928-d244-55ca-a939-a372933ddee4",
+  "subject_id": "biology",
+  "topic_id": "bio_ecology",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Табиғи сұрыпталу теориясының авторы кім?",
+  "options": [
+   "Грегор Мендель",
+   "Луи Пастер",
+   "Жан-Батист Ламарк",
+   "Чарлз Дарвин"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Чарлз Дарвин 1859 жылы «Түрлердің шығу тегі» еңбегінде табиғи сұрыпталу теориясын ұсынды. Мендель – генетиканың негізін қалаушы.",
+  "points": 1,
+  "translation_group": "5d0dd716-5f79-5ce8-925e-aa0e0aa4cd67"
+ },
+ {
+  "id": "cbc0c0ca-5944-5664-9699-b11f9b25685f",
+  "subject_id": "biology",
+  "topic_id": "bio_ecology",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Кто является автором теории естественного отбора?",
+  "options": [
+   "Грегор Мендель",
+   "Луи Пастер",
+   "Жан-Батист Ламарк",
+   "Чарлз Дарвин"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Чарлз Дарвин изложил теорию естественного отбора в труде «Происхождение видов» (1859). Мендель — основоположник генетики.",
+  "points": 1,
+  "translation_group": "5d0dd716-5f79-5ce8-925e-aa0e0aa4cd67"
+ },
+ {
+  "id": "df61f529-bb81-54b7-91ff-db230d0e5b5e",
+  "subject_id": "biology",
+  "topic_id": "bio_ecology",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Who proposed the theory of natural selection?",
+  "options": [
+   "Gregor Mendel",
+   "Louis Pasteur",
+   "Jean-Baptiste Lamarck",
+   "Charles Darwin"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Charles Darwin set out natural selection in «On the Origin of Species» (1859). Mendel founded genetics.",
+  "points": 1,
+  "translation_group": "5d0dd716-5f79-5ce8-925e-aa0e0aa4cd67"
+ },
+ {
+  "id": "1a3bd560-2392-577d-b78d-8af39bce8bb6",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Мейоз нәтижесінде бір диплоидты жасушадан не түзіледі?",
+  "options": [
+   "2 диплоидты жасуша",
+   "2 гаплоидты жасуша",
+   "4 гаплоидты жасуша",
+   "4 диплоидты жасуша"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Мейоз екі бөлінуден тұрады және хромосома саны екі есе азаяды: нәтижесінде 4 гаплоидты (n) жасуша түзіледі. Митоз 2 диплоидты жасуша береді.",
+  "points": 1,
+  "translation_group": "fe5e83ab-c616-5480-bf3f-859e290111fa"
+ },
+ {
+  "id": "3bbaf274-fafb-573a-988e-099d2c49f340",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Что образуется из одной диплоидной клетки в результате мейоза?",
+  "options": [
+   "2 диплоидные клетки",
+   "2 гаплоидные клетки",
+   "4 гаплоидные клетки",
+   "4 диплоидные клетки"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Мейоз состоит из двух делений, число хромосом уменьшается вдвое: образуются 4 гаплоидные (n) клетки. Митоз даёт 2 диплоидные клетки.",
+  "points": 1,
+  "translation_group": "fe5e83ab-c616-5480-bf3f-859e290111fa"
+ },
+ {
+  "id": "28049e5a-c3cb-5596-8aac-c7c579dea712",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "What does one diploid cell produce as a result of meiosis?",
+  "options": [
+   "2 diploid cells",
+   "2 haploid cells",
+   "4 haploid cells",
+   "4 diploid cells"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Meiosis has two divisions and halves the chromosome number, producing 4 haploid (n) cells. Mitosis gives 2 diploid cells.",
+  "points": 1,
+  "translation_group": "fe5e83ab-c616-5480-bf3f-859e290111fa"
+ },
+ {
+  "id": "048b3a49-a471-5fbe-a437-f4c0c9e695a7",
+  "subject_id": "biology",
+  "topic_id": "bio_ecology",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "multiple",
+  "text": "Омыртқалы жануарларды таңдаңыз (бірнеше дұрыс жауап).",
+  "options": [
+   "Бақа",
+   "Бүркіт",
+   "Жауын құрты",
+   "Өрмекші"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "explanation": "Бақа (қосмекенді) мен бүркіттің (құс) омыртқасы бар. Жауын құрты – буылтық құрт, өрмекші – буынаяқты, олар омыртқасыздар.",
+  "points": 2,
+  "translation_group": "3a4b7a59-d312-5596-9ccc-5a67668256d0"
+ },
+ {
+  "id": "057f3c4b-c6e8-566b-ba47-a7a7636a7589",
+  "subject_id": "biology",
+  "topic_id": "bio_ecology",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "multiple",
+  "text": "Выберите позвоночных животных (несколько правильных ответов).",
+  "options": [
+   "Лягушка",
+   "Беркут",
+   "Дождевой червь",
+   "Паук"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "explanation": "Лягушка (земноводное) и беркут (птица) — позвоночные. Дождевой червь — кольчатый червь, паук — членистоногое; это беспозвоночные.",
+  "points": 2,
+  "translation_group": "3a4b7a59-d312-5596-9ccc-5a67668256d0"
+ },
+ {
+  "id": "050a0db9-5d52-50f5-a818-744296e3ea28",
+  "subject_id": "biology",
+  "topic_id": "bio_ecology",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "multiple",
+  "text": "Select the vertebrates (more than one answer is correct).",
+  "options": [
+   "Frog",
+   "Golden eagle",
+   "Earthworm",
+   "Spider"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "explanation": "The frog (amphibian) and the eagle (bird) are vertebrates. The earthworm (annelid) and the spider (arthropod) are invertebrates.",
+  "points": 2,
+  "translation_group": "3a4b7a59-d312-5596-9ccc-5a67668256d0"
+ },
+ {
+  "id": "9e32a2cf-b032-5868-aa24-2d855315bbda",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "multiple",
+  "text": "Өзінің ДНҚ-сы бар органоидтарды таңдаңыз (бірнеше дұрыс жауап).",
+  "options": [
+   "Митохондрия",
+   "Хлоропласт",
+   "Рибосома",
+   "Гольджи аппараты"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "explanation": "Митохондрия мен хлоропластта өз сақиналы ДНҚ-сы бар (эндосимбиоз теориясының дәлелі). Рибосома мен Гольджи аппаратында ДНҚ жоқ.",
+  "points": 2,
+  "translation_group": "8e4a77a6-ea8c-5b73-9c17-f35aa666e0d6"
+ },
+ {
+  "id": "5d6a28e3-8b1a-5171-8c36-61defeb651ba",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "multiple",
+  "text": "Выберите органоиды, имеющие собственную ДНК (несколько правильных ответов).",
+  "options": [
+   "Митохондрия",
+   "Хлоропласт",
+   "Рибосома",
+   "Аппарат Гольджи"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "explanation": "Митохондрии и хлоропласты содержат собственную кольцевую ДНК (довод в пользу теории эндосимбиоза). В рибосомах и аппарате Гольджи ДНК нет.",
+  "points": 2,
+  "translation_group": "8e4a77a6-ea8c-5b73-9c17-f35aa666e0d6"
+ },
+ {
+  "id": "3766925c-779e-543c-8fe7-54dd8019175e",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "multiple",
+  "text": "Select the organelles that have their own DNA (more than one answer is correct).",
+  "options": [
+   "Mitochondrion",
+   "Chloroplast",
+   "Ribosome",
+   "Golgi apparatus"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "explanation": "Mitochondria and chloroplasts contain their own circular DNA (evidence for endosymbiosis). Ribosomes and the Golgi apparatus have no DNA.",
+  "points": 2,
+  "translation_group": "8e4a77a6-ea8c-5b73-9c17-f35aa666e0d6"
+ }
+]

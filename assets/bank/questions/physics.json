@@ -1,0 +1,890 @@
+[
+ {
+  "id": "2b3e0de5-1e0a-5d63-a42e-0edfd959d9f3",
+  "subject_id": "physics",
+  "topic_id": "phys_mechanics",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "ХБЖ-да күштің өлшем бірлігі қандай?",
+  "options": [
+   "Джоуль",
+   "Ньютон",
+   "Ватт",
+   "Паскаль"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Күш ньютонмен (Н) өлшенеді: 1 Н = 1 кг·м/с². Джоуль – жұмыс, ватт – қуат, паскаль – қысым бірлігі.",
+  "points": 1,
+  "translation_group": "4eb676c3-6000-57df-96d3-b3423697b959"
+ },
+ {
+  "id": "c731c912-50dd-5ee9-82e0-0e72a72ccaf3",
+  "subject_id": "physics",
+  "topic_id": "phys_mechanics",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Какова единица силы в СИ?",
+  "options": [
+   "Джоуль",
+   "Ньютон",
+   "Ватт",
+   "Паскаль"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Сила измеряется в ньютонах (Н): 1 Н = 1 кг·м/с². Джоуль — единица работы, ватт — мощности, паскаль — давления.",
+  "points": 1,
+  "translation_group": "4eb676c3-6000-57df-96d3-b3423697b959"
+ },
+ {
+  "id": "18f9fcfe-d02c-5a4b-8f0a-a676ba84d918",
+  "subject_id": "physics",
+  "topic_id": "phys_mechanics",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "What is the SI unit of force?",
+  "options": [
+   "Joule",
+   "Newton",
+   "Watt",
+   "Pascal"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Force is measured in newtons (N): 1 N = 1 kg·m/s². The joule is the unit of work, the watt of power, the pascal of pressure.",
+  "points": 1,
+  "translation_group": "4eb676c3-6000-57df-96d3-b3423697b959"
+ },
+ {
+  "id": "271e19d2-d3ba-52dc-8a6f-dd925910ccea",
+  "subject_id": "physics",
+  "topic_id": "phys_mechanics",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "72 км/сағ жылдамдықты м/с-қа айналдырыңыз.",
+  "options": [
+   "20 м/с",
+   "7,2 м/с",
+   "36 м/с",
+   "259 м/с"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "1 км/сағ = 1000 м / 3600 с = 1/3,6 м/с. 72 : 3,6 = 20 м/с.",
+  "points": 1,
+  "translation_group": "f48e4fd2-65e1-55a8-be1a-1cb824f02839"
+ },
+ {
+  "id": "f20c5804-d5b6-5698-a683-41ddc06cc33c",
+  "subject_id": "physics",
+  "topic_id": "phys_mechanics",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Переведите скорость 72 км/ч в м/с.",
+  "options": [
+   "20 м/с",
+   "7,2 м/с",
+   "36 м/с",
+   "259 м/с"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "1 км/ч = 1000 м / 3600 с = 1/3,6 м/с. 72 : 3,6 = 20 м/с.",
+  "points": 1,
+  "translation_group": "f48e4fd2-65e1-55a8-be1a-1cb824f02839"
+ },
+ {
+  "id": "ff38b6ff-1247-5e96-a96c-fb0ef5619fb9",
+  "subject_id": "physics",
+  "topic_id": "phys_mechanics",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Convert 72 km/h to m/s.",
+  "options": [
+   "20 m/s",
+   "7.2 m/s",
+   "36 m/s",
+   "259 m/s"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "1 km/h = 1000 m / 3600 s = 1/3.6 m/s. 72 ÷ 3.6 = 20 m/s.",
+  "points": 1,
+  "translation_group": "f48e4fd2-65e1-55a8-be1a-1cb824f02839"
+ },
+ {
+  "id": "38e0141e-75ea-5250-b5fb-f4f6513fc6bf",
+  "subject_id": "physics",
+  "topic_id": "phys_mechanics",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Дене тыныштық күйден еркін құлайды. 2 с өткенде оның жылдамдығы қандай болады? (g = 10 м/с²)",
+  "options": [
+   "5 м/с",
+   "10 м/с",
+   "20 м/с",
+   "40 м/с"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "v = gt = 10 · 2 = 20 м/с.",
+  "points": 1,
+  "translation_group": "dabb958a-c6e4-5988-85a3-eeeed6177201"
+ },
+ {
+  "id": "efa4bc43-a045-5246-bba2-3ee33e538d96",
+  "subject_id": "physics",
+  "topic_id": "phys_mechanics",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Тело свободно падает из состояния покоя. Какой будет его скорость через 2 с? (g = 10 м/с²)",
+  "options": [
+   "5 м/с",
+   "10 м/с",
+   "20 м/с",
+   "40 м/с"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "v = gt = 10 · 2 = 20 м/с.",
+  "points": 1,
+  "translation_group": "dabb958a-c6e4-5988-85a3-eeeed6177201"
+ },
+ {
+  "id": "ad524e76-b35e-51ad-bfb9-83b1397c9bd0",
+  "subject_id": "physics",
+  "topic_id": "phys_mechanics",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "A body falls freely from rest. What is its speed after 2 s? (g = 10 m/s²)",
+  "options": [
+   "5 m/s",
+   "10 m/s",
+   "20 m/s",
+   "40 m/s"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "v = gt = 10 × 2 = 20 m/s.",
+  "points": 1,
+  "translation_group": "dabb958a-c6e4-5988-85a3-eeeed6177201"
+ },
+ {
+  "id": "2e7609a9-f186-55ca-b136-2ae92938d4ad",
+  "subject_id": "physics",
+  "topic_id": "phys_electricity",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Кедергісі 4 Ом өткізгіштің ұштарындағы кернеу 12 В. Ток күші қандай?",
+  "options": [
+   "48 А",
+   "0,33 А",
+   "8 А",
+   "3 А"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Ом заңы: I = U/R = 12 / 4 = 3 А.",
+  "points": 1,
+  "translation_group": "dd7e0dc0-b074-5bdc-953e-c27fbf3f711b"
+ },
+ {
+  "id": "314f3b21-8463-5dd9-91ac-289fe9d4734f",
+  "subject_id": "physics",
+  "topic_id": "phys_electricity",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Напряжение на проводнике сопротивлением 4 Ом равно 12 В. Какова сила тока?",
+  "options": [
+   "48 А",
+   "0,33 А",
+   "8 А",
+   "3 А"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Закон Ома: I = U/R = 12 / 4 = 3 А.",
+  "points": 1,
+  "translation_group": "dd7e0dc0-b074-5bdc-953e-c27fbf3f711b"
+ },
+ {
+  "id": "a76cf19a-5379-5e43-a4e2-5e76e290acc5",
+  "subject_id": "physics",
+  "topic_id": "phys_electricity",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "The voltage across a 4 Ω conductor is 12 V. What is the current?",
+  "options": [
+   "48 A",
+   "0.33 A",
+   "8 A",
+   "3 A"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Ohm's law: I = U/R = 12 / 4 = 3 A.",
+  "points": 1,
+  "translation_group": "dd7e0dc0-b074-5bdc-953e-c27fbf3f711b"
+ },
+ {
+  "id": "2baf48b9-48af-5f8a-a08f-52d361000cf1",
+  "subject_id": "physics",
+  "topic_id": "phys_mechanics",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Массасы 2 кг дене 3 м/с жылдамдықпен қозғалады. Оның кинетикалық энергиясы қандай?",
+  "options": [
+   "6 Дж",
+   "9 Дж",
+   "18 Дж",
+   "3 Дж"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Eₖ = mv²/2 = 2 · 9 / 2 = 9 Дж.",
+  "points": 1,
+  "translation_group": "b63c2a1e-0314-5d4d-9eb2-083ebdea724f"
+ },
+ {
+  "id": "632dec6a-f12e-513f-a41d-f3aac3309e15",
+  "subject_id": "physics",
+  "topic_id": "phys_mechanics",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Тело массой 2 кг движется со скоростью 3 м/с. Какова его кинетическая энергия?",
+  "options": [
+   "6 Дж",
+   "9 Дж",
+   "18 Дж",
+   "3 Дж"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Eₖ = mv²/2 = 2 · 9 / 2 = 9 Дж.",
+  "points": 1,
+  "translation_group": "b63c2a1e-0314-5d4d-9eb2-083ebdea724f"
+ },
+ {
+  "id": "919ba0b6-f637-527a-bca1-5265cf93bf71",
+  "subject_id": "physics",
+  "topic_id": "phys_mechanics",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "A 2 kg body moves at 3 m/s. What is its kinetic energy?",
+  "options": [
+   "6 J",
+   "9 J",
+   "18 J",
+   "3 J"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Eₖ = mv²/2 = 2 × 9 / 2 = 9 J.",
+  "points": 1,
+  "translation_group": "b63c2a1e-0314-5d4d-9eb2-083ebdea724f"
+ },
+ {
+  "id": "89b1a82b-59d0-55aa-bd8f-08d34ec49c6b",
+  "subject_id": "physics",
+  "topic_id": "phys_electricity",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "6 Ом және 3 Ом резисторлар параллель жалғанған. Жалпы кедергі қандай?",
+  "options": [
+   "2 Ом",
+   "9 Ом",
+   "4,5 Ом",
+   "18 Ом"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Параллель жалғауда R = R₁R₂/(R₁ + R₂) = 18/9 = 2 Ом.",
+  "points": 1,
+  "translation_group": "6bf6f877-b323-5e29-baf5-3574c374582e"
+ },
+ {
+  "id": "418799b6-ec3a-5dfb-b06c-e345b7764fd8",
+  "subject_id": "physics",
+  "topic_id": "phys_electricity",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Резисторы 6 Ом и 3 Ом соединены параллельно. Каково общее сопротивление?",
+  "options": [
+   "2 Ом",
+   "9 Ом",
+   "4,5 Ом",
+   "18 Ом"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "При параллельном соединении R = R₁R₂/(R₁ + R₂) = 18/9 = 2 Ом.",
+  "points": 1,
+  "translation_group": "6bf6f877-b323-5e29-baf5-3574c374582e"
+ },
+ {
+  "id": "9badd2d7-f82d-5cb5-9ada-7b2fb17d97c9",
+  "subject_id": "physics",
+  "topic_id": "phys_electricity",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Resistors of 6 Ω and 3 Ω are connected in parallel. What is the total resistance?",
+  "options": [
+   "2 Ω",
+   "9 Ω",
+   "4.5 Ω",
+   "18 Ω"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "For parallel connection R = R₁R₂/(R₁ + R₂) = 18/9 = 2 Ω.",
+  "points": 1,
+  "translation_group": "6bf6f877-b323-5e29-baf5-3574c374582e"
+ },
+ {
+  "id": "1ff74128-6dbb-5b6e-b73b-db9ffc2c5c7b",
+  "subject_id": "physics",
+  "topic_id": "phys_thermo_optics",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Вакуумдағы жарық жылдамдығы шамамен қандай?",
+  "options": [
+   "3·10⁵ м/с",
+   "340 м/с",
+   "3·10⁸ м/с",
+   "3·10¹⁰ м/с"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Вакуумдағы жарық жылдамдығы c ≈ 3·10⁸ м/с (≈ 300 000 км/с). 340 м/с – ауадағы дыбыс жылдамдығы.",
+  "points": 1,
+  "translation_group": "609deac8-5222-54e5-9a55-76e54dfd4851"
+ },
+ {
+  "id": "d0d05277-ad18-5bce-a7de-63915ca22467",
+  "subject_id": "physics",
+  "topic_id": "phys_thermo_optics",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Чему примерно равна скорость света в вакууме?",
+  "options": [
+   "3·10⁵ м/с",
+   "340 м/с",
+   "3·10⁸ м/с",
+   "3·10¹⁰ м/с"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Скорость света в вакууме c ≈ 3·10⁸ м/с (≈ 300 000 км/с). 340 м/с — скорость звука в воздухе.",
+  "points": 1,
+  "translation_group": "609deac8-5222-54e5-9a55-76e54dfd4851"
+ },
+ {
+  "id": "768167f8-799e-59fc-9919-6d4282d71477",
+  "subject_id": "physics",
+  "topic_id": "phys_thermo_optics",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "What is the approximate speed of light in a vacuum?",
+  "options": [
+   "3·10⁵ m/s",
+   "340 m/s",
+   "3·10⁸ m/s",
+   "3·10¹⁰ m/s"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "The speed of light in a vacuum is c ≈ 3·10⁸ m/s (≈ 300,000 km/s). 340 m/s is the speed of sound in air.",
+  "points": 1,
+  "translation_group": "609deac8-5222-54e5-9a55-76e54dfd4851"
+ },
+ {
+  "id": "c31952cc-cc10-5645-beb3-bf4077264b86",
+  "subject_id": "physics",
+  "topic_id": "phys_thermo_optics",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "2 кг суды 10 °C-қа қыздыру үшін қанша жылу мөлшері қажет? (c = 4200 Дж/(кг·°C))",
+  "options": [
+   "8 400 Дж",
+   "42 000 Дж",
+   "840 Дж",
+   "84 000 Дж"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Q = cmΔt = 4200 · 2 · 10 = 84 000 Дж.",
+  "points": 1,
+  "translation_group": "75683571-1c17-58c1-b298-084adc390a5b"
+ },
+ {
+  "id": "642f5e52-681f-5273-b0de-48d425a25d13",
+  "subject_id": "physics",
+  "topic_id": "phys_thermo_optics",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Какое количество теплоты нужно, чтобы нагреть 2 кг воды на 10 °C? (c = 4200 Дж/(кг·°C))",
+  "options": [
+   "8 400 Дж",
+   "42 000 Дж",
+   "840 Дж",
+   "84 000 Дж"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Q = cmΔt = 4200 · 2 · 10 = 84 000 Дж.",
+  "points": 1,
+  "translation_group": "75683571-1c17-58c1-b298-084adc390a5b"
+ },
+ {
+  "id": "3d6575d4-b646-52be-bc61-cfbc0b192dde",
+  "subject_id": "physics",
+  "topic_id": "phys_thermo_optics",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "How much heat is needed to warm 2 kg of water by 10 °C? (c = 4200 J/(kg·°C))",
+  "options": [
+   "8,400 J",
+   "42,000 J",
+   "840 J",
+   "84,000 J"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Q = cmΔt = 4200 × 2 × 10 = 84,000 J.",
+  "points": 1,
+  "translation_group": "75683571-1c17-58c1-b298-084adc390a5b"
+ },
+ {
+  "id": "06b5e62d-8eba-5d04-97ab-a733b315de7d",
+  "subject_id": "physics",
+  "topic_id": "phys_mechanics",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Ньютонның үшінші заңы нені тұжырымдайды?",
+  "options": [
+   "Денелер бір-біріне модулі тең, бағыттары қарама-қарсы күштермен әсер етеді",
+   "Үдеу күшке тура пропорционал",
+   "Әсер болмаса, дене тыныштықта немесе бірқалыпты қозғалыста болады",
+   "Денелер массаларына пропорционал күшпен тартылады"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Үшінші заң: F₁₂ = −F₂₁ – әсер мен қарсы әсер тең және қарама-қарсы. Екінші нұсқа – екінші заң, үшінші – бірінші заң, төртіншісі – бүкіләлемдік тартылыс заңы.",
+  "points": 1,
+  "translation_group": "aa12cf00-b4a6-5257-a998-e2c201bc12fd"
+ },
+ {
+  "id": "bb05f3bd-b2ea-59e3-b156-5c7546e040b9",
+  "subject_id": "physics",
+  "topic_id": "phys_mechanics",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Что утверждает третий закон Ньютона?",
+  "options": [
+   "Тела действуют друг на друга с силами, равными по модулю и противоположными по направлению",
+   "Ускорение прямо пропорционально силе",
+   "При отсутствии воздействий тело покоится или движется равномерно",
+   "Тела притягиваются с силой, пропорциональной их массам"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Третий закон: F₁₂ = −F₂₁ — действие равно противодействию. Второй вариант — второй закон, третий — первый закон, четвёртый — закон всемирного тяготения.",
+  "points": 1,
+  "translation_group": "aa12cf00-b4a6-5257-a998-e2c201bc12fd"
+ },
+ {
+  "id": "9d1e1693-4fb8-506c-93ae-f92a40a082fb",
+  "subject_id": "physics",
+  "topic_id": "phys_mechanics",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "What does Newton's third law state?",
+  "options": [
+   "Bodies act on each other with forces equal in magnitude and opposite in direction",
+   "Acceleration is directly proportional to force",
+   "Without external influence a body stays at rest or moves uniformly",
+   "Bodies attract with a force proportional to their masses"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Third law: F₁₂ = −F₂₁, action equals reaction. The second option is the second law, the third is the first law, the fourth is the law of universal gravitation.",
+  "points": 1,
+  "translation_group": "aa12cf00-b4a6-5257-a998-e2c201bc12fd"
+ },
+ {
+  "id": "53e0cb8e-892e-5e55-9342-4edac815d2cc",
+  "subject_id": "physics",
+  "topic_id": "phys_mechanics",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Тербеліс периоды 0,5 с. Тербеліс жиілігі қандай?",
+  "options": [
+   "0,5 Гц",
+   "2 Гц",
+   "5 Гц",
+   "0,2 Гц"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "ν = 1/T = 1 / 0,5 = 2 Гц.",
+  "points": 1,
+  "translation_group": "805250af-c8aa-523e-8335-0d1d81714b53"
+ },
+ {
+  "id": "68b92074-9896-56d9-9e77-7fca55b79900",
+  "subject_id": "physics",
+  "topic_id": "phys_mechanics",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Период колебаний равен 0,5 с. Какова частота колебаний?",
+  "options": [
+   "0,5 Гц",
+   "2 Гц",
+   "5 Гц",
+   "0,2 Гц"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "ν = 1/T = 1 / 0,5 = 2 Гц.",
+  "points": 1,
+  "translation_group": "805250af-c8aa-523e-8335-0d1d81714b53"
+ },
+ {
+  "id": "966830c7-838d-549d-8c50-be9ae09e6098",
+  "subject_id": "physics",
+  "topic_id": "phys_mechanics",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "The period of oscillation is 0.5 s. What is the frequency?",
+  "options": [
+   "0.5 Hz",
+   "2 Hz",
+   "5 Hz",
+   "0.2 Hz"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "ν = 1/T = 1 / 0.5 = 2 Hz.",
+  "points": 1,
+  "translation_group": "805250af-c8aa-523e-8335-0d1d81714b53"
+ },
+ {
+  "id": "76825d29-cd8d-5327-8db6-f7a6ddda2ad6",
+  "subject_id": "physics",
+  "topic_id": "phys_thermo_optics",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Альфа-бөлшек дегеніміз не?",
+  "options": [
+   "Электрон",
+   "Фотон",
+   "Гелий атомының ядросы",
+   "Нейтрон"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "α-бөлшек – екі протон мен екі нейтроннан тұратын гелий-4 ядросы. β-бөлшек – электрон, γ-сәуле – фотон.",
+  "points": 1,
+  "translation_group": "70ff9b27-2bf1-5d89-9e2e-dc21fca296e3"
+ },
+ {
+  "id": "42956816-ebe2-564d-a41c-c61205c8f86e",
+  "subject_id": "physics",
+  "topic_id": "phys_thermo_optics",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Что представляет собой альфа-частица?",
+  "options": [
+   "Электрон",
+   "Фотон",
+   "Ядро атома гелия",
+   "Нейтрон"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "α-частица — ядро гелия-4 из двух протонов и двух нейтронов. β-частица — электрон, γ-излучение — фотоны.",
+  "points": 1,
+  "translation_group": "70ff9b27-2bf1-5d89-9e2e-dc21fca296e3"
+ },
+ {
+  "id": "24c2deaf-1f27-5293-8ade-83ce8f0b8a0c",
+  "subject_id": "physics",
+  "topic_id": "phys_thermo_optics",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "What is an alpha particle?",
+  "options": [
+   "An electron",
+   "A photon",
+   "A helium nucleus",
+   "A neutron"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "An α-particle is a helium-4 nucleus of two protons and two neutrons. A β-particle is an electron; γ-radiation consists of photons.",
+  "points": 1,
+  "translation_group": "70ff9b27-2bf1-5d89-9e2e-dc21fca296e3"
+ },
+ {
+  "id": "8a45ab05-f03d-54f7-a5c4-a1a98776131a",
+  "subject_id": "physics",
+  "topic_id": "phys_mechanics",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Массасы 0,5 кг доп 4 м/с жылдамдықпен ұшып келеді. Оның импульсі қандай?",
+  "options": [
+   "8 кг·м/с",
+   "4,5 кг·м/с",
+   "0,125 кг·м/с",
+   "2 кг·м/с"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "p = mv = 0,5 · 4 = 2 кг·м/с.",
+  "points": 1,
+  "translation_group": "53502330-08b4-5232-90d1-877466f5067f"
+ },
+ {
+  "id": "a078e34a-ae45-537e-986e-a9955710da87",
+  "subject_id": "physics",
+  "topic_id": "phys_mechanics",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Мяч массой 0,5 кг летит со скоростью 4 м/с. Каков его импульс?",
+  "options": [
+   "8 кг·м/с",
+   "4,5 кг·м/с",
+   "0,125 кг·м/с",
+   "2 кг·м/с"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "p = mv = 0,5 · 4 = 2 кг·м/с.",
+  "points": 1,
+  "translation_group": "53502330-08b4-5232-90d1-877466f5067f"
+ },
+ {
+  "id": "3e328f93-8808-510b-9a86-5477bd8b0857",
+  "subject_id": "physics",
+  "topic_id": "phys_mechanics",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "A 0.5 kg ball flies at 4 m/s. What is its momentum?",
+  "options": [
+   "8 kg·m/s",
+   "4.5 kg·m/s",
+   "0.125 kg·m/s",
+   "2 kg·m/s"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "p = mv = 0.5 × 4 = 2 kg·m/s.",
+  "points": 1,
+  "translation_group": "53502330-08b4-5232-90d1-877466f5067f"
+ },
+ {
+  "id": "f1a70750-1c4a-5d40-aea5-f48551790260",
+  "subject_id": "physics",
+  "topic_id": "phys_mechanics",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "multiple",
+  "text": "Векторлық шамаларды таңдаңыз (бірнеше дұрыс жауап).",
+  "options": [
+   "Жылдамдық",
+   "Күш",
+   "Масса",
+   "Температура"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "explanation": "Жылдамдық пен күштің модулі де, бағыты да бар – олар векторлық. Масса мен температура – скалярлық шамалар.",
+  "points": 2,
+  "translation_group": "bc424fa6-b0a8-5578-8a54-0dc318e394b2"
+ },
+ {
+  "id": "39d3d089-1834-5991-97c2-1d7ff88e2ff5",
+  "subject_id": "physics",
+  "topic_id": "phys_mechanics",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "multiple",
+  "text": "Выберите векторные величины (несколько правильных ответов).",
+  "options": [
+   "Скорость",
+   "Сила",
+   "Масса",
+   "Температура"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "explanation": "Скорость и сила имеют модуль и направление — это векторы. Масса и температура — скаляры.",
+  "points": 2,
+  "translation_group": "bc424fa6-b0a8-5578-8a54-0dc318e394b2"
+ },
+ {
+  "id": "8facb5a6-accf-5bca-8dc8-678044432c3f",
+  "subject_id": "physics",
+  "topic_id": "phys_mechanics",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "multiple",
+  "text": "Select the vector quantities (more than one answer is correct).",
+  "options": [
+   "Velocity",
+   "Force",
+   "Mass",
+   "Temperature"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "explanation": "Velocity and force have magnitude and direction, so they are vectors. Mass and temperature are scalars.",
+  "points": 2,
+  "translation_group": "bc424fa6-b0a8-5578-8a54-0dc318e394b2"
+ },
+ {
+  "id": "32bb20b1-0ec5-5a23-8ed1-911b10e654c0",
+  "subject_id": "physics",
+  "topic_id": "phys_electricity",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "multiple",
+  "text": "ХБЖ-ның негізгі бірліктерін таңдаңыз (бірнеше дұрыс жауап).",
+  "options": [
+   "Килограмм",
+   "Ампер",
+   "Ньютон",
+   "Джоуль"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "explanation": "ХБЖ-ның 7 негізгі бірлігі: метр, килограмм, секунд, ампер, кельвин, моль, кандела. Ньютон мен джоуль – туынды бірліктер.",
+  "points": 2,
+  "translation_group": "bc81cc1b-7a97-5b76-8938-2e7b665036fa"
+ },
+ {
+  "id": "6790eb8c-a05d-5d67-8405-4d5daa0f50d0",
+  "subject_id": "physics",
+  "topic_id": "phys_electricity",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "multiple",
+  "text": "Выберите основные единицы СИ (несколько правильных ответов).",
+  "options": [
+   "Килограмм",
+   "Ампер",
+   "Ньютон",
+   "Джоуль"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "explanation": "7 основных единиц СИ: метр, килограмм, секунда, ампер, кельвин, моль, кандела. Ньютон и джоуль — производные единицы.",
+  "points": 2,
+  "translation_group": "bc81cc1b-7a97-5b76-8938-2e7b665036fa"
+ },
+ {
+  "id": "afb61fe8-11f3-516f-a458-40471d18625b",
+  "subject_id": "physics",
+  "topic_id": "phys_electricity",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "multiple",
+  "text": "Select the SI base units (more than one answer is correct).",
+  "options": [
+   "Kilogram",
+   "Ampere",
+   "Newton",
+   "Joule"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "explanation": "The 7 SI base units are metre, kilogram, second, ampere, kelvin, mole and candela. The newton and joule are derived units.",
+  "points": 2,
+  "translation_group": "bc81cc1b-7a97-5b76-8938-2e7b665036fa"
+ }
+]

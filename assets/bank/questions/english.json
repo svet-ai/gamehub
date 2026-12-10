@@ -1,0 +1,298 @@
+[
+ {
+  "id": "f5eba88d-d3b3-59b0-8a3d-99d1191ea4bf",
+  "subject_id": "english",
+  "topic_id": "eng_grammar",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Choose the correct option: «She ___ to school every day.»",
+  "options": [
+   "go",
+   "goes",
+   "is go",
+   "going"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Present Simple with he/she/it takes -s/-es: she goes. «Every day» signals a habit, so Present Simple is used.",
+  "points": 1,
+  "translation_group": "620f20c5-c53c-50f9-a651-3d4556ea645d"
+ },
+ {
+  "id": "f04ca3a7-5eed-5bd0-9037-a084b7ecdc08",
+  "subject_id": "english",
+  "topic_id": "eng_grammar",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Choose the correct option: «If I ___ rich, I would travel around the world.»",
+  "options": [
+   "am",
+   "will be",
+   "were",
+   "have been"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "The second conditional (unreal present) uses If + Past Simple, and «were» is used for all persons in formal English: If I were rich, I would…",
+  "points": 1,
+  "translation_group": "a840bd64-7b1b-5666-87c2-c2e4b89450ec"
+ },
+ {
+  "id": "b2a99d89-46e6-5c40-9660-328fca7dc86a",
+  "subject_id": "english",
+  "topic_id": "eng_grammar",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Choose the correct preposition: «I have lived in Astana ___ 2015.»",
+  "options": [
+   "since",
+   "for",
+   "from",
+   "during"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "With the Present Perfect, «since» is used with a point in time (since 2015), «for» with a period (for ten years).",
+  "points": 1,
+  "translation_group": "8310ab12-7f62-57d3-81c0-398235e9e2c0"
+ },
+ {
+  "id": "5965c343-99bc-5c75-8fe3-2f9ac6afb92c",
+  "subject_id": "english",
+  "topic_id": "eng_grammar",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Choose the correct passive form: «The letter ___ yesterday.»",
+  "options": [
+   "sent",
+   "was send",
+   "has sent",
+   "was sent"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Past Simple Passive = was/were + past participle: the letter was sent. «Yesterday» requires the past tense.",
+  "points": 1,
+  "translation_group": "7f8e2f71-4319-5c27-8959-9d542d897850"
+ },
+ {
+  "id": "62a590a5-f162-51ab-a4c8-f9de9c56241f",
+  "subject_id": "english",
+  "topic_id": "eng_vocabulary",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Choose the synonym of «huge».",
+  "options": [
+   "tiny",
+   "enormous",
+   "narrow",
+   "quick"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "«Huge» and «enormous» both mean very large. «Tiny» is its antonym.",
+  "points": 1,
+  "translation_group": "f47b5d60-aefc-523f-a5b6-1753eb555320"
+ },
+ {
+  "id": "f0d98392-aa79-5016-adb7-e420864eb602",
+  "subject_id": "english",
+  "topic_id": "eng_vocabulary",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Choose the antonym of «ancient».",
+  "options": [
+   "old",
+   "historic",
+   "modern",
+   "antique"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "«Ancient» means very old; its opposite is «modern». The other words are close in meaning to «ancient».",
+  "points": 1,
+  "translation_group": "513ef285-f25a-5164-ad1d-edc819f50b7e"
+ },
+ {
+  "id": "1425b241-08fa-5661-bb14-76b2ebd545fb",
+  "subject_id": "english",
+  "topic_id": "eng_grammar",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Choose the correct option: «Aruzhan is the ___ student in our class.»",
+  "options": [
+   "best",
+   "better",
+   "most good",
+   "goodest"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "«Good» has irregular forms: good – better – best. After «the» with a comparison among many, the superlative «best» is used.",
+  "points": 1,
+  "translation_group": "853776c5-6c55-5d0d-8c2e-fc92dd07d3b0"
+ },
+ {
+  "id": "084251a9-6d66-55d9-a7f7-3c93f3e2f412",
+  "subject_id": "english",
+  "topic_id": "eng_vocabulary",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "What does the phrasal verb «look after» mean?",
+  "options": [
+   "to search for",
+   "to admire",
+   "to look behind",
+   "to take care of"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "«Look after» means to take care of someone or something, e.g. «She looks after her younger brother». «Look for» means to search.",
+  "points": 1,
+  "translation_group": "5107f4c5-88e6-56b9-bc16-56ef5ae86250"
+ },
+ {
+  "id": "0428cefc-ed77-5fc6-81b6-ecf58467c439",
+  "subject_id": "english",
+  "topic_id": "eng_reading",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Read: «Aigerim usually cycles to college, but this week she is taking the bus because her bike is being repaired. She hopes to get it back on Friday.»\nWhy is Aigerim taking the bus this week?",
+  "options": [
+   "She prefers the bus",
+   "Her bicycle is being repaired",
+   "The college moved",
+   "It is Friday"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "The text says she takes the bus «because her bike is being repaired». The word «usually» shows that cycling is her normal habit.",
+  "points": 1,
+  "translation_group": "e8a893ee-b75f-50ba-bbe8-e680b8b7447e"
+ },
+ {
+  "id": "722ae672-d2c4-5350-b0b5-b2fb3bed1c0c",
+  "subject_id": "english",
+  "topic_id": "eng_grammar",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Report the sentence: He said, «I am tired.»",
+  "options": [
+   "He said that I am tired.",
+   "He said that he is being tired.",
+   "He said that he was tired.",
+   "He said me that he was tired."
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "In reported speech after a past reporting verb the tense shifts back (am → was) and the pronoun changes (I → he). «Said me» is incorrect; it is «told me».",
+  "points": 1,
+  "translation_group": "5ebba7e4-36a0-5661-9edf-3e201b943964"
+ },
+ {
+  "id": "75cccca2-ae63-5fe7-a5ee-8b01400346e8",
+  "subject_id": "english",
+  "topic_id": "eng_grammar",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Choose the correct article: «He is ___ honest man.»",
+  "options": [
+   "an",
+   "a",
+   "the",
+   "—"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "«Honest» begins with a vowel sound /ɒ/ because the h is silent, so the article is «an».",
+  "points": 1,
+  "translation_group": "9f440d32-8550-5dc5-a0dc-3d63cdb30448"
+ },
+ {
+  "id": "a681ad00-e392-58d8-9da4-3f5773633e7c",
+  "subject_id": "english",
+  "topic_id": "eng_grammar",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Choose the correct option: «By the time we arrived at the cinema, the film ___.»",
+  "options": [
+   "started",
+   "has started",
+   "was starting",
+   "had already started"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "The Past Perfect shows an action completed before another past action: the film had started before we arrived.",
+  "points": 1,
+  "translation_group": "9fe8506d-58d3-53f5-9b7c-02f50b329420"
+ },
+ {
+  "id": "dd990483-1dcb-5bf0-bbd7-34ef7dbf11a8",
+  "subject_id": "english",
+  "topic_id": "eng_vocabulary",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "multiple",
+  "text": "Select the irregular verbs (more than one answer is correct).",
+  "options": [
+   "go",
+   "write",
+   "play",
+   "walk"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "explanation": "go – went – gone and write – wrote – written are irregular. play and walk form the past with -ed.",
+  "points": 2,
+  "translation_group": "66818e34-b94c-5ab9-82c0-b95a1810754d"
+ },
+ {
+  "id": "06fc7185-2e7f-5fe4-a212-125b13f7e42e",
+  "subject_id": "english",
+  "topic_id": "eng_grammar",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "multiple",
+  "text": "Select the grammatically correct sentences (more than one answer is correct).",
+  "options": [
+   "She doesn't like coffee.",
+   "They was late yesterday.",
+   "We have finished the project.",
+   "He don't know the answer."
+  ],
+  "correct": [
+   0,
+   2
+  ],
+  "explanation": "«They was» should be «they were», and «he don't» should be «he doesn't». The other two sentences are correct.",
+  "points": 2,
+  "translation_group": "b41f9e4a-159c-5c82-862a-c3789aedd552"
+ }
+]

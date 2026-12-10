@@ -1,0 +1,758 @@
+[
+ {
+  "id": "653e754b-b880-54e5-929a-be2d47bcfdc4",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_percent",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Күртешенің бағасы 20 000 теңге. Дүкен 15% жеңілдік жасады. Күртеше енді қанша тұрады?",
+  "options": [
+   "18 500 теңге",
+   "17 000 теңге",
+   "15 000 теңге",
+   "17 500 теңге"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "20 000-ның 15%-ы = 3 000 теңге. 20 000 − 3 000 = 17 000 теңге.",
+  "points": 1,
+  "translation_group": "d5f0eba7-9280-5e17-a64a-6ae41d06b928"
+ },
+ {
+  "id": "b219f317-2b4c-55e5-a5d3-14f6d71987f2",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_percent",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Куртка стоит 20 000 тенге. Магазин сделал скидку 15%. Сколько теперь стоит куртка?",
+  "options": [
+   "18 500 тенге",
+   "17 000 тенге",
+   "15 000 тенге",
+   "17 500 тенге"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "15% от 20 000 = 3 000 тенге. 20 000 − 3 000 = 17 000 тенге.",
+  "points": 1,
+  "translation_group": "d5f0eba7-9280-5e17-a64a-6ae41d06b928"
+ },
+ {
+  "id": "29f6013f-2cd8-5e47-9b5f-a09509c6648b",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_percent",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "A jacket costs 20,000 tenge. The shop gives a 15% discount. How much does the jacket cost now?",
+  "options": [
+   "18,500 tenge",
+   "17,000 tenge",
+   "15,000 tenge",
+   "17,500 tenge"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "15% of 20,000 = 3,000 tenge. 20,000 − 3,000 = 17,000 tenge.",
+  "points": 1,
+  "translation_group": "d5f0eba7-9280-5e17-a64a-6ae41d06b928"
+ },
+ {
+  "id": "dc1e753d-eb69-585d-abb8-7e15f85337ee",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Автобус 60 км/сағ тұрақты жылдамдықпен 150 км жол жүреді. Жолға қанша уақыт кетеді?",
+  "options": [
+   "2 сағат",
+   "3 сағат",
+   "2,5 сағат",
+   "1,5 сағат"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Уақыт = жол : жылдамдық = 150 : 60 = 2,5 сағат.",
+  "points": 1,
+  "translation_group": "02dbf730-9f40-54bd-a3e9-86da1d22796c"
+ },
+ {
+  "id": "d1687332-c929-5a39-96b5-f84865585ef2",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Автобус проезжает 150 км с постоянной скоростью 60 км/ч. Сколько времени займёт поездка?",
+  "options": [
+   "2 часа",
+   "3 часа",
+   "2,5 часа",
+   "1,5 часа"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Время = путь : скорость = 150 : 60 = 2,5 часа.",
+  "points": 1,
+  "translation_group": "02dbf730-9f40-54bd-a3e9-86da1d22796c"
+ },
+ {
+  "id": "e632ac30-69ac-53a8-8d0d-9554258dfd0a",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "A bus travels 150 km at a constant speed of 60 km/h. How long does the trip take?",
+  "options": [
+   "2 hours",
+   "3 hours",
+   "2.5 hours",
+   "1.5 hours"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Time = distance ÷ speed = 150 ÷ 60 = 2.5 hours.",
+  "points": 1,
+  "translation_group": "02dbf730-9f40-54bd-a3e9-86da1d22796c"
+ },
+ {
+  "id": "c411f5a3-b793-5096-b695-c0721a9a2ae2",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "4 адамға арналған рецептке 300 г ұн керек. 6 адамға қанша ұн қажет?",
+  "options": [
+   "450 г",
+   "400 г",
+   "500 г",
+   "600 г"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Бір адамға 300 : 4 = 75 г. 6 адамға 75 · 6 = 450 г.",
+  "points": 1,
+  "translation_group": "bce46250-31b9-5478-8312-8a6d0dad445f"
+ },
+ {
+  "id": "cf664cea-cda2-57f2-8c75-c2faac142754",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Для рецепта на 4 человек нужно 300 г муки. Сколько муки нужно на 6 человек?",
+  "options": [
+   "450 г",
+   "400 г",
+   "500 г",
+   "600 г"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "На одного человека 300 : 4 = 75 г. На 6 человек 75 · 6 = 450 г.",
+  "points": 1,
+  "translation_group": "bce46250-31b9-5478-8312-8a6d0dad445f"
+ },
+ {
+  "id": "d0cced4c-b0ed-572b-a8ec-fda40978ad50",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "A recipe for 4 people needs 300 g of flour. How much flour is needed for 6 people?",
+  "options": [
+   "450 g",
+   "400 g",
+   "500 g",
+   "600 g"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Per person: 300 ÷ 4 = 75 g. For 6 people: 75 × 6 = 450 g.",
+  "points": 1,
+  "translation_group": "bce46250-31b9-5478-8312-8a6d0dad445f"
+ },
+ {
+  "id": "821ceb06-26a7-506d-80ff-5cfc4672bfcb",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_data",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Ойын сүйегі бір рет лақтырылды. Жұп сан түсу ықтималдығы қандай?",
+  "options": [
+   "1/6",
+   "1/3",
+   "2/3",
+   "1/2"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Жұп сандар: 2, 4, 6 – барлығы 3 нәтиже, ал барлық нәтиже саны 6. 3/6 = 1/2.",
+  "points": 1,
+  "translation_group": "353c5b2d-dfd3-5703-87fb-c16964284e1f"
+ },
+ {
+  "id": "6002c8e6-c3e6-562e-877a-a84403fbeb14",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_data",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Игральную кость бросают один раз. Какова вероятность выпадения чётного числа?",
+  "options": [
+   "1/6",
+   "1/3",
+   "2/3",
+   "1/2"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Чётные числа: 2, 4, 6 — 3 исхода из 6. 3/6 = 1/2.",
+  "points": 1,
+  "translation_group": "353c5b2d-dfd3-5703-87fb-c16964284e1f"
+ },
+ {
+  "id": "4f09f799-3772-51e4-a61e-e45060af6bd1",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_data",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "A die is rolled once. What is the probability of getting an even number?",
+  "options": [
+   "1/6",
+   "1/3",
+   "2/3",
+   "1/2"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Even outcomes are 2, 4, 6 — 3 out of 6. 3/6 = 1/2.",
+  "points": 1,
+  "translation_group": "353c5b2d-dfd3-5703-87fb-c16964284e1f"
+ },
+ {
+  "id": "75e103f8-9f15-5340-a6fe-9f57a6bdf550",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_data",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Оқушының бағалары: 4, 7, 7, 10, 12. Орташа арифметикалық мәні неге тең?",
+  "options": [
+   "7",
+   "8",
+   "9",
+   "10"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "(4 + 7 + 7 + 10 + 12) : 5 = 40 : 5 = 8.",
+  "points": 1,
+  "translation_group": "9da46b81-1d3b-5f3e-9563-b72c0c9b9ed8"
+ },
+ {
+  "id": "f73d1a16-5185-5b67-bda0-a41eb9acd9fc",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_data",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Баллы ученика: 4, 7, 7, 10, 12. Чему равно среднее арифметическое?",
+  "options": [
+   "7",
+   "8",
+   "9",
+   "10"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "(4 + 7 + 7 + 10 + 12) : 5 = 40 : 5 = 8.",
+  "points": 1,
+  "translation_group": "9da46b81-1d3b-5f3e-9563-b72c0c9b9ed8"
+ },
+ {
+  "id": "993624df-4f12-581b-a988-be895cf468b9",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_data",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "A student's marks are 4, 7, 7, 10, 12. What is the arithmetic mean?",
+  "options": [
+   "7",
+   "8",
+   "9",
+   "10"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "(4 + 7 + 7 + 10 + 12) ÷ 5 = 40 ÷ 5 = 8.",
+  "points": 1,
+  "translation_group": "9da46b81-1d3b-5f3e-9563-b72c0c9b9ed8"
+ },
+ {
+  "id": "54c6a6cf-57d0-501c-85c0-01d817c36bda",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_data",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "3, 9, 1, 7, 5 сандар қатарының медианасы неге тең?",
+  "options": [
+   "7",
+   "1",
+   "5",
+   "9"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Сандарды өсу ретімен орналастырамыз: 1, 3, 5, 7, 9. Ортадағы сан – 5.",
+  "points": 1,
+  "translation_group": "8ab9dfb2-ccc0-5469-89af-66427c12b078"
+ },
+ {
+  "id": "c022ac7c-fd2d-517d-ab5c-6a397a39e983",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_data",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Чему равна медиана ряда 3, 9, 1, 7, 5?",
+  "options": [
+   "7",
+   "1",
+   "5",
+   "9"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Упорядочим ряд: 1, 3, 5, 7, 9. Число в середине — 5.",
+  "points": 1,
+  "translation_group": "8ab9dfb2-ccc0-5469-89af-66427c12b078"
+ },
+ {
+  "id": "5ffe785b-4651-5034-b0b8-224c73b69084",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_data",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "What is the median of 3, 9, 1, 7, 5?",
+  "options": [
+   "7",
+   "1",
+   "5",
+   "9"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Order the numbers: 1, 3, 5, 7, 9. The middle value is 5.",
+  "points": 1,
+  "translation_group": "8ab9dfb2-ccc0-5469-89af-66427c12b078"
+ },
+ {
+  "id": "2e9d0cc1-e7d3-538f-b2d3-862400f8edbc",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_percent",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Тауардың бағасы алдымен 10%-ға қымбаттап, кейін 10%-ға арзандады. Соңғы баға бастапқы бағамен салыстырғанда қалай өзгерді?",
+  "options": [
+   "1%-ға төмендеді",
+   "Өзгерген жоқ",
+   "1%-ға өсті",
+   "10%-ға төмендеді"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Баға 1,1 · 0,9 = 0,99 есе өзгерді, яғни бастапқы бағадан 1%-ға төмен.",
+  "points": 1,
+  "translation_group": "2b109ca0-8633-5412-af0c-022d445ab073"
+ },
+ {
+  "id": "1fb3bd56-5735-5359-8724-d86c8f4b1985",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_percent",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Цену товара сначала повысили на 10%, затем снизили на 10%. Как изменилась итоговая цена по сравнению с исходной?",
+  "options": [
+   "Снизилась на 1%",
+   "Не изменилась",
+   "Выросла на 1%",
+   "Снизилась на 10%"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Цена умножилась на 1,1 · 0,9 = 0,99, то есть стала на 1% ниже исходной.",
+  "points": 1,
+  "translation_group": "2b109ca0-8633-5412-af0c-022d445ab073"
+ },
+ {
+  "id": "3a3807ab-7e1b-5634-8a53-2bf6ffdba0ff",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_percent",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "A price is first raised by 10% and then lowered by 10%. How has the final price changed compared with the original?",
+  "options": [
+   "It fell by 1%",
+   "It did not change",
+   "It rose by 1%",
+   "It fell by 10%"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "The price is multiplied by 1.1 × 0.9 = 0.99, i.e. it is 1% lower than the original.",
+  "points": 1,
+  "translation_group": "2b109ca0-8633-5412-af0c-022d445ab073"
+ },
+ {
+  "id": "57fa3ad5-6cb2-56a1-9fdc-aa9f70cf6c7b",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Мобильді тариф: айына 2 000 теңге, оған 1 000 МБ кіреді; әр артық МБ – 5 теңге. Абонент айына 1 400 МБ жұмсады. Ол қанша төлейді?",
+  "options": [
+   "2 000 теңге",
+   "7 000 теңге",
+   "2 400 теңге",
+   "4 000 теңге"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Артық трафик: 1 400 − 1 000 = 400 МБ. 400 · 5 = 2 000 теңге. Барлығы 2 000 + 2 000 = 4 000 теңге.",
+  "points": 1,
+  "translation_group": "794b0090-8e45-54c5-b332-bdc4b9c7a04d"
+ },
+ {
+  "id": "61f8d280-ce5d-5d54-82f4-4c4160df0a2e",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Мобильный тариф: 2 000 тенге в месяц, включено 1 000 МБ; каждый МБ сверх лимита — 5 тенге. Абонент израсходовал за месяц 1 400 МБ. Сколько он заплатит?",
+  "options": [
+   "2 000 тенге",
+   "7 000 тенге",
+   "2 400 тенге",
+   "4 000 тенге"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Сверх лимита: 1 400 − 1 000 = 400 МБ. 400 · 5 = 2 000 тенге. Итого 2 000 + 2 000 = 4 000 тенге.",
+  "points": 1,
+  "translation_group": "794b0090-8e45-54c5-b332-bdc4b9c7a04d"
+ },
+ {
+  "id": "b8882629-8646-5db7-98ed-23e028950cb3",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "A mobile plan costs 2,000 tenge per month and includes 1,000 MB; each extra MB costs 5 tenge. A user used 1,400 MB in a month. How much do they pay?",
+  "options": [
+   "2,000 tenge",
+   "7,000 tenge",
+   "2,400 tenge",
+   "4,000 tenge"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Extra data: 1,400 − 1,000 = 400 MB. 400 × 5 = 2,000 tenge. Total 2,000 + 2,000 = 4,000 tenge.",
+  "points": 1,
+  "translation_group": "794b0090-8e45-54c5-b332-bdc4b9c7a04d"
+ },
+ {
+  "id": "9f698da9-3f66-5dc3-9c1d-e0a695f1ac49",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Картаның масштабы 1 : 50 000. Картадағы 4 см арақашықтық жердегі қанша қашықтыққа сәйкес келеді?",
+  "options": [
+   "200 м",
+   "2 км",
+   "20 км",
+   "0,5 км"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "4 см · 50 000 = 200 000 см = 2 000 м = 2 км.",
+  "points": 1,
+  "translation_group": "ca390ce0-61f9-5c4d-99f9-949f9589e424"
+ },
+ {
+  "id": "0fe16cd2-7f30-5e04-a3ab-01aa7867e646",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Масштаб карты 1 : 50 000. Какому расстоянию на местности соответствуют 4 см на карте?",
+  "options": [
+   "200 м",
+   "2 км",
+   "20 км",
+   "0,5 км"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "4 см · 50 000 = 200 000 см = 2 000 м = 2 км.",
+  "points": 1,
+  "translation_group": "ca390ce0-61f9-5c4d-99f9-949f9589e424"
+ },
+ {
+  "id": "b1bacc1d-3b4d-5c42-b67b-9a4c18dcb058",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "A map has a scale of 1 : 50,000. What real distance do 4 cm on the map represent?",
+  "options": [
+   "200 m",
+   "2 km",
+   "20 km",
+   "0.5 km"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "4 cm × 50,000 = 200,000 cm = 2,000 m = 2 km.",
+  "points": 1,
+  "translation_group": "ca390ce0-61f9-5c4d-99f9-949f9589e424"
+ },
+ {
+  "id": "b5207ac3-03f0-56b8-afef-3ef4659e3ead",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Бөлменің еденінің өлшемі 5 м × 4 м. Еденге өлшемі 0,5 м × 0,5 м плиткалар төселеді. Қанша плитка керек?",
+  "options": [
+   "40",
+   "20",
+   "80",
+   "100"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Еден ауданы 5 · 4 = 20 м². Бір плитка ауданы 0,5 · 0,5 = 0,25 м². 20 : 0,25 = 80 плитка.",
+  "points": 1,
+  "translation_group": "ff8b9b23-73f3-5b59-b71d-6f86949cbe54"
+ },
+ {
+  "id": "e9214341-a8d4-5a02-8c4f-343f5d8f5704",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Пол комнаты имеет размеры 5 м × 4 м. Его выкладывают плиткой 0,5 м × 0,5 м. Сколько нужно плиток?",
+  "options": [
+   "40",
+   "20",
+   "80",
+   "100"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Площадь пола 5 · 4 = 20 м². Площадь плитки 0,5 · 0,5 = 0,25 м². 20 : 0,25 = 80 плиток.",
+  "points": 1,
+  "translation_group": "ff8b9b23-73f3-5b59-b71d-6f86949cbe54"
+ },
+ {
+  "id": "7796ab5b-c455-5e64-a060-f6d346af91df",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "A room floor measures 5 m × 4 m. It is covered with tiles of 0.5 m × 0.5 m. How many tiles are needed?",
+  "options": [
+   "40",
+   "20",
+   "80",
+   "100"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Floor area 5 × 4 = 20 m². Tile area 0.5 × 0.5 = 0.25 m². 20 ÷ 0.25 = 80 tiles.",
+  "points": 1,
+  "translation_group": "ff8b9b23-73f3-5b59-b71d-6f86949cbe54"
+ },
+ {
+  "id": "e28dd833-2e35-57f1-8e5d-debd8b967c00",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_data",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Екі тиын бір мезгілде лақтырылды. Екеуінің де «елтаңба» жағымен түсу ықтималдығы қандай?",
+  "options": [
+   "1/4",
+   "1/2",
+   "1/3",
+   "3/4"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Мүмкін нәтижелер: ЕЕ, ЕС, СЕ, СС – 4 нәтиже, қолайлысы біреу. 1/2 · 1/2 = 1/4.",
+  "points": 1,
+  "translation_group": "5ad0be85-46f4-5d73-a4ac-25ab8a1bc733"
+ },
+ {
+  "id": "5f9e24f7-22f7-537f-9c26-0e44bdb55e7c",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_data",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Одновременно подбрасывают две монеты. Какова вероятность, что обе упадут «гербом» вверх?",
+  "options": [
+   "1/4",
+   "1/2",
+   "1/3",
+   "3/4"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Возможные исходы: ГГ, ГР, РГ, РР — 4 исхода, благоприятный один. 1/2 · 1/2 = 1/4.",
+  "points": 1,
+  "translation_group": "5ad0be85-46f4-5d73-a4ac-25ab8a1bc733"
+ },
+ {
+  "id": "0e6566ab-c20d-5a42-877c-faf5c93d35c9",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_data",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Two coins are tossed at the same time. What is the probability that both land heads up?",
+  "options": [
+   "1/4",
+   "1/2",
+   "1/3",
+   "3/4"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Outcomes: HH, HT, TH, TT — 4 outcomes, one favourable. 1/2 × 1/2 = 1/4.",
+  "points": 1,
+  "translation_group": "5ad0be85-46f4-5d73-a4ac-25ab8a1bc733"
+ },
+ {
+  "id": "17af3868-0b36-56e0-b87a-ecd101680c53",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_percent",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Банкке 100 000 теңге жылдық 10% күрделі пайызбен (жыл сайын капиталдандыру) салынды. 2 жылдан кейін шотта қанша ақша болады?",
+  "options": [
+   "120 000 теңге",
+   "110 000 теңге",
+   "120 100 теңге",
+   "121 000 теңге"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "1-жыл: 100 000 · 1,1 = 110 000. 2-жыл: 110 000 · 1,1 = 121 000 теңге.",
+  "points": 1,
+  "translation_group": "72e48bb8-1039-5e2a-91b4-589caa4a4525"
+ },
+ {
+  "id": "ea56e162-abc8-563f-8329-599c0b39c583",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_percent",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "В банк положили 100 000 тенге под 10% годовых со сложными процентами (капитализация раз в год). Сколько денег будет на счёте через 2 года?",
+  "options": [
+   "120 000 тенге",
+   "110 000 тенге",
+   "120 100 тенге",
+   "121 000 тенге"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "1-й год: 100 000 · 1,1 = 110 000. 2-й год: 110 000 · 1,1 = 121 000 тенге.",
+  "points": 1,
+  "translation_group": "72e48bb8-1039-5e2a-91b4-589caa4a4525"
+ },
+ {
+  "id": "80e079fb-1964-505b-84fa-7fda0e1933ac",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_percent",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "100,000 tenge is deposited at 10% per year compound interest (compounded annually). How much is in the account after 2 years?",
+  "options": [
+   "120,000 tenge",
+   "110,000 tenge",
+   "120,100 tenge",
+   "121,000 tenge"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Year 1: 100,000 × 1.1 = 110,000. Year 2: 110,000 × 1.1 = 121,000 tenge.",
+  "points": 1,
+  "translation_group": "72e48bb8-1039-5e2a-91b4-589caa4a4525"
+ }
+]

@@ -1,0 +1,203 @@
+{
+  "exam": {
+    "duration_minutes": 240,
+    "max_score": 140,
+    "source": "National Testing Center of Kazakhstan (testcenter.kz), UNT 2026 format: 3 compulsory subjects + 2 profile subjects, 120 tasks, 140 points, 4 hours",
+    "profile_format": { "single": 30, "multiple": 10 }
+  },
+  "subjects": [
+    { "id": "history_kz", "kind": "compulsory", "icon": "history_edu", "color": "#F5B942", "unt_questions": 20, "unt_max_points": 20, "languages": ["kk","ru","en"],
+      "name": { "kk": "Қазақстан тарихы", "ru": "История Казахстана", "en": "History of Kazakhstan" },
+      "topics": [
+        { "id": "hkz_ancient", "name": { "kk": "Ежелгі және ортағасырлық дәуір", "ru": "Древность и Средневековье", "en": "Ancient and medieval period" } },
+        { "id": "hkz_khanate", "name": { "kk": "Қазақ хандығы", "ru": "Казахское ханство", "en": "The Kazakh Khanate" } },
+        { "id": "hkz_modern", "name": { "kk": "XX ғасыр және Тәуелсіздік", "ru": "XX век и Независимость", "en": "20th century and Independence" } }
+      ] },
+    { "id": "reading_literacy", "kind": "compulsory", "icon": "menu_book", "color": "#4FC3F7", "unt_questions": 10, "unt_max_points": 10, "languages": ["kk","ru","en"],
+      "name": { "kk": "Оқу сауаттылығы", "ru": "Грамотность чтения", "en": "Reading Literacy" },
+      "topics": [
+        { "id": "rl_main_idea", "name": { "kk": "Негізгі ой", "ru": "Основная мысль", "en": "Main idea" } },
+        { "id": "rl_details", "name": { "kk": "Мәтіндегі ақпарат", "ru": "Информация в тексте", "en": "Details and facts" } },
+        { "id": "rl_inference", "name": { "kk": "Қорытынды жасау", "ru": "Выводы и интерпретация", "en": "Inference and interpretation" } }
+      ] },
+    { "id": "math_literacy", "kind": "compulsory", "icon": "calculate", "color": "#7C4DFF", "unt_questions": 10, "unt_max_points": 10, "languages": ["kk","ru","en"],
+      "name": { "kk": "Математикалық сауаттылық", "ru": "Математическая грамотность", "en": "Mathematical Literacy" },
+      "topics": [
+        { "id": "ml_percent", "name": { "kk": "Пайыз және қатынас", "ru": "Проценты и отношения", "en": "Percentages and ratios" } },
+        { "id": "ml_data", "name": { "kk": "Деректер және ықтималдық", "ru": "Данные и вероятность", "en": "Data and probability" } },
+        { "id": "ml_practical", "name": { "kk": "Практикалық есептер", "ru": "Практические задачи", "en": "Practical problems" } }
+      ] },
+    { "id": "mathematics", "kind": "profile", "icon": "functions", "color": "#536DFE", "unt_questions": 40, "unt_max_points": 50, "languages": ["kk","ru","en"],
+      "name": { "kk": "Математика", "ru": "Математика", "en": "Mathematics" },
+      "topics": [
+        { "id": "math_algebra", "name": { "kk": "Алгебра және теңдеулер", "ru": "Алгебра и уравнения", "en": "Algebra and equations" } },
+        { "id": "math_functions", "name": { "kk": "Функциялар және анализ", "ru": "Функции и анализ", "en": "Functions and calculus" } },
+        { "id": "math_geometry", "name": { "kk": "Геометрия", "ru": "Геометрия", "en": "Geometry" } }
+      ] },
+    { "id": "physics", "kind": "profile", "icon": "bolt", "color": "#00B0FF", "unt_questions": 40, "unt_max_points": 50, "languages": ["kk","ru","en"],
+      "name": { "kk": "Физика", "ru": "Физика", "en": "Physics" },
+      "topics": [
+        { "id": "phys_mechanics", "name": { "kk": "Механика", "ru": "Механика", "en": "Mechanics" } },
+        { "id": "phys_electricity", "name": { "kk": "Электр және магнетизм", "ru": "Электричество и магнетизм", "en": "Electricity and magnetism" } },
+        { "id": "phys_thermo_optics", "name": { "kk": "Жылу, оптика, атом", "ru": "Теплота, оптика, атом", "en": "Heat, optics and atoms" } }
+      ] },
+    { "id": "chemistry", "kind": "profile", "icon": "science", "color": "#00E5A0", "unt_questions": 40, "unt_max_points": 50, "languages": ["kk","ru","en"],
+      "name": { "kk": "Химия", "ru": "Химия", "en": "Chemistry" },
+      "topics": [
+        { "id": "chem_general", "name": { "kk": "Жалпы химия", "ru": "Общая химия", "en": "General chemistry" } },
+        { "id": "chem_inorganic", "name": { "kk": "Бейорганикалық химия", "ru": "Неорганическая химия", "en": "Inorganic chemistry" } },
+        { "id": "chem_organic", "name": { "kk": "Органикалық химия", "ru": "Органическая химия", "en": "Organic chemistry" } }
+      ] },
+    { "id": "biology", "kind": "profile", "icon": "biotech", "color": "#69F0AE", "unt_questions": 40, "unt_max_points": 50, "languages": ["kk","ru","en"],
+      "name": { "kk": "Биология", "ru": "Биология", "en": "Biology" },
+      "topics": [
+        { "id": "bio_cell", "name": { "kk": "Жасуша және генетика", "ru": "Клетка и генетика", "en": "Cells and genetics" } },
+        { "id": "bio_human", "name": { "kk": "Адам анатомиясы", "ru": "Анатомия человека", "en": "Human anatomy" } },
+        { "id": "bio_ecology", "name": { "kk": "Экология және эволюция", "ru": "Экология и эволюция", "en": "Ecology and evolution" } }
+      ] },
+    { "id": "geography", "kind": "profile", "icon": "public", "color": "#26C6DA", "unt_questions": 40, "unt_max_points": 50, "languages": ["kk","ru","en"],
+      "name": { "kk": "География", "ru": "География", "en": "Geography" },
+      "topics": [
+        { "id": "geo_physical", "name": { "kk": "Физикалық география", "ru": "Физическая география", "en": "Physical geography" } },
+        { "id": "geo_kazakhstan", "name": { "kk": "Қазақстан географиясы", "ru": "География Казахстана", "en": "Geography of Kazakhstan" } },
+        { "id": "geo_world", "name": { "kk": "Әлем елдері мен экономикасы", "ru": "Страны и экономика мира", "en": "World countries and economy" } }
+      ] },
+    { "id": "world_history", "kind": "profile", "icon": "account_balance", "color": "#FFB74D", "unt_questions": 40, "unt_max_points": 50, "languages": ["kk","ru","en"],
+      "name": { "kk": "Дүниежүзі тарихы", "ru": "Всемирная история", "en": "World History" },
+      "topics": [
+        { "id": "wh_ancient", "name": { "kk": "Ежелгі дүние", "ru": "Древний мир", "en": "Ancient world" } },
+        { "id": "wh_medieval_modern", "name": { "kk": "Орта ғасырлар және Жаңа заман", "ru": "Средние века и Новое время", "en": "Middle Ages and early modern era" } },
+        { "id": "wh_contemporary", "name": { "kk": "Қазіргі заман", "ru": "Новейшее время", "en": "Contemporary history" } }
+      ] },
+    { "id": "law", "kind": "profile", "icon": "gavel", "color": "#B388FF", "unt_questions": 40, "unt_max_points": 50, "languages": ["kk","ru","en"],
+      "name": { "kk": "Құқық негіздері", "ru": "Основы права", "en": "Fundamentals of Law" },
+      "topics": [
+        { "id": "law_constitution", "name": { "kk": "Конституциялық құқық", "ru": "Конституционное право", "en": "Constitutional law" } },
+        { "id": "law_civil_family", "name": { "kk": "Азаматтық және отбасы құқығы", "ru": "Гражданское и семейное право", "en": "Civil and family law" } },
+        { "id": "law_labor_criminal", "name": { "kk": "Еңбек, әкімшілік және қылмыстық құқық", "ru": "Трудовое, административное и уголовное право", "en": "Labour, administrative and criminal law" } }
+      ] },
+    { "id": "informatics", "kind": "profile", "icon": "computer", "color": "#40C4FF", "unt_questions": 40, "unt_max_points": 50, "languages": ["kk","ru","en"],
+      "name": { "kk": "Информатика", "ru": "Информатика", "en": "Computer Science" },
+      "topics": [
+        { "id": "inf_data", "name": { "kk": "Ақпарат және санау жүйелері", "ru": "Информация и системы счисления", "en": "Information and number systems" } },
+        { "id": "inf_algorithms", "name": { "kk": "Алгоритмдер және бағдарламалау", "ru": "Алгоритмы и программирование", "en": "Algorithms and programming" } },
+        { "id": "inf_systems", "name": { "kk": "Компьютер, желі, деректер қоры", "ru": "Компьютер, сети, базы данных", "en": "Computers, networks and databases" } }
+      ] },
+    { "id": "english", "kind": "profile", "icon": "translate", "color": "#FF80AB", "unt_questions": 40, "unt_max_points": 50, "languages": ["en"],
+      "name": { "kk": "Шет тілі (ағылшын)", "ru": "Иностранный язык (английский)", "en": "Foreign Language (English)" },
+      "topics": [
+        { "id": "eng_grammar", "name": { "kk": "Грамматика", "ru": "Грамматика", "en": "Grammar" } },
+        { "id": "eng_vocabulary", "name": { "kk": "Лексика", "ru": "Лексика", "en": "Vocabulary" } },
+        { "id": "eng_reading", "name": { "kk": "Оқылым", "ru": "Чтение", "en": "Reading" } }
+      ] },
+    { "id": "kazakh_language", "kind": "profile", "icon": "edit_note", "color": "#00BFA5", "unt_questions": 40, "unt_max_points": 50, "languages": ["kk"],
+      "name": { "kk": "Қазақ тілі", "ru": "Казахский язык", "en": "Kazakh Language" },
+      "topics": [
+        { "id": "kzl_phonetics", "name": { "kk": "Фонетика және лексика", "ru": "Фонетика и лексика", "en": "Phonetics and vocabulary" } },
+        { "id": "kzl_morphology", "name": { "kk": "Морфология", "ru": "Морфология", "en": "Morphology" } },
+        { "id": "kzl_syntax", "name": { "kk": "Синтаксис", "ru": "Синтаксис", "en": "Syntax" } }
+      ] },
+    { "id": "kazakh_literature", "kind": "profile", "icon": "auto_stories", "color": "#FFD54F", "unt_questions": 40, "unt_max_points": 50, "languages": ["kk"],
+      "name": { "kk": "Қазақ әдебиеті", "ru": "Казахская литература", "en": "Kazakh Literature" },
+      "topics": [
+        { "id": "kzlit_classic", "name": { "kk": "Ежелгі және классикалық әдебиет", "ru": "Древняя и классическая литература", "en": "Early and classical literature" } },
+        { "id": "kzlit_abai", "name": { "kk": "Абай және XIX–XX ғасыр басы", "ru": "Абай и литература XIX – нач. XX в.", "en": "Abai and 19th–early 20th c." } },
+        { "id": "kzlit_modern", "name": { "kk": "Кеңестік және қазіргі әдебиет", "ru": "Советская и современная литература", "en": "Soviet and modern literature" } }
+      ] },
+    { "id": "russian_language", "kind": "profile", "icon": "spellcheck", "color": "#82B1FF", "unt_questions": 40, "unt_max_points": 50, "languages": ["ru"],
+      "name": { "kk": "Орыс тілі", "ru": "Русский язык", "en": "Russian Language" },
+      "topics": [
+        { "id": "rul_orthography", "name": { "kk": "Орфография және фонетика", "ru": "Орфография и фонетика", "en": "Spelling and phonetics" } },
+        { "id": "rul_morphology", "name": { "kk": "Морфология", "ru": "Морфология", "en": "Morphology" } },
+        { "id": "rul_syntax", "name": { "kk": "Синтаксис және пунктуация", "ru": "Синтаксис и пунктуация", "en": "Syntax and punctuation" } }
+      ] },
+    { "id": "russian_literature", "kind": "profile", "icon": "library_books", "color": "#EA80FC", "unt_questions": 40, "unt_max_points": 50, "languages": ["ru"],
+      "name": { "kk": "Орыс әдебиеті", "ru": "Русская литература", "en": "Russian Literature" },
+      "topics": [
+        { "id": "rulit_19", "name": { "kk": "XIX ғасыр", "ru": "XIX век", "en": "19th century" } },
+        { "id": "rulit_20", "name": { "kk": "XX ғасыр", "ru": "XX век", "en": "20th century" } },
+        { "id": "rulit_theory", "name": { "kk": "Әдебиет теориясы", "ru": "Теория литературы", "en": "Literary theory" } }
+      ] }
+  ],
+  "combinations": [
+    { "id": "math_physics", "a": "mathematics", "b": "physics",
+      "careers": [
+        { "id": "engineering", "name": { "kk": "Инженерия және технология", "ru": "Инженерия и технологии", "en": "Engineering and technology" },
+          "description": { "kk": "Машина жасау, энергетика, құрылыс, көлік және автоматтандыру бағыттары.", "ru": "Машиностроение, энергетика, строительство, транспорт и автоматизация.", "en": "Mechanical, power, civil, transport and automation engineering programmes." },
+          "professions": { "kk": ["Инженер-механик", "Энергетик", "Құрылыс инженері", "Автоматтандыру маманы"], "ru": ["Инженер-механик", "Энергетик", "Инженер-строитель", "Специалист по автоматизации"], "en": ["Mechanical engineer", "Power engineer", "Civil engineer", "Automation specialist"] } },
+        { "id": "teacher_math_physics", "name": { "kk": "Педагогика: математика және физика", "ru": "Педагогика: математика и физика", "en": "Teaching mathematics and physics" },
+          "description": { "kk": "Мектепте математика мен физика пәндерінің мұғалімдерін даярлау.", "ru": "Подготовка учителей математики и физики.", "en": "Training school teachers of mathematics and physics." },
+          "professions": { "kk": ["Математика мұғалімі", "Физика мұғалімі"], "ru": ["Учитель математики", "Учитель физики"], "en": ["Mathematics teacher", "Physics teacher"] } }
+      ] },
+    { "id": "math_informatics", "a": "mathematics", "b": "informatics",
+      "careers": [
+        { "id": "it", "name": { "kk": "Ақпараттық технологиялар", "ru": "Информационные технологии", "en": "Information technology" },
+          "description": { "kk": "Бағдарламалық инженерия, деректер талдауы, киберқауіпсіздік, жасанды интеллект.", "ru": "Программная инженерия, анализ данных, кибербезопасность, искусственный интеллект.", "en": "Software engineering, data analysis, cybersecurity and artificial intelligence." },
+          "professions": { "kk": ["Бағдарламашы", "Деректер талдаушысы", "Киберқауіпсіздік маманы", "Жүйелік әкімші"], "ru": ["Программист", "Аналитик данных", "Специалист по кибербезопасности", "Системный администратор"], "en": ["Software developer", "Data analyst", "Cybersecurity specialist", "System administrator"] } }
+      ] },
+    { "id": "math_geography", "a": "mathematics", "b": "geography",
+      "careers": [
+        { "id": "economics", "name": { "kk": "Экономика және бизнес", "ru": "Экономика и бизнес", "en": "Economics and business" },
+          "description": { "kk": "Экономика, қаржы, есеп және аудит, менеджмент, маркетинг, мемлекеттік басқару.", "ru": "Экономика, финансы, учёт и аудит, менеджмент, маркетинг, госуправление.", "en": "Economics, finance, accounting and audit, management, marketing, public administration." },
+          "professions": { "kk": ["Экономист", "Қаржыгер", "Бухгалтер", "Маркетолог"], "ru": ["Экономист", "Финансист", "Бухгалтер", "Маркетолог"], "en": ["Economist", "Financial analyst", "Accountant", "Marketing specialist"] } }
+      ] },
+    { "id": "biology_chemistry", "a": "biology", "b": "chemistry",
+      "careers": [
+        { "id": "medicine", "name": { "kk": "Медицина және денсаулық сақтау", "ru": "Медицина и здравоохранение", "en": "Medicine and healthcare" },
+          "description": { "kk": "Жалпы медицина, стоматология, фармация, қоғамдық денсаулық. Грант шегі – 70 балл.", "ru": "Общая медицина, стоматология, фармация, общественное здоровье. Порог для медицины – 70 баллов.", "en": "General medicine, dentistry, pharmacy, public health. The threshold for medicine is 70 points." },
+          "professions": { "kk": ["Дәрігер", "Стоматолог", "Фармацевт", "Мейіргер ісінің маманы"], "ru": ["Врач", "Стоматолог", "Фармацевт", "Специалист сестринского дела"], "en": ["Physician", "Dentist", "Pharmacist", "Nursing specialist"] } },
+        { "id": "chem_bio_tech", "name": { "kk": "Химиялық және биотехнология", "ru": "Химическая технология и биотехнология", "en": "Chemical technology and biotechnology" },
+          "description": { "kk": "Биотехнология, химиялық технология, ветеринария, экология. 2028 жылдан химиялық инженерия да осы комбинацияға көшеді.", "ru": "Биотехнология, химическая технология, ветеринария, экология. С 2028 года химическая инженерия переходит на эту комбинацию.", "en": "Biotechnology, chemical technology, veterinary science, ecology. From 2028 chemical engineering also moves to this combination." },
+          "professions": { "kk": ["Биотехнолог", "Химик-технолог", "Ветеринар", "Эколог"], "ru": ["Биотехнолог", "Химик-технолог", "Ветеринарный врач", "Эколог"], "en": ["Biotechnologist", "Chemical technologist", "Veterinarian", "Ecologist"] } }
+      ] },
+    { "id": "biology_geography", "a": "biology", "b": "geography",
+      "careers": [
+        { "id": "agro_ecology", "name": { "kk": "Агрономия, экология, орман шаруашылығы", "ru": "Агрономия, экология, лесное хозяйство", "en": "Agronomy, ecology and forestry" },
+          "description": { "kk": "Ауыл шаруашылығы, жерге орналастыру, экология және табиғатты пайдалану.", "ru": "Сельское хозяйство, землеустройство, экология и природопользование.", "en": "Agriculture, land management, ecology and environmental management." },
+          "professions": { "kk": ["Агроном", "Эколог", "Орман шаруашылығы маманы", "Биология-география мұғалімі"], "ru": ["Агроном", "Эколог", "Специалист лесного хозяйства", "Учитель биологии и географии"], "en": ["Agronomist", "Ecologist", "Forestry specialist", "Biology and geography teacher"] } }
+      ] },
+    { "id": "chemistry_physics", "a": "chemistry", "b": "physics",
+      "note": { "kk": "Өтпелі кезең: химиялық инженерия үшін 2027 жылы екі комбинация да жарамды, 2028 жылдан – химия–биология.", "ru": "Переходный период: для химической инженерии в 2027 году допускаются обе комбинации, с 2028 года – химия–биология.", "en": "Transition period: for chemical engineering both combinations are accepted in 2027; from 2028 it is chemistry–biology." },
+      "careers": [
+        { "id": "chem_engineering", "name": { "kk": "Химиялық инженерия, мұнай-газ, металлургия", "ru": "Химическая инженерия, нефтегаз, металлургия", "en": "Chemical, oil and gas engineering, metallurgy" },
+          "description": { "kk": "Химиялық процестер, мұнай-газ ісі, металлургия және материалтану.", "ru": "Химические процессы, нефтегазовое дело, металлургия и материаловедение.", "en": "Chemical processes, petroleum engineering, metallurgy and materials science." },
+          "professions": { "kk": ["Химиялық инженер", "Мұнай-газ инженері", "Металлург"], "ru": ["Инженер-химик", "Инженер нефтегазового дела", "Металлург"], "en": ["Chemical engineer", "Petroleum engineer", "Metallurgist"] } }
+      ] },
+    { "id": "world_history_geography", "a": "world_history", "b": "geography",
+      "careers": [
+        { "id": "tourism_history", "name": { "kk": "Туризм, мұражай ісі, тарих педагогикасы", "ru": "Туризм, музейное дело, педагогика истории", "en": "Tourism, museum studies, history teaching" },
+          "description": { "kk": "Туризм, мәдени мұра, археология және тарих мұғалімдерін даярлау.", "ru": "Туризм, культурное наследие, археология, подготовка учителей истории.", "en": "Tourism, cultural heritage, archaeology and training history teachers." },
+          "professions": { "kk": ["Туризм менеджері", "Тарих мұғалімі", "Археолог"], "ru": ["Менеджер туризма", "Учитель истории", "Археолог"], "en": ["Tourism manager", "History teacher", "Archaeologist"] } }
+      ] },
+    { "id": "english_world_history", "a": "english", "b": "world_history",
+      "careers": [
+        { "id": "international", "name": { "kk": "Халықаралық қатынастар және аударма ісі", "ru": "Международные отношения и переводческое дело", "en": "International relations and translation" },
+          "description": { "kk": "Дипломатия, халықаралық құқық негіздері, аударма, шет тілі педагогикасы.", "ru": "Дипломатия, регионоведение, перевод, педагогика иностранного языка.", "en": "Diplomacy, regional studies, translation and foreign-language teaching." },
+          "professions": { "kk": ["Дипломат", "Аудармашы", "Ағылшын тілі мұғалімі"], "ru": ["Дипломат", "Переводчик", "Учитель английского языка"], "en": ["Diplomat", "Translator", "English teacher"] } }
+      ] },
+    { "id": "geography_english", "a": "geography", "b": "english",
+      "careers": [
+        { "id": "tourism_hospitality", "name": { "kk": "Туризм және қонақжайлылық", "ru": "Туризм и гостеприимство", "en": "Tourism and hospitality" },
+          "description": { "kk": "Халықаралық туризм, қонақ үй бизнесі, логистика.", "ru": "Международный туризм, гостиничный бизнес, логистика.", "en": "International tourism, hotel business and logistics." },
+          "professions": { "kk": ["Гид-аудармашы", "Қонақ үй менеджері", "Логист"], "ru": ["Гид-переводчик", "Менеджер гостиницы", "Логист"], "en": ["Tour guide-interpreter", "Hotel manager", "Logistics specialist"] } }
+      ] },
+    { "id": "world_history_law", "a": "world_history", "b": "law",
+      "careers": [
+        { "id": "jurisprudence", "name": { "kk": "Құқықтану", "ru": "Юриспруденция", "en": "Law" },
+          "description": { "kk": "Құқықтану, құқық қорғау қызметі, халықаралық құқық. Шекті балл – 75.", "ru": "Юриспруденция, правоохранительная деятельность, международное право. Порог – 75 баллов.", "en": "Law, law enforcement and international law. The threshold is 75 points." },
+          "professions": { "kk": ["Заңгер", "Прокурор", "Судья", "Нотариус"], "ru": ["Юрист", "Прокурор", "Судья", "Нотариус"], "en": ["Lawyer", "Prosecutor", "Judge", "Notary"] } }
+      ] },
+    { "id": "kazakh_lang_lit", "a": "kazakh_language", "b": "kazakh_literature",
+      "careers": [
+        { "id": "kazakh_philology", "name": { "kk": "Қазақ филологиясы және журналистика", "ru": "Казахская филология и журналистика", "en": "Kazakh philology and journalism" },
+          "description": { "kk": "Қазақ тілі мен әдебиеті мұғалімі, журналистика, баспа ісі.", "ru": "Учитель казахского языка и литературы, журналистика, издательское дело.", "en": "Kazakh language and literature teaching, journalism and publishing." },
+          "professions": { "kk": ["Қазақ тілі мұғалімі", "Журналист", "Редактор"], "ru": ["Учитель казахского языка", "Журналист", "Редактор"], "en": ["Kazakh language teacher", "Journalist", "Editor"] } }
+      ] },
+    { "id": "russian_lang_lit", "a": "russian_language", "b": "russian_literature",
+      "careers": [
+        { "id": "russian_philology", "name": { "kk": "Орыс филологиясы және журналистика", "ru": "Русская филология и журналистика", "en": "Russian philology and journalism" },
+          "description": { "kk": "Орыс тілі мен әдебиеті мұғалімі, журналистика, баспа ісі.", "ru": "Учитель русского языка и литературы, журналистика, издательское дело.", "en": "Russian language and literature teaching, journalism and publishing." },
+          "professions": { "kk": ["Орыс тілі мұғалімі", "Журналист", "Редактор"], "ru": ["Учитель русского языка", "Журналист", "Редактор"], "en": ["Russian language teacher", "Journalist", "Editor"] } }
+      ] }
+  ]
+}

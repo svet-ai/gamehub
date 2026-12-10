@@ -1,0 +1,821 @@
+[
+ {
+  "id": "5999e1ab-7f68-5038-a24f-dfc86f8edcd8",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Қазақстан Республикасының мемлекеттік тәуелсіздігі туралы Конституциялық заң қашан қабылданды?",
+  "options": [
+   "1991 жылы 16 желтоқсанда",
+   "1990 жылы 25 қазанда",
+   "1992 жылы 4 маусымда",
+   "1993 жылы 1 қаңтарда"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "1991 жылы 16 желтоқсанда «Қазақстан Республикасының мемлекеттік тәуелсіздігі туралы» Конституциялық заң қабылданды. 25 қазан 1990 жылы тек мемлекеттік егемендік туралы Декларация қабылданған.",
+  "points": 1,
+  "translation_group": "c72958a9-c8d3-5fff-ad0f-5849039ad26a"
+ },
+ {
+  "id": "eddaa689-ae3c-5fb1-b9cd-2e6a14e4e436",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Когда был принят Конституционный закон о государственной независимости Республики Казахстан?",
+  "options": [
+   "16 декабря 1991 года",
+   "25 октября 1990 года",
+   "4 июня 1992 года",
+   "1 января 1993 года"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Конституционный закон «О государственной независимости Республики Казахстан» принят 16 декабря 1991 года. 25 октября 1990 года была принята лишь Декларация о государственном суверенитете.",
+  "points": 1,
+  "translation_group": "c72958a9-c8d3-5fff-ad0f-5849039ad26a"
+ },
+ {
+  "id": "bc960a78-5054-5d22-832d-8004d959a5c3",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "When was the Constitutional Law on the State Independence of the Republic of Kazakhstan adopted?",
+  "options": [
+   "16 December 1991",
+   "25 October 1990",
+   "4 June 1992",
+   "1 January 1993"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "The Constitutional Law on State Independence was adopted on 16 December 1991. On 25 October 1990 only the Declaration of State Sovereignty was adopted.",
+  "points": 1,
+  "translation_group": "c72958a9-c8d3-5fff-ad0f-5849039ad26a"
+ },
+ {
+  "id": "fed54874-6389-5b63-81df-8562d35a8ada",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_khanate",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Қазақ хандығының негізін қалаған хандар кімдер?",
+  "options": [
+   "Керей мен Жәнібек",
+   "Абылай мен Кенесары",
+   "Тәуке мен Есім",
+   "Қасым мен Хақназар"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Қазақ хандығын XV ғасырдың ортасында (шамамен 1465 ж.) Шу мен Талас өңірінде Керей мен Жәнібек сұлтандар құрды.",
+  "points": 1,
+  "translation_group": "f4f40489-ae6c-57f1-a516-21252dd4631f"
+ },
+ {
+  "id": "d7e2c915-b1df-585a-8a0d-2813aedd5aad",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_khanate",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Какие ханы основали Казахское ханство?",
+  "options": [
+   "Керей и Жанибек",
+   "Абылай и Кенесары",
+   "Тауке и Есим",
+   "Касым и Хакназар"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Казахское ханство основали султаны Керей и Жанибек в середине XV века (около 1465 г.) в долинах Чу и Таласа.",
+  "points": 1,
+  "translation_group": "f4f40489-ae6c-57f1-a516-21252dd4631f"
+ },
+ {
+  "id": "0267ebe9-3aa8-50e4-b4b8-18de7c2b2df3",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_khanate",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Which khans founded the Kazakh Khanate?",
+  "options": [
+   "Kerey and Zhanibek",
+   "Abylai and Kenesary",
+   "Tauke and Esim",
+   "Kasym and Khaknazar"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Sultans Kerey and Zhanibek founded the Kazakh Khanate in the mid-15th century (around 1465) in the Chu and Talas valleys.",
+  "points": 1,
+  "translation_group": "f4f40489-ae6c-57f1-a516-21252dd4631f"
+ },
+ {
+  "id": "ea227258-b759-5b96-a3ab-de9cbfc1f1c4",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_khanate",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "«Жеті жарғы» заңдар жинағы қай ханның тұсында қабылданды?",
+  "options": [
+   "Қасым хан",
+   "Есім хан",
+   "Тәуке хан",
+   "Абылай хан"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "«Жеті жарғы» XVII ғасырдың соңы – XVIII ғасырдың басында Тәуке ханның тұсында би-шешендердің қатысуымен жасалған.",
+  "points": 1,
+  "translation_group": "8e5cc4f5-67e5-56d5-9430-7cb108c7f6b1"
+ },
+ {
+  "id": "834461cb-3b7b-5147-a112-30dbdb619e59",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_khanate",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "При каком хане был принят свод законов «Жеті жарғы»?",
+  "options": [
+   "Касым-хан",
+   "Есим-хан",
+   "Тауке-хан",
+   "Абылай-хан"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "«Жеті жарғы» был составлен в конце XVII – начале XVIII века при Тауке-хане при участии биев.",
+  "points": 1,
+  "translation_group": "8e5cc4f5-67e5-56d5-9430-7cb108c7f6b1"
+ },
+ {
+  "id": "61a90f80-55c1-50b0-81b6-5a641524229d",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_khanate",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Under which khan was the law code «Zheti Zhargy» adopted?",
+  "options": [
+   "Kasym Khan",
+   "Esim Khan",
+   "Tauke Khan",
+   "Abylai Khan"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "«Zheti Zhargy» was compiled in the late 17th – early 18th century under Tauke Khan with the participation of the biys (judges).",
+  "points": 1,
+  "translation_group": "8e5cc4f5-67e5-56d5-9430-7cb108c7f6b1"
+ },
+ {
+  "id": "76c3d4a6-a47f-572e-9b3e-f8823b68e8ee",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_ancient",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "«Алтын адам» 1969 жылы қай қорғаннан табылды?",
+  "options": [
+   "Берел",
+   "Есік",
+   "Бесшатыр",
+   "Шілікті"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Сақ дәуіріне жататын «Алтын адам» 1969 жылы Алматы облысындағы Есік қорғанынан табылды. Ол қазір Қазақстанның тәуелсіздік рәміздерінің біріне айналды.",
+  "points": 1,
+  "translation_group": "74696cef-8544-5cc5-b680-af02408286d7"
+ },
+ {
+  "id": "da8144be-2ae0-5d54-a79d-959c59177ad1",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_ancient",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "В каком кургане в 1969 году был найден «Золотой человек»?",
+  "options": [
+   "Берель",
+   "Иссык",
+   "Бесшатыр",
+   "Шиликты"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "«Золотой человек» сакской эпохи найден в 1969 году в кургане Иссык Алматинской области. Сегодня он — один из символов независимого Казахстана.",
+  "points": 1,
+  "translation_group": "74696cef-8544-5cc5-b680-af02408286d7"
+ },
+ {
+  "id": "3d227cbe-b75a-5b65-9c72-7fb51c8f39d2",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_ancient",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "In which burial mound was the «Golden Man» discovered in 1969?",
+  "options": [
+   "Berel",
+   "Issyk",
+   "Besshatyr",
+   "Shilikty"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "The Saka-era «Golden Man» was found in 1969 in the Issyk kurgan in Almaty region. It has become one of the symbols of independent Kazakhstan.",
+  "points": 1,
+  "translation_group": "74696cef-8544-5cc5-b680-af02408286d7"
+ },
+ {
+  "id": "807692ae-a9a9-520f-b79d-e2f0cca32794",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_khanate",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Қазақ жасақтары жоңғарларды ойсырата жеңген Аңырақай шайқасы қай жылы болды?",
+  "options": [
+   "1730 жылы",
+   "1723 жылы",
+   "1710 жылы",
+   "1756 жылы"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Аңырақай шайқасы 1730 жылы Балқаш көлінің оңтүстігінде өтіп, қазақтардың жоңғарлармен күресіндегі шешуші жеңістердің бірі болды.",
+  "points": 1,
+  "translation_group": "e1e1959d-a674-51a6-a150-6fc46a92754c"
+ },
+ {
+  "id": "ab9ebff9-f1c0-5d91-abd6-d150cd6ad05c",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_khanate",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "В каком году произошла Анракайская битва, в которой казахские войска разгромили джунгар?",
+  "options": [
+   "В 1730 году",
+   "В 1723 году",
+   "В 1710 году",
+   "В 1756 году"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Анракайская битва произошла в 1730 году к югу от озера Балхаш и стала одной из решающих побед казахов над джунгарами.",
+  "points": 1,
+  "translation_group": "e1e1959d-a674-51a6-a150-6fc46a92754c"
+ },
+ {
+  "id": "c4d1ed4e-78d9-59f8-a5be-1d0d20ef9bc7",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_khanate",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "In which year did the Battle of Anyrakay, a major Kazakh victory over the Dzungars, take place?",
+  "options": [
+   "1730",
+   "1723",
+   "1710",
+   "1756"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "The Battle of Anyrakay took place in 1730 south of Lake Balkhash and was one of the decisive Kazakh victories over the Dzungars.",
+  "points": 1,
+  "translation_group": "e1e1959d-a674-51a6-a150-6fc46a92754c"
+ },
+ {
+  "id": "d9e67140-329d-5321-8fb3-a165845c3033",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_khanate",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "«Ақтабан шұбырынды, Алқакөл сұлама» нәубеті қай жылы басталды?",
+  "options": [
+   "1718 жылы",
+   "1723 жылы",
+   "1731 жылы",
+   "1741 жылы"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "1723 жылы жоңғарлардың жаппай шабуылы қазақ халқының «Ақтабан шұбырынды, Алқакөл сұлама» деп аталған ауыр апатына әкелді.",
+  "points": 1,
+  "translation_group": "4ac25b61-4c6c-53a7-b125-4ecf49c3ab73"
+ },
+ {
+  "id": "222f0b86-e494-5c72-b9ea-fc2c84b8256c",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_khanate",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "В каком году начались «Годы великого бедствия» («Ақтабан шұбырынды»)?",
+  "options": [
+   "В 1718 году",
+   "В 1723 году",
+   "В 1731 году",
+   "В 1741 году"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Массированное вторжение джунгар в 1723 году привело к трагедии, вошедшей в историю как «Ақтабан шұбырынды, Алқакөл сұлама» — годы великого бедствия.",
+  "points": 1,
+  "translation_group": "4ac25b61-4c6c-53a7-b125-4ecf49c3ab73"
+ },
+ {
+  "id": "8a7df03d-6953-5407-b580-fd199bc1140b",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_khanate",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "In which year did the «Years of Great Disaster» (Aktaban Shubyryndy) begin?",
+  "options": [
+   "1718",
+   "1723",
+   "1731",
+   "1741"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "The massive Dzungar invasion of 1723 caused the tragedy known as «Aktaban Shubyryndy, Alkakol Sulama» — the Years of Great Disaster.",
+  "points": 1,
+  "translation_group": "4ac25b61-4c6c-53a7-b125-4ecf49c3ab73"
+ },
+ {
+  "id": "73139b5e-40c6-5471-bd47-2f9d71944558",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Қазақстанның астанасы Алматыдан Ақмолаға қай жылы көшірілді?",
+  "options": [
+   "1997 жылы",
+   "1994 жылы",
+   "1991 жылы",
+   "2001 жылы"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Астананы көшіру туралы шешім 1994 жылы қабылданды, ал астана ресми түрде 1997 жылы 10 желтоқсанда Ақмолаға көшірілді.",
+  "points": 1,
+  "translation_group": "c2396fe6-dec6-5c12-89f3-f1741b83db49"
+ },
+ {
+  "id": "7797dda2-b1c4-5da2-a775-80a60fa3911e",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "В каком году столица Казахстана была перенесена из Алматы в Акмолу?",
+  "options": [
+   "В 1997 году",
+   "В 1994 году",
+   "В 1991 году",
+   "В 2001 году"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Решение о переносе было принято в 1994 году, а официально столица переехала в Акмолу 10 декабря 1997 года.",
+  "points": 1,
+  "translation_group": "c2396fe6-dec6-5c12-89f3-f1741b83db49"
+ },
+ {
+  "id": "db7bd2f4-ebe0-5b94-96a8-f099ab336041",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "In which year was the capital of Kazakhstan moved from Almaty to Akmola?",
+  "options": [
+   "1997",
+   "1994",
+   "1991",
+   "2001"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "The decision was taken in 1994, and the capital officially moved to Akmola on 10 December 1997.",
+  "points": 1,
+  "translation_group": "c2396fe6-dec6-5c12-89f3-f1741b83db49"
+ },
+ {
+  "id": "8fe0e7ef-ed7c-5bcc-9584-7251fbd23088",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Қазақстан Республикасының қазіргі Конституциясы қашан қабылданды?",
+  "options": [
+   "1993 жылы 28 қаңтарда",
+   "1991 жылы 16 желтоқсанда",
+   "1995 жылы 30 тамызда",
+   "1998 жылы 7 қазанда"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Қазіргі Конституция 1995 жылы 30 тамызда жалпыхалықтық референдумда қабылданды. 1993 жылғы Конституция тәуелсіз Қазақстанның алғашқы Конституциясы болды.",
+  "points": 1,
+  "translation_group": "ab20e18b-4334-5352-a5e3-104685a7efeb"
+ },
+ {
+  "id": "55501f78-7f71-5550-a3f5-b84ba8589d52",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Когда была принята действующая Конституция Республики Казахстан?",
+  "options": [
+   "28 января 1993 года",
+   "16 декабря 1991 года",
+   "30 августа 1995 года",
+   "7 октября 1998 года"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Действующая Конституция принята на республиканском референдуме 30 августа 1995 года. Конституция 1993 года была первой конституцией независимого Казахстана.",
+  "points": 1,
+  "translation_group": "ab20e18b-4334-5352-a5e3-104685a7efeb"
+ },
+ {
+  "id": "92e479d4-6c85-5271-9b81-d1f4434a0e9e",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "When was the current Constitution of the Republic of Kazakhstan adopted?",
+  "options": [
+   "28 January 1993",
+   "16 December 1991",
+   "30 August 1995",
+   "7 October 1998"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "The current Constitution was adopted by national referendum on 30 August 1995. The 1993 Constitution was the first constitution of independent Kazakhstan.",
+  "points": 1,
+  "translation_group": "ab20e18b-4334-5352-a5e3-104685a7efeb"
+ },
+ {
+  "id": "a9740f0b-f6af-5dd3-8838-7793966acc60",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_khanate",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Кенесары Қасымұлы бастаған ұлт-азаттық көтеріліс қай жылдары болды?",
+  "options": [
+   "1783–1797 жж.",
+   "1836–1838 жж.",
+   "1916 ж.",
+   "1837–1847 жж."
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Кенесары Қасымұлы бастаған көтеріліс 1837–1847 жылдары болды. 1783–1797 жж. – Сырым Датұлы, 1836–1838 жж. – Исатай мен Махамбет көтерілістері.",
+  "points": 1,
+  "translation_group": "df6a4103-7348-5b0d-80fd-bc174fcdd042"
+ },
+ {
+  "id": "46c24164-9280-5306-b675-1d75f8637ed0",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_khanate",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "В какие годы проходило национально-освободительное восстание под руководством Кенесары Касымова?",
+  "options": [
+   "1783–1797 гг.",
+   "1836–1838 гг.",
+   "1916 г.",
+   "1837–1847 гг."
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Восстание Кенесары Касымова длилось с 1837 по 1847 год. 1783–1797 гг. — восстание Сырыма Датова, 1836–1838 гг. — восстание Исатая и Махамбета.",
+  "points": 1,
+  "translation_group": "df6a4103-7348-5b0d-80fd-bc174fcdd042"
+ },
+ {
+  "id": "14776d03-c084-5f81-ac7f-655f3c27dea0",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_khanate",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "When did the national liberation uprising led by Kenesary Kasymov take place?",
+  "options": [
+   "1783–1797",
+   "1836–1838",
+   "1916",
+   "1837–1847"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Kenesary Kasymov's uprising lasted from 1837 to 1847. 1783–1797 was Syrym Datov's revolt and 1836–1838 the uprising of Isatai and Makhambet.",
+  "points": 1,
+  "translation_group": "df6a4103-7348-5b0d-80fd-bc174fcdd042"
+ },
+ {
+  "id": "7afdb3c4-2200-5e4c-8bf6-4504d0bbbacb",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "1917 жылы құрылған Алаш Орда үкіметін кім басқарды?",
+  "options": [
+   "Ахмет Байтұрсынұлы",
+   "Әлихан Бөкейхан",
+   "Міржақып Дулатұлы",
+   "Тұрар Рысқұлов"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "1917 жылы желтоқсанда Орынборда өткен II жалпықазақ съезінде құрылған Алаш Орда үкіметін Әлихан Бөкейхан басқарды.",
+  "points": 1,
+  "translation_group": "8141b413-df16-59c6-ac96-22db6dbb2a3d"
+ },
+ {
+  "id": "87f9f27b-78b9-5133-a2dc-15360afce7ac",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Кто возглавил правительство Алаш Орда, созданное в 1917 году?",
+  "options": [
+   "Ахмет Байтурсынов",
+   "Алихан Букейханов",
+   "Миржакып Дулатов",
+   "Турар Рыскулов"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Правительство Алаш Орда, образованное на II Всеказахском съезде в Оренбурге в декабре 1917 года, возглавил Алихан Букейханов.",
+  "points": 1,
+  "translation_group": "8141b413-df16-59c6-ac96-22db6dbb2a3d"
+ },
+ {
+  "id": "30d4f982-c07f-5544-b9ee-f8abd69d4956",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Who headed the Alash Orda government established in 1917?",
+  "options": [
+   "Akhmet Baitursynuly",
+   "Alikhan Bokeikhan",
+   "Mirzhakyp Dulatuly",
+   "Turar Ryskulov"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "The Alash Orda government, formed at the Second All-Kazakh Congress in Orenburg in December 1917, was headed by Alikhan Bokeikhan.",
+  "points": 1,
+  "translation_group": "8141b413-df16-59c6-ac96-22db6dbb2a3d"
+ },
+ {
+  "id": "cfd66563-1a3c-5a70-9610-453f7e8fe96f",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Желтоқсан оқиғасы қай жылы болды?",
+  "options": [
+   "1986 жылы",
+   "1979 жылы",
+   "1989 жылы",
+   "1991 жылы"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "1986 жылғы 16–18 желтоқсанда Алматыда жастар Г. Колбиннің Қазақстан КП ОК бірінші хатшысы болып тағайындалуына қарсы шықты.",
+  "points": 1,
+  "translation_group": "0fccaef7-cc59-5683-b49e-f5eccf098ef8"
+ },
+ {
+  "id": "cb43a6c1-26b9-5aea-9c55-6a83c0aa9ca1",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "В каком году произошли Декабрьские события (Желтоқсан)?",
+  "options": [
+   "В 1986 году",
+   "В 1979 году",
+   "В 1989 году",
+   "В 1991 году"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "16–18 декабря 1986 года в Алма-Ате молодёжь выступила против назначения Г. Колбина первым секретарём ЦК Компартии Казахстана.",
+  "points": 1,
+  "translation_group": "0fccaef7-cc59-5683-b49e-f5eccf098ef8"
+ },
+ {
+  "id": "dc2f12be-103b-5af5-a758-1bfb2081cdbb",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "In which year did the December events (Zheltoqsan) take place?",
+  "options": [
+   "1986",
+   "1979",
+   "1989",
+   "1991"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "On 16–18 December 1986 young people in Alma-Ata protested against the appointment of G. Kolbin as First Secretary of the Communist Party of Kazakhstan.",
+  "points": 1,
+  "translation_group": "0fccaef7-cc59-5683-b49e-f5eccf098ef8"
+ },
+ {
+  "id": "d2ed95e8-1e94-584d-b46a-9a8ecad4aa4a",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Ұлттық валюта – теңге қашан айналымға енгізілді?",
+  "options": [
+   "1991 жылы 16 желтоқсанда",
+   "1992 жылы 2 наурызда",
+   "1993 жылы 15 қарашада",
+   "1995 жылы 30 тамызда"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Теңге 1993 жылы 15 қарашада айналымға енгізілді. Сол себепті 15 қараша – Ұлттық валюта күні.",
+  "points": 1,
+  "translation_group": "ae56212d-f46b-57b5-b4f7-73d40464e4a4"
+ },
+ {
+  "id": "493181c6-f9da-5137-a2c2-7726efb5772e",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Когда в обращение была введена национальная валюта — тенге?",
+  "options": [
+   "16 декабря 1991 года",
+   "2 марта 1992 года",
+   "15 ноября 1993 года",
+   "30 августа 1995 года"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Тенге введён в обращение 15 ноября 1993 года; поэтому 15 ноября отмечается День национальной валюты.",
+  "points": 1,
+  "translation_group": "ae56212d-f46b-57b5-b4f7-73d40464e4a4"
+ },
+ {
+  "id": "1c9fa4cd-448c-5e17-9beb-7f36df6b64f5",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "When was the national currency, the tenge, introduced?",
+  "options": [
+   "16 December 1991",
+   "2 March 1992",
+   "15 November 1993",
+   "30 August 1995"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "The tenge was introduced on 15 November 1993, which is why 15 November is National Currency Day.",
+  "points": 1,
+  "translation_group": "ae56212d-f46b-57b5-b4f7-73d40464e4a4"
+ },
+ {
+  "id": "ae583ef7-7259-5d74-90bf-7c9a2f2469a4",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_ancient",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "«Екінші ұстаз» атанған ұлы ойшыл әл-Фараби қай қаладан шыққан?",
+  "options": [
+   "Түркістан",
+   "Тараз",
+   "Сайрам",
+   "Отырар (Фараб)"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Әбу Насыр әл-Фараби 870 жылы Сырдария бойындағы Отырар (Фараб) қаласында туған. Ол Аристотельден кейінгі «Екінші ұстаз» атанды.",
+  "points": 1,
+  "translation_group": "37a36277-b494-5e8e-b52c-172321d3337e"
+ },
+ {
+  "id": "433a5a39-9784-54ba-a1ac-bf4ed236e09c",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_ancient",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Из какого города происходил великий мыслитель аль-Фараби, прозванный «Вторым учителем»?",
+  "options": [
+   "Туркестан",
+   "Тараз",
+   "Сайрам",
+   "Отрар (Фараб)"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Абу Наср аль-Фараби родился в 870 году в городе Отрар (Фараб) на Сырдарье. Его называли «Вторым учителем» после Аристотеля.",
+  "points": 1,
+  "translation_group": "37a36277-b494-5e8e-b52c-172321d3337e"
+ },
+ {
+  "id": "abc2f920-efc5-51a0-a5ad-2eda36a583e9",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_ancient",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Which city was the great thinker al-Farabi, called the «Second Teacher», from?",
+  "options": [
+   "Turkistan",
+   "Taraz",
+   "Sairam",
+   "Otrar (Farab)"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Abu Nasr al-Farabi was born in 870 in Otrar (Farab) on the Syr Darya. He was called the «Second Teacher» after Aristotle.",
+  "points": 1,
+  "translation_group": "37a36277-b494-5e8e-b52c-172321d3337e"
+ }
+]

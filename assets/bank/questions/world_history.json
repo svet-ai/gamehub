@@ -1,0 +1,890 @@
+[
+ {
+  "id": "c2f4ba0d-4c55-5775-b72e-4f63a1be906f",
+  "subject_id": "world_history",
+  "topic_id": "wh_ancient",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Ежелгі Грекиядағы алғашқы Олимпия ойындары қай жылы өтті деп есептеледі?",
+  "options": [
+   "б.з.д. 1000 ж.",
+   "б.з.д. 776 ж.",
+   "б.з.д. 490 ж.",
+   "б.з. 393 ж."
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Дәстүр бойынша алғашқы Олимпия ойындары б.з.д. 776 жылы Олимпияда өтті. 393 жылы ойындарға император Феодосий тыйым салды.",
+  "points": 1,
+  "translation_group": "cd57ec56-cca4-5460-87ba-a4dd0da137a8"
+ },
+ {
+  "id": "aabe9103-b1ec-5641-ad57-cd7b8f86123f",
+  "subject_id": "world_history",
+  "topic_id": "wh_ancient",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "В каком году, по традиции, прошли первые Олимпийские игры в Древней Греции?",
+  "options": [
+   "В 1000 г. до н.э.",
+   "В 776 г. до н.э.",
+   "В 490 г. до н.э.",
+   "В 393 г. н.э."
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "По традиции первые Олимпийские игры состоялись в Олимпии в 776 г. до н.э. В 393 г. их запретил император Феодосий.",
+  "points": 1,
+  "translation_group": "cd57ec56-cca4-5460-87ba-a4dd0da137a8"
+ },
+ {
+  "id": "1cb325f5-c9ce-562a-8331-cdd9fc70e2a1",
+  "subject_id": "world_history",
+  "topic_id": "wh_ancient",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "In which year, by tradition, were the first ancient Olympic Games held?",
+  "options": [
+   "1000 BC",
+   "776 BC",
+   "490 BC",
+   "AD 393"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "By tradition the first Olympic Games were held at Olympia in 776 BC. Emperor Theodosius banned them in AD 393.",
+  "points": 1,
+  "translation_group": "cd57ec56-cca4-5460-87ba-a4dd0da137a8"
+ },
+ {
+  "id": "c9c45f15-6a67-551e-a2d4-a4058ae1e03e",
+  "subject_id": "world_history",
+  "topic_id": "wh_ancient",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Ұлы Қытай қорғаны қай елде салынған?",
+  "options": [
+   "Қытай",
+   "Үндістан",
+   "Жапония",
+   "Моңғолия"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Ұлы Қытай қорғаны Қытайдың солтүстігінде көшпелілердің шабуылынан қорғану үшін ғасырлар бойы салынды.",
+  "points": 1,
+  "translation_group": "5c06a0b1-c12e-5388-8978-87d67ad9c100"
+ },
+ {
+  "id": "2cb84690-884e-5d60-9911-10ce0aa425cc",
+  "subject_id": "world_history",
+  "topic_id": "wh_ancient",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "В какой стране построена Великая Китайская стена?",
+  "options": [
+   "Китай",
+   "Индия",
+   "Япония",
+   "Монголия"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Великая Китайская стена строилась веками на севере Китая для защиты от набегов кочевников.",
+  "points": 1,
+  "translation_group": "5c06a0b1-c12e-5388-8978-87d67ad9c100"
+ },
+ {
+  "id": "85b51464-9a24-5946-9fcd-b008643d0aa8",
+  "subject_id": "world_history",
+  "topic_id": "wh_ancient",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "In which country was the Great Wall built?",
+  "options": [
+   "China",
+   "India",
+   "Japan",
+   "Mongolia"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "The Great Wall was built over centuries in northern China to protect against nomadic raids.",
+  "points": 1,
+  "translation_group": "5c06a0b1-c12e-5388-8978-87d67ad9c100"
+ },
+ {
+  "id": "80ba9ce6-064f-582a-8b08-0d37705feb4b",
+  "subject_id": "world_history",
+  "topic_id": "wh_ancient",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Батыс Рим империясы қай жылы құлады?",
+  "options": [
+   "395 ж.",
+   "1453 ж.",
+   "476 ж.",
+   "330 ж."
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "476 жылы Одоакр соңғы император Ромул Августулды тақтан тайдырды. 1453 ж. – Шығыс Рим (Византия) құлады.",
+  "points": 1,
+  "translation_group": "384683cf-8266-5732-b899-b10db5eb41b8"
+ },
+ {
+  "id": "317fa2c9-8a7c-5527-96ce-f1d9601743e5",
+  "subject_id": "world_history",
+  "topic_id": "wh_ancient",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "В каком году пала Западная Римская империя?",
+  "options": [
+   "В 395 г.",
+   "В 1453 г.",
+   "В 476 г.",
+   "В 330 г."
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "В 476 году Одоакр низложил последнего императора Ромула Августула. В 1453 г. пала Восточная Римская империя (Византия).",
+  "points": 1,
+  "translation_group": "384683cf-8266-5732-b899-b10db5eb41b8"
+ },
+ {
+  "id": "cb25d413-24ea-5be5-a203-98bb8199fe47",
+  "subject_id": "world_history",
+  "topic_id": "wh_ancient",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "In which year did the Western Roman Empire fall?",
+  "options": [
+   "395",
+   "1453",
+   "476",
+   "330"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "In 476 Odoacer deposed the last emperor, Romulus Augustulus. 1453 is the fall of the Eastern Roman (Byzantine) Empire.",
+  "points": 1,
+  "translation_group": "384683cf-8266-5732-b899-b10db5eb41b8"
+ },
+ {
+  "id": "2bd19056-289b-565c-8f53-f56d0c966d43",
+  "subject_id": "world_history",
+  "topic_id": "wh_medieval_modern",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Христофор Колумб Америка жағалауына алғаш рет қай жылы жетті?",
+  "options": [
+   "1498 ж.",
+   "1519 ж.",
+   "1453 ж.",
+   "1492 ж."
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Колумбтың алғашқы экспедициясы 1492 жылы 12 қазанда Багам аралдарына жетті.",
+  "points": 1,
+  "translation_group": "7f6ed6f4-8311-56b1-892f-5481b4c52909"
+ },
+ {
+  "id": "0eee8b70-2c20-5553-9cc2-5bbf7a6ea38b",
+  "subject_id": "world_history",
+  "topic_id": "wh_medieval_modern",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "В каком году Христофор Колумб впервые достиг берегов Америки?",
+  "options": [
+   "В 1498 г.",
+   "В 1519 г.",
+   "В 1453 г.",
+   "В 1492 г."
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Первая экспедиция Колумба достигла Багамских островов 12 октября 1492 года.",
+  "points": 1,
+  "translation_group": "7f6ed6f4-8311-56b1-892f-5481b4c52909"
+ },
+ {
+  "id": "15827f6b-b6c9-5511-84cf-465b4a1bf748",
+  "subject_id": "world_history",
+  "topic_id": "wh_medieval_modern",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "In which year did Christopher Columbus first reach the Americas?",
+  "options": [
+   "1498",
+   "1519",
+   "1453",
+   "1492"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Columbus's first expedition reached the Bahamas on 12 October 1492.",
+  "points": 1,
+  "translation_group": "7f6ed6f4-8311-56b1-892f-5481b4c52909"
+ },
+ {
+  "id": "be98f0f7-457b-515f-811e-1215ceed8fcf",
+  "subject_id": "world_history",
+  "topic_id": "wh_medieval_modern",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Ұлы француз революциясы қай жылы басталды?",
+  "options": [
+   "1776 ж.",
+   "1789 ж.",
+   "1815 ж.",
+   "1848 ж."
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Революция 1789 жылы 14 шілдеде Бастилияны алумен басталды. 1776 ж. – АҚШ-тың Тәуелсіздік декларациясы.",
+  "points": 1,
+  "translation_group": "1ef400b5-1e40-5d4d-8529-893e49b760ce"
+ },
+ {
+  "id": "6ea94069-3f0b-5a43-8b16-f9cac22e679a",
+  "subject_id": "world_history",
+  "topic_id": "wh_medieval_modern",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "В каком году началась Великая французская революция?",
+  "options": [
+   "В 1776 г.",
+   "В 1789 г.",
+   "В 1815 г.",
+   "В 1848 г."
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Революция началась со взятия Бастилии 14 июля 1789 года. 1776 г. — Декларация независимости США.",
+  "points": 1,
+  "translation_group": "1ef400b5-1e40-5d4d-8529-893e49b760ce"
+ },
+ {
+  "id": "762412ee-b624-52f9-a431-9bac27fa2745",
+  "subject_id": "world_history",
+  "topic_id": "wh_medieval_modern",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "In which year did the French Revolution begin?",
+  "options": [
+   "1776",
+   "1789",
+   "1815",
+   "1848"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "The Revolution began with the storming of the Bastille on 14 July 1789. 1776 is the US Declaration of Independence.",
+  "points": 1,
+  "translation_group": "1ef400b5-1e40-5d4d-8529-893e49b760ce"
+ },
+ {
+  "id": "cef86a1a-cee4-54a6-a265-fef30fe0fe2f",
+  "subject_id": "world_history",
+  "topic_id": "wh_contemporary",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Бірінші дүниежүзілік соғыс қай жылы басталды?",
+  "options": [
+   "1914 ж.",
+   "1918 ж.",
+   "1905 ж.",
+   "1939 ж."
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Бірінші дүниежүзілік соғыс 1914 жылы басталып, 1918 жылы аяқталды. 1939 ж. – Екінші дүниежүзілік соғыстың басталуы.",
+  "points": 1,
+  "translation_group": "dd55fb9b-6652-5ef1-984d-3cb23a3c3005"
+ },
+ {
+  "id": "ada7afc0-bb0e-5285-8ff1-b404c59f2273",
+  "subject_id": "world_history",
+  "topic_id": "wh_contemporary",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "В каком году началась Первая мировая война?",
+  "options": [
+   "В 1914 г.",
+   "В 1918 г.",
+   "В 1905 г.",
+   "В 1939 г."
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Первая мировая война началась в 1914 году и закончилась в 1918-м. 1939 г. — начало Второй мировой войны.",
+  "points": 1,
+  "translation_group": "dd55fb9b-6652-5ef1-984d-3cb23a3c3005"
+ },
+ {
+  "id": "61261c3c-93bb-5468-bc2c-ab9e2d2d3eb8",
+  "subject_id": "world_history",
+  "topic_id": "wh_contemporary",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "In which year did the First World War begin?",
+  "options": [
+   "1914",
+   "1918",
+   "1905",
+   "1939"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "The First World War began in 1914 and ended in 1918. 1939 marks the start of the Second World War.",
+  "points": 1,
+  "translation_group": "dd55fb9b-6652-5ef1-984d-3cb23a3c3005"
+ },
+ {
+  "id": "515f812f-fe40-5fc0-9097-94de75429ac6",
+  "subject_id": "world_history",
+  "topic_id": "wh_contemporary",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Екінші дүниежүзілік соғыс қай жылы аяқталды?",
+  "options": [
+   "1944 ж.",
+   "1946 ж.",
+   "1945 ж.",
+   "1941 ж."
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Соғыс 1945 жылы 2 қыркүйекте Жапонияның бас тартуымен аяқталды; Еуропада – 1945 жылы мамырда.",
+  "points": 1,
+  "translation_group": "b9e59fe3-cea7-5db8-a1bc-f2762211a605"
+ },
+ {
+  "id": "31b26d42-2b19-5734-b5f6-487abba6202d",
+  "subject_id": "world_history",
+  "topic_id": "wh_contemporary",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "В каком году закончилась Вторая мировая война?",
+  "options": [
+   "В 1944 г.",
+   "В 1946 г.",
+   "В 1945 г.",
+   "В 1941 г."
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Война закончилась 2 сентября 1945 года капитуляцией Японии; в Европе — в мае 1945 года.",
+  "points": 1,
+  "translation_group": "b9e59fe3-cea7-5db8-a1bc-f2762211a605"
+ },
+ {
+  "id": "ba87924b-4046-59c3-9e13-04c1673add6c",
+  "subject_id": "world_history",
+  "topic_id": "wh_contemporary",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "In which year did the Second World War end?",
+  "options": [
+   "1944",
+   "1946",
+   "1945",
+   "1941"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "The war ended on 2 September 1945 with Japan's surrender; in Europe it ended in May 1945.",
+  "points": 1,
+  "translation_group": "b9e59fe3-cea7-5db8-a1bc-f2762211a605"
+ },
+ {
+  "id": "ca5db5c5-baf1-5e39-a5ad-9c7f42961839",
+  "subject_id": "world_history",
+  "topic_id": "wh_contemporary",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Берлин қабырғасы қай жылы құлады?",
+  "options": [
+   "1961 ж.",
+   "1991 ж.",
+   "1985 ж.",
+   "1989 ж."
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Берлин қабырғасы 1989 жылы 9 қарашада құлады, бұл Германияның бірігуіне (1990) жол ашты. 1961 ж. қабырға салынды.",
+  "points": 1,
+  "translation_group": "18bfac7e-014a-5f7f-aaf7-fa5f31746fa1"
+ },
+ {
+  "id": "f3fb3f5f-b23c-55e7-86dd-3ce57585feff",
+  "subject_id": "world_history",
+  "topic_id": "wh_contemporary",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "В каком году пала Берлинская стена?",
+  "options": [
+   "В 1961 г.",
+   "В 1991 г.",
+   "В 1985 г.",
+   "В 1989 г."
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Берлинская стена пала 9 ноября 1989 года, открыв путь к объединению Германии (1990). В 1961 году стену построили.",
+  "points": 1,
+  "translation_group": "18bfac7e-014a-5f7f-aaf7-fa5f31746fa1"
+ },
+ {
+  "id": "54ce7cff-1af3-5882-9d9f-99d1bbf6699b",
+  "subject_id": "world_history",
+  "topic_id": "wh_contemporary",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "In which year did the Berlin Wall fall?",
+  "options": [
+   "1961",
+   "1991",
+   "1985",
+   "1989"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "The Berlin Wall fell on 9 November 1989, opening the way to German reunification in 1990. It had been built in 1961.",
+  "points": 1,
+  "translation_group": "18bfac7e-014a-5f7f-aaf7-fa5f31746fa1"
+ },
+ {
+  "id": "a84f479f-00a4-5611-bed7-a5d7847894ab",
+  "subject_id": "world_history",
+  "topic_id": "wh_medieval_modern",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Король билігін шектеген «Ұлы еркіндік хартиясы» (Magna Carta) қай елде, қай жылы қабылданды?",
+  "options": [
+   "Англияда, 1215 ж.",
+   "Францияда, 1302 ж.",
+   "Испанияда, 1492 ж.",
+   "Германияда, 1356 ж."
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Magna Carta-ға 1215 жылы ағылшын королі Иоанн Жерсіз қол қойды. Ол король билігін заңмен шектеудің алғашқы құжаттарының бірі.",
+  "points": 1,
+  "translation_group": "a0d97f52-5f0e-5755-9670-797a476bd6a5"
+ },
+ {
+  "id": "3fa86f2a-32a4-51ad-b7ce-e85448d6baa0",
+  "subject_id": "world_history",
+  "topic_id": "wh_medieval_modern",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Где и когда была принята «Великая хартия вольностей» (Magna Carta), ограничившая власть короля?",
+  "options": [
+   "В Англии, в 1215 г.",
+   "Во Франции, в 1302 г.",
+   "В Испании, в 1492 г.",
+   "В Германии, в 1356 г."
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Magna Carta подписал английский король Иоанн Безземельный в 1215 году. Это один из первых документов, ограничивших королевскую власть законом.",
+  "points": 1,
+  "translation_group": "a0d97f52-5f0e-5755-9670-797a476bd6a5"
+ },
+ {
+  "id": "7a4c44e2-d8eb-5215-b35d-9f1165ead583",
+  "subject_id": "world_history",
+  "topic_id": "wh_medieval_modern",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Where and when was Magna Carta, which limited royal power, adopted?",
+  "options": [
+   "England, 1215",
+   "France, 1302",
+   "Spain, 1492",
+   "Germany, 1356"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "King John of England sealed Magna Carta in 1215. It was one of the first documents to limit royal power by law.",
+  "points": 1,
+  "translation_group": "a0d97f52-5f0e-5755-9670-797a476bd6a5"
+ },
+ {
+  "id": "7048af59-3e06-58e9-8349-01fd9b3df5f2",
+  "subject_id": "world_history",
+  "topic_id": "wh_medieval_modern",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Өнеркәсіптік революция алғаш қай елде басталды?",
+  "options": [
+   "Франция",
+   "Ұлыбритания",
+   "АҚШ",
+   "Германия"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Өнеркәсіптік революция XVIII ғасырдың екінші жартысында Ұлыбританияда басталды: тоқыма машиналары, Уаттың бу машинасы пайда болды.",
+  "points": 1,
+  "translation_group": "8618a5c8-a282-562e-adc9-a93914c312ad"
+ },
+ {
+  "id": "c782824b-2bad-58df-9a42-75ceefc55818",
+  "subject_id": "world_history",
+  "topic_id": "wh_medieval_modern",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "В какой стране впервые началась промышленная революция?",
+  "options": [
+   "Франция",
+   "Великобритания",
+   "США",
+   "Германия"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Промышленная революция началась во второй половине XVIII века в Великобритании: появились ткацкие машины и паровая машина Уатта.",
+  "points": 1,
+  "translation_group": "8618a5c8-a282-562e-adc9-a93914c312ad"
+ },
+ {
+  "id": "a3877d4e-e0f0-5796-abcb-a4dda3a51964",
+  "subject_id": "world_history",
+  "topic_id": "wh_medieval_modern",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "In which country did the Industrial Revolution begin?",
+  "options": [
+   "France",
+   "Great Britain",
+   "USA",
+   "Germany"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "The Industrial Revolution began in Great Britain in the second half of the 18th century with textile machines and Watt's steam engine.",
+  "points": 1,
+  "translation_group": "8618a5c8-a282-562e-adc9-a93914c312ad"
+ },
+ {
+  "id": "c2120f07-1c10-5b63-a5dc-8ea35a95badb",
+  "subject_id": "world_history",
+  "topic_id": "wh_medieval_modern",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Наполеон Бонапарт Ватерлоо шайқасында қай жылы жеңілді?",
+  "options": [
+   "1805 ж.",
+   "1812 ж.",
+   "1815 ж.",
+   "1821 ж."
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "1815 жылы 18 маусымда Ватерлоо түбіндегі жеңілістен кейін Наполеонның «Жүз күні» аяқталып, ол Әулие Елена аралына жер аударылды.",
+  "points": 1,
+  "translation_group": "a56deb81-f024-59dc-b1a4-d4fff84384df"
+ },
+ {
+  "id": "e9c477a1-d57e-562d-b569-8f71cc3e872d",
+  "subject_id": "world_history",
+  "topic_id": "wh_medieval_modern",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "В каком году Наполеон Бонапарт потерпел поражение при Ватерлоо?",
+  "options": [
+   "В 1805 г.",
+   "В 1812 г.",
+   "В 1815 г.",
+   "В 1821 г."
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "После поражения при Ватерлоо 18 июня 1815 года закончились «Сто дней» Наполеона, и он был сослан на остров Святой Елены.",
+  "points": 1,
+  "translation_group": "a56deb81-f024-59dc-b1a4-d4fff84384df"
+ },
+ {
+  "id": "cc8177d9-d824-5fa6-92d0-455b5acd868e",
+  "subject_id": "world_history",
+  "topic_id": "wh_medieval_modern",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "In which year was Napoleon Bonaparte defeated at Waterloo?",
+  "options": [
+   "1805",
+   "1812",
+   "1815",
+   "1821"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "After defeat at Waterloo on 18 June 1815 Napoleon's «Hundred Days» ended and he was exiled to Saint Helena.",
+  "points": 1,
+  "translation_group": "a56deb81-f024-59dc-b1a4-d4fff84384df"
+ },
+ {
+  "id": "fe2e926f-eba8-5f17-8865-72a11862ae4a",
+  "subject_id": "world_history",
+  "topic_id": "wh_ancient",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Хаммурапи заңдары қай ежелгі мемлекетте жасалды?",
+  "options": [
+   "Ежелгі Египет",
+   "Ежелгі Рим",
+   "Ежелгі Үндістан",
+   "Вавилон"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Хаммурапи заңдары б.з.д. XVIII ғасырда Вавилон патшасы Хаммурапидің тұсында тасқа қашалып жазылған.",
+  "points": 1,
+  "translation_group": "0b2f06a5-2cd7-596e-92f5-6dabc220b9a8"
+ },
+ {
+  "id": "ef0ad5af-15db-5f47-879d-88b46ba67335",
+  "subject_id": "world_history",
+  "topic_id": "wh_ancient",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "В каком древнем государстве были созданы законы Хаммурапи?",
+  "options": [
+   "Древний Египет",
+   "Древний Рим",
+   "Древняя Индия",
+   "Вавилон"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Законы Хаммурапи высечены на камне в XVIII в. до н.э. при вавилонском царе Хаммурапи.",
+  "points": 1,
+  "translation_group": "0b2f06a5-2cd7-596e-92f5-6dabc220b9a8"
+ },
+ {
+  "id": "568c8be8-5aa9-5a03-8392-ddf27be8f65e",
+  "subject_id": "world_history",
+  "topic_id": "wh_ancient",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "In which ancient state was the Code of Hammurabi created?",
+  "options": [
+   "Ancient Egypt",
+   "Ancient Rome",
+   "Ancient India",
+   "Babylon"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "The Code of Hammurabi was carved in stone in the 18th century BC under the Babylonian king Hammurabi.",
+  "points": 1,
+  "translation_group": "0b2f06a5-2cd7-596e-92f5-6dabc220b9a8"
+ },
+ {
+  "id": "c7f9c964-f25c-583b-8072-a730bf3f290a",
+  "subject_id": "world_history",
+  "topic_id": "wh_contemporary",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "multiple",
+  "text": "Екінші дүниежүзілік соғыстағы «Ось» блогының елдерін таңдаңыз (бірнеше дұрыс жауап).",
+  "options": [
+   "Германия",
+   "Италия",
+   "Ұлыбритания",
+   "АҚШ"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "explanation": "«Ось» блогының негізгі мүшелері – Германия, Италия және Жапония. Ұлыбритания мен АҚШ антигитлерлік коалицияда болды.",
+  "points": 2,
+  "translation_group": "736c9b22-cce3-50dc-a424-6449dba195ee"
+ },
+ {
+  "id": "78bd78d4-98b8-554a-b3ef-640f36c894c7",
+  "subject_id": "world_history",
+  "topic_id": "wh_contemporary",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "multiple",
+  "text": "Выберите страны блока «Ось» во Второй мировой войне (несколько правильных ответов).",
+  "options": [
+   "Германия",
+   "Италия",
+   "Великобритания",
+   "США"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "explanation": "Основные участники блока «Ось» — Германия, Италия и Япония. Великобритания и США входили в антигитлеровскую коалицию.",
+  "points": 2,
+  "translation_group": "736c9b22-cce3-50dc-a424-6449dba195ee"
+ },
+ {
+  "id": "81cadf9e-c104-5c76-b0dc-ae717cd7dd90",
+  "subject_id": "world_history",
+  "topic_id": "wh_contemporary",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "multiple",
+  "text": "Select the Axis powers of the Second World War (more than one answer is correct).",
+  "options": [
+   "Germany",
+   "Italy",
+   "United Kingdom",
+   "USA"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "explanation": "The main Axis powers were Germany, Italy and Japan. The UK and the USA were Allies.",
+  "points": 2,
+  "translation_group": "736c9b22-cce3-50dc-a424-6449dba195ee"
+ },
+ {
+  "id": "ea594d8a-79b0-54e6-8081-b269332d43b8",
+  "subject_id": "world_history",
+  "topic_id": "wh_ancient",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "multiple",
+  "text": "Ірі өзен аңғарларында пайда болған ежелгі өркениеттерді таңдаңыз (бірнеше дұрыс жауап).",
+  "options": [
+   "Ежелгі Египет (Ніл)",
+   "Месопотамия (Тигр мен Евфрат)",
+   "Ацтектер",
+   "Викингтер"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "explanation": "Египет Ніл бойында, Месопотамия Тигр мен Евфрат аралығында қалыптасты. Ацтектер – көл аралындағы мемлекет, викингтер – теңізші халық.",
+  "points": 2,
+  "translation_group": "e95f86bf-5552-527a-9261-e091457f5920"
+ },
+ {
+  "id": "fbbdaa02-3f76-5570-a27a-2e139e33ad56",
+  "subject_id": "world_history",
+  "topic_id": "wh_ancient",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "multiple",
+  "text": "Выберите древние цивилизации, возникшие в долинах крупных рек (несколько правильных ответов).",
+  "options": [
+   "Древний Египет (Нил)",
+   "Месопотамия (Тигр и Евфрат)",
+   "Ацтеки",
+   "Викинги"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "explanation": "Египет возник на Ниле, Месопотамия — между Тигром и Евфратом. Ацтеки — государство на озёрном острове, викинги — мореплаватели.",
+  "points": 2,
+  "translation_group": "e95f86bf-5552-527a-9261-e091457f5920"
+ },
+ {
+  "id": "913c042f-dc94-57e6-819d-25ab9207a57b",
+  "subject_id": "world_history",
+  "topic_id": "wh_ancient",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "multiple",
+  "text": "Select the ancient civilisations that arose in great river valleys (more than one answer is correct).",
+  "options": [
+   "Ancient Egypt (Nile)",
+   "Mesopotamia (Tigris and Euphrates)",
+   "Aztecs",
+   "Vikings"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "explanation": "Egypt arose on the Nile and Mesopotamia between the Tigris and Euphrates. The Aztecs built a state on a lake island and the Vikings were seafarers.",
+  "points": 2,
+  "translation_group": "e95f86bf-5552-527a-9261-e091457f5920"
+ }
+]

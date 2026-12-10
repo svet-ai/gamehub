@@ -1,0 +1,890 @@
+[
+ {
+  "id": "9652c478-f405-5da3-b5c5-609f1cfddc64",
+  "subject_id": "geography",
+  "topic_id": "geo_physical",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Жер шарындағы ең үлкен мұхит қайсы?",
+  "options": [
+   "Атлант мұхиты",
+   "Үнді мұхиты",
+   "Тынық мұхиты",
+   "Солтүстік Мұзды мұхит"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Тынық мұхиты – ең үлкен әрі ең терең мұхит: ауданы шамамен 165–180 млн км², Жер бетінің үштен біріне жуығын алып жатыр.",
+  "points": 1,
+  "translation_group": "053ad22b-58a8-5518-a810-89a19af27ac7"
+ },
+ {
+  "id": "02550667-376e-52f9-b37c-a386f041e03f",
+  "subject_id": "geography",
+  "topic_id": "geo_physical",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Какой океан на Земле самый большой?",
+  "options": [
+   "Атлантический океан",
+   "Индийский океан",
+   "Тихий океан",
+   "Северный Ледовитый океан"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Тихий океан — самый большой и глубокий: его площадь около 165–180 млн км², почти треть поверхности Земли.",
+  "points": 1,
+  "translation_group": "053ad22b-58a8-5518-a810-89a19af27ac7"
+ },
+ {
+  "id": "1b61a5b4-11d9-5cc2-998d-bd36ea641cd1",
+  "subject_id": "geography",
+  "topic_id": "geo_physical",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Which is the largest ocean on Earth?",
+  "options": [
+   "Atlantic Ocean",
+   "Indian Ocean",
+   "Pacific Ocean",
+   "Arctic Ocean"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "The Pacific is the largest and deepest ocean, covering about 165–180 million km², nearly a third of Earth's surface.",
+  "points": 1,
+  "translation_group": "053ad22b-58a8-5518-a810-89a19af27ac7"
+ },
+ {
+  "id": "add7fe23-4361-56b2-be49-f8e773fc3c90",
+  "subject_id": "geography",
+  "topic_id": "geo_kazakhstan",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Қазақстанның ең биік нүктесі қайсы?",
+  "options": [
+   "Хан Тәңірі шыңы",
+   "Мұзтау (Белуха)",
+   "Талғар шыңы",
+   "Ақбақай шыңы"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Қазақстанның ең биік нүктесі – Орталық Тянь-Шаньдағы Хан Тәңірі шыңы (шамамен 7010 м, мұзымен). Мұзтау – Қазақстандық Алтайдың ең биік нүктесі (4506 м).",
+  "points": 1,
+  "translation_group": "f4cf77d2-c10b-5529-8070-e039eea2259f"
+ },
+ {
+  "id": "2a981c13-b36f-574d-bd8b-20832f1fa0eb",
+  "subject_id": "geography",
+  "topic_id": "geo_kazakhstan",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Какая точка Казахстана самая высокая?",
+  "options": [
+   "Пик Хан-Тенгри",
+   "Белуха (Мұзтау)",
+   "Пик Талгар",
+   "Пик Акбакай"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Высшая точка Казахстана — пик Хан-Тенгри в Центральном Тянь-Шане (около 7010 м с ледовой шапкой). Белуха — высшая точка Казахстанского Алтая (4506 м).",
+  "points": 1,
+  "translation_group": "f4cf77d2-c10b-5529-8070-e039eea2259f"
+ },
+ {
+  "id": "18d43982-5430-51cc-b892-6f28c13ef6e8",
+  "subject_id": "geography",
+  "topic_id": "geo_kazakhstan",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "What is the highest point of Kazakhstan?",
+  "options": [
+   "Khan Tengri peak",
+   "Belukha (Muztau)",
+   "Talgar peak",
+   "Akbakai peak"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Kazakhstan's highest point is Khan Tengri in the Central Tian Shan (about 7,010 m including its ice cap). Belukha is the highest point of the Kazakh Altai (4,506 m).",
+  "points": 1,
+  "translation_group": "f4cf77d2-c10b-5529-8070-e039eea2259f"
+ },
+ {
+  "id": "13578623-4721-5e76-8bb8-a3afd625ffbe",
+  "subject_id": "geography",
+  "topic_id": "geo_kazakhstan",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Қазақстан аумағынан ағатын өзендердің ішінде жалпы ұзындығы ең үлкені қайсы?",
+  "options": [
+   "Сырдария",
+   "Іле",
+   "Жайық",
+   "Ертіс"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Ертістің жалпы ұзындығы шамамен 4248 км – ол Қазақстан арқылы ағатын ең ұзын өзен. Жайық – 2428 км, Сырдария – 2212 км.",
+  "points": 1,
+  "translation_group": "bbba36d5-47a6-5022-91a8-2e029ac74a58"
+ },
+ {
+  "id": "31ce0503-c4a2-5f79-aab1-2735716350c8",
+  "subject_id": "geography",
+  "topic_id": "geo_kazakhstan",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Какая из рек, протекающих по Казахстану, имеет наибольшую общую длину?",
+  "options": [
+   "Сырдарья",
+   "Или",
+   "Урал (Жайык)",
+   "Иртыш"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Общая длина Иртыша около 4248 км — это самая длинная река, протекающая по Казахстану. Урал — 2428 км, Сырдарья — 2212 км.",
+  "points": 1,
+  "translation_group": "bbba36d5-47a6-5022-91a8-2e029ac74a58"
+ },
+ {
+  "id": "b92721d1-6060-5f6e-91d8-f7bc7abe8657",
+  "subject_id": "geography",
+  "topic_id": "geo_kazakhstan",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Which river flowing through Kazakhstan has the greatest total length?",
+  "options": [
+   "Syr Darya",
+   "Ili",
+   "Ural (Zhaiyk)",
+   "Irtysh"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "The Irtysh is about 4,248 km long, the longest river flowing through Kazakhstan. The Ural is 2,428 km and the Syr Darya 2,212 km.",
+  "points": 1,
+  "translation_group": "bbba36d5-47a6-5022-91a8-2e029ac74a58"
+ },
+ {
+  "id": "5eda96a6-9946-5a64-be82-6599abfa088d",
+  "subject_id": "geography",
+  "topic_id": "geo_kazakhstan",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Қазақстан Республикасының астанасы қай қала?",
+  "options": [
+   "Алматы",
+   "Астана",
+   "Шымкент",
+   "Қарағанды"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "1997 жылдан бері Қазақстанның астанасы – Астана (бұрынғы Ақмола).",
+  "points": 1,
+  "translation_group": "5e3b5566-b7be-57f6-8962-3c42f972559c"
+ },
+ {
+  "id": "be25a955-d164-5478-9beb-b92f335f27c1",
+  "subject_id": "geography",
+  "topic_id": "geo_kazakhstan",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Какой город является столицей Республики Казахстан?",
+  "options": [
+   "Алматы",
+   "Астана",
+   "Шымкент",
+   "Караганда"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "С 1997 года столица Казахстана — Астана (ранее Акмола).",
+  "points": 1,
+  "translation_group": "5e3b5566-b7be-57f6-8962-3c42f972559c"
+ },
+ {
+  "id": "bc513a94-2549-5253-a173-c20d70f52ad5",
+  "subject_id": "geography",
+  "topic_id": "geo_kazakhstan",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "What is the capital of the Republic of Kazakhstan?",
+  "options": [
+   "Almaty",
+   "Astana",
+   "Shymkent",
+   "Karaganda"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Since 1997 the capital of Kazakhstan has been Astana (formerly Akmola).",
+  "points": 1,
+  "translation_group": "5e3b5566-b7be-57f6-8962-3c42f972559c"
+ },
+ {
+  "id": "64efec44-9afa-5368-9932-50fec435457d",
+  "subject_id": "geography",
+  "topic_id": "geo_kazakhstan",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Аумағы бойынша Қазақстан әлемде нешінші орында?",
+  "options": [
+   "5-орын",
+   "7-орын",
+   "9-орын",
+   "12-орын"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Аумағы 2 724,9 мың км² болатын Қазақстан әлемде 9-орында және теңізге шыға алмайтын ең үлкен мемлекет.",
+  "points": 1,
+  "translation_group": "111a70f0-191d-5ed5-b5fd-52a641a0b46e"
+ },
+ {
+  "id": "2a263dc7-1474-5213-b1bb-7acddb83e2de",
+  "subject_id": "geography",
+  "topic_id": "geo_kazakhstan",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Какое место в мире занимает Казахстан по площади?",
+  "options": [
+   "5-е место",
+   "7-е место",
+   "9-е место",
+   "12-е место"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "С площадью 2 724,9 тыс. км² Казахстан занимает 9-е место в мире и является крупнейшим государством без выхода к Мировому океану.",
+  "points": 1,
+  "translation_group": "111a70f0-191d-5ed5-b5fd-52a641a0b46e"
+ },
+ {
+  "id": "9b239a56-7539-57bb-b74b-c43080e9c755",
+  "subject_id": "geography",
+  "topic_id": "geo_kazakhstan",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "What is Kazakhstan's world rank by area?",
+  "options": [
+   "5th",
+   "7th",
+   "9th",
+   "12th"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "With 2,724,900 km² Kazakhstan ranks 9th in the world and is the largest landlocked country.",
+  "points": 1,
+  "translation_group": "111a70f0-191d-5ed5-b5fd-52a641a0b46e"
+ },
+ {
+  "id": "47efa580-93b2-5b60-8bda-f64b9b8decee",
+  "subject_id": "geography",
+  "topic_id": "geo_physical",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Ауданы бойынша әлемдегі ең үлкен көл қайсы?",
+  "options": [
+   "Каспий теңізі",
+   "Байкал",
+   "Жоғарғы көл",
+   "Виктория"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Каспий теңізі – ауданы шамамен 371 мың км² болатын әлемдегі ең үлкен тұйық көл. Байкал – ең терең көл.",
+  "points": 1,
+  "translation_group": "f6326307-61b6-5cbe-aee7-b42e64bcf990"
+ },
+ {
+  "id": "e6631763-6cdd-5143-92c1-4effd6bd9608",
+  "subject_id": "geography",
+  "topic_id": "geo_physical",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Какое озеро самое большое в мире по площади?",
+  "options": [
+   "Каспийское море",
+   "Байкал",
+   "Верхнее",
+   "Виктория"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Каспийское море — крупнейшее в мире бессточное озеро площадью около 371 тыс. км². Байкал — самое глубокое озеро.",
+  "points": 1,
+  "translation_group": "f6326307-61b6-5cbe-aee7-b42e64bcf990"
+ },
+ {
+  "id": "6207dd8d-e5cd-574f-b332-e62fcab4d85d",
+  "subject_id": "geography",
+  "topic_id": "geo_physical",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Which is the largest lake in the world by area?",
+  "options": [
+   "Caspian Sea",
+   "Baikal",
+   "Lake Superior",
+   "Lake Victoria"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "The Caspian Sea is the world's largest lake at about 371,000 km². Baikal is the deepest lake.",
+  "points": 1,
+  "translation_group": "f6326307-61b6-5cbe-aee7-b42e64bcf990"
+ },
+ {
+  "id": "8f470949-0c94-5232-8352-b59df6f19a98",
+  "subject_id": "geography",
+  "topic_id": "geo_physical",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Жерде жыл мезгілдерінің ауысуының негізгі себебі неде?",
+  "options": [
+   "Жер мен Күн арақашықтығының өзгеруі",
+   "Айдың тартылыс күші",
+   "Жердің өз осінен айналуы",
+   "Жер осінің орбита жазықтығына көлбеулігі"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Жер осі шамамен 23,4°-қа көлбеу болғандықтан, орбита бойымен қозғалғанда жарты шарлар Күн сәулесін әртүрлі бұрышпен алады. Тәулік ауысуы – өз осінен айналудың салдары.",
+  "points": 1,
+  "translation_group": "0f8957d0-04a9-5870-9c7e-646e293fd026"
+ },
+ {
+  "id": "4568692c-1590-5dc3-9195-3af8e5da3416",
+  "subject_id": "geography",
+  "topic_id": "geo_physical",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Какова главная причина смены времён года на Земле?",
+  "options": [
+   "Изменение расстояния от Земли до Солнца",
+   "Притяжение Луны",
+   "Вращение Земли вокруг своей оси",
+   "Наклон земной оси к плоскости орбиты"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Земная ось наклонена примерно на 23,4°, поэтому при движении по орбите полушария получают солнечные лучи под разным углом. Смена дня и ночи — следствие вращения вокруг оси.",
+  "points": 1,
+  "translation_group": "0f8957d0-04a9-5870-9c7e-646e293fd026"
+ },
+ {
+  "id": "2c684cc4-b300-5a2b-a2e7-dcf16e8ba40e",
+  "subject_id": "geography",
+  "topic_id": "geo_physical",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "What is the main cause of the seasons on Earth?",
+  "options": [
+   "Changes in Earth–Sun distance",
+   "The Moon's gravity",
+   "Earth's rotation on its axis",
+   "The tilt of Earth's axis relative to its orbit"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Earth's axis is tilted about 23.4°, so as Earth orbits, each hemisphere receives sunlight at different angles. Day and night result from rotation.",
+  "points": 1,
+  "translation_group": "0f8957d0-04a9-5870-9c7e-646e293fd026"
+ },
+ {
+  "id": "ba635b57-2444-597c-8632-ee3aa7582bb8",
+  "subject_id": "geography",
+  "topic_id": "geo_physical",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Экватордың географиялық ендігі қандай?",
+  "options": [
+   "90°",
+   "0°",
+   "23,5°",
+   "180°"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Экватор – ендік есептелетін бастапқы сызық, оның ендігі 0°. Полюстердің ендігі – 90°.",
+  "points": 1,
+  "translation_group": "853868c0-f6ae-5977-9737-c57f8d9de6fe"
+ },
+ {
+  "id": "d94f3a20-cc70-5200-832b-56368efd76e4",
+  "subject_id": "geography",
+  "topic_id": "geo_physical",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Какова географическая широта экватора?",
+  "options": [
+   "90°",
+   "0°",
+   "23,5°",
+   "180°"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Экватор — начальная линия отсчёта широты, его широта 0°. Широта полюсов — 90°.",
+  "points": 1,
+  "translation_group": "853868c0-f6ae-5977-9737-c57f8d9de6fe"
+ },
+ {
+  "id": "064e7344-9951-5cc7-9afc-f630876d3dbe",
+  "subject_id": "geography",
+  "topic_id": "geo_physical",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "What is the latitude of the equator?",
+  "options": [
+   "90°",
+   "0°",
+   "23.5°",
+   "180°"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "The equator is the zero line for measuring latitude: 0°. The poles are at 90°.",
+  "points": 1,
+  "translation_group": "853868c0-f6ae-5977-9737-c57f8d9de6fe"
+ },
+ {
+  "id": "38ceeaf6-2c42-53f3-84e9-ba7759a0fdfd",
+  "subject_id": "geography",
+  "topic_id": "geo_world",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Аумағы бойынша әлемдегі ең үлкен мемлекет қайсы?",
+  "options": [
+   "Ресей",
+   "Канада",
+   "Қытай",
+   "АҚШ"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Ресей аумағы шамамен 17,1 млн км² – әлемдегі ең үлкен мемлекет. Екінші орында – Канада.",
+  "points": 1,
+  "translation_group": "8fd0662f-088e-5d51-984d-832a4caf1137"
+ },
+ {
+  "id": "937c0c45-f072-5adc-b031-b0f010bb8bd4",
+  "subject_id": "geography",
+  "topic_id": "geo_world",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Какое государство самое большое в мире по площади?",
+  "options": [
+   "Россия",
+   "Канада",
+   "Китай",
+   "США"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Площадь России около 17,1 млн км² — это крупнейшее государство мира. На втором месте — Канада.",
+  "points": 1,
+  "translation_group": "8fd0662f-088e-5d51-984d-832a4caf1137"
+ },
+ {
+  "id": "e3463720-a54a-5d9b-a160-17b5a7468313",
+  "subject_id": "geography",
+  "topic_id": "geo_world",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Which country is the largest in the world by area?",
+  "options": [
+   "Russia",
+   "Canada",
+   "China",
+   "USA"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Russia covers about 17.1 million km², the largest country in the world. Canada is second.",
+  "points": 1,
+  "translation_group": "8fd0662f-088e-5d51-984d-832a4caf1137"
+ },
+ {
+  "id": "b6bce0ba-759f-5baa-821f-643e0d0e24c8",
+  "subject_id": "geography",
+  "topic_id": "geo_kazakhstan",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "«Байқоңыр» ғарыш айлағы Қазақстанның қай облысында орналасқан?",
+  "options": [
+   "Түркістан облысы",
+   "Ақтөбе облысы",
+   "Қызылорда облысы",
+   "Маңғыстау облысы"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Байқоңыр ғарыш айлағы Қызылорда облысында, Сырдария бойында орналасқан. 1961 жылы осы жерден Ю. Гагарин ғарышқа ұшты.",
+  "points": 1,
+  "translation_group": "2ea6b70b-7611-5b46-ba3b-d7d9d38c86f1"
+ },
+ {
+  "id": "4a529fcf-4c5b-5197-9366-8bca97774c30",
+  "subject_id": "geography",
+  "topic_id": "geo_kazakhstan",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "В какой области Казахстана находится космодром «Байконур»?",
+  "options": [
+   "Туркестанская область",
+   "Актюбинская область",
+   "Кызылординская область",
+   "Мангистауская область"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Космодром «Байконур» расположен в Кызылординской области на Сырдарье. Отсюда в 1961 году полетел в космос Ю. Гагарин.",
+  "points": 1,
+  "translation_group": "2ea6b70b-7611-5b46-ba3b-d7d9d38c86f1"
+ },
+ {
+  "id": "77859302-a04e-5f8d-98fc-100a1f0df21c",
+  "subject_id": "geography",
+  "topic_id": "geo_kazakhstan",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "In which region of Kazakhstan is the Baikonur Cosmodrome located?",
+  "options": [
+   "Turkistan region",
+   "Aktobe region",
+   "Kyzylorda region",
+   "Mangystau region"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Baikonur is in Kyzylorda region on the Syr Darya. Yuri Gagarin was launched from here in 1961.",
+  "points": 1,
+  "translation_group": "2ea6b70b-7611-5b46-ba3b-d7d9d38c86f1"
+ },
+ {
+  "id": "90ecbbe2-6b00-54cd-96ba-2af55198d24b",
+  "subject_id": "geography",
+  "topic_id": "geo_kazakhstan",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Бір бөлігі тұщы, екінші бөлігі тұзды болатын Қазақстандағы көл қайсы?",
+  "options": [
+   "Алакөл",
+   "Зайсан",
+   "Теңіз",
+   "Балқаш"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Балқаштың батыс бөлігі Іле суының арқасында тұщы, ал шығыс бөлігі тұздылау. Бұл – әлемдегі сирек құбылыс.",
+  "points": 1,
+  "translation_group": "d8950336-6ab0-543a-875c-8af4427731b1"
+ },
+ {
+  "id": "3bb25568-7442-5386-a368-17d4308403bd",
+  "subject_id": "geography",
+  "topic_id": "geo_kazakhstan",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Какое озеро Казахстана наполовину пресное и наполовину солёное?",
+  "options": [
+   "Алаколь",
+   "Зайсан",
+   "Тенгиз",
+   "Балхаш"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Западная часть Балхаша пресная благодаря водам Или, а восточная — солоноватая. Это редкое явление в мире.",
+  "points": 1,
+  "translation_group": "d8950336-6ab0-543a-875c-8af4427731b1"
+ },
+ {
+  "id": "ae1c079e-ffcc-5975-a9bd-45c27387a5f2",
+  "subject_id": "geography",
+  "topic_id": "geo_kazakhstan",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Which lake in Kazakhstan is half fresh and half salty?",
+  "options": [
+   "Alakol",
+   "Zaysan",
+   "Tengiz",
+   "Balkhash"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Western Balkhash is fresh thanks to the Ili River, while the eastern part is brackish — a rare phenomenon.",
+  "points": 1,
+  "translation_group": "d8950336-6ab0-543a-875c-8af4427731b1"
+ },
+ {
+  "id": "dacb52ae-4b5f-5881-9999-a0e20f930f03",
+  "subject_id": "geography",
+  "topic_id": "geo_kazakhstan",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Қазақстан климатының негізгі ерекшелігі қандай?",
+  "options": [
+   "Теңіздік, жұмсақ",
+   "Күрт континенттік",
+   "Экваторлық, ылғалды",
+   "Муссонды"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Мұхиттардан алыс орналасқандықтан Қазақстан климаты күрт континентті: қысы суық, жазы ыстық, жауын-шашын аз.",
+  "points": 1,
+  "translation_group": "1ead9e5e-ab15-526f-b056-9ad58622d2b7"
+ },
+ {
+  "id": "14d8bed0-496f-50e4-b675-76b023af496d",
+  "subject_id": "geography",
+  "topic_id": "geo_kazakhstan",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Какова главная особенность климата Казахстана?",
+  "options": [
+   "Морской, мягкий",
+   "Резко континентальный",
+   "Экваториальный, влажный",
+   "Муссонный"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Из-за удалённости от океанов климат Казахстана резко континентальный: холодная зима, жаркое лето, мало осадков.",
+  "points": 1,
+  "translation_group": "1ead9e5e-ab15-526f-b056-9ad58622d2b7"
+ },
+ {
+  "id": "e9363417-ba43-5fee-bdc7-b98c4699242b",
+  "subject_id": "geography",
+  "topic_id": "geo_kazakhstan",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "What is the main feature of Kazakhstan's climate?",
+  "options": [
+   "Maritime and mild",
+   "Sharply continental",
+   "Equatorial and humid",
+   "Monsoon"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Being far from the oceans, Kazakhstan has a sharply continental climate: cold winters, hot summers and little precipitation.",
+  "points": 1,
+  "translation_group": "1ead9e5e-ab15-526f-b056-9ad58622d2b7"
+ },
+ {
+  "id": "72f65661-9709-510a-86df-e2f8c4b408a6",
+  "subject_id": "geography",
+  "topic_id": "geo_world",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "multiple",
+  "text": "Қазақстанмен шектесетін мемлекеттерді таңдаңыз (бірнеше дұрыс жауап).",
+  "options": [
+   "Қытай",
+   "Ресей",
+   "Моңғолия",
+   "Тәжікстан"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "explanation": "Қазақстан Ресей, Қытай, Қырғызстан, Өзбекстан және Түрікменстанмен шектеседі. Моңғолия мен Тәжікстанмен ортақ шекара жоқ.",
+  "points": 2,
+  "translation_group": "91a85acb-76d5-5b99-a9aa-e7f7f06e3ac9"
+ },
+ {
+  "id": "5c40e8cf-d221-5705-86a2-4449dc02ea12",
+  "subject_id": "geography",
+  "topic_id": "geo_world",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "multiple",
+  "text": "Выберите государства, граничащие с Казахстаном (несколько правильных ответов).",
+  "options": [
+   "Китай",
+   "Россия",
+   "Монголия",
+   "Таджикистан"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "explanation": "Казахстан граничит с Россией, Китаем, Кыргызстаном, Узбекистаном и Туркменистаном. С Монголией и Таджикистаном общей границы нет.",
+  "points": 2,
+  "translation_group": "91a85acb-76d5-5b99-a9aa-e7f7f06e3ac9"
+ },
+ {
+  "id": "14940013-539f-51be-b6b1-ff1c12669228",
+  "subject_id": "geography",
+  "topic_id": "geo_world",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "multiple",
+  "text": "Select the countries that border Kazakhstan (more than one answer is correct).",
+  "options": [
+   "China",
+   "Russia",
+   "Mongolia",
+   "Tajikistan"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "explanation": "Kazakhstan borders Russia, China, Kyrgyzstan, Uzbekistan and Turkmenistan. It has no border with Mongolia or Tajikistan.",
+  "points": 2,
+  "translation_group": "91a85acb-76d5-5b99-a9aa-e7f7f06e3ac9"
+ },
+ {
+  "id": "41d7e2db-6a4c-5142-8e26-0643312a833f",
+  "subject_id": "geography",
+  "topic_id": "geo_world",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "multiple",
+  "text": "Жаңартылатын энергия көздерін таңдаңыз (бірнеше дұрыс жауап).",
+  "options": [
+   "Күн энергиясы",
+   "Жел энергиясы",
+   "Көмір",
+   "Табиғи газ"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "explanation": "Күн мен жел энергиясы табиғи түрде үнемі қалпына келеді. Көмір мен газ – қалпына келмейтін қазба отындар.",
+  "points": 2,
+  "translation_group": "ec8f20d8-d45b-54fc-9e3c-2c41581fe5ea"
+ },
+ {
+  "id": "db3ea13d-2f42-5c86-b6b8-a2d5275bdcd5",
+  "subject_id": "geography",
+  "topic_id": "geo_world",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "multiple",
+  "text": "Выберите возобновляемые источники энергии (несколько правильных ответов).",
+  "options": [
+   "Солнечная энергия",
+   "Энергия ветра",
+   "Уголь",
+   "Природный газ"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "explanation": "Энергия солнца и ветра постоянно восполняется природой. Уголь и газ — невозобновляемое ископаемое топливо.",
+  "points": 2,
+  "translation_group": "ec8f20d8-d45b-54fc-9e3c-2c41581fe5ea"
+ },
+ {
+  "id": "be75be1a-7f07-5cd7-93aa-6bea7ad61e5c",
+  "subject_id": "geography",
+  "topic_id": "geo_world",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "multiple",
+  "text": "Select the renewable energy sources (more than one answer is correct).",
+  "options": [
+   "Solar energy",
+   "Wind energy",
+   "Coal",
+   "Natural gas"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "explanation": "Solar and wind energy are naturally replenished. Coal and gas are non-renewable fossil fuels.",
+  "points": 2,
+  "translation_group": "ec8f20d8-d45b-54fc-9e3c-2c41581fe5ea"
+ }
+]

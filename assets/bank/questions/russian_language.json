@@ -1,0 +1,298 @@
+[
+ {
+  "id": "d08cdec9-6aed-56ac-992c-e4b63b24bb8a",
+  "subject_id": "russian_language",
+  "topic_id": "rul_orthography",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "В каком слове нет орфографической ошибки?",
+  "options": [
+   "жизнь",
+   "жызнь",
+   "шына",
+   "шырокий"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Правило: после ж и ш пишется буква и (жи-ши пиши с буквой и): жизнь, шина, широкий.",
+  "points": 1,
+  "translation_group": "6babef47-d49c-5f58-b883-277fb323e3b9"
+ },
+ {
+  "id": "357a1372-cd09-5e01-8fb6-31eedafcc0a2",
+  "subject_id": "russian_language",
+  "topic_id": "rul_morphology",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Сколько падежей в современном русском языке?",
+  "options": [
+   "5",
+   "7",
+   "6",
+   "8"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "В русском языке 6 падежей: именительный, родительный, дательный, винительный, творительный, предложный.",
+  "points": 1,
+  "translation_group": "62c79029-9d61-54ac-b7e7-17b565047693"
+ },
+ {
+  "id": "4b671100-2902-5feb-b37a-90047323e29a",
+  "subject_id": "russian_language",
+  "topic_id": "rul_morphology",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "К какой части речи относится слово «быстро» в предложении «Он быстро бежит»?",
+  "options": [
+   "Прилагательное",
+   "Наречие",
+   "Глагол",
+   "Причастие"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "«Быстро» обозначает признак действия и отвечает на вопрос «как?» — это наречие.",
+  "points": 1,
+  "translation_group": "0e29dbd6-3b6d-5e2c-b5a5-a7b60e478871"
+ },
+ {
+  "id": "3c7b991a-d4ae-5064-a454-f6aeeb3517fa",
+  "subject_id": "russian_language",
+  "topic_id": "rul_orthography",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Укажите правильное написание.",
+  "options": [
+   "незнал",
+   "не-знал",
+   "низнал",
+   "не знал"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Не с глаголами пишется раздельно (кроме слов, которые без не не употребляются: негодовать, ненавидеть).",
+  "points": 1,
+  "translation_group": "4b43344f-2ebb-5dfa-b170-e6eba4ce5d4a"
+ },
+ {
+  "id": "5df5c32c-4b3e-5c78-bb64-315786fe0bc2",
+  "subject_id": "russian_language",
+  "topic_id": "rul_orthography",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "В каком слове ударение поставлено правильно?",
+  "options": [
+   "звонИт",
+   "звОнит",
+   "свеклА",
+   "катАлог"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "По литературной норме: звонИт, свЁкла, каталОг. Поэтому верный вариант — «звонИт».",
+  "points": 1,
+  "translation_group": "85b6d505-ae13-5b9f-9e66-34e1fbd25948"
+ },
+ {
+  "id": "7d6c9481-d369-5522-be48-0fd9e32f0783",
+  "subject_id": "russian_language",
+  "topic_id": "rul_morphology",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Подберите синоним к слову «храбрый».",
+  "options": [
+   "трусливый",
+   "ленивый",
+   "смелый",
+   "весёлый"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Синонимы близки по значению: храбрый — смелый, отважный. «Трусливый» — антоним.",
+  "points": 1,
+  "translation_group": "efeaaed5-ae46-5784-9a8d-d1087697eaaf"
+ },
+ {
+  "id": "1cd33c7a-34bb-5c3f-af93-b77897f85b7f",
+  "subject_id": "russian_language",
+  "topic_id": "rul_morphology",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "К какому спряжению относится глагол «писать»?",
+  "options": [
+   "I спряжение",
+   "II спряжение",
+   "Разноспрягаемый",
+   "Не имеет спряжения"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Глагол «писать» оканчивается на -ать и не входит в список исключений II спряжения, поэтому I спряжение: пишешь, пишет, пишут.",
+  "points": 1,
+  "translation_group": "d09db725-d84f-5671-9c79-e60997160849"
+ },
+ {
+  "id": "c41b173a-933d-5c20-bc96-50f5899101f4",
+  "subject_id": "russian_language",
+  "topic_id": "rul_orthography",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "В каком слове пишется -НН-?",
+  "options": [
+   "кожа..ый",
+   "серебря..ый",
+   "ветре..ый",
+   "деревя..ый"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "В прилагательных с суффиксами -ан-, -ян-, -ин- пишется одна н (кожаный, серебряный), кроме исключений стеклянный, оловянный, деревянный. «Ветреный» — с одной н.",
+  "points": 1,
+  "translation_group": "90ba3fce-20de-50ec-b36f-489bfe657fd8"
+ },
+ {
+  "id": "61c98bb3-cf9c-59be-802f-36fe62e542eb",
+  "subject_id": "russian_language",
+  "topic_id": "rul_syntax",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Где нужна запятая в предложении: «Наступила осень и листья на деревьях пожелтели»?",
+  "options": [
+   "После слова «листья»",
+   "Перед союзом «и»",
+   "После слова «деревьях»",
+   "Запятая не нужна"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Это сложносочинённое предложение из двух простых (осень наступила; листья пожелтели), соединённых союзом «и», — перед ним ставится запятая.",
+  "points": 1,
+  "translation_group": "ad388c01-9ec5-5ad8-8d5e-627cbb5d0068"
+ },
+ {
+  "id": "b49ffa0c-195f-569a-9402-2ef693923aee",
+  "subject_id": "russian_language",
+  "topic_id": "rul_syntax",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Найдите грамматическую основу предложения «Ученики внимательно читают новую книгу».",
+  "options": [
+   "читают книгу",
+   "ученики внимательно",
+   "ученики читают",
+   "новую книгу"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Грамматическая основа — подлежащее (ученики) и сказуемое (читают). Остальные слова — второстепенные члены.",
+  "points": 1,
+  "translation_group": "9a991b3d-2549-526a-aac2-7df6c93ec706"
+ },
+ {
+  "id": "a5504d66-d198-527e-bd66-f3c4fccb0e7d",
+  "subject_id": "russian_language",
+  "topic_id": "rul_syntax",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Как называется выделенная часть предложения: «Улыбаясь, она вошла в класс»?",
+  "options": [
+   "Причастный оборот",
+   "Вводное слово",
+   "Обращение",
+   "Деепричастие (деепричастный оборот)"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "«Улыбаясь» — деепричастие: обозначает добавочное действие и отвечает на вопрос «что делая?». Одиночное деепричастие обособляется запятыми.",
+  "points": 1,
+  "translation_group": "c3f0374a-70f2-55cd-a1f8-40c5f7bff530"
+ },
+ {
+  "id": "bf205aa3-66e3-5f0c-909b-ae75d08d3172",
+  "subject_id": "russian_language",
+  "topic_id": "rul_morphology",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Какого рода существительное «кофе» по литературной норме?",
+  "options": [
+   "Мужского",
+   "Женского",
+   "Среднего",
+   "Общего"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "По строгой литературной норме «кофе» — мужского рода: чёрный кофе. Средний род допускается только в разговорной речи.",
+  "points": 1,
+  "translation_group": "4da56156-0364-56fb-b800-849425a9ab5c"
+ },
+ {
+  "id": "a2799b46-f7a5-5706-b44f-38879ed21dc8",
+  "subject_id": "russian_language",
+  "topic_id": "rul_morphology",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "multiple",
+  "text": "Выберите существительные мужского рода (несколько правильных ответов).",
+  "options": [
+   "кофе",
+   "путь",
+   "мышь",
+   "дверь"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "explanation": "«Кофе» и «путь» — мужского рода (крепкий кофе, долгий путь). «Мышь» и «дверь» — женского рода.",
+  "points": 2,
+  "translation_group": "c907210c-4f04-5a30-b185-f38aa406d927"
+ },
+ {
+  "id": "f9e678f5-0a04-5357-b5c2-8bdc734abdab",
+  "subject_id": "russian_language",
+  "topic_id": "rul_orthography",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "multiple",
+  "text": "Выберите слова, в которых пишется приставка ПРЕ- (несколько правильных ответов).",
+  "options": [
+   "пр..красный",
+   "пр..мудрый",
+   "пр..ехать",
+   "пр..шить"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "explanation": "ПРЕ- имеет значение «очень» (прекрасный, премудрый). ПРИ- означает приближение или присоединение: приехать, пришить.",
+  "points": 2,
+  "translation_group": "a2965017-7405-5417-9a47-2284ad40feb3"
+ }
+]

@@ -1,0 +1,890 @@
+[
+ {
+  "id": "2dadf333-cc14-51ad-8ea6-2a0591cea60c",
+  "subject_id": "chemistry",
+  "topic_id": "chem_general",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Оттектің реттік нөмірі қандай?",
+  "options": [
+   "6",
+   "16",
+   "8",
+   "7"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Оттек (O) периодтық жүйеде 8-орында тұр: ядросында 8 протон бар.",
+  "points": 1,
+  "translation_group": "da063e41-89e2-5035-aa38-c60464f1c7db"
+ },
+ {
+  "id": "00790c32-ed9a-5548-bad2-70d0aa84273f",
+  "subject_id": "chemistry",
+  "topic_id": "chem_general",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Каков порядковый номер кислорода?",
+  "options": [
+   "6",
+   "16",
+   "8",
+   "7"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Кислород (O) стоит в периодической системе под номером 8: в ядре 8 протонов.",
+  "points": 1,
+  "translation_group": "da063e41-89e2-5035-aa38-c60464f1c7db"
+ },
+ {
+  "id": "cca9e2f1-7a8e-5323-bdd5-ac4434aaab93",
+  "subject_id": "chemistry",
+  "topic_id": "chem_general",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "What is the atomic number of oxygen?",
+  "options": [
+   "6",
+   "16",
+   "8",
+   "7"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Oxygen (O) is number 8 in the periodic table: its nucleus has 8 protons.",
+  "points": 1,
+  "translation_group": "da063e41-89e2-5035-aa38-c60464f1c7db"
+ },
+ {
+  "id": "47329fa4-4bfd-5d10-861b-94ac5730eafe",
+  "subject_id": "chemistry",
+  "topic_id": "chem_inorganic",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Ас тұзының химиялық формуласы қандай?",
+  "options": [
+   "NaCl",
+   "KCl",
+   "NaOH",
+   "CaCO₃"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Ас тұзы – натрий хлориді NaCl. KCl – калий хлориді, NaOH – натрий гидроксиді, CaCO₃ – бор.",
+  "points": 1,
+  "translation_group": "626a4a08-944a-503d-a6fc-ab0605baba78"
+ },
+ {
+  "id": "8d1b75c9-1c33-5c20-9962-2ebc807a2b86",
+  "subject_id": "chemistry",
+  "topic_id": "chem_inorganic",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Какова химическая формула поваренной соли?",
+  "options": [
+   "NaCl",
+   "KCl",
+   "NaOH",
+   "CaCO₃"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Поваренная соль — хлорид натрия NaCl. KCl — хлорид калия, NaOH — гидроксид натрия, CaCO₃ — мел.",
+  "points": 1,
+  "translation_group": "626a4a08-944a-503d-a6fc-ab0605baba78"
+ },
+ {
+  "id": "60b6ee67-624b-50a8-b334-604c1fe6ec35",
+  "subject_id": "chemistry",
+  "topic_id": "chem_inorganic",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "What is the chemical formula of table salt?",
+  "options": [
+   "NaCl",
+   "KCl",
+   "NaOH",
+   "CaCO₃"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Table salt is sodium chloride, NaCl. KCl is potassium chloride, NaOH is sodium hydroxide, CaCO₃ is chalk.",
+  "points": 1,
+  "translation_group": "626a4a08-944a-503d-a6fc-ab0605baba78"
+ },
+ {
+  "id": "df84fc06-88d7-5760-93b1-b6b097f94dbc",
+  "subject_id": "chemistry",
+  "topic_id": "chem_general",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Судың (H₂O) молярлық массасы қандай?",
+  "options": [
+   "16 г/моль",
+   "18 г/моль",
+   "20 г/моль",
+   "10 г/моль"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "M(H₂O) = 2 · 1 + 16 = 18 г/моль.",
+  "points": 1,
+  "translation_group": "f0a9bc1a-a815-50c6-a72e-13c8f0f72d50"
+ },
+ {
+  "id": "1cffe0e6-5915-551b-aac8-e10b54d36d03",
+  "subject_id": "chemistry",
+  "topic_id": "chem_general",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Какова молярная масса воды (H₂O)?",
+  "options": [
+   "16 г/моль",
+   "18 г/моль",
+   "20 г/моль",
+   "10 г/моль"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "M(H₂O) = 2 · 1 + 16 = 18 г/моль.",
+  "points": 1,
+  "translation_group": "f0a9bc1a-a815-50c6-a72e-13c8f0f72d50"
+ },
+ {
+  "id": "5cc87a51-c136-5fcb-834a-04fb7502d948",
+  "subject_id": "chemistry",
+  "topic_id": "chem_general",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "What is the molar mass of water (H₂O)?",
+  "options": [
+   "16 g/mol",
+   "18 g/mol",
+   "20 g/mol",
+   "10 g/mol"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "M(H₂O) = 2 × 1 + 16 = 18 g/mol.",
+  "points": 1,
+  "translation_group": "f0a9bc1a-a815-50c6-a72e-13c8f0f72d50"
+ },
+ {
+  "id": "ac272e3f-02a8-5cf8-a565-b97699f17cee",
+  "subject_id": "chemistry",
+  "topic_id": "chem_general",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "25 °C-та бейтарап ерітіндінің pH мәні қандай?",
+  "options": [
+   "0",
+   "1",
+   "14",
+   "7"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Бейтарап ортада [H⁺] = [OH⁻] = 10⁻⁷ моль/л, сондықтан pH = 7. pH < 7 – қышқылдық, pH > 7 – сілтілік орта.",
+  "points": 1,
+  "translation_group": "53232847-ec77-553b-a6d5-0b940f42cd00"
+ },
+ {
+  "id": "ad001623-207f-57a0-805f-d4caffa356f8",
+  "subject_id": "chemistry",
+  "topic_id": "chem_general",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Каков pH нейтрального раствора при 25 °C?",
+  "options": [
+   "0",
+   "1",
+   "14",
+   "7"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "В нейтральной среде [H⁺] = [OH⁻] = 10⁻⁷ моль/л, поэтому pH = 7. pH < 7 — кислая среда, pH > 7 — щелочная.",
+  "points": 1,
+  "translation_group": "53232847-ec77-553b-a6d5-0b940f42cd00"
+ },
+ {
+  "id": "1e08f68a-479b-5f8b-8577-41ff423e3c56",
+  "subject_id": "chemistry",
+  "topic_id": "chem_general",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "What is the pH of a neutral solution at 25 °C?",
+  "options": [
+   "0",
+   "1",
+   "14",
+   "7"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "In a neutral solution [H⁺] = [OH⁻] = 10⁻⁷ mol/L, so pH = 7. pH < 7 is acidic, pH > 7 is basic.",
+  "points": 1,
+  "translation_group": "53232847-ec77-553b-a6d5-0b940f42cd00"
+ },
+ {
+  "id": "b1948f7e-59c9-5ff1-8c4f-c26a70167151",
+  "subject_id": "chemistry",
+  "topic_id": "chem_inorganic",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Төмендегі элементтердің қайсысы инертті (асыл) газ?",
+  "options": [
+   "Азот",
+   "Хлор",
+   "Аргон",
+   "Сутек"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Аргон VIII A топта орналасқан, сыртқы электрон қабаты толық – ол инертті газ.",
+  "points": 1,
+  "translation_group": "d2472403-1b7a-59b2-a0e6-10a4f42c8fd6"
+ },
+ {
+  "id": "ef8e22f4-151c-5bc2-b030-9c49169ff711",
+  "subject_id": "chemistry",
+  "topic_id": "chem_inorganic",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Какой из элементов является инертным (благородным) газом?",
+  "options": [
+   "Азот",
+   "Хлор",
+   "Аргон",
+   "Водород"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Аргон находится в VIII A группе, его внешний электронный слой завершён — это инертный газ.",
+  "points": 1,
+  "translation_group": "d2472403-1b7a-59b2-a0e6-10a4f42c8fd6"
+ },
+ {
+  "id": "e57c638c-7c56-54bc-bc13-01379d337098",
+  "subject_id": "chemistry",
+  "topic_id": "chem_inorganic",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Which of these elements is a noble gas?",
+  "options": [
+   "Nitrogen",
+   "Chlorine",
+   "Argon",
+   "Hydrogen"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Argon is in group 18 (VIII A) and has a complete outer electron shell, so it is a noble gas.",
+  "points": 1,
+  "translation_group": "d2472403-1b7a-59b2-a0e6-10a4f42c8fd6"
+ },
+ {
+  "id": "ffd8f4f8-7d45-5a77-982e-a648acac348f",
+  "subject_id": "chemistry",
+  "topic_id": "chem_general",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "44 г көмірқышқыл газында (CO₂) неше моль зат бар?",
+  "options": [
+   "1 моль",
+   "2 моль",
+   "0,5 моль",
+   "44 моль"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "M(CO₂) = 12 + 2 · 16 = 44 г/моль. n = m/M = 44 / 44 = 1 моль.",
+  "points": 1,
+  "translation_group": "a85a482e-baee-531b-a58c-d7cf88b75723"
+ },
+ {
+  "id": "7ba321a4-96c5-5d29-b62b-1ef159fcd1bf",
+  "subject_id": "chemistry",
+  "topic_id": "chem_general",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Сколько моль вещества содержится в 44 г углекислого газа (CO₂)?",
+  "options": [
+   "1 моль",
+   "2 моль",
+   "0,5 моль",
+   "44 моль"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "M(CO₂) = 12 + 2 · 16 = 44 г/моль. n = m/M = 44 / 44 = 1 моль.",
+  "points": 1,
+  "translation_group": "a85a482e-baee-531b-a58c-d7cf88b75723"
+ },
+ {
+  "id": "42cf73ce-ec25-5974-94f5-fd1a0f9b6e6b",
+  "subject_id": "chemistry",
+  "topic_id": "chem_general",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "How many moles are in 44 g of carbon dioxide (CO₂)?",
+  "options": [
+   "1 mol",
+   "2 mol",
+   "0.5 mol",
+   "44 mol"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "M(CO₂) = 12 + 2 × 16 = 44 g/mol. n = m/M = 44 / 44 = 1 mol.",
+  "points": 1,
+  "translation_group": "a85a482e-baee-531b-a58c-d7cf88b75723"
+ },
+ {
+  "id": "a7382a0b-a481-51c3-9d52-0e087bba9ca5",
+  "subject_id": "chemistry",
+  "topic_id": "chem_inorganic",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "H₂SO₄ молекуласындағы күкірттің тотығу дәрежесі қандай?",
+  "options": [
+   "+4",
+   "−2",
+   "+2",
+   "+6"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "2·(+1) + x + 4·(−2) = 0, бұдан x = +6.",
+  "points": 1,
+  "translation_group": "f729b5f8-c090-51d4-99ec-6647793ab636"
+ },
+ {
+  "id": "240a23f1-bd14-5c1c-924f-f0da168f7d4e",
+  "subject_id": "chemistry",
+  "topic_id": "chem_inorganic",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Какова степень окисления серы в H₂SO₄?",
+  "options": [
+   "+4",
+   "−2",
+   "+2",
+   "+6"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "2·(+1) + x + 4·(−2) = 0, откуда x = +6.",
+  "points": 1,
+  "translation_group": "f729b5f8-c090-51d4-99ec-6647793ab636"
+ },
+ {
+  "id": "978ff002-a3c2-502e-8378-676d86e47e0a",
+  "subject_id": "chemistry",
+  "topic_id": "chem_inorganic",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "What is the oxidation state of sulfur in H₂SO₄?",
+  "options": [
+   "+4",
+   "−2",
+   "+2",
+   "+6"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "2·(+1) + x + 4·(−2) = 0, so x = +6.",
+  "points": 1,
+  "translation_group": "f729b5f8-c090-51d4-99ec-6647793ab636"
+ },
+ {
+  "id": "1141c6b4-e2b0-5582-8826-c336a67bd74d",
+  "subject_id": "chemistry",
+  "topic_id": "chem_organic",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Алкандардың жалпы формуласы қандай?",
+  "options": [
+   "CₙH₂ₙ",
+   "CₙH₂ₙ₊₂",
+   "CₙH₂ₙ₋₂",
+   "CₙH₂ₙ₋₆"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Алкандар – қаныққан көмірсутектер, жалпы формуласы CₙH₂ₙ₊₂ (мысалы, метан CH₄). CₙH₂ₙ – алкендер, CₙH₂ₙ₋₂ – алкиндер, CₙH₂ₙ₋₆ – арендер.",
+  "points": 1,
+  "translation_group": "213ce788-8bb3-55c1-8f83-b50a2b8d183e"
+ },
+ {
+  "id": "31ba61e1-88a4-5d01-9e26-5f190d4a02bd",
+  "subject_id": "chemistry",
+  "topic_id": "chem_organic",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Какова общая формула алканов?",
+  "options": [
+   "CₙH₂ₙ",
+   "CₙH₂ₙ₊₂",
+   "CₙH₂ₙ₋₂",
+   "CₙH₂ₙ₋₆"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Алканы — предельные углеводороды с общей формулой CₙH₂ₙ₊₂ (например, метан CH₄). CₙH₂ₙ — алкены, CₙH₂ₙ₋₂ — алкины, CₙH₂ₙ₋₆ — арены.",
+  "points": 1,
+  "translation_group": "213ce788-8bb3-55c1-8f83-b50a2b8d183e"
+ },
+ {
+  "id": "c42dc6d3-613a-5db6-8795-bcedb8f38098",
+  "subject_id": "chemistry",
+  "topic_id": "chem_organic",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "What is the general formula of alkanes?",
+  "options": [
+   "CₙH₂ₙ",
+   "CₙH₂ₙ₊₂",
+   "CₙH₂ₙ₋₂",
+   "CₙH₂ₙ₋₆"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Alkanes are saturated hydrocarbons with the general formula CₙH₂ₙ₊₂ (e.g. methane CH₄). CₙH₂ₙ are alkenes, CₙH₂ₙ₋₂ alkynes, CₙH₂ₙ₋₆ arenes.",
+  "points": 1,
+  "translation_group": "213ce788-8bb3-55c1-8f83-b50a2b8d183e"
+ },
+ {
+  "id": "328c1419-9d7b-5432-92a0-08282c532901",
+  "subject_id": "chemistry",
+  "topic_id": "chem_organic",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Этанолдың (C₂H₅OH) функционалдық тобы қандай?",
+  "options": [
+   "Гидроксил тобы –OH",
+   "Карбоксил тобы –COOH",
+   "Альдегид тобы –CHO",
+   "Амин тобы –NH₂"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Спирттердің функционалдық тобы – гидроксил тобы –OH.",
+  "points": 1,
+  "translation_group": "10be08db-717f-5cbd-ba34-2beeac7c8e22"
+ },
+ {
+  "id": "5e6447ba-019f-5b62-a854-3e36cfbd0653",
+  "subject_id": "chemistry",
+  "topic_id": "chem_organic",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Какая функциональная группа у этанола (C₂H₅OH)?",
+  "options": [
+   "Гидроксильная группа –OH",
+   "Карбоксильная группа –COOH",
+   "Альдегидная группа –CHO",
+   "Аминогруппа –NH₂"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Функциональная группа спиртов — гидроксильная группа –OH.",
+  "points": 1,
+  "translation_group": "10be08db-717f-5cbd-ba34-2beeac7c8e22"
+ },
+ {
+  "id": "b07d6915-1edd-5a7e-ac10-0300ea32d09c",
+  "subject_id": "chemistry",
+  "topic_id": "chem_organic",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "What is the functional group of ethanol (C₂H₅OH)?",
+  "options": [
+   "Hydroxyl group –OH",
+   "Carboxyl group –COOH",
+   "Aldehyde group –CHO",
+   "Amino group –NH₂"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Alcohols have the hydroxyl functional group –OH.",
+  "points": 1,
+  "translation_group": "10be08db-717f-5cbd-ba34-2beeac7c8e22"
+ },
+ {
+  "id": "1b83f546-a992-5973-a818-2f228f140486",
+  "subject_id": "chemistry",
+  "topic_id": "chem_inorganic",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Мырыш тұз қышқылымен әрекеттескенде қандай газ бөлінеді? Zn + 2HCl → ZnCl₂ + ?",
+  "options": [
+   "Хлор",
+   "Оттек",
+   "Сутек",
+   "Көмірқышқыл газы"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Белсенді металл қышқылдан сутекті ығыстырады: Zn + 2HCl → ZnCl₂ + H₂↑.",
+  "points": 1,
+  "translation_group": "f4c87c8e-c9fe-5fd7-92da-f7e647edab31"
+ },
+ {
+  "id": "7b203925-6b0a-59db-82c1-f3462433c588",
+  "subject_id": "chemistry",
+  "topic_id": "chem_inorganic",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Какой газ выделяется при реакции цинка с соляной кислотой? Zn + 2HCl → ZnCl₂ + ?",
+  "options": [
+   "Хлор",
+   "Кислород",
+   "Водород",
+   "Углекислый газ"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Активный металл вытесняет водород из кислоты: Zn + 2HCl → ZnCl₂ + H₂↑.",
+  "points": 1,
+  "translation_group": "f4c87c8e-c9fe-5fd7-92da-f7e647edab31"
+ },
+ {
+  "id": "9139d065-b9a7-5185-a14c-c4cc1c3b64cd",
+  "subject_id": "chemistry",
+  "topic_id": "chem_inorganic",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Which gas is released when zinc reacts with hydrochloric acid? Zn + 2HCl → ZnCl₂ + ?",
+  "options": [
+   "Chlorine",
+   "Oxygen",
+   "Hydrogen",
+   "Carbon dioxide"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "An active metal displaces hydrogen from an acid: Zn + 2HCl → ZnCl₂ + H₂↑.",
+  "points": 1,
+  "translation_group": "f4c87c8e-c9fe-5fd7-92da-f7e647edab31"
+ },
+ {
+  "id": "13cc56d3-3675-53d2-89ca-1d6f6cd45ec9",
+  "subject_id": "chemistry",
+  "topic_id": "chem_general",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Авогадро тұрақтысы шамамен неге тең?",
+  "options": [
+   "3·10⁸ моль⁻¹",
+   "1,6·10⁻¹⁹ моль⁻¹",
+   "22,4 моль⁻¹",
+   "6,02·10²³ моль⁻¹"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Nₐ ≈ 6,02·10²³ моль⁻¹ – 1 моль заттағы бөлшектер саны. 22,4 л/моль – қ.ж. газдың молярлық көлемі.",
+  "points": 1,
+  "translation_group": "1732c836-0519-5eda-ab0c-a16473b95575"
+ },
+ {
+  "id": "73cf733e-c555-58ad-af4e-4efa2909014c",
+  "subject_id": "chemistry",
+  "topic_id": "chem_general",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Чему примерно равна постоянная Авогадро?",
+  "options": [
+   "3·10⁸ моль⁻¹",
+   "1,6·10⁻¹⁹ моль⁻¹",
+   "22,4 моль⁻¹",
+   "6,02·10²³ моль⁻¹"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Nₐ ≈ 6,02·10²³ моль⁻¹ — число частиц в 1 моль вещества. 22,4 л/моль — молярный объём газа при н.у.",
+  "points": 1,
+  "translation_group": "1732c836-0519-5eda-ab0c-a16473b95575"
+ },
+ {
+  "id": "6d9786e0-d03d-5b64-a703-2a01ccb5cdac",
+  "subject_id": "chemistry",
+  "topic_id": "chem_general",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "What is the approximate value of the Avogadro constant?",
+  "options": [
+   "3·10⁸ mol⁻¹",
+   "1.6·10⁻¹⁹ mol⁻¹",
+   "22.4 mol⁻¹",
+   "6.02·10²³ mol⁻¹"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Nₐ ≈ 6.02·10²³ mol⁻¹, the number of particles in 1 mol. 22.4 L/mol is the molar volume of a gas at STP.",
+  "points": 1,
+  "translation_group": "1732c836-0519-5eda-ab0c-a16473b95575"
+ },
+ {
+  "id": "fb418519-deb1-5487-a08b-1684814761af",
+  "subject_id": "chemistry",
+  "topic_id": "chem_organic",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Төмендегі заттардың қайсысы алкенге жатады?",
+  "options": [
+   "C₂H₆",
+   "C₂H₄",
+   "C₂H₂",
+   "C₆H₆"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "C₂H₄ (этилен) CₙH₂ₙ формуласына сәйкес, құрамында бір қос байланыс бар. C₂H₆ – алкан, C₂H₂ – алкин, C₆H₆ – арен.",
+  "points": 1,
+  "translation_group": "e66f4d99-8120-51cf-abe1-073398e7de5f"
+ },
+ {
+  "id": "95ae6913-3a2d-50ef-933b-7e24402584d1",
+  "subject_id": "chemistry",
+  "topic_id": "chem_organic",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Какое из веществ относится к алкенам?",
+  "options": [
+   "C₂H₆",
+   "C₂H₄",
+   "C₂H₂",
+   "C₆H₆"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "C₂H₄ (этилен) соответствует формуле CₙH₂ₙ и содержит одну двойную связь. C₂H₆ — алкан, C₂H₂ — алкин, C₆H₆ — арен.",
+  "points": 1,
+  "translation_group": "e66f4d99-8120-51cf-abe1-073398e7de5f"
+ },
+ {
+  "id": "55180ef0-1f2d-5151-87f7-d96e6c71adcf",
+  "subject_id": "chemistry",
+  "topic_id": "chem_organic",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Which of these substances is an alkene?",
+  "options": [
+   "C₂H₆",
+   "C₂H₄",
+   "C₂H₂",
+   "C₆H₆"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "C₂H₄ (ethene) fits CₙH₂ₙ and contains one double bond. C₂H₆ is an alkane, C₂H₂ an alkyne, C₆H₆ an arene.",
+  "points": 1,
+  "translation_group": "e66f4d99-8120-51cf-abe1-073398e7de5f"
+ },
+ {
+  "id": "edacc0d6-e923-51a7-b2ac-aed312df7477",
+  "subject_id": "chemistry",
+  "topic_id": "chem_inorganic",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "multiple",
+  "text": "Күшті қышқылдарды таңдаңыз (бірнеше дұрыс жауап).",
+  "options": [
+   "HCl",
+   "HNO₃",
+   "H₂CO₃",
+   "CH₃COOH"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "explanation": "Тұз және азот қышқылдары суда толық диссоциацияланады – олар күшті. Көмір қышқылы мен сірке қышқылы – әлсіз қышқылдар.",
+  "points": 2,
+  "translation_group": "051348a3-7bd1-5dfd-9e6f-839d47cd106c"
+ },
+ {
+  "id": "9ec3ad62-a526-5614-81a2-8a3b76acb11b",
+  "subject_id": "chemistry",
+  "topic_id": "chem_inorganic",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "multiple",
+  "text": "Выберите сильные кислоты (несколько правильных ответов).",
+  "options": [
+   "HCl",
+   "HNO₃",
+   "H₂CO₃",
+   "CH₃COOH"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "explanation": "Соляная и азотная кислоты полностью диссоциируют в воде — они сильные. Угольная и уксусная кислоты — слабые.",
+  "points": 2,
+  "translation_group": "051348a3-7bd1-5dfd-9e6f-839d47cd106c"
+ },
+ {
+  "id": "b963175a-15a4-5c00-96fe-6fe57caf4fa5",
+  "subject_id": "chemistry",
+  "topic_id": "chem_inorganic",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "multiple",
+  "text": "Select the strong acids (more than one answer is correct).",
+  "options": [
+   "HCl",
+   "HNO₃",
+   "H₂CO₃",
+   "CH₃COOH"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "explanation": "Hydrochloric and nitric acids dissociate completely in water, so they are strong. Carbonic and acetic acids are weak.",
+  "points": 2,
+  "translation_group": "051348a3-7bd1-5dfd-9e6f-839d47cd106c"
+ },
+ {
+  "id": "d01d4cab-d773-516b-9c74-328edf4f0811",
+  "subject_id": "chemistry",
+  "topic_id": "chem_inorganic",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "multiple",
+  "text": "Сілтілік металдарды таңдаңыз (бірнеше дұрыс жауап).",
+  "options": [
+   "Литий",
+   "Натрий",
+   "Кальций",
+   "Алюминий"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "explanation": "Сілтілік металдар – I A топ элементтері: Li, Na, K, Rb, Cs, Fr. Кальций – сілтілік-жер металы, алюминий – III A топ.",
+  "points": 2,
+  "translation_group": "e4ef0988-81c4-5bdd-bc33-9dc42271e31f"
+ },
+ {
+  "id": "aee52d17-8db3-5e18-8546-59a17fbf18c9",
+  "subject_id": "chemistry",
+  "topic_id": "chem_inorganic",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "multiple",
+  "text": "Выберите щелочные металлы (несколько правильных ответов).",
+  "options": [
+   "Литий",
+   "Натрий",
+   "Кальций",
+   "Алюминий"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "explanation": "Щелочные металлы — элементы I A группы: Li, Na, K, Rb, Cs, Fr. Кальций — щёлочноземельный металл, алюминий — III A группа.",
+  "points": 2,
+  "translation_group": "e4ef0988-81c4-5bdd-bc33-9dc42271e31f"
+ },
+ {
+  "id": "0eec2809-c38d-548e-851d-2f958a36296d",
+  "subject_id": "chemistry",
+  "topic_id": "chem_inorganic",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "multiple",
+  "text": "Select the alkali metals (more than one answer is correct).",
+  "options": [
+   "Lithium",
+   "Sodium",
+   "Calcium",
+   "Aluminium"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "explanation": "Alkali metals are group 1 elements: Li, Na, K, Rb, Cs, Fr. Calcium is an alkaline earth metal and aluminium is in group 13.",
+  "points": 2,
+  "translation_group": "e4ef0988-81c4-5bdd-bc33-9dc42271e31f"
+ }
+]

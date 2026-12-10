@@ -1,0 +1,298 @@
+[
+ {
+  "id": "322e15bc-f816-55ed-9875-cb47d3ccfd1b",
+  "subject_id": "kazakh_language",
+  "topic_id": "kzl_phonetics",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Жуан дауысты дыбысты көрсетіңіз.",
+  "options": [
+   "а",
+   "ә",
+   "і",
+   "ө"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Жуан дауыстылар: а, о, ұ, ы. Ал ә, е, ө, ү, і – жіңішке дауыстылар.",
+  "points": 1,
+  "translation_group": "63ab0556-74a9-5fe7-945d-3341be591f21"
+ },
+ {
+  "id": "8bf2fa88-adef-5d1d-a2fb-af239fd8dc91",
+  "subject_id": "kazakh_language",
+  "topic_id": "kzl_phonetics",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Сөздегі буындардың бірыңғай жуан не жіңішке болып келуін және қосымшалардың соған бейімделуін реттейтін заң қалай аталады?",
+  "options": [
+   "Ілгерінді ықпал",
+   "Кейінді ықпал",
+   "Үндестік заңы",
+   "Тасымал ережесі"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Үндестік заңы (сингармонизм) – қазақ тілінің негізгі фонетикалық заңы. Ол буын үндестігі мен дыбыс үндестігі болып бөлінеді.",
+  "points": 1,
+  "translation_group": "c94074d1-fe5e-5f4d-aa2b-7bc43c7324c0"
+ },
+ {
+  "id": "d072d1cb-b674-596e-90c0-f71f25737265",
+  "subject_id": "kazakh_language",
+  "topic_id": "kzl_phonetics",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "«Батыл» сөзінің синонимін табыңыз.",
+  "options": [
+   "қорқақ",
+   "өжет",
+   "жалқау",
+   "ақылды"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Батыл, өжет, ержүрек – мағынасы жақын сөздер (синонимдер). «Қорқақ» – антоним.",
+  "points": 1,
+  "translation_group": "ceca42eb-529a-5f45-8550-bc24ca83b000"
+ },
+ {
+  "id": "bf2983af-4cfa-5cfc-b497-89b04d55b743",
+  "subject_id": "kazakh_language",
+  "topic_id": "kzl_phonetics",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "«Ыстық» сөзінің антонимін табыңыз.",
+  "options": [
+   "жылы",
+   "күйдіргі",
+   "аптап",
+   "суық"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Антонимдер – мағынасы қарама-қарсы сөздер: ыстық – суық.",
+  "points": 1,
+  "translation_group": "60b74dff-c790-55f3-80a6-bad36ce25d88"
+ },
+ {
+  "id": "59945869-0d62-535d-87ee-cef04e9f05ed",
+  "subject_id": "kazakh_language",
+  "topic_id": "kzl_morphology",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Зат есім қандай сұрақтарға жауап береді?",
+  "options": [
+   "кім? не?",
+   "қандай? қай?",
+   "не істеді?",
+   "қанша? неше?"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Зат есім заттың атын білдіреді және кім? не? сұрақтарына жауап береді. Қандай? – сын есім, не істеді? – етістік, қанша? – сан есім сұрақтары.",
+  "points": 1,
+  "translation_group": "6cfaf76e-c009-5ce5-8858-f1956e826cda"
+ },
+ {
+  "id": "101bd6f9-e452-544f-829e-f844b233d50e",
+  "subject_id": "kazakh_language",
+  "topic_id": "kzl_morphology",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "«Үлкенірек» сөзі сын есімнің қай шырайында тұр?",
+  "options": [
+   "Жай шырай",
+   "Салыстырмалы шырай",
+   "Күшейтпелі шырай",
+   "Асырмалы шырай"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "-рақ/-рек, -ырақ/-ірек жұрнақтары салыстырмалы шырайды жасайды: үлкен → үлкенірек. Күшейтпелі шырай: үп-үлкен, ең үлкен.",
+  "points": 1,
+  "translation_group": "61eaccec-7b65-5bfd-8daa-1bce0148409a"
+ },
+ {
+  "id": "f1fb6d20-de21-5547-a2e2-09d679dd9a1f",
+  "subject_id": "kazakh_language",
+  "topic_id": "kzl_morphology",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Қазақ тілінде неше септік бар?",
+  "options": [
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Қазақ тілінде 7 септік бар: атау, ілік, барыс, табыс, жатыс, шығыс, көмектес.",
+  "points": 1,
+  "translation_group": "22312557-1135-5a95-8e70-16a5ccef25b1"
+ },
+ {
+  "id": "824e736a-b8f9-5a29-b14e-4928651c25b7",
+  "subject_id": "kazakh_language",
+  "topic_id": "kzl_morphology",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "«Мектепке» сөзі қай септікте тұр?",
+  "options": [
+   "Табыс септік",
+   "Жатыс септік",
+   "Шығыс септік",
+   "Барыс септік"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Барыс септігі кімге? неге? қайда? сұрақтарына жауап береді, жалғаулары -ға/-ге, -қа/-ке, -а/-е. Мектеп + ке → мектепке.",
+  "points": 1,
+  "translation_group": "624e2ca8-2f1f-5098-92c1-9ea75575d08e"
+ },
+ {
+  "id": "4125ea44-0578-5242-b990-1e607c3431be",
+  "subject_id": "kazakh_language",
+  "topic_id": "kzl_morphology",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "«Жаздым» етістігі қай шақта тұр?",
+  "options": [
+   "Өткен шақ",
+   "Осы шақ",
+   "Келер шақ",
+   "Ауыспалы келер шақ"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "-ды/-ді, -ты/-ті жұрнағы жедел өткен шақты жасайды: жаз + ды + м → жаздым.",
+  "points": 1,
+  "translation_group": "2b2787b4-dae4-5ac0-ae40-b100c712a39c"
+ },
+ {
+  "id": "1a09dae0-6675-5095-af8c-c05e2c15449a",
+  "subject_id": "kazakh_language",
+  "topic_id": "kzl_syntax",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Сөйлемнің қай мүшесі кім? не? сұрақтарына жауап беріп, іс-әрекетті орындаушыны білдіреді?",
+  "options": [
+   "Баяндауыш",
+   "Толықтауыш",
+   "Бастауыш",
+   "Пысықтауыш"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Бастауыш – сөйлемнің тұрлаулы мүшесі, кім? не? сұрақтарына жауап береді. Баяндауыш бастауыштың іс-әрекетін білдіреді.",
+  "points": 1,
+  "translation_group": "107ccf4f-eec1-5c2b-82c3-2aff0672dd22"
+ },
+ {
+  "id": "14757465-df8f-560c-adf3-0b281f0e3fca",
+  "subject_id": "kazakh_language",
+  "topic_id": "kzl_syntax",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Құрмалас сөйлемнің негізгі түрлері қайсы?",
+  "options": [
+   "Жай және жақты",
+   "Салалас және сабақтас",
+   "Толымды және толымсыз",
+   "Жақсыз және атаулы"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Құрмалас сөйлем салалас (тең дәрежелі жай сөйлемдер) және сабақтас (бағыныңқы мен басыңқы) болып бөлінеді.",
+  "points": 1,
+  "translation_group": "60153e8f-90fb-5d78-9d21-df34f5885f2d"
+ },
+ {
+  "id": "9f7304d0-1578-55d6-b1de-2728688eb425",
+  "subject_id": "kazakh_language",
+  "topic_id": "kzl_morphology",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "«Балалар» сөзіндегі «-лар» қосымшасы қалай аталады?",
+  "options": [
+   "Тәуелдік жалғау",
+   "Септік жалғау",
+   "Жіктік жалғау",
+   "Көптік жалғау"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "-лар/-лер, -дар/-дер, -тар/-тер – көптік жалғаулары, олар заттың көптігін білдіреді.",
+  "points": 1,
+  "translation_group": "b04ead10-62c4-5131-b6c4-49c5a2e705eb"
+ },
+ {
+  "id": "0030f103-f877-5dac-83e2-4941b77a0b49",
+  "subject_id": "kazakh_language",
+  "topic_id": "kzl_morphology",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "multiple",
+  "text": "Етістіктерді таңдаңыз (бірнеше дұрыс жауап).",
+  "options": [
+   "оқы",
+   "жаз",
+   "әдемі",
+   "үй"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "explanation": "Оқы, жаз – қимылды білдіреді, не істе? сұрағына жауап береді. «Әдемі» – сын есім, «үй» – зат есім.",
+  "points": 2,
+  "translation_group": "4ceb592e-3a0a-529b-bb36-cbe580b70f69"
+ },
+ {
+  "id": "d2cf6585-2ace-5e4e-8fc4-489506c31170",
+  "subject_id": "kazakh_language",
+  "topic_id": "kzl_morphology",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "multiple",
+  "text": "Қазақ тіліндегі септіктердің атауларын таңдаңыз (бірнеше дұрыс жауап).",
+  "options": [
+   "Атау септік",
+   "Ілік септік",
+   "Етістік септік",
+   "Шылау септік"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "explanation": "Атау және ілік – септік атаулары. Етістік – сөз табы, шылау – көмекші сөздер тобы; мұндай септіктер жоқ.",
+  "points": 2,
+  "translation_group": "022495c9-c78c-56f9-ad96-fafb21aa733c"
+ }
+]

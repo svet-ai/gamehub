@@ -1,0 +1,890 @@
+[
+ {
+  "id": "aeafa845-67dd-582a-9bd8-7b5bf99af444",
+  "subject_id": "informatics",
+  "topic_id": "inf_data",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "1 байтта неше бит бар?",
+  "options": [
+   "2",
+   "4",
+   "8",
+   "16"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "1 байт = 8 бит. 1 бит – ақпараттың ең кіші бірлігі (0 немесе 1).",
+  "points": 1,
+  "translation_group": "e7736c54-efb6-588e-b1cc-5b37cb78355c"
+ },
+ {
+  "id": "eb9a3c09-9540-5ac9-946a-4065f3b12a3f",
+  "subject_id": "informatics",
+  "topic_id": "inf_data",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Сколько битов в 1 байте?",
+  "options": [
+   "2",
+   "4",
+   "8",
+   "16"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "1 байт = 8 бит. Бит — наименьшая единица информации (0 или 1).",
+  "points": 1,
+  "translation_group": "e7736c54-efb6-588e-b1cc-5b37cb78355c"
+ },
+ {
+  "id": "65a50299-8248-5a05-86bb-013fac8473a9",
+  "subject_id": "informatics",
+  "topic_id": "inf_data",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "How many bits are in 1 byte?",
+  "options": [
+   "2",
+   "4",
+   "8",
+   "16"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "1 byte = 8 bits. A bit is the smallest unit of information (0 or 1).",
+  "points": 1,
+  "translation_group": "e7736c54-efb6-588e-b1cc-5b37cb78355c"
+ },
+ {
+  "id": "eb134b62-89c9-57e7-b4cc-52aee74b4160",
+  "subject_id": "informatics",
+  "topic_id": "inf_data",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "1011₂ екілік санын ондық санау жүйесіне аударыңыз.",
+  "options": [
+   "11",
+   "13",
+   "9",
+   "1011"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "1·2³ + 0·2² + 1·2¹ + 1·2⁰ = 8 + 0 + 2 + 1 = 11.",
+  "points": 1,
+  "translation_group": "bcf6178e-a8ab-5d52-b8af-b81d4355a092"
+ },
+ {
+  "id": "1ea84d2e-9eef-5272-b9a0-e2a0d14b36b7",
+  "subject_id": "informatics",
+  "topic_id": "inf_data",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Переведите двоичное число 1011₂ в десятичную систему.",
+  "options": [
+   "11",
+   "13",
+   "9",
+   "1011"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "1·2³ + 0·2² + 1·2¹ + 1·2⁰ = 8 + 0 + 2 + 1 = 11.",
+  "points": 1,
+  "translation_group": "bcf6178e-a8ab-5d52-b8af-b81d4355a092"
+ },
+ {
+  "id": "f6d6e630-e1c0-5706-b99f-3b8b460aebf6",
+  "subject_id": "informatics",
+  "topic_id": "inf_data",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Convert the binary number 1011₂ to decimal.",
+  "options": [
+   "11",
+   "13",
+   "9",
+   "1011"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "1·2³ + 0·2² + 1·2¹ + 1·2⁰ = 8 + 0 + 2 + 1 = 11.",
+  "points": 1,
+  "translation_group": "bcf6178e-a8ab-5d52-b8af-b81d4355a092"
+ },
+ {
+  "id": "e327eed0-2b9e-539e-9600-4a621e90a432",
+  "subject_id": "informatics",
+  "topic_id": "inf_data",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "255 ондық санын он алтылық санау жүйесінде жазыңыз.",
+  "options": [
+   "EF",
+   "FE",
+   "100",
+   "FF"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "255 = 15·16 + 15. Он алтылық жүйеде 15 – F, сондықтан 255 = FF₁₆.",
+  "points": 1,
+  "translation_group": "223736c6-12fe-53fa-be0f-a839af1ef7db"
+ },
+ {
+  "id": "de2d1fe6-03de-500c-bf94-01c805e66db6",
+  "subject_id": "informatics",
+  "topic_id": "inf_data",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Запишите десятичное число 255 в шестнадцатеричной системе.",
+  "options": [
+   "EF",
+   "FE",
+   "100",
+   "FF"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "255 = 15·16 + 15. В шестнадцатеричной системе 15 — это F, значит 255 = FF₁₆.",
+  "points": 1,
+  "translation_group": "223736c6-12fe-53fa-be0f-a839af1ef7db"
+ },
+ {
+  "id": "0187d5eb-8721-5c90-8fe9-cb7fa94598dc",
+  "subject_id": "informatics",
+  "topic_id": "inf_data",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Write the decimal number 255 in hexadecimal.",
+  "options": [
+   "EF",
+   "FE",
+   "100",
+   "FF"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "255 = 15·16 + 15, and 15 is F in hexadecimal, so 255 = FF₁₆.",
+  "points": 1,
+  "translation_group": "223736c6-12fe-53fa-be0f-a839af1ef7db"
+ },
+ {
+  "id": "4fd389ed-059f-5ae1-bb12-0b54712bd08f",
+  "subject_id": "informatics",
+  "topic_id": "inf_algorithms",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Python тілінде print(7 // 2) нәтижесі қандай?",
+  "options": [
+   "3.5",
+   "3",
+   "4",
+   "1"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "// операторы бүтін бөлуді орындайды: 7 // 2 = 3. Бөлудің қалдығын % береді: 7 % 2 = 1.",
+  "points": 1,
+  "translation_group": "6722e9e5-8801-5371-88d7-6767ef0e5ce5"
+ },
+ {
+  "id": "6f9a6b42-bee2-531e-b386-d1fa1f9349ef",
+  "subject_id": "informatics",
+  "topic_id": "inf_algorithms",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Что выведет print(7 // 2) в Python?",
+  "options": [
+   "3.5",
+   "3",
+   "4",
+   "1"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Оператор // выполняет целочисленное деление: 7 // 2 = 3. Остаток даёт %: 7 % 2 = 1.",
+  "points": 1,
+  "translation_group": "6722e9e5-8801-5371-88d7-6767ef0e5ce5"
+ },
+ {
+  "id": "22e62310-7f8a-5cb6-90b8-2ceac7ac5438",
+  "subject_id": "informatics",
+  "topic_id": "inf_algorithms",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "What does print(7 // 2) output in Python?",
+  "options": [
+   "3.5",
+   "3",
+   "4",
+   "1"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "The // operator performs floor division: 7 // 2 = 3. The remainder is given by %: 7 % 2 = 1.",
+  "points": 1,
+  "translation_group": "6722e9e5-8801-5371-88d7-6767ef0e5ce5"
+ },
+ {
+  "id": "8216c96a-e232-5588-9772-c3154b1e9350",
+  "subject_id": "informatics",
+  "topic_id": "inf_algorithms",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Python тілінде len(\"hello\") нәтижесі неге тең?",
+  "options": [
+   "4",
+   "6",
+   "5",
+   "0"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "len() жолдағы символдар санын қайтарады: h, e, l, l, o – 5 символ.",
+  "points": 1,
+  "translation_group": "acddf615-890c-5746-a006-02292b157c57"
+ },
+ {
+  "id": "a3492925-6837-577c-a1cc-f9ebc1837888",
+  "subject_id": "informatics",
+  "topic_id": "inf_algorithms",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Чему равно len(\"hello\") в Python?",
+  "options": [
+   "4",
+   "6",
+   "5",
+   "0"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "len() возвращает количество символов строки: h, e, l, l, o — 5 символов.",
+  "points": 1,
+  "translation_group": "acddf615-890c-5746-a006-02292b157c57"
+ },
+ {
+  "id": "ffc87e49-b663-55b4-bfbd-09b62088d056",
+  "subject_id": "informatics",
+  "topic_id": "inf_algorithms",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "What is len(\"hello\") in Python?",
+  "options": [
+   "4",
+   "6",
+   "5",
+   "0"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "len() returns the number of characters: h, e, l, l, o — 5 characters.",
+  "points": 1,
+  "translation_group": "acddf615-890c-5746-a006-02292b157c57"
+ },
+ {
+  "id": "1e1a604c-cf98-532a-9b4c-6bd2073c0641",
+  "subject_id": "informatics",
+  "topic_id": "inf_data",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "1 ЖӘНЕ 0 (логикалық көбейту, AND) өрнегінің мәні қандай?",
+  "options": [
+   "0",
+   "1",
+   "10",
+   "Анықталмаған"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Логикалық ЖӘНЕ екі операнд та 1 болғанда ғана 1 береді. 1 AND 0 = 0.",
+  "points": 1,
+  "translation_group": "46a0dd90-004b-5e34-9b9d-a90d5c45ca32"
+ },
+ {
+  "id": "302e68ab-9254-5e5f-b195-de62283272c8",
+  "subject_id": "informatics",
+  "topic_id": "inf_data",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Каково значение выражения 1 И 0 (логическое умножение, AND)?",
+  "options": [
+   "0",
+   "1",
+   "10",
+   "Не определено"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Логическое И даёт 1, только если оба операнда равны 1. 1 AND 0 = 0.",
+  "points": 1,
+  "translation_group": "46a0dd90-004b-5e34-9b9d-a90d5c45ca32"
+ },
+ {
+  "id": "db4db4ab-66ce-5166-892b-873ac750df62",
+  "subject_id": "informatics",
+  "topic_id": "inf_data",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "What is the value of 1 AND 0 (logical conjunction)?",
+  "options": [
+   "0",
+   "1",
+   "10",
+   "Undefined"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Logical AND gives 1 only when both operands are 1, so 1 AND 0 = 0.",
+  "points": 1,
+  "translation_group": "46a0dd90-004b-5e34-9b9d-a90d5c45ca32"
+ },
+ {
+  "id": "b6c128c9-49b4-53d7-ba0d-42f7216db72f",
+  "subject_id": "informatics",
+  "topic_id": "inf_algorithms",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Сұрыпталған массивтегі екілік (бинарлы) іздеудің уақыттық күрделілігі қандай?",
+  "options": [
+   "O(n)",
+   "O(n²)",
+   "O(1)",
+   "O(log n)"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Әр қадамда іздеу аймағы екі есе қысқарады, сондықтан қадамдар саны log₂ n-ге пропорционал.",
+  "points": 1,
+  "translation_group": "3276a12c-843b-5443-bfa2-0a915f1fcf01"
+ },
+ {
+  "id": "a38052bb-c75b-5eeb-9421-4c1dd1894a8a",
+  "subject_id": "informatics",
+  "topic_id": "inf_algorithms",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Какова временная сложность двоичного (бинарного) поиска в отсортированном массиве?",
+  "options": [
+   "O(n)",
+   "O(n²)",
+   "O(1)",
+   "O(log n)"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "На каждом шаге область поиска уменьшается вдвое, поэтому число шагов пропорционально log₂ n.",
+  "points": 1,
+  "translation_group": "3276a12c-843b-5443-bfa2-0a915f1fcf01"
+ },
+ {
+  "id": "87ccae01-b47d-513f-a682-19694d9bf1c7",
+  "subject_id": "informatics",
+  "topic_id": "inf_algorithms",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "What is the time complexity of binary search in a sorted array?",
+  "options": [
+   "O(n)",
+   "O(n²)",
+   "O(1)",
+   "O(log n)"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Each step halves the search range, so the number of steps is proportional to log₂ n.",
+  "points": 1,
+  "translation_group": "3276a12c-843b-5443-bfa2-0a915f1fcf01"
+ },
+ {
+  "id": "c8100431-684d-5373-bd55-74374c907d95",
+  "subject_id": "informatics",
+  "topic_id": "inf_systems",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Веб-беттерді жіберу үшін қолданылатын хаттама қайсы?",
+  "options": [
+   "FTP",
+   "HTTP",
+   "SMTP",
+   "POP3"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "HTTP (HTTPS) – гипермәтін беру хаттамасы, веб-беттер осы арқылы жүктеледі. SMTP мен POP3 – пошта, FTP – файл тасымалдау хаттамалары.",
+  "points": 1,
+  "translation_group": "24295877-1d6c-5b11-8ff5-53c9f2b34fa3"
+ },
+ {
+  "id": "a24ab133-1fa3-5362-b329-ded713863d98",
+  "subject_id": "informatics",
+  "topic_id": "inf_systems",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Какой протокол используется для передачи веб-страниц?",
+  "options": [
+   "FTP",
+   "HTTP",
+   "SMTP",
+   "POP3"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "HTTP (HTTPS) — протокол передачи гипертекста, по нему загружаются веб-страницы. SMTP и POP3 — почтовые протоколы, FTP — передача файлов.",
+  "points": 1,
+  "translation_group": "24295877-1d6c-5b11-8ff5-53c9f2b34fa3"
+ },
+ {
+  "id": "6c0e6760-52c0-5a24-b139-e03679a66608",
+  "subject_id": "informatics",
+  "topic_id": "inf_systems",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Which protocol is used to transfer web pages?",
+  "options": [
+   "FTP",
+   "HTTP",
+   "SMTP",
+   "POP3"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "HTTP (HTTPS) is the Hypertext Transfer Protocol used for web pages. SMTP and POP3 are mail protocols and FTP transfers files.",
+  "points": 1,
+  "translation_group": "24295877-1d6c-5b11-8ff5-53c9f2b34fa3"
+ },
+ {
+  "id": "47acdc87-a13d-5833-873c-3e358dc1121e",
+  "subject_id": "informatics",
+  "topic_id": "inf_systems",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Деректер қорынан деректерді алу үшін қолданылатын SQL командасы қайсы?",
+  "options": [
+   "INSERT",
+   "UPDATE",
+   "SELECT",
+   "DELETE"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "SELECT кестеден жазбаларды таңдап алады. INSERT – қосу, UPDATE – өзгерту, DELETE – жою.",
+  "points": 1,
+  "translation_group": "e919b6c7-4756-5968-970c-3bfae977c1de"
+ },
+ {
+  "id": "f1f97b86-7a63-5b31-86df-2b3c0f02111e",
+  "subject_id": "informatics",
+  "topic_id": "inf_systems",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Какая команда SQL используется для выборки данных из базы?",
+  "options": [
+   "INSERT",
+   "UPDATE",
+   "SELECT",
+   "DELETE"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "SELECT выбирает записи из таблицы. INSERT — добавление, UPDATE — изменение, DELETE — удаление.",
+  "points": 1,
+  "translation_group": "e919b6c7-4756-5968-970c-3bfae977c1de"
+ },
+ {
+  "id": "40e638a5-d882-5041-8f87-b7a7a48b7cba",
+  "subject_id": "informatics",
+  "topic_id": "inf_systems",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Which SQL command is used to retrieve data from a database?",
+  "options": [
+   "INSERT",
+   "UPDATE",
+   "SELECT",
+   "DELETE"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "SELECT retrieves rows from a table. INSERT adds, UPDATE changes and DELETE removes data.",
+  "points": 1,
+  "translation_group": "e919b6c7-4756-5968-970c-3bfae977c1de"
+ },
+ {
+  "id": "660c0615-8c3f-5840-ba2a-ad91762d2003",
+  "subject_id": "informatics",
+  "topic_id": "inf_systems",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Компьютердің қай құрылғысы бағдарлама командаларын орындайды?",
+  "options": [
+   "Орталық процессор",
+   "Монитор",
+   "Қатқыл диск",
+   "Пернетақта"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Орталық процессор (CPU) бағдарлама командаларын орындап, деректерді өңдейді. Қатқыл диск – сақтау, монитор – шығару, пернетақта – енгізу құрылғысы.",
+  "points": 1,
+  "translation_group": "56ec761a-3e18-5c7f-829d-88a506b7af33"
+ },
+ {
+  "id": "91e70520-8ca4-5d60-a9f6-aea2ccb87b91",
+  "subject_id": "informatics",
+  "topic_id": "inf_systems",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Какое устройство компьютера выполняет команды программ?",
+  "options": [
+   "Центральный процессор",
+   "Монитор",
+   "Жёсткий диск",
+   "Клавиатура"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Центральный процессор (CPU) выполняет команды и обрабатывает данные. Жёсткий диск хранит, монитор выводит, клавиатура вводит данные.",
+  "points": 1,
+  "translation_group": "56ec761a-3e18-5c7f-829d-88a506b7af33"
+ },
+ {
+  "id": "c9a995c2-7a13-55b0-988e-82bd8bf2b5a7",
+  "subject_id": "informatics",
+  "topic_id": "inf_systems",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Which computer component executes program instructions?",
+  "options": [
+   "Central processing unit",
+   "Monitor",
+   "Hard disk",
+   "Keyboard"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "The CPU executes instructions and processes data. The hard disk stores, the monitor outputs and the keyboard inputs data.",
+  "points": 1,
+  "translation_group": "56ec761a-3e18-5c7f-829d-88a506b7af33"
+ },
+ {
+  "id": "97c90b28-4b35-5446-89d0-7fe5f3c9c329",
+  "subject_id": "informatics",
+  "topic_id": "inf_algorithms",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Python тілінде for i in range(1, 5): циклі неше рет орындалады?",
+  "options": [
+   "5",
+   "4",
+   "6",
+   "3"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "range(1, 5) 1, 2, 3, 4 мәндерін береді – соңғы шекара кірмейді. Демек, цикл 4 рет орындалады.",
+  "points": 1,
+  "translation_group": "0f483c7b-faf2-5034-a411-34f72461de4f"
+ },
+ {
+  "id": "9d26825c-fb44-5380-9f02-ffd940424989",
+  "subject_id": "informatics",
+  "topic_id": "inf_algorithms",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Сколько раз выполнится цикл for i in range(1, 5): в Python?",
+  "options": [
+   "5",
+   "4",
+   "6",
+   "3"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "range(1, 5) даёт 1, 2, 3, 4 — правая граница не включается. Цикл выполнится 4 раза.",
+  "points": 1,
+  "translation_group": "0f483c7b-faf2-5034-a411-34f72461de4f"
+ },
+ {
+  "id": "2ab90c73-61a0-5b81-9b55-a8c7e116e469",
+  "subject_id": "informatics",
+  "topic_id": "inf_algorithms",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "How many times does the loop for i in range(1, 5): run in Python?",
+  "options": [
+   "5",
+   "4",
+   "6",
+   "3"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "range(1, 5) yields 1, 2, 3, 4 — the upper bound is excluded — so the loop runs 4 times.",
+  "points": 1,
+  "translation_group": "0f483c7b-faf2-5034-a411-34f72461de4f"
+ },
+ {
+  "id": "748554bc-b9f4-56d4-95c1-24ba0cae205b",
+  "subject_id": "informatics",
+  "topic_id": "inf_systems",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "IPv4 адресінің ұзындығы неше бит?",
+  "options": [
+   "8 бит",
+   "64 бит",
+   "128 бит",
+   "32 бит"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "IPv4 адресі 32 биттен тұрады (мысалы, 192.168.0.1 – әрқайсысы 8 биттен төрт сан). IPv6 – 128 бит.",
+  "points": 1,
+  "translation_group": "156553b9-af99-5d8b-be7b-31ee0b886630"
+ },
+ {
+  "id": "b7b80abc-9e65-554e-be1b-03e01166f1c3",
+  "subject_id": "informatics",
+  "topic_id": "inf_systems",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Какова длина адреса IPv4 в битах?",
+  "options": [
+   "8 бит",
+   "64 бита",
+   "128 бит",
+   "32 бита"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Адрес IPv4 состоит из 32 бит (например, 192.168.0.1 — четыре числа по 8 бит). IPv6 — 128 бит.",
+  "points": 1,
+  "translation_group": "156553b9-af99-5d8b-be7b-31ee0b886630"
+ },
+ {
+  "id": "69a264ef-0777-568c-a538-bc8d6744fc7e",
+  "subject_id": "informatics",
+  "topic_id": "inf_systems",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "How many bits long is an IPv4 address?",
+  "options": [
+   "8 bits",
+   "64 bits",
+   "128 bits",
+   "32 bits"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "An IPv4 address has 32 bits (e.g. 192.168.0.1 — four 8-bit numbers). IPv6 uses 128 bits.",
+  "points": 1,
+  "translation_group": "156553b9-af99-5d8b-be7b-31ee0b886630"
+ },
+ {
+  "id": "a0676053-fa44-5a06-851d-21bb441a3bb5",
+  "subject_id": "informatics",
+  "topic_id": "inf_systems",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "multiple",
+  "text": "Ақпаратты енгізу құрылғыларын таңдаңыз (бірнеше дұрыс жауап).",
+  "options": [
+   "Пернетақта",
+   "Тінтуір",
+   "Монитор",
+   "Принтер"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "explanation": "Пернетақта мен тінтуір компьютерге ақпарат енгізеді. Монитор мен принтер – шығару құрылғылары.",
+  "points": 2,
+  "translation_group": "0376fd0e-52bb-50d6-ad93-2be4efef8c9c"
+ },
+ {
+  "id": "f1fd6d21-51ab-57b6-8804-f9ae0f39d94d",
+  "subject_id": "informatics",
+  "topic_id": "inf_systems",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "multiple",
+  "text": "Выберите устройства ввода информации (несколько правильных ответов).",
+  "options": [
+   "Клавиатура",
+   "Мышь",
+   "Монитор",
+   "Принтер"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "explanation": "Клавиатура и мышь вводят информацию в компьютер. Монитор и принтер — устройства вывода.",
+  "points": 2,
+  "translation_group": "0376fd0e-52bb-50d6-ad93-2be4efef8c9c"
+ },
+ {
+  "id": "d20d4542-8018-58ff-ab4f-5451b3405981",
+  "subject_id": "informatics",
+  "topic_id": "inf_systems",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "multiple",
+  "text": "Select the input devices (more than one answer is correct).",
+  "options": [
+   "Keyboard",
+   "Mouse",
+   "Monitor",
+   "Printer"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "explanation": "The keyboard and mouse send data into the computer. The monitor and printer are output devices.",
+  "points": 2,
+  "translation_group": "0376fd0e-52bb-50d6-ad93-2be4efef8c9c"
+ },
+ {
+  "id": "81305cb4-e7de-5d3d-b094-eae130ef1546",
+  "subject_id": "informatics",
+  "topic_id": "inf_algorithms",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "multiple",
+  "text": "Python тілінің кірістірілген (built-in) деректер типтерін таңдаңыз (бірнеше дұрыс жауап).",
+  "options": [
+   "list",
+   "tuple",
+   "record",
+   "pointer"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "explanation": "list (тізім) және tuple (кортеж) – Python-ның кірістірілген типтері. Python-да record және pointer деген кірістірілген типтер жоқ.",
+  "points": 2,
+  "translation_group": "12cdc0d2-3ded-5a46-b862-7d0f2879f032"
+ },
+ {
+  "id": "8a8cbc8f-6873-58be-8f0d-1b0607c6059a",
+  "subject_id": "informatics",
+  "topic_id": "inf_algorithms",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "multiple",
+  "text": "Выберите встроенные (built-in) типы данных Python (несколько правильных ответов).",
+  "options": [
+   "list",
+   "tuple",
+   "record",
+   "pointer"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "explanation": "list (список) и tuple (кортеж) — встроенные типы Python. Встроенных типов record и pointer в Python нет.",
+  "points": 2,
+  "translation_group": "12cdc0d2-3ded-5a46-b862-7d0f2879f032"
+ },
+ {
+  "id": "267ec5d8-84bc-5110-baa2-c63146a9b0da",
+  "subject_id": "informatics",
+  "topic_id": "inf_algorithms",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "multiple",
+  "text": "Select Python's built-in data types (more than one answer is correct).",
+  "options": [
+   "list",
+   "tuple",
+   "record",
+   "pointer"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "explanation": "list and tuple are built-in Python types. Python has no built-in record or pointer types.",
+  "points": 2,
+  "translation_group": "12cdc0d2-3ded-5a46-b862-7d0f2879f032"
+ }
+]

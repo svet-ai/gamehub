@@ -1,0 +1,893 @@
+[
+ {
+  "id": "d7cb7798-dfc2-507d-9657-79fec8249a96",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Қазақстан Республикасында ең жоғары заңды күші бар құжат қайсы?",
+  "options": [
+   "Азаматтық кодекс",
+   "Конституция",
+   "Президент жарлығы",
+   "Үкімет қаулысы"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Конституцияның 4-бабына сәйкес Конституция ең жоғары заңды күшке ие және республиканың бүкіл аумағында тікелей қолданылады.",
+  "points": 1,
+  "translation_group": "723c8543-ced2-5274-a461-a14185e4ba9d"
+ },
+ {
+  "id": "0c7a58a5-2436-59e8-b3bd-d527674c6b26",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Какой документ имеет высшую юридическую силу в Республике Казахстан?",
+  "options": [
+   "Гражданский кодекс",
+   "Конституция",
+   "Указ Президента",
+   "Постановление Правительства"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Согласно статье 4 Конституции, Конституция имеет высшую юридическую силу и прямое действие на всей территории республики.",
+  "points": 1,
+  "translation_group": "723c8543-ced2-5274-a461-a14185e4ba9d"
+ },
+ {
+  "id": "c6677b38-856d-5443-bd17-f6da6fa78032",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Which document has the highest legal force in the Republic of Kazakhstan?",
+  "options": [
+   "The Civil Code",
+   "The Constitution",
+   "A Presidential decree",
+   "A Government resolution"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Under Article 4, the Constitution has the highest legal force and direct effect throughout the republic.",
+  "points": 1,
+  "translation_group": "723c8543-ced2-5274-a461-a14185e4ba9d"
+ },
+ {
+  "id": "cd7d3a07-55ab-59e0-8ad2-b5c7c79f4277",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Қазақстан Республикасының мемлекет басшысы кім?",
+  "options": [
+   "Президент",
+   "Премьер-Министр",
+   "Сенат Төрағасы",
+   "Мәжіліс Төрағасы"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Конституцияның 40-бабы бойынша Президент – мемлекет басшысы, ішкі және сыртқы саясаттың негізгі бағыттарын айқындайтын ең жоғары лауазымды тұлға.",
+  "points": 1,
+  "translation_group": "877ef9e4-3a2c-5325-a6ae-ee78650b1663"
+ },
+ {
+  "id": "b7ba7018-0ee9-58a1-b072-6ab7615cd963",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Кто является главой государства в Республике Казахстан?",
+  "options": [
+   "Президент",
+   "Премьер-Министр",
+   "Председатель Сената",
+   "Председатель Мажилиса"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Согласно статье 40 Конституции, Президент — глава государства, высшее должностное лицо, определяющее основные направления внутренней и внешней политики.",
+  "points": 1,
+  "translation_group": "877ef9e4-3a2c-5325-a6ae-ee78650b1663"
+ },
+ {
+  "id": "4dc85a9a-977e-52fa-a471-a541c7ccfd17",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Who is the head of state of the Republic of Kazakhstan?",
+  "options": [
+   "The President",
+   "The Prime Minister",
+   "The Chair of the Senate",
+   "The Chair of the Mazhilis"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Under Article 40, the President is the head of state and the highest official, who sets the main directions of domestic and foreign policy.",
+  "points": 1,
+  "translation_group": "877ef9e4-3a2c-5325-a6ae-ee78650b1663"
+ },
+ {
+  "id": "aee75b5f-c338-5e85-8955-fc415bbfb867",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "2022 жылғы конституциялық өзгерістерден кейін ҚР Президенті қандай мерзімге сайланады?",
+  "options": [
+   "5 жылға, екі мерзімге дейін",
+   "7 жылға, екі мерзімге дейін",
+   "7 жылға, қайта сайлану құқығынсыз бір мерзімге",
+   "6 жылға, бір мерзімге"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "2022 жылғы референдумнан кейін Президент 7 жылға сайланады және бір адам қайтадан сайлана алмайды.",
+  "points": 1,
+  "translation_group": "84dc9339-5040-5600-96f1-fd2eebeba9bb"
+ },
+ {
+  "id": "a79df67e-a8aa-58a3-b8a8-c5d9bd3a93da",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "На какой срок избирается Президент РК после конституционных изменений 2022 года?",
+  "options": [
+   "На 5 лет, не более двух сроков",
+   "На 7 лет, не более двух сроков",
+   "На 7 лет, на один срок без права переизбрания",
+   "На 6 лет, на один срок"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "После референдума 2022 года Президент избирается на 7 лет, и одно и то же лицо не может быть избрано повторно.",
+  "points": 1,
+  "translation_group": "84dc9339-5040-5600-96f1-fd2eebeba9bb"
+ },
+ {
+  "id": "ef733c3c-2488-57ce-8bd8-621397c1c701",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "After the 2022 constitutional amendments, for what term is the President of Kazakhstan elected?",
+  "options": [
+   "5 years, up to two terms",
+   "7 years, up to two terms",
+   "7 years, a single term with no re-election",
+   "6 years, a single term"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Since the 2022 referendum the President is elected for 7 years, and the same person cannot be re-elected.",
+  "points": 1,
+  "translation_group": "84dc9339-5040-5600-96f1-fd2eebeba9bb"
+ },
+ {
+  "id": "29dbe642-020d-5679-a13b-42c7512fb3c1",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "ҚР Парламенті қандай палаталардан тұрады?",
+  "options": [
+   "Үкімет пен Сенаттан",
+   "Мәжіліс пен Жоғарғы Соттан",
+   "Конституциялық Сот пен Сенаттан",
+   "Сенат пен Мәжілістен"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Парламент – заң шығарушы билікті жүзеге асыратын ең жоғары өкілді орган; ол екі палатадан – Сенат пен Мәжілістен тұрады.",
+  "points": 1,
+  "translation_group": "dd9c8359-f22e-5543-b47b-48908bf0d92d"
+ },
+ {
+  "id": "31254954-8702-5c2d-be82-3a30b47176d5",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Из каких палат состоит Парламент РК?",
+  "options": [
+   "Из Правительства и Сената",
+   "Из Мажилиса и Верховного Суда",
+   "Из Конституционного Суда и Сената",
+   "Из Сената и Мажилиса"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Парламент — высший представительный орган, осуществляющий законодательную власть; он состоит из двух палат: Сената и Мажилиса.",
+  "points": 1,
+  "translation_group": "dd9c8359-f22e-5543-b47b-48908bf0d92d"
+ },
+ {
+  "id": "c33bbb4a-8344-5a3d-9b93-b66b2c7153fa",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Which chambers make up the Parliament of Kazakhstan?",
+  "options": [
+   "The Government and the Senate",
+   "The Mazhilis and the Supreme Court",
+   "The Constitutional Court and the Senate",
+   "The Senate and the Mazhilis"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Parliament is the highest representative body exercising legislative power; it has two chambers, the Senate and the Mazhilis.",
+  "points": 1,
+  "translation_group": "dd9c8359-f22e-5543-b47b-48908bf0d92d"
+ },
+ {
+  "id": "794cf0fe-c2d4-5bfd-b9e7-d3cffdb3b6e4",
+  "subject_id": "law",
+  "topic_id": "law_civil_family",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Азаматтық кодекс бойынша азаматтың толық әрекет қабілеттілігі жалпы ереже бойынша неше жастан басталады?",
+  "options": [
+   "16 жастан",
+   "18 жастан",
+   "14 жастан",
+   "21 жастан"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Толық әрекет қабілеттілік кәмелетке толғанда, яғни 18 жастан туындайды (АК 17-бап). Некеге тұру немесе эмансипация кезінде ерте туындауы мүмкін.",
+  "points": 1,
+  "translation_group": "0dfad9d3-72fd-5356-a037-6295d15c8ab3"
+ },
+ {
+  "id": "2e029a1b-4379-5d63-867a-943adaa4d61d",
+  "subject_id": "law",
+  "topic_id": "law_civil_family",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "С какого возраста по общему правилу наступает полная дееспособность гражданина по Гражданскому кодексу?",
+  "options": [
+   "С 16 лет",
+   "С 18 лет",
+   "С 14 лет",
+   "С 21 года"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Полная дееспособность возникает с совершеннолетием, то есть с 18 лет (ст. 17 ГК). Раньше — при вступлении в брак или эмансипации.",
+  "points": 1,
+  "translation_group": "0dfad9d3-72fd-5356-a037-6295d15c8ab3"
+ },
+ {
+  "id": "4320b815-15e8-5364-b457-e294aca3783b",
+  "subject_id": "law",
+  "topic_id": "law_civil_family",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Under the Civil Code, at what age does full legal capacity generally begin?",
+  "options": [
+   "16",
+   "18",
+   "14",
+   "21"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Full legal capacity arises at majority, i.e. at 18 (Civil Code art. 17); it can arise earlier through marriage or emancipation.",
+  "points": 1,
+  "translation_group": "0dfad9d3-72fd-5356-a037-6295d15c8ab3"
+ },
+ {
+  "id": "ce7a6467-53d2-565a-889a-e1b132da1537",
+  "subject_id": "law",
+  "topic_id": "law_civil_family",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "ҚР-да жалпы ереже бойынша неке жасы неше жас?",
+  "options": [
+   "18 жас",
+   "16 жас",
+   "17 жас",
+   "20 жас"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "«Неке (ерлі-зайыптылық) және отбасы туралы» кодекске сәйкес неке жасы – 18. Дәлелді себептер болса, ол екі жылдан аспайтын мерзімге төмендетілуі мүмкін.",
+  "points": 1,
+  "translation_group": "78131192-f71c-54ab-ae63-97947a179c13"
+ },
+ {
+  "id": "be62827a-1804-525a-9ff3-4f7291f27d97",
+  "subject_id": "law",
+  "topic_id": "law_civil_family",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Каков по общему правилу брачный возраст в РК?",
+  "options": [
+   "18 лет",
+   "16 лет",
+   "17 лет",
+   "20 лет"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Согласно Кодексу «О браке (супружестве) и семье» брачный возраст — 18 лет; при уважительных причинах он может быть снижен не более чем на два года.",
+  "points": 1,
+  "translation_group": "78131192-f71c-54ab-ae63-97947a179c13"
+ },
+ {
+  "id": "7c218b94-defe-51cb-af78-f773573d6e54",
+  "subject_id": "law",
+  "topic_id": "law_civil_family",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "What is the general minimum marriage age in Kazakhstan?",
+  "options": [
+   "18",
+   "16",
+   "17",
+   "20"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Under the Code on Marriage and Family the marriage age is 18; for valid reasons it may be lowered by no more than two years.",
+  "points": 1,
+  "translation_group": "78131192-f71c-54ab-ae63-97947a179c13"
+ },
+ {
+  "id": "25dd168f-f0c1-5d94-94d8-dcd176b5bb87",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "ҚР-да Конституциялық Сот қай жылдан бастап жұмыс істей бастады (Конституциялық Кеңестің орнына)?",
+  "options": [
+   "1995 жылдан",
+   "2017 жылдан",
+   "2019 жылдан",
+   "2023 жылдан"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "2022 жылғы конституциялық реформа бойынша Конституциялық Кеңестің орнына құрылған Конституциялық Сот 2023 жылғы 1 қаңтардан жұмыс істейді.",
+  "points": 1,
+  "translation_group": "231d5710-2f29-5322-8db7-af3e0a8d4de1"
+ },
+ {
+  "id": "c3b2df2b-aa76-5666-b46c-24734db1da49",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "С какого года в РК работает Конституционный Суд (вместо Конституционного Совета)?",
+  "options": [
+   "С 1995 года",
+   "С 2017 года",
+   "С 2019 года",
+   "С 2023 года"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "По конституционной реформе 2022 года Конституционный Суд, созданный вместо Конституционного Совета, работает с 1 января 2023 года.",
+  "points": 1,
+  "translation_group": "231d5710-2f29-5322-8db7-af3e0a8d4de1"
+ },
+ {
+  "id": "be4b794c-7dfc-5dc8-8e17-55591218d31d",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Since which year has Kazakhstan's Constitutional Court (replacing the Constitutional Council) been operating?",
+  "options": [
+   "1995",
+   "2017",
+   "2019",
+   "2023"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Following the 2022 constitutional reform, the Constitutional Court replaced the Constitutional Council and has operated since 1 January 2023.",
+  "points": 1,
+  "translation_group": "231d5710-2f29-5322-8db7-af3e0a8d4de1"
+ },
+ {
+  "id": "7fd8579c-f465-51e7-8450-adb08569d8b6",
+  "subject_id": "law",
+  "topic_id": "law_labor_criminal",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "ҚР Еңбек кодексі бойынша қалыпты жұмыс уақыты аптасына қанша сағаттан аспауы тиіс?",
+  "options": [
+   "36 сағат",
+   "48 сағат",
+   "40 сағат",
+   "45 сағат"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Еңбек кодексіне сәйкес қалыпты жұмыс уақытының ұзақтығы аптасына 40 сағаттан аспайды. Кәмелетке толмағандар үшін қысқартылған уақыт белгіленген.",
+  "points": 1,
+  "translation_group": "f2c28259-b021-5152-8df0-85f49ed20389"
+ },
+ {
+  "id": "8369875e-2805-5434-86c0-005078ca91fe",
+  "subject_id": "law",
+  "topic_id": "law_labor_criminal",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Сколько часов в неделю не должно превышать нормальное рабочее время по Трудовому кодексу РК?",
+  "options": [
+   "36 часов",
+   "48 часов",
+   "40 часов",
+   "45 часов"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "По Трудовому кодексу нормальная продолжительность рабочего времени не превышает 40 часов в неделю; для несовершеннолетних установлено сокращённое время.",
+  "points": 1,
+  "translation_group": "f2c28259-b021-5152-8df0-85f49ed20389"
+ },
+ {
+  "id": "2906a85b-86bd-5d6f-bb6f-0f6694db8085",
+  "subject_id": "law",
+  "topic_id": "law_labor_criminal",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Under Kazakhstan's Labour Code, normal working time must not exceed how many hours per week?",
+  "options": [
+   "36 hours",
+   "48 hours",
+   "40 hours",
+   "45 hours"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "The Labour Code limits normal working time to 40 hours per week; shorter hours apply to minors.",
+  "points": 1,
+  "translation_group": "f2c28259-b021-5152-8df0-85f49ed20389"
+ },
+ {
+  "id": "60c46e56-570d-5714-9225-6f5b77f91620",
+  "subject_id": "law",
+  "topic_id": "law_labor_criminal",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "ҚР Қылмыстық кодексі бойынша қылмыстық жауаптылық жалпы ереже бойынша неше жастан басталады?",
+  "options": [
+   "14 жастан",
+   "16 жастан",
+   "18 жастан",
+   "12 жастан"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Жалпы ереже бойынша қылмыстық жауаптылық 16 жастан басталады; кейбір ауыр қылмыстар (мысалы, кісі өлтіру, ұрлық) үшін – 14 жастан (ҚК 15-бап).",
+  "points": 1,
+  "translation_group": "18c2ce13-9f03-5f78-9672-644e578a9563"
+ },
+ {
+  "id": "9a33c4d1-dc9b-51fe-8a86-38a5c9944dc5",
+  "subject_id": "law",
+  "topic_id": "law_labor_criminal",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "С какого возраста по общему правилу наступает уголовная ответственность по УК РК?",
+  "options": [
+   "С 14 лет",
+   "С 16 лет",
+   "С 18 лет",
+   "С 12 лет"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "По общему правилу уголовная ответственность наступает с 16 лет; за ряд тяжких преступлений (например, убийство, кража) — с 14 лет (ст. 15 УК).",
+  "points": 1,
+  "translation_group": "18c2ce13-9f03-5f78-9672-644e578a9563"
+ },
+ {
+  "id": "5871911b-3481-5ddf-902d-5812ea300943",
+  "subject_id": "law",
+  "topic_id": "law_labor_criminal",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Under Kazakhstan's Criminal Code, at what age does criminal liability generally begin?",
+  "options": [
+   "14",
+   "16",
+   "18",
+   "12"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Criminal liability generally starts at 16; for certain serious crimes (e.g. murder, theft) it starts at 14 (Criminal Code art. 15).",
+  "points": 1,
+  "translation_group": "18c2ce13-9f03-5f78-9672-644e578a9563"
+ },
+ {
+  "id": "39680418-26fa-532f-a6c5-c92568e983b8",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Конституция бойынша ҚР-дағы мемлекеттік тіл қайсы?",
+  "options": [
+   "Қазақ тілі",
+   "Орыс тілі",
+   "Ағылшын тілі",
+   "Қазақ және орыс тілдері"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Конституцияның 7-бабы: мемлекеттік тіл – қазақ тілі. Мемлекеттік ұйымдарда орыс тілі қазақ тілімен тең ресми қолданылады.",
+  "points": 1,
+  "translation_group": "19ecc097-3420-5a0f-a85c-1916795804da"
+ },
+ {
+  "id": "df7f8bf5-9ff4-5722-956b-8c43a568861f",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Какой язык является государственным в РК согласно Конституции?",
+  "options": [
+   "Казахский язык",
+   "Русский язык",
+   "Английский язык",
+   "Казахский и русский языки"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Статья 7 Конституции: государственный язык — казахский. В государственных организациях наравне с казахским официально употребляется русский язык.",
+  "points": 1,
+  "translation_group": "19ecc097-3420-5a0f-a85c-1916795804da"
+ },
+ {
+  "id": "2614c395-eee3-5527-8ebe-ff01c8ee3ea1",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "According to the Constitution, what is the state language of Kazakhstan?",
+  "options": [
+   "Kazakh",
+   "Russian",
+   "English",
+   "Kazakh and Russian"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Article 7: the state language is Kazakh. Russian is officially used on an equal basis with Kazakh in state organisations.",
+  "points": 1,
+  "translation_group": "19ecc097-3420-5a0f-a85c-1916795804da"
+ },
+ {
+  "id": "721618b4-dd04-5989-b960-9b06a893d98e",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "ҚР азаматы сайлауда дауыс беру құқығына неше жастан ие болады?",
+  "options": [
+   "16 жастан",
+   "21 жастан",
+   "18 жастан",
+   "25 жастан"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Конституцияның 33-бабына сәйкес 18 жасқа толған азаматтар сайлауға және сайлануға қатысуға құқылы (лауазымға байланысты қосымша талаптар болуы мүмкін).",
+  "points": 1,
+  "translation_group": "3e50f40a-d983-51f6-a48a-3b8ac0378287"
+ },
+ {
+  "id": "a073f65f-866b-5569-b0dd-05eea99fcc13",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "С какого возраста гражданин РК имеет право голосовать на выборах?",
+  "options": [
+   "С 16 лет",
+   "С 21 года",
+   "С 18 лет",
+   "С 25 лет"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Согласно статье 33 Конституции, граждане, достигшие 18 лет, вправе избирать (для отдельных выборных должностей действуют дополнительные требования).",
+  "points": 1,
+  "translation_group": "3e50f40a-d983-51f6-a48a-3b8ac0378287"
+ },
+ {
+  "id": "4b79657b-e3fc-5c0d-bd6a-3ace35510df3",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "At what age does a citizen of Kazakhstan gain the right to vote?",
+  "options": [
+   "16",
+   "21",
+   "18",
+   "25"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Under Article 33, citizens aged 18 have the right to vote (some elected offices have extra requirements).",
+  "points": 1,
+  "translation_group": "3e50f40a-d983-51f6-a48a-3b8ac0378287"
+ },
+ {
+  "id": "c415b8cb-8941-5165-9e3b-a3d3cf4f251e",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "ҚР Парламенті Мәжілісі депутаттарының өкілеттік мерзімі қанша?",
+  "options": [
+   "4 жыл",
+   "6 жыл",
+   "7 жыл",
+   "5 жыл"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Мәжіліс депутаттарының өкілеттік мерзімі – 5 жыл, Сенат депутаттарынікі – 6 жыл.",
+  "points": 1,
+  "translation_group": "8968367b-a07f-5a6b-8c9c-4060ef59264e"
+ },
+ {
+  "id": "bf0efcec-7160-5e74-8c6d-eeea43c5e366",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Каков срок полномочий депутатов Мажилиса Парламента РК?",
+  "options": [
+   "4 года",
+   "6 лет",
+   "7 лет",
+   "5 лет"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Срок полномочий депутатов Мажилиса — 5 лет, депутатов Сената — 6 лет.",
+  "points": 1,
+  "translation_group": "8968367b-a07f-5a6b-8c9c-4060ef59264e"
+ },
+ {
+  "id": "cc5dacb2-c379-57cf-94a7-b67a56170e25",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "What is the term of office of deputies of the Mazhilis?",
+  "options": [
+   "4 years",
+   "6 years",
+   "7 years",
+   "5 years"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Mazhilis deputies serve 5 years; Senate deputies serve 6 years.",
+  "points": 1,
+  "translation_group": "8968367b-a07f-5a6b-8c9c-4060ef59264e"
+ },
+ {
+  "id": "d933f7b9-ba60-51ec-94b8-125e7e45fd43",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "multiple",
+  "text": "Конституция бойынша мемлекеттік биліктің тармақтарын таңдаңыз (бірнеше дұрыс жауап).",
+  "options": [
+   "Заң шығарушы",
+   "Атқарушы",
+   "Сот",
+   "Бұқаралық ақпарат құралдары"
+  ],
+  "correct": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "Конституцияның 3-бабы бойынша мемлекеттік билік заң шығарушы, атқарушы және сот тармақтарына бөлінеді. БАҚ билік тармағы емес.",
+  "points": 2,
+  "translation_group": "18747c82-bd09-59be-9aa3-292ea4955aa9"
+ },
+ {
+  "id": "5506a8de-b326-50f0-8d0d-1bbc46da6ce0",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "multiple",
+  "text": "Выберите ветви государственной власти по Конституции (несколько правильных ответов).",
+  "options": [
+   "Законодательная",
+   "Исполнительная",
+   "Судебная",
+   "Средства массовой информации"
+  ],
+  "correct": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "По статье 3 Конституции государственная власть разделяется на законодательную, исполнительную и судебную ветви. СМИ ветвью власти не являются.",
+  "points": 2,
+  "translation_group": "18747c82-bd09-59be-9aa3-292ea4955aa9"
+ },
+ {
+  "id": "70ea98ae-d1e4-57a0-b988-1c0b72e13f3f",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "multiple",
+  "text": "Select the branches of state power under the Constitution (more than one answer is correct).",
+  "options": [
+   "Legislative",
+   "Executive",
+   "Judicial",
+   "Mass media"
+  ],
+  "correct": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "Under Article 3, state power is divided into legislative, executive and judicial branches. The media are not a branch of power.",
+  "points": 2,
+  "translation_group": "18747c82-bd09-59be-9aa3-292ea4955aa9"
+ },
+ {
+  "id": "0972a02d-158f-5a4d-8566-b8ee3d0a9f0e",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "multiple",
+  "text": "ҚР Парламентінің құрамына кіретін органдарды таңдаңыз (бірнеше дұрыс жауап).",
+  "options": [
+   "Сенат",
+   "Мәжіліс",
+   "Үкімет",
+   "Конституциялық Сот"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "explanation": "Парламент Сенат пен Мәжілістен тұрады. Үкімет – атқарушы билік органы, Конституциялық Сот – Парламентке кірмейтін дербес орган.",
+  "points": 2,
+  "translation_group": "d56c6e21-cce5-579a-801b-b815d2d75116"
+ },
+ {
+  "id": "cec372ac-c6eb-5a12-b00e-8918649b474e",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "multiple",
+  "text": "Выберите органы, входящие в состав Парламента РК (несколько правильных ответов).",
+  "options": [
+   "Сенат",
+   "Мажилис",
+   "Правительство",
+   "Конституционный Суд"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "explanation": "Парламент состоит из Сената и Мажилиса. Правительство — орган исполнительной власти, Конституционный Суд — самостоятельный орган вне Парламента.",
+  "points": 2,
+  "translation_group": "d56c6e21-cce5-579a-801b-b815d2d75116"
+ },
+ {
+  "id": "e9020bcc-12a4-5089-9978-1eca14c67ee2",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "multiple",
+  "text": "Select the bodies that form the Parliament of Kazakhstan (more than one answer is correct).",
+  "options": [
+   "Senate",
+   "Mazhilis",
+   "Government",
+   "Constitutional Court"
+  ],
+  "correct": [
+   0,
+   1
+  ],
+  "explanation": "Parliament consists of the Senate and the Mazhilis. The Government is the executive and the Constitutional Court is an independent body outside Parliament.",
+  "points": 2,
+  "translation_group": "d56c6e21-cce5-579a-801b-b815d2d75116"
+ }
+]
