@@ -6,6 +6,7 @@ import 'package:material_ui/material_ui.dart';
 import 'l10n/strings.dart';
 import 'screens/auth/change_password_screen.dart';
 import 'screens/auth/login_screen.dart';
+import 'screens/auth/setup_admin_screen.dart';
 import 'screens/shell.dart';
 import 'state/app_state.dart';
 import 'theme/app_theme.dart';
@@ -59,6 +60,8 @@ class RootGate extends StatelessWidget {
     final Widget child;
     if (!state.ready) {
       child = const SplashScreen();
+    } else if (!state.loggedIn && state.needsSetup) {
+      child = const SetupAdminScreen();
     } else if (!state.loggedIn) {
       child = const LoginScreen();
     } else if (state.profile!.mustChangePassword) {

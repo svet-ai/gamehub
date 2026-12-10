@@ -1,64 +1,35 @@
 import 'dart:convert';
 
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
-import 'package:shared_preferences/shared_preferences.dart';
-import 'package:supabase_flutter/supabase_flutter.dart';
 
-/// Keeps the Supabase session (access + refresh token) in the platform's secure storage:
-/// Android Keystore-backed encryption, iOS Keychain. The session survives closing the app,
-/// removing it from recent apps, rebooting the phone and installing an APK update; only an
-/// explicit logout or a server-side revocation removes it.
-class SecureSessionStorage extends LocalStorage {
-  SecureSessionStorage({required this.persistSessionKey, FlutterSecureStorage? storage})
+/// Remembers who is signed in on this device, in the platform's secure storage (Android
+/// Keystore-backed encryption, iOS Keychain). It survives closing the app, removing it from
+/// recent apps, rebooting the phone and installing an APK update; only an explicit logout or a
+/// security revocation (blocked/deleted account) clears it.
+class SecureSessionStorage {
+  SecureSessionStorage({FlutterSecureStorage? storage})
       : _storage = storage ??
             const FlutterSecureStorage(
               aOptions: AndroidOptions(resetOnError: false),
               iOptions: IOSOptions(accessibility: KeychainAccessibility.first_unlock_this_device),
             );
 
-  /// Same key that supabase_flutter uses by default, so a session saved by an older build is migrated.
-  final String persistSessionKey;
+  static const key = 'elanplair_session';
   final FlutterSecureStorage _storage;
 
-  static String defaultKeyFor(String supabaseUrl) =>
-      'sb-${Uri.parse(supabaseUrl).host.split('.').first}-auth-token';
-
-  @override
-  Future<void> initialize() async {
-    // One-time migration from plain SharedPreferences (older builds) into secure storage.
+  Future<({String userId, String sessionId})?> read() async {
     try {
-      final prefs = await SharedPreferences.getInstance();
-      final legacy = prefs.getString(persistSessionKey);
-      if (legacy != null) {
-        if (await _storage.read(key: persistSessionKey) == null) {
-          await _storage.write(key: persistSessionKey, value: legacy);
-        }
-        await prefs.remove(persistSessionKey);
-      }
-    } catch (_) {}
-  }
-
-  @override
-  Future<bool> hasAccessToken() async => (await _read()) != null;
-
-  @override
-  Future<String?> accessToken() => _read();
-
-  @override
-  Future<void> removePersistedSession() => _storage.delete(key: persistSessionKey);
-
-  @override
-  Future<void> persistSession(String persistSessionString) =>
-      _storage.write(key: persistSessionKey, value: persistSessionString);
-
-  Future<String?> _read() async {
-    try {
-      final v = await _storage.read(key: persistSessionKey);
+      final v = await _storage.read(key: key);
       if (v == null || v.isEmpty) return null;
-      jsonDecode(v); // corrupted value: treat as no session instead of crashing at start-up
-      return v;
+      final m = jsonDecode(v) as Map;
+      return (userId: m['user_id'] as String, sessionId: m['session_id'] as String);
     } catch (_) {
-      return null;
+      return null; // corrupted value: treat as signed out instead of crashing at start-up
     }
   }
+
+  Future<void> write(String userId, String sessionId) =>
+      _storage.write(key: key, value: jsonEncode({'user_id': userId, 'session_id': sessionId}));
+
+  Future<void> clear() => _storage.delete(key: key);
 }

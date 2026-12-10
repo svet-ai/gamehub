@@ -5,7 +5,7 @@ import '../state/app_state.dart';
 import '../theme/app_theme.dart';
 import '../widgets/common.dart';
 
-/// Ranking by best full-simulation score (computed on the server).
+/// Ranking by best full-simulation score among the accounts on this device.
 class LeaderboardScreen extends StatefulWidget {
   const LeaderboardScreen({super.key});
 
@@ -23,11 +23,7 @@ class _LeaderboardScreenState extends State<LeaderboardScreen> {
   }
 
   Future<List<Map<String, dynamic>>> _load() async {
-    final state = AppScope.read(context);
-    final c = state.client;
-    if (c == null) return const [];
-    final rows = await c.rpc('get_leaderboard', params: {'p_limit': 100}) as List;
-    return rows.map((r) => Map<String, dynamic>.from(r as Map)).toList();
+    return AppScope.read(context).leaderboard();
   }
 
   @override

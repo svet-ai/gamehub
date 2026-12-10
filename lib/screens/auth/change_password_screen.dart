@@ -1,17 +1,14 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../../l10n/strings.dart';
+import '../../services/auth_service.dart';
 import '../../state/app_state.dart';
 import '../../theme/app_theme.dart';
 import '../../widgets/common.dart';
 
-/// Password policy mirrored from the server (supabase/functions/_shared/common.ts).
+/// Password policy (same rules as AuthService.passwordProblem).
 class ChangePasswordRules {
-  static String? problem(String v) {
-    if (v.length < 8) return 'err_PASSWORD_LENGTH';
-    if (!RegExp(r'[A-Za-z]').hasMatch(v) || !RegExp(r'[0-9]').hasMatch(v)) return 'err_PASSWORD_WEAK';
-    return null;
-  }
+  static String? problem(String v) => passwordProblem(v);
 }
 
 /// Password change. When [forced] (first login with a temporary password) the user cannot leave

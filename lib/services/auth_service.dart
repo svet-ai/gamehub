@@ -3,11 +3,13 @@ import 'dart:io';
 
 import 'package:device_info_plus/device_info_plus.dart';
 import 'package:package_info_plus/package_info_plus.dart';
-import 'package:supabase_flutter/supabase_flutter.dart';
 
+import '../logic/exam_engine.dart' show newUuid;
 import '../models/models.dart';
-import 'env.dart';
+import 'local_db.dart';
 import 'local_store.dart';
+import 'password_hasher.dart';
+import 'secure_session_storage.dart';
 
 /// An error with a translation key (see lib/l10n/strings.dart, keys starting with `err_`).
 class AppError implements Exception {
@@ -20,47 +22,43 @@ class AppError implements Exception {
 
 AppError mapError(Object e) {
   if (e is AppError) return e;
-  if (e is AuthException) {
-    final m = e.message.toLowerCase();
-    if (m.contains('banned')) return const AppError('err_blocked');
-    if (m.contains('invalid login') || m.contains('invalid credentials')) {
-      return const AppError('err_invalid_credentials');
-    }
-    return AppError('err_auth', e.message);
-  }
-  if (e is FunctionException) {
-    final details = e.details;
-    final code = details is Map ? details['error']?.toString() : null;
-    return AppError(code == null ? 'err_server' : 'err_$code', details?.toString());
-  }
-  if (e is PostgrestException) {
-    for (final code in const ['ADMIN_ONLY', 'ACCOUNT_INACTIVE', 'ACCOUNT_NOT_READY', 'NO_PERMISSION', 'VALIDATION']) {
-      if (e.message.contains(code)) return AppError('err_$code', e.message);
-    }
-    return AppError('err_server', e.message);
-  }
   if (e is SocketException || e is TimeoutException || e.toString().contains('SocketException')) {
     return const AppError('err_network');
   }
   return AppError('err_unknown', e.toString());
 }
 
-/// Login, session tracking (heartbeat), forced password change and logout.
-/// Admin rights are never decided here: every admin action is re-checked on the server.
+final usernamePattern = RegExp(r'^[A-Za-z0-9_.-]{3,32}$');
+
+/// Password policy for account creation, resets and changes.
+String? passwordProblem(String pw) {
+  if (pw.length < 8 || pw.length > 72) return 'err_PASSWORD_LENGTH';
+  if (!RegExp(r'[A-Za-z]').hasMatch(pw) || !RegExp(r'[0-9]').hasMatch(pw)) return 'err_PASSWORD_WEAK';
+  return null;
+}
+
+/// Login, persistent sessions, password changes and logout, all on the device.
+/// Accounts live in [LocalDb]; passwords are stored only as PBKDF2 hashes.
 class AuthService {
-  AuthService({required this.store, this.client});
+  AuthService({required this.store, required this.db, SecureSessionStorage? sessionStorage})
+      : _sessions = sessionStorage ?? SecureSessionStorage();
 
   final LocalStore store;
-  final SupabaseClient? client;
+  final LocalDb db;
+  final SecureSessionStorage _sessions;
 
   Profile? profile;
   String? _sessionId;
   Timer? _heartbeat;
   DateTime? _pausedAt;
+  DateTime? _lastBeat;
   void Function(String reason)? onForcedLogout;
   void Function(Profile profile)? onProfileChanged;
 
-  bool get hasSession => client?.auth.currentSession != null;
+  static const maxFailedAttempts = 5;
+  static const lockout = Duration(minutes: 5);
+
+  bool get needsSetup => !db.hasAccounts;
 
   Future<({String device, String platform, String version})> _deviceInfo() async {
     var device = 'unknown';
@@ -83,183 +81,256 @@ class AuthService {
     return (device: device, platform: platform, version: version);
   }
 
-  /// Restores a saved session at app start (works offline with the cached profile).
+  void _setProfile(Map<String, dynamic> account) {
+    profile = Profile.fromJson(LocalDb.publicProfile(account));
+    onProfileChanged?.call(profile!);
+  }
+
+  /// First start on a new device: the person setting it up creates the administrator account.
+  /// No credentials are built into the app.
+  Future<Profile> setupAdmin(String username, String password) async {
+    if (db.hasAccounts) throw const AppError('err_ADMIN_EXISTS');
+    final name = username.trim();
+    if (!usernamePattern.hasMatch(name)) throw const AppError('err_INVALID_USERNAME');
+    final problem = passwordProblem(password);
+    if (problem != null) throw AppError(problem);
+    final now = DateTime.now().toUtc().toIso8601String();
+    final account = <String, dynamic>{
+      'id': newUuid(),
+      'username': name,
+      'full_name': null,
+      'role': 'admin',
+      'status': 'active',
+      'must_change_password': false,
+      'permissions': <String, dynamic>{},
+      'preferred_lang': 'kk',
+      'created_at': now,
+      'created_by': null,
+      'login_count': 0,
+      'total_seconds': 0,
+      'password': PasswordHasher.hash(password),
+    };
+    db.accounts.add(account);
+    await db.saveAccounts();
+    await db.logAudit(account, 'bootstrap_admin', target: account);
+    return login(name, password);
+  }
+
+  /// Restores the saved session at app start, so closing the app never logs the user out.
   Future<Profile?> restore() async {
-    if (!hasSession) return null;
-    final cached = await store.read('profile');
-    if (cached is Map) profile = Profile.fromJson(Map<String, dynamic>.from(cached));
-    try {
-      await _loadProfile();
-      if (profile != null && !profile!.isActive) {
-        await logout(reason: 'blocked');
-        throw const AppError('err_blocked');
-      }
-      await _startSession();
-    } on AppError {
-      rethrow;
-    } catch (_) {
-      // offline: keep cached profile; tracking resumes when online
+    final saved = await _sessions.read();
+    if (saved == null) return null;
+    final account = db.accountById(saved.userId);
+    if (account == null) {
+      await _sessions.clear();
+      throw const AppError('err_no_profile');
     }
+    if (account['status'] != 'active') {
+      await _endSession('blocked');
+      await _sessions.clear();
+      throw const AppError('err_blocked');
+    }
+    _sessionId = saved.sessionId;
+    _setProfile(account);
+    await _touchSession(resume: true);
+    _startHeartbeat();
     return profile;
   }
 
   Future<Profile> login(String username, String password) async {
-    final c = client;
-    if (c == null) throw const AppError('err_not_configured');
     final name = username.trim();
     if (name.isEmpty || password.isEmpty) throw const AppError('err_required');
-    try {
-      await c.auth.signInWithPassword(email: Env.emailFor(name), password: password);
-      await _loadProfile();
-    } catch (e) {
-      await c.auth.signOut().catchError((_) {});
-      throw mapError(e);
+    final key = name.toLowerCase();
+    final failed = db.failedLogins[key];
+    final lockedUntil = DateTime.tryParse(failed?['locked_until']?.toString() ?? '');
+    if (lockedUntil != null && DateTime.now().toUtc().isBefore(lockedUntil)) {
+      throw const AppError('err_LOCKED_OUT');
     }
-    final p = profile;
-    if (p == null) {
-      await c.auth.signOut();
-      throw const AppError('err_no_profile');
-    }
-    if (!p.isActive) {
-      await c.auth.signOut();
-      throw const AppError('err_blocked');
-    }
-    await _startSession();
-    return p;
-  }
-
-  Future<void> _loadProfile() async {
-    final c = client!;
-    final uid = c.auth.currentUser?.id;
-    if (uid == null) return;
-    final row = await c.from('profiles').select().eq('id', uid).maybeSingle();
-    if (row == null) {
-      profile = null;
-      return;
-    }
-    profile = Profile.fromJson(row);
-    await store.write('profile', profile!.toJson());
-    onProfileChanged?.call(profile!);
-  }
-
-  Future<void> refreshProfile() async {
-    try {
-      await _loadProfile();
-    } catch (_) {}
-  }
-
-  Future<void> _startSession() async {
-    final c = client;
-    if (c == null) return;
+    final account = db.accountByUsername(name);
+    final ok = account != null && PasswordHasher.verify(password, account['password'] as Map<String, dynamic>?);
     final info = await _deviceInfo();
-    _sessionId = await c.rpc('session_start', params: {
-      'p_device': info.device,
-      'p_platform': info.platform,
-      'p_app_version': info.version,
-    }) as String?;
+    if (!ok) {
+      final count = ((failed?['count'] as num?)?.toInt() ?? 0) + 1;
+      db.failedLogins[key] = {
+        'count': count >= maxFailedAttempts ? 0 : count,
+        if (count >= maxFailedAttempts) 'locked_until': DateTime.now().toUtc().add(lockout).toIso8601String(),
+      };
+      await db.saveFailedLogins();
+      if (account != null) await db.logEvent(account['id'] as String, 'login_failed', device: info.device, platform: info.platform);
+      throw const AppError('err_invalid_credentials');
+    }
+    db.failedLogins.remove(key);
+    await db.saveFailedLogins();
+    if (account['status'] != 'active') throw const AppError('err_blocked');
+
+    final now = DateTime.now().toUtc();
+    account['last_login_at'] = now.toIso8601String();
+    account['last_seen_at'] = now.toIso8601String();
+    account['login_count'] = ((account['login_count'] as num?)?.toInt() ?? 0) + 1;
+    await db.saveAccounts();
+
+    _sessionId = newUuid();
+    db.sessions.add({
+      'id': _sessionId,
+      'user_id': account['id'],
+      'started_at': now.toIso8601String(),
+      'last_heartbeat_at': now.toIso8601String(),
+      'ended_at': null,
+      'end_reason': null,
+      'duration_seconds': 0,
+      'device': info.device,
+      'platform': info.platform,
+      'app_version': info.version,
+    });
+    await db.saveSessions();
+    await db.logEvent(account['id'] as String, 'login', device: info.device, platform: info.platform);
+    if (account['role'] == 'admin') await db.logAudit(account, 'admin_login', target: account);
+    await _sessions.write(account['id'] as String, _sessionId!);
+    _setProfile(account);
+    _startHeartbeat();
+    return profile!;
+  }
+
+  Map<String, dynamic>? get _currentSession {
+    for (final s in db.sessions.reversed) {
+      if (s['id'] == _sessionId) return s;
+    }
+    return null;
+  }
+
+  void _startHeartbeat() {
     _heartbeat?.cancel();
+    _lastBeat = DateTime.now();
     _heartbeat = Timer.periodic(const Duration(seconds: 60), (_) => _beat());
   }
 
+  /// Counts study time and re-checks the account (blocked or deleted by an admin on this device).
   Future<void> _beat() async {
-    final c = client;
-    final sid = _sessionId;
-    if (c == null || sid == null) return;
-    try {
-      final res = Map<String, dynamic>.from(await c.rpc('session_heartbeat', params: {'p_session': sid}) as Map);
-      if (res['status'] == 'blocked') {
-        await logout(reason: 'blocked');
-        onForcedLogout?.call('err_blocked');
-        return;
-      }
-      final p = profile;
-      if (p != null &&
-          (res['must_change_password'] != p.mustChangePassword || res['role'] != p.role)) {
-        await _loadProfile();
-      }
-    } catch (e) {
-      if (e is PostgrestException && e.message.contains('NO_PROFILE')) {
-        await logout(reason: 'deleted');
-        onForcedLogout?.call('err_no_profile');
-      }
+    final p = profile;
+    if (p == null) return;
+    final account = db.accountById(p.id);
+    if (account == null) {
+      await logout(reason: 'deleted');
+      onForcedLogout?.call('err_no_profile');
+      return;
+    }
+    if (account['status'] != 'active') {
+      await logout(reason: 'blocked');
+      onForcedLogout?.call('err_blocked');
+      return;
+    }
+    final now = DateTime.now();
+    final delta = _lastBeat == null ? 0 : now.difference(_lastBeat!).inSeconds.clamp(0, 120);
+    _lastBeat = now;
+    account['total_seconds'] = ((account['total_seconds'] as num?)?.toInt() ?? 0) + delta;
+    account['last_seen_at'] = now.toUtc().toIso8601String();
+    await db.saveAccounts();
+    final s = _currentSession;
+    if (s != null) {
+      s['last_heartbeat_at'] = now.toUtc().toIso8601String();
+      s['duration_seconds'] = ((s['duration_seconds'] as num?)?.toInt() ?? 0) + delta;
+      await db.saveSessions();
+    }
+    if (account['role'] != p.role || account['must_change_password'] != p.mustChangePassword ||
+        account['permissions'].toString() != p.permissions.toString()) {
+      _setProfile(account);
     }
   }
 
-  /// App lifecycle: stop counting time in the background; a long pause starts a new session.
+  Future<void> _touchSession({bool resume = false}) async {
+    final s = _currentSession;
+    if (s == null && resume && profile != null) {
+      // The session record was trimmed or lost: start a fresh one for tracking.
+      final info = await _deviceInfo();
+      _sessionId = newUuid();
+      final now = DateTime.now().toUtc().toIso8601String();
+      db.sessions.add({
+        'id': _sessionId,
+        'user_id': profile!.id,
+        'started_at': now,
+        'last_heartbeat_at': now,
+        'ended_at': null,
+        'end_reason': null,
+        'duration_seconds': 0,
+        'device': info.device,
+        'platform': info.platform,
+        'app_version': info.version,
+      });
+      await db.saveSessions();
+      await _sessions.write(profile!.id, _sessionId!);
+    }
+  }
+
+  Future<void> refreshProfile() async {
+    final p = profile;
+    if (p == null) return;
+    final account = db.accountById(p.id);
+    if (account != null) _setProfile(account);
+  }
+
+  /// App lifecycle: stop counting time in the background. Pausing never logs out.
   Future<void> onPaused() async {
+    await _beat();
     _pausedAt = DateTime.now();
     _heartbeat?.cancel();
-    await _beat();
   }
 
   Future<void> onResumed() async {
-    if (!hasSession || profile == null) return;
-    final paused = _pausedAt;
+    if (profile == null) return;
     _pausedAt = null;
-    try {
-      if (paused != null && DateTime.now().difference(paused).inMinutes >= 30) {
-        if (_sessionId != null) {
-          await client?.rpc('session_end', params: {'p_session': _sessionId, 'p_reason': 'timeout'});
-        }
-        await _startSession();
-      } else {
-        await _beat();
-        _heartbeat?.cancel();
-        _heartbeat = Timer.periodic(const Duration(seconds: 60), (_) => _beat());
-      }
-    } catch (_) {}
+    _lastBeat = DateTime.now();
+    await _beat();
+    if (profile != null) _startHeartbeat();
   }
 
+  DateTime? get pausedAt => _pausedAt;
+
   Future<void> changePassword(String current, String next) async {
-    final c = client;
-    if (c == null) throw const AppError('err_not_configured');
-    try {
-      await c.functions.invoke('change-password', body: {'current_password': current, 'new_password': next});
-      await c.auth.refreshSession();
-      await _loadProfile();
-    } catch (e) {
-      throw mapError(e);
+    final p = profile;
+    if (p == null) throw const AppError('err_UNAUTHENTICATED');
+    final account = db.accountById(p.id);
+    if (account == null) throw const AppError('err_no_profile');
+    if (!PasswordHasher.verify(current, account['password'] as Map<String, dynamic>?)) {
+      throw const AppError('err_CURRENT_PASSWORD_WRONG');
     }
+    final problem = passwordProblem(next);
+    if (problem != null) throw AppError(problem);
+    if (current == next) throw const AppError('err_PASSWORD_SAME');
+    account['password'] = PasswordHasher.hash(next);
+    account['must_change_password'] = false;
+    await db.saveAccounts();
+    await db.logEvent(p.id, 'password_changed');
+    if (account['role'] == 'admin') await db.logAudit(account, 'admin_password_changed', target: account);
+    _setProfile(account);
   }
 
   Future<void> setLanguage(String lang) async {
-    try {
-      await client?.rpc('set_my_language', params: {'p_lang': lang});
-    } catch (_) {}
+    final p = profile;
+    if (p == null) return;
+    final account = db.accountById(p.id);
+    if (account == null) return;
+    account['preferred_lang'] = lang;
+    await db.saveAccounts();
   }
 
-  bool _signingOut = false;
+  Future<void> _endSession(String reason) async {
+    final s = _currentSession;
+    if (s != null && s['ended_at'] == null) {
+      s['ended_at'] = DateTime.now().toUtc().toIso8601String();
+      s['end_reason'] = reason;
+      await db.saveSessions();
+    }
+  }
 
-  /// True while this device is ending the session itself (manual logout or a detected block).
-  bool get signingOut => _signingOut;
-
-  /// Ends the session on the server and on this device. Learning data stays stored; only the
-  /// cached profile and the auth tokens are removed.
+  /// Ends the session on this device. Learning data, bookmarks and question history stay stored.
   Future<void> logout({String reason = 'logout'}) async {
-    _signingOut = true;
-    try {
-      await _logout(reason);
-    } finally {
-      _signingOut = false;
-    }
-  }
-
-  Future<void> _logout(String reason) async {
     _heartbeat?.cancel();
-    final c = client;
-    if (c != null) {
-      if (_sessionId != null) {
-        try {
-          await c.rpc('session_end', params: {'p_session': _sessionId, 'p_reason': reason});
-        } catch (_) {}
-      }
-      try {
-        await c.auth.signOut();
-      } catch (_) {}
-    }
+    final p = profile;
+    await _endSession(reason);
+    if (p != null && reason == 'logout') await db.logEvent(p.id, 'logout');
+    await _sessions.clear();
     _sessionId = null;
     profile = null;
-    await store.delete('profile');
   }
 
   void dispose() => _heartbeat?.cancel();

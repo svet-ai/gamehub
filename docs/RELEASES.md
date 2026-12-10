@@ -3,7 +3,8 @@
 The app checks `https://github.com/svet-ai/gamehub/releases/latest/download/version.json` when it
 starts and from **Profile → Check for updates**. When a newer version exists it shows the release
 notes and an **Update now** button, downloads the APK with a progress bar, verifies its SHA-256 and
-opens Android's package installer, where the user confirms. Account, results and progress are kept:
+opens Android's package installer, where the user confirms. Accounts, results and progress stored on the
+device are kept:
 an update installs over the existing app with the same application id (`kz.elanplair.elanplair_up`).
 
 ## One-time setup (manual)
@@ -21,7 +22,7 @@ an update installs over the existing app with the same application id (`kz.elanp
 
 2. Add GitHub Actions secrets (Settings → Secrets and variables → Actions):
    `ANDROID_KEYSTORE_BASE64` (contents of `release.jks.b64`), `ANDROID_KEYSTORE_PASSWORD`,
-   `ANDROID_KEY_ALIAS`, `ANDROID_KEY_PASSWORD`, plus `SUPABASE_URL` and `SUPABASE_ANON_KEY`.
+   `ANDROID_KEY_ALIAS`, `ANDROID_KEY_PASSWORD`.
    The release job refuses to run without the keystore.
 
 3. Optional repository **variables**: `MIN_SUPPORTED_VERSION_CODE` (older versions are forced to

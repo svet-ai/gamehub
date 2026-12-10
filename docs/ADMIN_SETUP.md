@@ -1,35 +1,30 @@
-# First administrator setup
+# Administrator setup
 
-The administrator's username and password are **never** stored in the repository or the app.
-They live only in Supabase function secrets, and the password is temporary.
+ELANPLAIR-UP keeps all accounts on the device; there is no server. No username or password is built
+into the app.
 
-1. Set the secrets (see BACKEND.md step 3), using the username and temporary password you chose:
+1. **First start:** when the app opens on a device with no accounts, it shows **Create the
+   administrator**. Choose a username (3–32 letters, digits, `_`, `.` or `-`) and a password
+   (8+ characters with letters and digits), then confirm. You are signed in as administrator.
+2. **Students:** open Profile → Admin panel → Users and create each student's account with a
+   temporary password. The student must change it at first login. There is no self-registration.
+3. **Staying signed in:** closing the app, restarting the phone or updating the APK keeps the user
+   signed in. Only Logout (Profile, with confirmation) or blocking/deleting the account ends the session.
+   Logging out never deletes results, bookmarks, mistakes or question history.
 
-   ```bash
-   supabase secrets set ADMIN_BOOTSTRAP_USERNAME=<username> ADMIN_BOOTSTRAP_PASSWORD=<temporary password>
-   supabase secrets set BOOTSTRAP_TOKEN="$(openssl rand -hex 32)"   # at least 24 characters
-   ```
+## Security notes
 
-2. Call the bootstrap function once:
+* Passwords are stored only as salted PBKDF2-SHA256 hashes in the app's private storage.
+* Five wrong passwords lock that username for five minutes; failed logins appear in the login history.
+* Every admin action re-checks that the signed-in account is an active administrator, and all admin
+  actions are written to the audit log (Admin → Logs) with search and date filters.
+* The last active administrator cannot be blocked, deleted or demoted.
 
-   ```bash
-   SUPABASE_URL=https://<project-ref>.supabase.co BOOTSTRAP_TOKEN=<token> scripts/bootstrap_admin.sh
-   # → {"ok":true,"username":"...","must_change_password":true}
-   ```
+## Important limitations
 
-   It refuses to run if any administrator already exists (HTTP 409) or the token is wrong (401).
-
-3. Open the app and log in with that username and temporary password. The app forces a password
-   change (8+ characters, letters and digits). Admin rights stay disabled on the server until this is done.
-
-4. Remove the bootstrap secrets so they cannot be reused:
-
-   ```bash
-   supabase secrets unset ADMIN_BOOTSTRAP_PASSWORD BOOTSTRAP_TOKEN
-   ```
-
-5. Create students and more admins from **Admin → Users**. Each new account gets a temporary password
-   and must change it at first login.
-
-Lost admin password: another admin can reset it in the app. If no admin can log in, reset it in the
-Supabase dashboard (Authentication → Users), then set `must_change_password = true` on that profile.
+* Accounts, results and logs exist **only on the device where they were created**. Each phone or
+  tablet has its own administrator and accounts; nothing is shared between devices.
+* Uninstalling the app (or "Clear storage" in Android settings) erases all accounts and progress.
+  Updating the APK keeps everything.
+* Lost administrator password: another administrator on the same device can reset it in Users. If
+  there is no other administrator, the only way is to clear the app's storage, which erases all data.

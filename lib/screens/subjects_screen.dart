@@ -62,22 +62,6 @@ class SubjectDetailScreen extends StatefulWidget {
 }
 
 class _SubjectDetailScreenState extends State<SubjectDetailScreen> {
-  bool _downloading = false;
-
-  Future<void> _download() async {
-    final state = AppScope.read(context);
-    final t = context.tr;
-    setState(() => _downloading = true);
-    try {
-      final n = await state.content.refreshSubject(widget.subject.id, state.lang, force: true);
-      if (mounted) showSnack(context, t('downloaded_n', {'n': n}));
-    } catch (e) {
-      if (mounted) showSnack(context, t.error(e), error: true);
-    } finally {
-      if (mounted) setState(() => _downloading = false);
-    }
-  }
-
   @override
   Widget build(BuildContext context) {
     final t = context.tr;
@@ -85,15 +69,6 @@ class _SubjectDetailScreenState extends State<SubjectDetailScreen> {
     final s = widget.subject;
     return AppPage(
       title: s.title(state.lang),
-      actions: [
-        IconButton(
-          tooltip: t('download_offline'),
-          onPressed: _downloading || state.client == null ? null : _download,
-          icon: _downloading
-              ? const SizedBox(width: 20, height: 20, child: CircularProgressIndicator(strokeWidth: 2))
-              : const Icon(Icons.download_for_offline_outlined),
-        ),
-      ],
       body: FutureBuilder<List<Question>>(
         future: state.content.questions(s.id, state.lang),
         builder: (context, snap) {

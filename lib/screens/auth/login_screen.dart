@@ -2,7 +2,6 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../l10n/strings.dart';
 import '../../main.dart';
-import '../../services/env.dart';
 import '../../state/app_state.dart';
 import '../../theme/app_theme.dart';
 import '../../widgets/common.dart';
@@ -122,10 +121,6 @@ class _LoginScreenState extends State<LoginScreen> {
                       Expanded(child: Text(t('no_signup_note'), style: const TextStyle(color: AppColors.textDim, fontSize: 13))),
                     ]),
                   ),
-                  if (!Env.isConfigured) ...[
-                    const SizedBox(height: 12),
-                    Text(t('err_not_configured'), textAlign: TextAlign.center, style: const TextStyle(color: AppColors.warning)),
-                  ],
                 ]),
               ),
             ),

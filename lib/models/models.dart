@@ -1,4 +1,4 @@
-// Data models shared by the offline bank, the Supabase backend and the UI.
+// Data models shared by the offline bank, the on-device database and the UI.
 
 typedef Tri = Map<String, String>; // {"kk": ..., "ru": ..., "en": ...}
 

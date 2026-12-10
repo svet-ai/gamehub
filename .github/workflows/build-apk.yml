@@ -19,29 +19,13 @@ env:
   FLUTTER_VERSION: "3.50.2"
 
 jobs:
-  backend-tests:
-    name: Database security tests
+  bank-check:
+    name: Question bank validation
     runs-on: ubuntu-latest
-    services:
-      postgres:
-        image: postgres:16
-        env:
-          POSTGRES_PASSWORD: postgres
-        ports: ["5432:5432"]
-        options: >-
-          --health-cmd "pg_isready -U postgres"
-          --health-interval 5s --health-timeout 5s --health-retries 10
-    env:
-      PGHOST: localhost
-      PGPORT: "5432"
-      PGUSER: postgres
-      PGPASSWORD: postgres
     steps:
       - uses: actions/checkout@v5
       - name: Validate question bank and check generated files are up to date
         run: python3 tools/question_bank.py check
-      - name: Run migrations, seed and RLS / RPC tests
-        run: bash supabase/tests/run.sh
 
   android:
     name: Analyze, test and build Android (APK + AAB)
@@ -82,40 +66,23 @@ jobs:
             echo "::notice::No ANDROID_KEYSTORE_BASE64 secret: release builds are signed with the debug key (fine for testing, not for Play Store)."
           fi
 
-      - name: Write build configuration
-        env:
-          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
-          SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
-          USERNAME_EMAIL_DOMAIN: ${{ secrets.USERNAME_EMAIL_DOMAIN }}
-        run: |
-          python3 - <<'PY'
-          import json, os
-          cfg = {k: os.environ.get(k, "") for k in ("SUPABASE_URL", "SUPABASE_ANON_KEY")}
-          if os.environ.get("USERNAME_EMAIL_DOMAIN"):
-              cfg["USERNAME_EMAIL_DOMAIN"] = os.environ["USERNAME_EMAIL_DOMAIN"]
-          json.dump(cfg, open(os.path.join(os.environ["RUNNER_TEMP"], "app_config.json"), "w"))
-          PY
-          if [ -z "$SUPABASE_URL" ] || [ -z "$SUPABASE_ANON_KEY" ]; then
-            echo "::warning::SUPABASE_URL / SUPABASE_ANON_KEY secrets are not set. The app will build but run in offline demo mode (no login)."
-          fi
-
       - name: Build release APK
         env:
           ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
           ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
           ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
-        run: flutter build apk --release --dart-define-from-file="$RUNNER_TEMP/app_config.json"
+        run: flutter build apk --release
 
       - name: Build release App Bundle (AAB)
         env:
           ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
           ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
           ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
-        run: flutter build appbundle --release --dart-define-from-file="$RUNNER_TEMP/app_config.json"
+        run: flutter build appbundle --release
 
-      - name: Remove build configuration
+      - name: Remove keystore
         if: always()
-        run: rm -f "$RUNNER_TEMP/app_config.json" "$RUNNER_TEMP/release.jks"
+        run: rm -f "$RUNNER_TEMP/release.jks"
 
       - name: Upload APK
         uses: actions/upload-artifact@v5
@@ -148,13 +115,7 @@ jobs:
         run: flutter pub get
 
       - name: Build iOS release (no code signing)
-        env:
-          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
-          SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
-        run: |
-          flutter build ios --release --no-codesign \
-            --dart-define=SUPABASE_URL="$SUPABASE_URL" \
-            --dart-define=SUPABASE_ANON_KEY="$SUPABASE_ANON_KEY"
+        run: flutter build ios --release --no-codesign
 
       - name: Package unsigned Runner.app
         run: |
@@ -173,7 +134,7 @@ jobs:
   release-apk:
     name: Release APK + version.json
     if: github.event_name == 'release'
-    needs: [backend-tests, android]
+    needs: [bank-check, android]
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -217,21 +178,6 @@ jobs:
           echo "$ANDROID_KEYSTORE_BASE64" | base64 --decode > "$RUNNER_TEMP/release.jks"
           echo "ANDROID_KEYSTORE_PATH=$RUNNER_TEMP/release.jks" >> "$GITHUB_ENV"
 
-      - name: Write build configuration
-        env:
-          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
-          SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
-          USERNAME_EMAIL_DOMAIN: ${{ secrets.USERNAME_EMAIL_DOMAIN }}
-          UPDATE_MANIFEST_URL: https://github.com/${{ github.repository }}/releases/latest/download/version.json
-        run: |
-          python3 - <<'PY'
-          import json, os
-          cfg = {k: os.environ.get(k, "") for k in ("SUPABASE_URL", "SUPABASE_ANON_KEY", "UPDATE_MANIFEST_URL")}
-          if os.environ.get("USERNAME_EMAIL_DOMAIN"):
-              cfg["USERNAME_EMAIL_DOMAIN"] = os.environ["USERNAME_EMAIL_DOMAIN"]
-          json.dump(cfg, open(os.path.join(os.environ["RUNNER_TEMP"], "app_config.json"), "w"))
-          PY
-
       - name: Build signed release APK
         env:
           ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
@@ -242,11 +188,11 @@ jobs:
           flutter build apk --release \
             --build-name=${{ steps.version.outputs.name }} \
             --build-number=${{ steps.version.outputs.code }} \
-            --dart-define-from-file="$RUNNER_TEMP/app_config.json"
+            --dart-define=UPDATE_MANIFEST_URL=https://github.com/${{ github.repository }}/releases/latest/download/version.json
 
-      - name: Remove secrets from disk
+      - name: Remove keystore from disk
         if: always()
-        run: rm -f "$RUNNER_TEMP/app_config.json" "$RUNNER_TEMP/release.jks"
+        run: rm -f "$RUNNER_TEMP/release.jks"
 
       - name: Generate checksum and version.json
         env:

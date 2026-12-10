@@ -7,10 +7,10 @@ Each question row has: subject, optional topic, language (`kk`, `ru`, `en`), dif
 correct option indexes, explanation, points (1 for single, 2 for multiple) and an optional
 translation group linking the same question across languages.
 
-The database validates every row (trigger) and rejects duplicates with a hash of normalised text and
-options, ignoring option order. A trigram index supports search and the "similar questions" check.
-The app downloads the bank per subject and language in pages of 1000 and caches it for offline use,
-so it scales to 10k+ questions per subject.
+The app validates every question it saves or imports and rejects duplicates by normalised text and
+options, ignoring option order; a word-overlap check warns about similar questions. The bank ships in
+the app, and questions that admins add, edit, import or delete are stored on the device and merged on
+top of it.
 
 ## Target and verification
 
@@ -27,19 +27,19 @@ python3 tools/question_bank.py report    # verified Advanced per subject vs. 3,0
 ```
 
 `build` regenerates [QUESTION_BANK_STATUS.md](QUESTION_BANK_STATUS.md), and CI fails if it is stale.
-Admins see the same numbers, counted by the database, under Admin → "Question bank: target 3,000".
+Admins see the same numbers, counted by the app, under Admin → "Question bank: target 3,000".
 
 ## Adding questions
 
 **From the app (admins):** Admin → Questions → Import. Pick a `.json` or `.csv` file; the app validates
-it, then the server performs a dry run that reports invalid rows and duplicates (in the bank and in
+it, then the app performs a dry run that reports invalid rows and duplicates (in the bank and in
 the file) before anything is saved. Export downloads the filtered bank as CSV or JSON.
 
 **In the repository:** edit `content/questions/<subject>.json`, then
 
 ```bash
 python3 tools/question_bank.py validate
-python3 tools/question_bank.py build     # regenerates assets/bank and supabase/seed.sql
+python3 tools/question_bank.py build     # regenerates assets/bank
 ```
 
 Authored item format (one item = the same question in each language):

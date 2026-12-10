@@ -56,11 +56,6 @@ class HomeScreen extends StatelessWidget {
           titleSpacing: 16,
           title: const Row(children: [BrandLogo(size: 34), SizedBox(width: 10), BrandTitle(fontSize: 20)]),
           actions: [
-            if (state.syncing)
-              const Padding(
-                padding: EdgeInsets.all(14),
-                child: SizedBox(width: 18, height: 18, child: CircularProgressIndicator(strokeWidth: 2)),
-              ),
             IconButton(
               tooltip: t('notifications'),
               onPressed: () => _open(context, const NotificationsScreen()),

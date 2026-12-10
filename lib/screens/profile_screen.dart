@@ -64,19 +64,6 @@ class ProfileScreen extends StatelessWidget {
               trailing: const Icon(Icons.chevron_right),
               onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const ChangePasswordScreen())),
             ),
-            ListTile(
-              leading: state.syncing
-                  ? const SizedBox(width: 24, height: 24, child: CircularProgressIndicator(strokeWidth: 2))
-                  : const Icon(Icons.sync),
-              title: Text(t('sync_now')),
-              subtitle: Text(t('sync_hint'), style: const TextStyle(color: AppColors.textDim, fontSize: 12)),
-              onTap: state.syncing
-                  ? null
-                  : () async {
-                      await state.syncAll(forceBank: true);
-                      if (context.mounted) showSnack(context, t('synced'));
-                    },
-            ),
             if (UpdateService.supported)
               ListTile(
                 leading: const Icon(Icons.system_update),

@@ -53,5 +53,3 @@ app.*.map.json
 android/key.properties
 .env
 .env.*
-supabase/.env
-supabase/.temp/

@@ -119,11 +119,6 @@ const Map<String, Map<String, String>> strings = {
   'err_unknown': {'kk': 'Белгісіз қате', 'ru': 'Неизвестная ошибка', 'en': 'Unknown error'},
   'err_INTERNAL': {'kk': 'Сервердің ішкі қатесі', 'ru': 'Внутренняя ошибка сервера', 'en': 'Internal server error'},
   'err_SERVER_MISCONFIGURED': {'kk': 'Сервер бапталмаған', 'ru': 'Сервер не настроен', 'en': 'Server is not configured'},
-  'err_not_configured': {
-    'kk': 'Қосымша серверге қосылмаған (SUPABASE_URL бапталмаған).',
-    'ru': 'Приложение не подключено к серверу (не задан SUPABASE_URL).',
-    'en': 'The app is not connected to a server (SUPABASE_URL is not set).',
-  },
   'err_no_profile': {'kk': 'Профиль табылмады', 'ru': 'Профиль не найден', 'en': 'Profile not found'},
   'err_NO_PROFILE': {'kk': 'Профиль табылмады', 'ru': 'Профиль не найден', 'en': 'Profile not found'},
   'err_ADMIN_ONLY': {'kk': 'Тек әкімшіге рұқсат етілген', 'ru': 'Доступно только администратору', 'en': 'Administrators only'},
@@ -505,4 +500,21 @@ const Map<String, Map<String, String>> strings = {
     'ru': 'Учитываются только проверенные вопросы уровня Advanced, переведённые на все языки предмета.',
     'en': 'Counts only validated Advanced questions available in every language of the subject.',
   },
+
+  // ---------------- on-device accounts ----------------
+  'setup_title': {'kk': 'Әкімшіні құру', 'ru': 'Создание администратора', 'en': 'Create the administrator'},
+  'setup_hint': {
+    'kk': 'Бұл құрылғыда әлі аккаунт жоқ. Әкімшінің логині мен құпиясөзін ойлап табыңыз. Кейін оқушылардың аккаунттарын тек әкімші жасайды.',
+    'ru': 'На этом устройстве ещё нет аккаунтов. Придумайте логин и пароль администратора. Потом аккаунты учеников создаёт только администратор.',
+    'en': 'This device has no accounts yet. Choose the administrator username and password. After this, only the administrator creates student accounts.',
+  },
+  'setup_create': {'kk': 'Әкімшіні құру', 'ru': 'Создать администратора', 'en': 'Create administrator'},
+  'confirm_password': {'kk': 'Құпиясөзді қайталаңыз', 'ru': 'Повторите пароль', 'en': 'Repeat password'},
+  'err_ADMIN_EXISTS': {'kk': 'Әкімші бұрыннан бар.', 'ru': 'Администратор уже создан.', 'en': 'An administrator already exists.'},
+  'err_LOCKED_OUT': {
+    'kk': 'Тым көп қате әрекет. 5 минуттан кейін қайталаңыз.',
+    'ru': 'Слишком много неудачных попыток. Повторите через 5 минут.',
+    'en': 'Too many failed attempts. Try again in 5 minutes.',
+  },
+  'event_login_failed': {'kk': 'Сәтсіз кіру', 'ru': 'Неудачный вход', 'en': 'Failed login'},
 };

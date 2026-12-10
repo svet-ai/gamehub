@@ -30,15 +30,6 @@ class StatisticsScreen extends StatelessWidget {
         onRefresh: () => state.syncAll(),
         child: ListView(padding: const EdgeInsets.fromLTRB(16, 12, 16, 24), children: [
           Text(t('statistics'), style: Theme.of(context).textTheme.headlineMedium),
-          if (p.pendingSync > 0)
-            Padding(
-              padding: const EdgeInsets.only(top: 6),
-              child: Row(children: [
-                const Icon(Icons.cloud_upload_outlined, size: 16, color: AppColors.warning),
-                const SizedBox(width: 6),
-                Text(t('pending_sync', {'n': p.pendingSync}), style: const TextStyle(color: AppColors.warning, fontSize: 12)),
-              ]),
-            ),
           const SizedBox(height: 14),
           StatGrid(children: [
             StatTile(label: t('tests_completed'), value: '${p.testsCompleted}', icon: Icons.assignment_turned_in_outlined),
