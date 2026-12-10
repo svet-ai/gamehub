@@ -886,5 +886,386 @@
   "explanation": "Solar and wind energy are naturally replenished. Coal and gas are non-renewable fossil fuels.",
   "points": 2,
   "translation_group": "ec8f20d8-d45b-54fc-9e3c-2c41581fe5ea"
+ },
+ {
+  "id": "54d0fc81-213d-513e-a904-8898130678b9",
+  "subject_id": "geography",
+  "topic_id": "geo_physical",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "0° меридианда жергілікті күн уақыты 12:00 болғанда, 75° ш.б. меридианда жергілікті уақыт қанша болады?",
+  "options": [
+   "7:00",
+   "15:00",
+   "17:00",
+   "19:00"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Жер 1 сағатта 15°-қа айналады. 75° / 15° = 5 сағат. Шығыста уақыт алда: 12:00 + 5 = 17:00.",
+  "points": 1,
+  "translation_group": "7e512fad-e706-5b6c-a787-d86318aa0461"
+ },
+ {
+  "id": "66a5d048-5a52-5a71-8d65-7e39cbf2c6f6",
+  "subject_id": "geography",
+  "topic_id": "geo_physical",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Когда на меридиане 0° местное солнечное время 12:00, сколько местного времени на меридиане 75° в. д.?",
+  "options": [
+   "7:00",
+   "15:00",
+   "17:00",
+   "19:00"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Земля поворачивается на 15° за 1 час. 75° / 15° = 5 часов. К востоку время больше: 12:00 + 5 = 17:00.",
+  "points": 1,
+  "translation_group": "7e512fad-e706-5b6c-a787-d86318aa0461"
+ },
+ {
+  "id": "57d74a1a-c7cc-5d1e-a956-dcf1436cce03",
+  "subject_id": "geography",
+  "topic_id": "geo_physical",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "When local solar time at 0° longitude is 12:00, what is the local time at 75°E?",
+  "options": [
+   "7:00",
+   "15:00",
+   "17:00",
+   "19:00"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Earth turns 15° per hour, and 75° / 15° = 5 hours. Time is later to the east: 12:00 + 5 = 17:00.",
+  "points": 1,
+  "translation_group": "7e512fad-e706-5b6c-a787-d86318aa0461"
+ },
+ {
+  "id": "c69faa2d-6b9e-5dbe-8d0b-493f0a8117f0",
+  "subject_id": "geography",
+  "topic_id": "geo_physical",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Масштабы 1 : 200 000 картада екі нүктенің арасы 3,5 см. Жергілікті жердегі қашықтық қандай?",
+  "options": [
+   "3,5 км",
+   "0,7 км",
+   "70 км",
+   "7 км"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "1 см картада 200 000 см = 2 км-ге тең. 3,5 · 2 = 7 км.",
+  "points": 1,
+  "translation_group": "3d416de6-52a4-5ebc-98fc-ae99da2a3726"
+ },
+ {
+  "id": "760fc9cb-51ae-5b79-961b-bd76a6ae7922",
+  "subject_id": "geography",
+  "topic_id": "geo_physical",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "На карте масштаба 1 : 200 000 расстояние между точками 3,5 см. Каково расстояние на местности?",
+  "options": [
+   "3,5 км",
+   "0,7 км",
+   "70 км",
+   "7 км"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "1 см на карте соответствует 200 000 см = 2 км. 3,5 · 2 = 7 км.",
+  "points": 1,
+  "translation_group": "3d416de6-52a4-5ebc-98fc-ae99da2a3726"
+ },
+ {
+  "id": "a84ce0b3-fb32-59ae-95ca-20b10dda1a24",
+  "subject_id": "geography",
+  "topic_id": "geo_physical",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "On a 1 : 200,000 map two points are 3.5 cm apart. What is the real distance?",
+  "options": [
+   "3.5 km",
+   "0.7 km",
+   "70 km",
+   "7 km"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "1 cm on the map is 200,000 cm = 2 km on the ground. 3.5 · 2 = 7 km.",
+  "points": 1,
+  "translation_group": "3d416de6-52a4-5ebc-98fc-ae99da2a3726"
+ },
+ {
+  "id": "177fa15b-35c3-54b5-aaef-8c48f50d18c1",
+  "subject_id": "geography",
+  "topic_id": "geo_physical",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Тау етегінде ауа температурасы +24 °C. Тропосферада температура әр 1 км биіктеген сайын шамамен 6 °C-қа төмендейді. 3000 м биіктікте температура қандай?",
+  "options": [
+   "−6 °C",
+   "+18 °C",
+   "+6 °C",
+   "+12 °C"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "3 км көтерілгенде температура 3 · 6 = 18 °C-қа төмендейді: 24 − 18 = +6 °C.",
+  "points": 1,
+  "translation_group": "0c8ff32b-a142-513d-9326-c289815bf85c"
+ },
+ {
+  "id": "7aec7bfd-60be-54cf-b897-07c2cf536900",
+  "subject_id": "geography",
+  "topic_id": "geo_physical",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "У подножия горы температура воздуха +24 °C. В тропосфере температура понижается примерно на 6 °C на каждый километр подъёма. Какова температура на высоте 3000 м?",
+  "options": [
+   "−6 °C",
+   "+18 °C",
+   "+6 °C",
+   "+12 °C"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "При подъёме на 3 км температура снижается на 3 · 6 = 18 °C: 24 − 18 = +6 °C.",
+  "points": 1,
+  "translation_group": "0c8ff32b-a142-513d-9326-c289815bf85c"
+ },
+ {
+  "id": "bb0d2471-a432-5c6e-a583-579d8461ca38",
+  "subject_id": "geography",
+  "topic_id": "geo_physical",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "At the foot of a mountain the air temperature is +24 °C. In the troposphere it falls by about 6 °C per kilometre of height. What is the temperature at 3000 m?",
+  "options": [
+   "−6 °C",
+   "+18 °C",
+   "+6 °C",
+   "+12 °C"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Rising 3 km lowers the temperature by 3 · 6 = 18 °C: 24 − 18 = +6 °C.",
+  "points": 1,
+  "translation_group": "0c8ff32b-a142-513d-9326-c289815bf85c"
+ },
+ {
+  "id": "bbc8791a-17c0-5cf2-9630-a3895279cb27",
+  "subject_id": "geography",
+  "topic_id": "geo_kazakhstan",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Қазақстанның Каспий теңізінің қайраңында (теңізде) орналасқан ірі мұнай кен орны қайсы?",
+  "options": [
+   "Қашаған",
+   "Қарашығанақ",
+   "Теңіз",
+   "Өзен"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Қашаған Каспийдің солтүстік бөлігіндегі теңіз кен орны. Теңіз, Қарашығанақ (газ конденсаты) және Өзен құрлықта орналасқан.",
+  "points": 1,
+  "translation_group": "230bd98c-faed-528f-967a-bf884f2dc804"
+ },
+ {
+  "id": "400cd2e0-2030-5990-8c00-96f18863b9e4",
+  "subject_id": "geography",
+  "topic_id": "geo_kazakhstan",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Какое крупное нефтяное месторождение Казахстана расположено на шельфе (в акватории) Каспийского моря?",
+  "options": [
+   "Кашаган",
+   "Карачаганак",
+   "Тенгиз",
+   "Узень"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Кашаган — морское месторождение в северной части Каспия. Тенгиз, Карачаганак (газоконденсатное) и Узень находятся на суше.",
+  "points": 1,
+  "translation_group": "230bd98c-faed-528f-967a-bf884f2dc804"
+ },
+ {
+  "id": "3146e26f-9a4e-5068-81c8-1b958533bb64",
+  "subject_id": "geography",
+  "topic_id": "geo_kazakhstan",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Which major Kazakh oil field lies offshore in the Caspian Sea?",
+  "options": [
+   "Kashagan",
+   "Karachaganak",
+   "Tengiz",
+   "Uzen"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Kashagan is an offshore field in the northern Caspian. Tengiz, Karachaganak (gas condensate) and Uzen are onshore.",
+  "points": 1,
+  "translation_group": "230bd98c-faed-528f-967a-bf884f2dc804"
+ },
+ {
+  "id": "6d6176e6-6bc3-53fe-b53f-74d6487260dc",
+  "subject_id": "geography",
+  "topic_id": "geo_kazakhstan",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Қазақстанның ауданы шамамен 2,72 млн км², халқы шамамен 20 млн адам. Халықтың орташа тығыздығы қандай?",
+  "options": [
+   "≈ 27 адам/км²",
+   "≈ 0,7 адам/км²",
+   "≈ 70 адам/км²",
+   "≈ 7 адам/км²"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Тығыздық = халық / аудан ≈ 20 000 000 / 2 720 000 ≈ 7,4 адам/км². Қазақстан – халқы ең сирек орналасқан елдердің бірі.",
+  "points": 1,
+  "translation_group": "94d05a63-47d5-572b-9040-3665fcf9d233"
+ },
+ {
+  "id": "75a802de-400e-5e86-9eae-81fa22328cd2",
+  "subject_id": "geography",
+  "topic_id": "geo_kazakhstan",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Площадь Казахстана около 2,72 млн км², население около 20 млн человек. Какова средняя плотность населения?",
+  "options": [
+   "≈ 27 чел./км²",
+   "≈ 0,7 чел./км²",
+   "≈ 70 чел./км²",
+   "≈ 7 чел./км²"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Плотность = население / площадь ≈ 20 000 000 / 2 720 000 ≈ 7,4 чел./км². Казахстан — одна из наименее плотно заселённых стран.",
+  "points": 1,
+  "translation_group": "94d05a63-47d5-572b-9040-3665fcf9d233"
+ },
+ {
+  "id": "8efeb2a9-6b14-541a-a55a-2b694e5ce4f9",
+  "subject_id": "geography",
+  "topic_id": "geo_kazakhstan",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Kazakhstan covers about 2.72 million km² and has about 20 million people. What is the average population density?",
+  "options": [
+   "≈ 27 people/km²",
+   "≈ 0.7 people/km²",
+   "≈ 70 people/km²",
+   "≈ 7 people/km²"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Density = population / area ≈ 20,000,000 / 2,720,000 ≈ 7.4 people/km². Kazakhstan is one of the most sparsely populated countries.",
+  "points": 1,
+  "translation_group": "94d05a63-47d5-572b-9040-3665fcf9d233"
+ },
+ {
+  "id": "2eba980a-ed72-5528-b400-1b555d545ec6",
+  "subject_id": "geography",
+  "topic_id": "geo_kazakhstan",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "multiple",
+  "text": "Солтүстік Мұзды мұхит алабына жататын Қазақстан өзендерін таңдаңыз (бірнеше дұрыс жауап).",
+  "options": [
+   "Есіл",
+   "Сырдария",
+   "Жайық",
+   "Ертіс"
+  ],
+  "correct": [
+   0,
+   3
+  ],
+  "explanation": "Ертіс пен оның саласы Есіл Обь арқылы Солтүстік Мұзды мұхитқа құяды. Сырдария Арал теңізіне, Жайық Каспий теңізіне құяды (ішкі ағынсыз алап).",
+  "points": 2,
+  "translation_group": "aa8cc439-18b0-548b-b345-d9871554180d"
+ },
+ {
+  "id": "3fd1509e-5b62-5fa4-ae47-01556d04a744",
+  "subject_id": "geography",
+  "topic_id": "geo_kazakhstan",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "multiple",
+  "text": "Выберите реки Казахстана, относящиеся к бассейну Северного Ледовитого океана (несколько правильных ответов).",
+  "options": [
+   "Ишим (Есиль)",
+   "Сырдарья",
+   "Урал (Жайык)",
+   "Иртыш"
+  ],
+  "correct": [
+   0,
+   3
+  ],
+  "explanation": "Иртыш и его приток Ишим через Обь несут воды в Северный Ледовитый океан. Сырдарья впадает в Аральское море, Урал — в Каспийское (бессточные бассейны).",
+  "points": 2,
+  "translation_group": "aa8cc439-18b0-548b-b345-d9871554180d"
+ },
+ {
+  "id": "c6503bbd-bd0f-5cc3-bd0f-f87eb9582c8e",
+  "subject_id": "geography",
+  "topic_id": "geo_kazakhstan",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "multiple",
+  "text": "Select the rivers of Kazakhstan that belong to the Arctic Ocean basin (more than one answer is correct).",
+  "options": [
+   "Ishim (Esil)",
+   "Syr Darya",
+   "Ural (Zhaiyk)",
+   "Irtysh"
+  ],
+  "correct": [
+   0,
+   3
+  ],
+  "explanation": "The Irtysh and its tributary the Ishim drain via the Ob into the Arctic Ocean. The Syr Darya flows into the Aral Sea and the Ural into the Caspian, both inland basins.",
+  "points": 2,
+  "translation_group": "aa8cc439-18b0-548b-b345-d9871554180d"
  }
 ]

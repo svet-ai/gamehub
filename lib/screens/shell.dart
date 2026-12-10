@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../l10n/strings.dart';
 import '../state/app_state.dart';
 import '../widgets/common.dart';
+import '../widgets/update_dialogs.dart';
 import 'home_screen.dart';
 import 'leaderboard_screen.dart';
 import 'profile_screen.dart';
@@ -17,6 +18,19 @@ class MainShell extends StatefulWidget {
 
 class _MainShellState extends State<MainShell> {
   int _index = 0;
+
+  @override
+  void initState() {
+    super.initState();
+    // Automatic update check once per app start (Android only, silent when offline).
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted) return;
+      final state = AppScope.read(context);
+      if (state.autoUpdateChecked) return;
+      state.autoUpdateChecked = true;
+      checkForUpdates(context);
+    });
+  }
 
   @override
   Widget build(BuildContext context) {

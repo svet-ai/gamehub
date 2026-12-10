@@ -889,5 +889,386 @@
   "explanation": "Parliament consists of the Senate and the Mazhilis. The Government is the executive and the Constitutional Court is an independent body outside Parliament.",
   "points": 2,
   "translation_group": "d56c6e21-cce5-579a-801b-b815d2d75116"
+ },
+ {
+  "id": "54a4ae0b-cce8-5778-8bef-86e74780b5a8",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "ҚР Конституциясының 1-бабы бойынша Қазақстан Республикасына тән ЕМЕС сипатты көрсетіңіз.",
+  "options": [
+   "Әлеуметтік мемлекет",
+   "Құқықтық мемлекет",
+   "Зайырлы мемлекет",
+   "Теократиялық мемлекет"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "1-бап: Қазақстан өзін демократиялық, зайырлы, құқықтық және әлеуметтік мемлекет ретінде орнықтырады. Зайырлы мемлекет теократиялыққа қарама-қарсы: дін мемлекеттен бөлінген.",
+  "points": 1,
+  "translation_group": "bc573c5e-fe6d-5b9f-a1f9-c73006e44a46"
+ },
+ {
+  "id": "769642cb-e937-54d3-8eab-68eeee3b7447",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Какая характеристика НЕ относится к Республике Казахстан согласно статье 1 Конституции?",
+  "options": [
+   "Социальное государство",
+   "Правовое государство",
+   "Светское государство",
+   "Теократическое государство"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Статья 1: Казахстан утверждает себя демократическим, светским, правовым и социальным государством. Светское государство противоположно теократическому: религия отделена от государства.",
+  "points": 1,
+  "translation_group": "bc573c5e-fe6d-5b9f-a1f9-c73006e44a46"
+ },
+ {
+  "id": "243383d7-accb-5a3f-993d-b1606f806e91",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Under Article 1 of the Constitution, which description does NOT apply to the Republic of Kazakhstan?",
+  "options": [
+   "A social state",
+   "A state governed by the rule of law",
+   "A secular state",
+   "A theocratic state"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Article 1 establishes Kazakhstan as a democratic, secular, legal (rule-of-law) and social state. A secular state is the opposite of a theocratic one: religion is separate from the state.",
+  "points": 1,
+  "translation_group": "bc573c5e-fe6d-5b9f-a1f9-c73006e44a46"
+ },
+ {
+  "id": "d8b2b7d7-c608-5fd4-8ba4-f76a3fefbb58",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "ҚР Конституциясы бойынша Мәжіліс депутаты болу үшін азамат кемінде неше жасқа толуы тиіс?",
+  "options": [
+   "25 жас",
+   "30 жас",
+   "18 жас",
+   "21 жас"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Конституцияның 51-бабы: Мәжіліс депутаты – жиырма бес жасқа толған ҚР азаматы. Сенат депутатына қойылатын жас талабы жоғары (отыз жас).",
+  "points": 1,
+  "translation_group": "763ccc4b-ccfe-5564-9d20-ea0ccefc466d"
+ },
+ {
+  "id": "3ccf5590-1f4c-5007-a942-ea34ea9f2df8",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Какого минимального возраста должен достичь гражданин, чтобы стать депутатом Мажилиса по Конституции РК?",
+  "options": [
+   "25 лет",
+   "30 лет",
+   "18 лет",
+   "21 год"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Статья 51 Конституции: депутатом Мажилиса может быть гражданин РК, достигший двадцати пяти лет. Для депутата Сената требование выше — тридцать лет.",
+  "points": 1,
+  "translation_group": "763ccc4b-ccfe-5564-9d20-ea0ccefc466d"
+ },
+ {
+  "id": "924fa7aa-b0a0-51cc-af11-3580a866c0af",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Under the Constitution of Kazakhstan, what is the minimum age to become a deputy of the Mazhilis?",
+  "options": [
+   "25",
+   "30",
+   "18",
+   "21"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Article 51: a Mazhilis deputy must be a citizen who has reached 25. The age requirement for a Senate deputy is higher (30).",
+  "points": 1,
+  "translation_group": "763ccc4b-ccfe-5564-9d20-ea0ccefc466d"
+ },
+ {
+  "id": "ec31e5d3-bae8-5290-952c-997c659213ba",
+  "subject_id": "law",
+  "topic_id": "law_civil_family",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Еңбек шарты бойынша жұмыс істейтін немесе ата-анасының келісімімен кәсіпкерлікпен айналысатын кәмелетке толмаған адамды толық әрекетке қабілетті деп жариялауға (эмансипация) ол кемінде неше жаста болуы тиіс?",
+  "options": [
+   "16 жас",
+   "17 жас",
+   "15 жас",
+   "14 жас"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "ҚР Азаматтық кодексі бойынша эмансипация он алты жасқа толған кәмелетке толмағанға қатысты қолданылады: ол еңбек шартымен жұмыс істесе немесе ата-анасының келісімімен кәсіпкерлікпен айналысса, толық әрекетке қабілетті деп жариялануы мүмкін.",
+  "points": 1,
+  "translation_group": "3dce90fc-307c-5a4c-837d-22afa66b8670"
+ },
+ {
+  "id": "da58df09-d7c4-57c7-93e1-e0fc43b37d48",
+  "subject_id": "law",
+  "topic_id": "law_civil_family",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "С какого возраста несовершеннолетний, работающий по трудовому договору или с согласия родителей занимающийся предпринимательством, может быть объявлен полностью дееспособным (эмансипация)?",
+  "options": [
+   "С 16 лет",
+   "С 17 лет",
+   "С 15 лет",
+   "С 14 лет"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "По Гражданскому кодексу РК эмансипация применяется к несовершеннолетнему, достигшему шестнадцати лет: если он работает по трудовому договору или с согласия родителей занимается предпринимательством, его можно объявить полностью дееспособным.",
+  "points": 1,
+  "translation_group": "3dce90fc-307c-5a4c-837d-22afa66b8670"
+ },
+ {
+  "id": "a4102980-fba8-5a2e-a255-9c7ac246eb85",
+  "subject_id": "law",
+  "topic_id": "law_civil_family",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "From what age can a minor who works under an employment contract, or runs a business with parental consent, be declared fully capable (emancipation)?",
+  "options": [
+   "16",
+   "17",
+   "15",
+   "14"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Under Kazakhstan's Civil Code, emancipation applies to a minor who has reached sixteen and works under an employment contract or runs a business with parental consent.",
+  "points": 1,
+  "translation_group": "3dce90fc-307c-5a4c-837d-22afa66b8670"
+ },
+ {
+  "id": "8182ea2e-314f-5bc1-bc92-d54b8d39482c",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Ұқсас істер бойынша міндетті үлгі ретінде қолданылатын сот шешімі құқық қайнар көзінің қай түріне жатады?",
+  "options": [
+   "Сот прецеденті",
+   "Халықаралық шарт",
+   "Нормативтік құқықтық акт",
+   "Құқықтық әдет-ғұрып"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Сот прецеденті – кейінгі ұқсас істерді шешуге міндетті үлгі болатын сот шешімі (ағылшын-саксон құқықтық жүйесіне тән). Әдет-ғұрып тарихи қалыптасқан ереже, НҚА уәкілетті органның актісі.",
+  "points": 1,
+  "translation_group": "b25e007a-0aa5-554b-947a-178e82777a39"
+ },
+ {
+  "id": "6335b6c1-06ad-5037-9e7f-d6a6afd2e84a",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "К какому виду источников права относится решение суда, которое служит обязательным образцом при рассмотрении аналогичных дел?",
+  "options": [
+   "Судебный прецедент",
+   "Международный договор",
+   "Нормативный правовой акт",
+   "Правовой обычай"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Судебный прецедент — решение суда, обязательное как образец для последующих аналогичных дел (характерно для англосаксонской правовой системы). Обычай — исторически сложившееся правило, НПА — акт уполномоченного органа.",
+  "points": 1,
+  "translation_group": "b25e007a-0aa5-554b-947a-178e82777a39"
+ },
+ {
+  "id": "005b782e-97a6-5ad7-a164-bc025b7cd6a6",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Which type of source of law is a court decision that serves as a binding model for similar later cases?",
+  "options": [
+   "Judicial precedent",
+   "International treaty",
+   "Normative legal act",
+   "Legal custom"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "A judicial precedent is a court decision binding as a model for later similar cases (typical of common-law systems). A custom is a historically formed rule; a normative legal act is issued by an authorised body.",
+  "points": 1,
+  "translation_group": "b25e007a-0aa5-554b-947a-178e82777a39"
+ },
+ {
+  "id": "6d6644dc-523e-55d9-898c-ad7119412f47",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Құқық нормасының қолданылу жағдайларын (шарттарын) белгілейтін бөлігі қалай аталады?",
+  "options": [
+   "Санкция",
+   "Гипотеза",
+   "Преамбула",
+   "Диспозиция"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Құқық нормасының құрылымы: гипотеза (қандай жағдайда қолданылады), диспозиция (мінез-құлық ережесі), санкция (бұзғанның салдары). Преамбула – норманың емес, актінің кіріспе бөлігі.",
+  "points": 1,
+  "translation_group": "4a3aea3e-fa30-54b8-ae0e-4f7cbde85ca9"
+ },
+ {
+  "id": "6e102df6-3c8c-51c6-817e-af2610de8228",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Как называется элемент правовой нормы, указывающий условия, при которых она действует?",
+  "options": [
+   "Санкция",
+   "Гипотеза",
+   "Преамбула",
+   "Диспозиция"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Структура правовой нормы: гипотеза (условия применения), диспозиция (само правило поведения), санкция (последствия нарушения). Преамбула — вводная часть акта, а не элемент нормы.",
+  "points": 1,
+  "translation_group": "4a3aea3e-fa30-54b8-ae0e-4f7cbde85ca9"
+ },
+ {
+  "id": "fd21315e-2d97-5c1e-b6a9-0445811c148a",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "What is the element of a legal norm that states the conditions under which it applies?",
+  "options": [
+   "Sanction",
+   "Hypothesis",
+   "Preamble",
+   "Disposition"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "A legal norm consists of a hypothesis (conditions of application), a disposition (the rule of conduct) and a sanction (consequences of breach). A preamble introduces an act and is not part of a norm.",
+  "points": 1,
+  "translation_group": "4a3aea3e-fa30-54b8-ae0e-4f7cbde85ca9"
+ },
+ {
+  "id": "e91d4055-b419-5aff-8406-086c5280a523",
+  "subject_id": "law",
+  "topic_id": "law_labor_criminal",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "multiple",
+  "text": "Қылмыс құрамының элементтерін таңдаңыз (бірнеше дұрыс жауап).",
+  "options": [
+   "Қылмыстың объектісі",
+   "Құқық нормасының гипотезасы",
+   "Қылмыстың субъектісі",
+   "Құқық нормасының санкциясы"
+  ],
+  "correct": [
+   0,
+   2
+  ],
+  "explanation": "Қылмыс құрамы төрт элементтен тұрады: объект, объективтік жақ, субъект және субъективтік жақ. Гипотеза мен санкция – құқық нормасының құрылымдық элементтері.",
+  "points": 2,
+  "translation_group": "437f9b7b-d7b0-5646-a453-11cb762e1199"
+ },
+ {
+  "id": "f66020d2-abee-5693-9eff-fb136fc77a41",
+  "subject_id": "law",
+  "topic_id": "law_labor_criminal",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "multiple",
+  "text": "Выберите элементы состава преступления (несколько правильных ответов).",
+  "options": [
+   "Объект преступления",
+   "Гипотеза правовой нормы",
+   "Субъект преступления",
+   "Санкция правовой нормы"
+  ],
+  "correct": [
+   0,
+   2
+  ],
+  "explanation": "Состав преступления включает четыре элемента: объект, объективную сторону, субъект и субъективную сторону. Гипотеза и санкция — элементы структуры правовой нормы.",
+  "points": 2,
+  "translation_group": "437f9b7b-d7b0-5646-a453-11cb762e1199"
+ },
+ {
+  "id": "dabb6ed6-4a6b-5dbc-899b-48d69f89dcfd",
+  "subject_id": "law",
+  "topic_id": "law_labor_criminal",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "multiple",
+  "text": "Select the elements of the composition of a crime (more than one answer is correct).",
+  "options": [
+   "The object of the crime",
+   "The hypothesis of a legal norm",
+   "The subject of the crime",
+   "The sanction of a legal norm"
+  ],
+  "correct": [
+   0,
+   2
+  ],
+  "explanation": "The composition of a crime has four elements: object, objective side, subject and subjective side. Hypothesis and sanction are parts of the structure of a legal norm.",
+  "points": 2,
+  "translation_group": "437f9b7b-d7b0-5646-a453-11cb762e1199"
  }
 ]

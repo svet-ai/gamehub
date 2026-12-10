@@ -20,6 +20,9 @@ psql "<connection string>" -f supabase/seed.sql   # catalog, lessons and the sta
 
 `seed.sql` is idempotent (upserts), so it can be re-run after rebuilding the bank.
 
+Migrations include the question history used for the 7-day rotation (`question_history`,
+`record_question_views`) and the admin bank progress report (`admin_bank_progress`).
+
 ## 3. Deploy the Edge Functions
 
 ```bash

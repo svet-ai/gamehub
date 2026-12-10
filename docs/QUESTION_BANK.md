@@ -12,6 +12,23 @@ options, ignoring option order. A trigram index supports search and the "similar
 The app downloads the bank per subject and language in pages of 1000 and caches it for offline use,
 so it scales to 10k+ questions per subject.
 
+## Target and verification
+
+The target is **3,000 unique Advanced questions per subject**. A question counts towards it only when:
+
+* it passes validation: 2–6 options (4 is the UNT format), a valid correct answer, an explanation,
+  no duplicate (text + options, option order ignored) and no near-duplicate;
+* it exists in every language of the subject (kk/ru/en, or the single language of a language subject);
+* numbers in each option are identical across languages (catches a translated option moving the answer);
+* its difficulty is `advanced`. Existing Easy/Medium questions are kept for practice but not counted.
+
+```bash
+python3 tools/question_bank.py report    # verified Advanced per subject vs. 3,000
+```
+
+`build` regenerates [QUESTION_BANK_STATUS.md](QUESTION_BANK_STATUS.md), and CI fails if it is stale.
+Admins see the same numbers, counted by the database, under Admin → "Question bank: target 3,000".
+
 ## Adding questions
 
 **From the app (admins):** Admin → Questions → Import. Pick a `.json` or `.csv` file; the app validates

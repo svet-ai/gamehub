@@ -65,11 +65,16 @@ class _QuizScreenState extends State<QuizScreen> {
     _checked = List.filled(_items.length, false);
     _timeSpent = List.filled(_items.length, 0);
     _timer = Timer.periodic(const Duration(seconds: 1), (_) => _tick());
+    _state = AppScope.read(context);
+    if (_items.isNotEmpty) _state.markSeen(_items.first.q);
   }
+
+  late final AppState _state;
 
   @override
   void dispose() {
     _timer?.cancel();
+    _state.flushHistory();
     super.dispose();
   }
 
@@ -101,7 +106,10 @@ class _QuizScreenState extends State<QuizScreen> {
     });
   }
 
-  void _go(int i) => setState(() => _index = i.clamp(0, _items.length - 1));
+  void _go(int i) {
+    setState(() => _index = i.clamp(0, _items.length - 1));
+    _state.markSeen(_items[_index].q);
+  }
 
   Future<void> _finish({bool timeout = false}) async {
     if (_finishing) return;

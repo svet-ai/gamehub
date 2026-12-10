@@ -1,6 +1,6 @@
 {
   "exam": {
-    "duration_minutes": 240,
+    "duration_minutes": 240, "bank_target_per_subject": 3000,
     "max_score": 140,
     "source": "National Testing Center of Kazakhstan (testcenter.kz), UNT 2026 format: 3 compulsory subjects + 2 profile subjects, 120 tasks, 140 points, 4 hours",
     "profile_format": { "single": 30, "multiple": 10 }

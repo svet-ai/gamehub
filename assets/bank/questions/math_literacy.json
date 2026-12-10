@@ -754,5 +754,383 @@
   "explanation": "Year 1: 100,000 × 1.1 = 110,000. Year 2: 110,000 × 1.1 = 121,000 tenge.",
   "points": 1,
   "translation_group": "72e48bb8-1039-5e2a-91b4-589caa4a4525"
+ },
+ {
+  "id": "8a12309b-f1b7-50bf-a41b-c4d133f66aef",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Велосипедші А қаласынан В қаласына 60 км/сағ, кері қарай 40 км/сағ жылдамдықпен жүрді. Бүкіл жолдағы орташа жылдамдық қандай?",
+  "options": [
+   "48 км/сағ",
+   "45 км/сағ",
+   "52 км/сағ",
+   "50 км/сағ"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Арақашықтық s болсын. Уақыт: s/60 + s/40 = 5s/120 = s/24. Орташа жылдамдық = 2s / (s/24) = 48 км/сағ (жылдамдықтардың арифметикалық ортасы емес).",
+  "points": 1,
+  "translation_group": "030d265c-8bf8-5a68-9cb5-b92d46216a5c"
+ },
+ {
+  "id": "5ac80c90-8dfe-5496-9d1a-2d54cfffd0bc",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Автомобиль ехал из A в B со скоростью 60 км/ч, а обратно — 40 км/ч. Какова средняя скорость на всём пути?",
+  "options": [
+   "48 км/ч",
+   "45 км/ч",
+   "52 км/ч",
+   "50 км/ч"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Пусть расстояние s. Время: s/60 + s/40 = 5s/120 = s/24. Средняя скорость = 2s / (s/24) = 48 км/ч (а не среднее арифметическое скоростей).",
+  "points": 1,
+  "translation_group": "030d265c-8bf8-5a68-9cb5-b92d46216a5c"
+ },
+ {
+  "id": "abcc7ab0-df0b-59ef-9efd-a4492a711e21",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "A car drives from A to B at 60 km/h and back at 40 km/h. What is its average speed for the whole trip?",
+  "options": [
+   "48 km/h",
+   "45 km/h",
+   "52 km/h",
+   "50 km/h"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Let the distance be s. Time: s/60 + s/40 = 5s/120 = s/24. Average speed = 2s / (s/24) = 48 km/h, not the arithmetic mean of the speeds.",
+  "points": 1,
+  "translation_group": "030d265c-8bf8-5a68-9cb5-b92d46216a5c"
+ },
+ {
+  "id": "76871226-ccbf-5924-9abc-644ff5c7c3b8",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Бірінші құбыр бассейнді 6 сағатта, екіншісі 3 сағатта толтырады. Екеуі бірге неше сағатта толтырады?",
+  "options": [
+   "4,5 сағ",
+   "3 сағ",
+   "1,5 сағ",
+   "2 сағ"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Өнімділіктер: 1/6 және 1/3 бассейн/сағ. Бірге: 1/6 + 1/3 = 1/2 бассейн/сағ ⇒ 2 сағат.",
+  "points": 1,
+  "translation_group": "9d720b38-424d-5d07-b679-2edc668377f0"
+ },
+ {
+  "id": "502ba0da-e7eb-53a6-917a-dc47036401cf",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Первая труба наполняет бассейн за 6 часов, вторая — за 3 часа. За сколько часов они наполнят его вместе?",
+  "options": [
+   "4,5 ч",
+   "3 ч",
+   "1,5 ч",
+   "2 ч"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Производительности: 1/6 и 1/3 бассейна в час. Вместе: 1/6 + 1/3 = 1/2 бассейна в час ⇒ 2 часа.",
+  "points": 1,
+  "translation_group": "9d720b38-424d-5d07-b679-2edc668377f0"
+ },
+ {
+  "id": "157969fa-4eb1-5d66-af78-3a1ca708f2a5",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "One pipe fills a pool in 6 hours and another in 3 hours. How long do they take together?",
+  "options": [
+   "4.5 h",
+   "3 h",
+   "1.5 h",
+   "2 h"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Rates: 1/6 and 1/3 of the pool per hour. Together: 1/6 + 1/3 = 1/2 pool per hour ⇒ 2 hours.",
+  "points": 1,
+  "translation_group": "9d720b38-424d-5d07-b679-2edc668377f0"
+ },
+ {
+  "id": "497c90d5-7af8-56e5-b24c-77e4c594d8ea",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_data",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Қорапта 5 қызыл және 3 көк шар бар. Қайтармай екі шар алынады. Екеуі де қызыл болу ықтималдығы қандай?",
+  "options": [
+   "5/8",
+   "25/64",
+   "3/14",
+   "5/14"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "P = 5/8 · 4/7 = 20/56 = 5/14. Шар қайтарылмағандықтан екінші алуда 7 шар қалады (25/64 – қайтарылған жағдай).",
+  "points": 1,
+  "translation_group": "6298ae94-1e1f-5c48-b8fa-635e74a36257"
+ },
+ {
+  "id": "dcd4590d-6931-5d5d-9767-4ea3541fd28e",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_data",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "В коробке 5 красных и 3 синих шара. Достают два шара без возвращения. Какова вероятность, что оба красные?",
+  "options": [
+   "5/8",
+   "25/64",
+   "3/14",
+   "5/14"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "P = 5/8 · 4/7 = 20/56 = 5/14. Так как шар не возвращают, при втором извлечении остаётся 7 шаров (25/64 — случай с возвращением).",
+  "points": 1,
+  "translation_group": "6298ae94-1e1f-5c48-b8fa-635e74a36257"
+ },
+ {
+  "id": "1fb0e0a8-18d7-5cd1-9ba6-8f6159f700de",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_data",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "A box holds 5 red and 3 blue balls. Two balls are drawn without replacement. What is the probability that both are red?",
+  "options": [
+   "5/8",
+   "25/64",
+   "3/14",
+   "5/14"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "P = 5/8 · 4/7 = 20/56 = 5/14. Without replacement only 7 balls remain for the second draw (25/64 would be with replacement).",
+  "points": 1,
+  "translation_group": "6298ae94-1e1f-5c48-b8fa-635e74a36257"
+ },
+ {
+  "id": "8c0e038e-02b6-512e-a6f3-acb43677733a",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_percent",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "10%-дық 200 г тұз ерітіндісі мен 20%-дық 300 г тұз ерітіндісі араластырылды. Алынған ерітіндінің концентрациясы қандай?",
+  "options": [
+   "30%",
+   "16%",
+   "15%",
+   "18%"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Тұз: 0,1 · 200 + 0,2 · 300 = 20 + 60 = 80 г. Ерітінді: 500 г. 80 / 500 = 16%.",
+  "points": 1,
+  "translation_group": "fab86450-84bf-5e3a-ac9d-8c1f782cd630"
+ },
+ {
+  "id": "96a5757f-688d-5e6e-8f2e-05cbdef1a2b7",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_percent",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Смешали 200 г 10%-го и 300 г 20%-го раствора соли. Какова концентрация полученного раствора?",
+  "options": [
+   "30%",
+   "16%",
+   "15%",
+   "18%"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Соль: 0,1 · 200 + 0,2 · 300 = 20 + 60 = 80 г. Раствор: 500 г. 80 / 500 = 16%.",
+  "points": 1,
+  "translation_group": "fab86450-84bf-5e3a-ac9d-8c1f782cd630"
+ },
+ {
+  "id": "d8d5ffe3-a245-5303-bc35-0f6ed6083297",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_percent",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "200 g of a 10% salt solution is mixed with 300 g of a 20% salt solution. What is the concentration of the mixture?",
+  "options": [
+   "30%",
+   "16%",
+   "15%",
+   "18%"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Salt: 0.1 · 200 + 0.2 · 300 = 20 + 60 = 80 g. Solution: 500 g. 80 / 500 = 16%.",
+  "points": 1,
+  "translation_group": "fab86450-84bf-5e3a-ac9d-8c1f782cd630"
+ },
+ {
+  "id": "3da074a6-fabd-5903-8173-5e26cc14f04f",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_percent",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Банкке 50 000 теңге жылдық 20% күрделі пайызбен 2 жылға салынды. 2 жылдан кейін шотта қанша болады?",
+  "options": [
+   "72 000 теңге",
+   "74 000 теңге",
+   "60 000 теңге",
+   "70 000 теңге"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Күрделі пайыз: 50 000 · 1,2² = 50 000 · 1,44 = 72 000 теңге. 70 000 – жай пайызбен есептегендегі қате жауап.",
+  "points": 1,
+  "translation_group": "8044029f-04c1-5006-8949-df89b018d330"
+ },
+ {
+  "id": "2e36c382-d7a3-5b40-9a2b-d80940bf5483",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_percent",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "В банк положили 50 000 тенге под 20% годовых (сложные проценты) на 2 года. Сколько будет на счёте через 2 года?",
+  "options": [
+   "72 000 тенге",
+   "74 000 тенге",
+   "60 000 тенге",
+   "70 000 тенге"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Сложные проценты: 50 000 · 1,2² = 50 000 · 1,44 = 72 000 тенге. 70 000 — ошибка расчёта по простым процентам.",
+  "points": 1,
+  "translation_group": "8044029f-04c1-5006-8949-df89b018d330"
+ },
+ {
+  "id": "251163b5-c3a9-5280-b8dd-30024b63ad9d",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_percent",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "50,000 tenge is deposited for 2 years at 20% per year compound interest. How much is in the account after 2 years?",
+  "options": [
+   "72,000 tenge",
+   "74,000 tenge",
+   "60,000 tenge",
+   "70,000 tenge"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Compound interest: 50,000 · 1.2² = 50,000 · 1.44 = 72,000 tenge. 70,000 is the simple-interest mistake.",
+  "points": 1,
+  "translation_group": "8044029f-04c1-5006-8949-df89b018d330"
+ },
+ {
+  "id": "7dedaca3-a0be-5e2e-b06d-1234cd3e07b8",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Шырынның А қорабы 1,5 л – 600 теңге, В қорабы 2 л – 780 теңге. 1 литрге шаққанда қайсысы арзан және қаншаға?",
+  "options": [
+   "А, литріне 10 теңгеге арзан",
+   "В, литріне 10 теңгеге арзан",
+   "Бағасы бірдей",
+   "В, литріне 180 теңгеге арзан"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "А: 600 / 1,5 = 400 тг/л. В: 780 / 2 = 390 тг/л. В литріне 10 теңгеге арзан. 180 – қораптар бағасының айырмасы, литр бағасы емес.",
+  "points": 1,
+  "translation_group": "65d87412-23f2-52e2-81fd-bb9fecb0c159"
+ },
+ {
+  "id": "38465f3c-9992-517d-aa38-ba1fd1f7d022",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Сок в упаковке A: 1,5 л за 600 тенге, в упаковке B: 2 л за 780 тенге. Какая упаковка дешевле в пересчёте на литр и на сколько?",
+  "options": [
+   "A, на 10 тенге за литр",
+   "B, на 10 тенге за литр",
+   "Цена одинаковая",
+   "B, на 180 тенге за литр"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "A: 600 / 1,5 = 400 тг/л. B: 780 / 2 = 390 тг/л. B дешевле на 10 тенге за литр. 180 — разница цен упаковок, а не литра.",
+  "points": 1,
+  "translation_group": "65d87412-23f2-52e2-81fd-bb9fecb0c159"
+ },
+ {
+  "id": "3c4f171f-f2b3-50cd-8a60-ad8ece049350",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Juice pack A is 1.5 L for 600 tenge and pack B is 2 L for 780 tenge. Which is cheaper per litre, and by how much?",
+  "options": [
+   "A, by 10 tenge per litre",
+   "B, by 10 tenge per litre",
+   "Same price",
+   "B, by 180 tenge per litre"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "A: 600 / 1.5 = 400 tenge/L. B: 780 / 2 = 390 tenge/L. B is cheaper by 10 tenge per litre; 180 is the difference between pack prices.",
+  "points": 1,
+  "translation_group": "65d87412-23f2-52e2-81fd-bb9fecb0c159"
  }
 ]

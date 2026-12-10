@@ -11,6 +11,9 @@ Kazakh-first interface with full Kazakh, Russian and English support.
 | Admin app (same app, admin role) | Dashboard (accounts, logins, learning analytics, charts), student management (create, edit, reset password, block, delete, permissions), login history and audit logs with search and date filters, question bank (search, filter, add, edit, import JSON/CSV with validation and duplicate detection, export), notifications |
 | Security | No public sign-up, admin-only account creation, RLS on every table, server-side rescoring, admin rights disabled until the bootstrap password is changed, passwords only in Supabase Auth (bcrypt), no secrets in the app |
 | Offline | Bundled question bank + cached downloads; attempts and bookmarks queue offline and sync idempotently |
+| Question rotation | A question shown to a student is not shown again for 7 days; never-seen questions come first. History is stored in the database and survives logout, restarts and updates |
+| Sessions | Login persists across app restarts, reboots and updates (tokens in Android Keystore / iOS Keychain, refreshed automatically). Only manual logout (with confirmation) or a server-side revocation ends it |
+| Android updates | Checks GitHub Releases at start-up and from Profile → Check for updates, downloads the APK with progress, verifies SHA-256 and opens Android's installer |
 
 ## Repository layout
 
@@ -53,6 +56,8 @@ put in the app. Without the two defines the app starts in offline demo mode (no 
 2. Flutter install, `pub get`, `analyze`, `test`, release **APK** and **AAB**, uploaded as artifacts
    `elanplair-up-apk` and `elanplair-up-aab`.
 3. Unsigned iOS release build on macOS (`elanplair-up-ios-unsigned`).
+4. When a GitHub Release is **published** (tag `v1.2.3`): a signed release APK, its `.sha256` and
+   `version.json` are attached to the release for the in-app updater. See [docs/RELEASES.md](docs/RELEASES.md).
 
 Repository secrets (Settings → Secrets and variables → Actions):
 
@@ -72,12 +77,16 @@ not for Play Store. Locally you can instead create `android/key.properties`
 
 * [docs/BACKEND.md](docs/BACKEND.md) — deploy the database and Edge Functions.
 * [docs/ADMIN_SETUP.md](docs/ADMIN_SETUP.md) — create the first administrator securely.
-* [docs/QUESTION_BANK.md](docs/QUESTION_BANK.md) — formats, import/export, growing the bank to 10k+ per subject.
+* [docs/QUESTION_BANK.md](docs/QUESTION_BANK.md) — formats, import/export, growing the bank.
+* [docs/QUESTION_BANK_STATUS.md](docs/QUESTION_BANK_STATUS.md) — verified Advanced questions per subject vs. the 3,000 target (generated).
+* [docs/RELEASES.md](docs/RELEASES.md) — publishing APK updates, signing key, version.json.
 
 ## Content status
 
-The starter bank contains **217 authored questions (511 language rows)** across all 16 UNT subjects,
-each written in Kazakh, Russian and English (language and literature subjects are in their own
-language), plus 50 lesson rows. This is a real, non-repetitive starter set, not a full bank: the
-database, app and import tools are built for 10k+ questions per subject, and admins add more from the
-app (JSON/CSV import) or through `content/` + `tools/question_bank.py`.
+The target is **3,000 unique Advanced questions per subject (48,000 in total)**. The bank currently
+holds **319 validated questions (755 language rows)**, of which **115 are Advanced**; exact per-subject
+counts are in [docs/QUESTION_BANK_STATUS.md](docs/QUESTION_BANK_STATUS.md) and on the admin dashboard.
+**The target is not yet met.** Questions are written in Kazakh, Russian and English (language and
+literature subjects are in their own language), plus 50 lesson rows. The database, app and import tools
+are built for 10k+ questions per subject; admins add more from the app (JSON/CSV import) or through
+`content/` + `tools/question_bank.py`.

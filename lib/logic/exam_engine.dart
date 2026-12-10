@@ -29,6 +29,10 @@ class ExamEngine {
   }
 
   /// Picks [count] questions, preferring the requested filters and avoiding repeats.
+  ///
+  /// Rotation rule (when [lastSeen] is given): a question shown to this user within the last
+  /// 7 days is never picked; questions never seen come first, then the ones seen longest ago.
+  /// [lastSeen] maps a question key (see [rotationKey]) to the time it was last shown.
   List<Question> pick(
     List<Question> pool, {
     required int count,
@@ -36,6 +40,8 @@ class ExamEngine {
     Difficulty? difficulty,
     QuestionKind? kind,
     Set<String> exclude = const {},
+    Map<String, DateTime>? lastSeen,
+    DateTime? now,
   }) {
     final filtered = pool
         .where((q) => q.isActive)
@@ -45,18 +51,54 @@ class ExamEngine {
         .where((q) => !exclude.contains(q.id))
         .toList()
       ..shuffle(_random);
-    return filtered.take(count).toList();
+    if (lastSeen == null) return filtered.take(count).toList();
+    return rotate(filtered, lastSeen, now: now).take(count).toList();
+  }
+
+  static const rotationWindow = Duration(days: 7);
+
+  static String rotationKey(Question q) => q.translationGroup ?? q.id;
+
+  /// Orders [candidates] for the rotation rule and drops those seen within [rotationWindow].
+  /// Keeps the incoming (shuffled) order among never-seen questions.
+  static List<Question> rotate(List<Question> candidates, Map<String, DateTime> lastSeen, {DateTime? now}) {
+    final t = (now ?? DateTime.now()).toUtc();
+    final unseen = <Question>[];
+    final old = <(Question, DateTime)>[];
+    final keys = <String>{};
+    for (final q in candidates) {
+      final k = rotationKey(q);
+      if (!keys.add(k)) continue; // never the same question twice in one test
+      final seen = lastSeen[k];
+      if (seen == null) {
+        unseen.add(q);
+      } else if (t.difference(seen.toUtc()) >= rotationWindow) {
+        old.add((q, seen));
+      }
+    }
+    old.sort((a, b) => a.$2.compareTo(b.$2));
+    return [...unseen, ...old.map((e) => e.$1)];
+  }
+
+  /// How many active questions in [pool] are currently blocked by the 7-day rule.
+  static int blockedCount(List<Question> pool, Map<String, DateTime> lastSeen, {DateTime? now}) {
+    final t = (now ?? DateTime.now()).toUtc();
+    return pool.where((q) {
+      final s = lastSeen[rotationKey(q)];
+      return q.isActive && s != null && t.difference(s.toUtc()) < rotationWindow;
+    }).length;
   }
 
   /// Builds one UNT section. Profile subjects follow the 30 single + 10 multiple format when the bank allows.
-  List<Question> buildSection(Subject subject, List<Question> pool, {Map<String, int>? profileFormat}) {
+  List<Question> buildSection(Subject subject, List<Question> pool,
+      {Map<String, int>? profileFormat, Map<String, DateTime>? lastSeen, DateTime? now}) {
     if (subject.kind == SubjectKind.compulsory) {
-      return pick(pool, count: subject.untQuestions, kind: QuestionKind.single);
+      return pick(pool, count: subject.untQuestions, kind: QuestionKind.single, lastSeen: lastSeen, now: now);
     }
     final singleTarget = profileFormat?['single'] ?? 30;
     final multipleTarget = profileFormat?['multiple'] ?? 10;
-    final singles = pick(pool, count: singleTarget, kind: QuestionKind.single);
-    final multiples = pick(pool, count: multipleTarget, kind: QuestionKind.multiple);
+    final singles = pick(pool, count: singleTarget, kind: QuestionKind.single, lastSeen: lastSeen, now: now);
+    final multiples = pick(pool, count: multipleTarget, kind: QuestionKind.multiple, lastSeen: lastSeen, now: now);
     return [...singles, ...multiples];
   }
 

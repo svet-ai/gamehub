@@ -39,9 +39,10 @@ reset role;
 update public.profiles set must_change_password = false where username = 'Admin_One';
 
 -- ---------- student ----------
+select count(*) as bank_size from public.questions \gset
 set role authenticated;
 set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000b';
-select pg_temp.expect((select count(*) from public.questions) = 511, 'student reads the question bank');
+select pg_temp.expect((select count(*) from public.questions) = :bank_size, 'student reads the question bank');
 select pg_temp.expect((select count(*) from public.profiles) = 1, 'student sees only own profile');
 do $$ begin
   update public.profiles set role = 'admin' where id = auth.uid();
@@ -56,6 +57,11 @@ do $$ begin
   values ('physics', 'en', 'Hacked question?', '["a","b"]', '{0}', 'nope nope nope', '');
   raise exception 'TEST FAILED: student inserted a question';
 exception when insufficient_privilege then raise notice 'ok - student cannot write questions';
+end $$;
+do $$ begin
+  perform public.admin_bank_progress();
+  raise exception 'TEST FAILED: student read bank progress';
+exception when insufficient_privilege then raise notice 'ok - bank progress is admin only';
 end $$;
 do $$ begin
   perform public.admin_list_users();
@@ -90,7 +96,28 @@ select pg_temp.expect(:score = 2, 'server-side scoring: 1 + 0 + (2 - 1 missed) =
 select pg_temp.expect((select count(*) from public.mistakes where user_id = auth.uid()) = 2, 'mistakes notebook filled');
 select pg_temp.expect((public.my_stats() ->> 'tests')::int = 1, 'my_stats counts attempt');
 select pg_temp.expect((select count(*) from public.get_leaderboard(10)) = 1, 'leaderboard lists student');
+-- Question rotation history
+select pg_temp.expect((select count(*) from public.question_history where user_id = auth.uid()) = 3,
+  'answered questions recorded in history (server side)');
+select pg_temp.expect(public.record_question_views(jsonb_build_array(
+  jsonb_build_object('question_id', (select id from public.questions where subject_id = 'chemistry' and lang = 'ru' order by id limit 1)),
+  jsonb_build_object('question_id', (select e.id from public.questions e where e.lang = 'en' and e.translation_group =
+                       (select translation_group from public.questions where subject_id = 'chemistry' and lang = 'ru' order by id limit 1)),
+                     'seen_at', now() + interval '3 days'))) = 2, 'record_question_views accepts viewed questions');
+select pg_temp.expect((select count(*) from public.question_history where user_id = auth.uid() and subject_id = 'chemistry') = 1,
+  'same question in two languages counts once (translation group)');
+select pg_temp.expect((select max(last_seen_at) <= now() from public.question_history where user_id = auth.uid()),
+  'future view times are clamped');
+do $$ begin
+  insert into public.question_history(user_id, question_key, subject_id) values (auth.uid(), gen_random_uuid(), 'physics');
+  raise exception 'TEST FAILED: student wrote history directly';
+exception when insufficient_privilege then raise notice 'ok - history is written only through the server';
+end $$;
 select public.session_end(:'sid'::uuid, 'logout');
+reset role;
+set role authenticated;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000c';
+select pg_temp.expect((select count(*) from public.question_history) = 0, 'students cannot read other students history');
 reset role;
 
 -- ---------- blocked student loses access ----------
@@ -132,6 +159,12 @@ select pg_temp.expect(jsonb_array_length(:'report'::jsonb -> 'duplicates') = 2, 
 select pg_temp.expect(jsonb_array_length(:'report'::jsonb -> 'invalid') = 1, 'import reports invalid rows');
 select pg_temp.expect((select count(*) from public.admin_similar_questions('Which planet is called the Red Planet?', 'physics', 'en')) >= 1, 'similarity search');
 
+select pg_temp.expect((select count(*) from public.admin_bank_progress()) = 16, 'bank progress lists all 16 subjects');
+select pg_temp.expect((select unique_questions from public.admin_bank_progress() where subject_id = 'chemistry')
+  = (select count(distinct coalesce(translation_group, id)) from public.questions where subject_id = 'chemistry'),
+  'bank progress counts unique questions (translation groups)');
+select pg_temp.expect((select missing_translation from public.admin_bank_progress() where subject_id = 'physics') = 1,
+  'bank progress flags a question missing translations');
 update public.questions set difficulty = 'medium' where text = 'Which planet is known as the Red Planet?';
 select pg_temp.expect((select count(*) from public.admin_audit(null, 'question_updated')) = 1, 'question edit audited');
 select pg_temp.expect((select count(*) from public.admin_audit(null, 'questions_imported')) = 1, 'import audited');

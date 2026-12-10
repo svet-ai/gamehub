@@ -817,5 +817,383 @@
   "explanation": "Abu Nasr al-Farabi was born in 870 in Otrar (Farab) on the Syr Darya. He was called the «Second Teacher» after Aristotle.",
   "points": 1,
   "translation_group": "37a36277-b494-5e8e-b52c-172321d3337e"
+ },
+ {
+  "id": "86dd6d06-6788-5558-bd08-d401918c07f9",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_khanate",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Кіші жүз ханы Әбілқайыр Ресей империясының қамқорлығын қай жылы қабылдады?",
+  "options": [
+   "1757 жылы",
+   "1740 жылы",
+   "1723 жылы",
+   "1731 жылы"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "1731 жылы 10 қазанда Әбілқайыр хан мен Кіші жүз старшындарының бір бөлігі Ресей бодандығын қабылдауға ант берді. 1723 – «Ақтабан шұбырынды» басталған жыл, 1740 – Орта жүздің бір бөлігінің бодандықты қабылдауы.",
+  "points": 1,
+  "translation_group": "500e4f9d-cabb-5f2a-922c-437e7ff81e14"
+ },
+ {
+  "id": "439eb28d-c99b-5dda-bf35-eab6ea8f957c",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_khanate",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "В каком году хан Младшего жуза Абулхаир принял покровительство Российской империи?",
+  "options": [
+   "В 1757 году",
+   "В 1740 году",
+   "В 1723 году",
+   "В 1731 году"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "10 октября 1731 года Абулхаир и часть старшин Младшего жуза приняли присягу о российском подданстве. 1723 — начало «Актабан шубырынды», 1740 — принятие подданства частью Среднего жуза.",
+  "points": 1,
+  "translation_group": "500e4f9d-cabb-5f2a-922c-437e7ff81e14"
+ },
+ {
+  "id": "f9ec1922-ad11-5764-87ee-39d943cbbd17",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_khanate",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "In which year did Abulkhair, khan of the Junior Zhuz, accept the protection of the Russian Empire?",
+  "options": [
+   "1757",
+   "1740",
+   "1723",
+   "1731"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "On 10 October 1731 Abulkhair and some elders of the Junior Zhuz swore allegiance to Russia. 1723 is the start of the Great Disaster and 1740 the oath of part of the Middle Zhuz.",
+  "points": 1,
+  "translation_group": "500e4f9d-cabb-5f2a-922c-437e7ff81e14"
+ },
+ {
+  "id": "3ad35424-53a7-56d8-87f5-1bd25b4419e0",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "1836–1838 жылдары Бөкей ордасындағы ұлт-азаттық көтерілісті кім басқарды?",
+  "options": [
+   "Исатай Тайманұлы мен Махамбет Өтемісұлы",
+   "Жанқожа Нұрмұхамедұлы",
+   "Сырым Датұлы",
+   "Кенесары Қасымұлы"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Бөкей ордасындағы көтеріліс Жәңгір ханның және сұлтандардың озбырлығына қарсы шықты. Сырым Датұлы 1783–1797 жылдары, Кенесары 1837–1847 жылдары, Жанқожа 1856–1857 жылдары күрескен.",
+  "points": 1,
+  "translation_group": "b4379adf-bf5a-5d6b-82f8-70bbf8b77cc2"
+ },
+ {
+  "id": "42961cb5-3f44-5b24-9772-a63536f67adf",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Кто возглавил национально-освободительное восстание в Букеевской Орде в 1836–1838 годах?",
+  "options": [
+   "Исатай Тайманов и Махамбет Утемисов",
+   "Жанкожа Нурмухамедов",
+   "Сырым Датов",
+   "Кенесары Касымов"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Восстание в Букеевской Орде было направлено против произвола хана Жангира и султанов. Сырым Датов боролся в 1783–1797 годах, Кенесары — в 1837–1847, Жанкожа — в 1856–1857.",
+  "points": 1,
+  "translation_group": "b4379adf-bf5a-5d6b-82f8-70bbf8b77cc2"
+ },
+ {
+  "id": "07921a7b-da6d-5825-981b-0570933672e4",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Who led the national liberation uprising in the Bukey Horde in 1836–1838?",
+  "options": [
+   "Isatay Taimanuly and Makhambet Utemisuly",
+   "Zhankozha Nurmukhameduly",
+   "Syrym Datuly",
+   "Kenesary Kasymov"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "The Bukey Horde uprising opposed the oppression of Khan Zhangir and the sultans. Syrym Datuly fought in 1783–1797, Kenesary in 1837–1847 and Zhankozha in 1856–1857.",
+  "points": 1,
+  "translation_group": "b4379adf-bf5a-5d6b-82f8-70bbf8b77cc2"
+ },
+ {
+  "id": "bd5d35d1-a92f-5104-856c-d98677ce9ee4",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "РКФСР құрамындағы Қырғыз (Қазақ) АКСР-і қай жылы құрылды?",
+  "options": [
+   "1920 жылы",
+   "1925 жылы",
+   "1917 жылы",
+   "1936 жылы"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Қырғыз АКСР-і 1920 жылы 26 тамызда құрылды. 1925 жылы ол Қазақ АКСР-і болып аталды, 1936 жылы Қазақ КСР-і одақтас республикаға айналды.",
+  "points": 1,
+  "translation_group": "e7ec2f04-ed81-5337-a69f-0e19a4f5a709"
+ },
+ {
+  "id": "70e47357-9896-5011-a288-893272a2e7e6",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "В каком году в составе РСФСР была образована Киргизская (Казахская) АССР?",
+  "options": [
+   "В 1920 году",
+   "В 1925 году",
+   "В 1917 году",
+   "В 1936 году"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Киргизская АССР образована 26 августа 1920 года. В 1925 году её переименовали в Казахскую АССР, в 1936 году Казахская ССР стала союзной республикой.",
+  "points": 1,
+  "translation_group": "e7ec2f04-ed81-5337-a69f-0e19a4f5a709"
+ },
+ {
+  "id": "2711ecba-2486-5f86-951d-9223bcfb14c3",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "In which year was the Kyrgyz (Kazakh) ASSR formed within the RSFSR?",
+  "options": [
+   "1920",
+   "1925",
+   "1917",
+   "1936"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "The Kyrgyz ASSR was formed on 26 August 1920. It was renamed the Kazakh ASSR in 1925 and became the Kazakh SSR, a union republic, in 1936.",
+  "points": 1,
+  "translation_group": "e7ec2f04-ed81-5337-a69f-0e19a4f5a709"
+ },
+ {
+  "id": "f3568264-c54c-5e50-b0fb-606d2b5fe8f1",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_ancient",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Түрік қағанаты қай жылы құрылды?",
+  "options": [
+   "766 жылы",
+   "603 жылы",
+   "704 жылы",
+   "552 жылы"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "552 жылы Бумын қаған жужандарды талқандап, Түрік қағанатын құрды. 603 жылы қағанат Батыс және Шығыс болып бөлінді, 704 жылы Түргеш, 766 жылы Қарлұқ мемлекеті құрылды.",
+  "points": 1,
+  "translation_group": "bfbaefcf-0ece-58e4-9365-936ca2b6401d"
+ },
+ {
+  "id": "5d21ed3a-37a7-53d6-a4f1-4582796fbde9",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_ancient",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "В каком году был образован Тюркский каганат?",
+  "options": [
+   "В 766 году",
+   "В 603 году",
+   "В 704 году",
+   "В 552 году"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "В 552 году Бумын-каган разгромил жужаней и основал Тюркский каганат. В 603 году каганат распался на Западный и Восточный, в 704 году возник Тюргешский, в 766 году — Карлукский каганат.",
+  "points": 1,
+  "translation_group": "bfbaefcf-0ece-58e4-9365-936ca2b6401d"
+ },
+ {
+  "id": "22e9c4b7-0fb0-511a-85e4-24fd4c71500f",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_ancient",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "In which year was the Turkic Khaganate founded?",
+  "options": [
+   "766",
+   "603",
+   "704",
+   "552"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "In 552 Bumin Kagan defeated the Rouran and founded the Turkic Khaganate. It split into Western and Eastern parts in 603; the Turgesh state arose in 704 and the Karluk state in 766.",
+  "points": 1,
+  "translation_group": "bfbaefcf-0ece-58e4-9365-936ca2b6401d"
+ },
+ {
+  "id": "37939ad6-59e7-5471-ac9a-54530ddfeaa8",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_ancient",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "751 жылы Араб халифаты мен Таң империясы әскерлері арасындағы ірі шайқас қай жерде болды?",
+  "options": [
+   "Отырар маңында",
+   "Сырдарияның төменгі ағысында",
+   "Іле өзені бойында",
+   "Талас өзені маңында (Атлах)"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "751 жылғы Атлах (Талас) шайқасында арабтар қарлұқтардың қолдауымен Таң әскерін жеңді. Нәтижесінде Қытайдың Жетісу мен Орта Азиядағы ықпалы тоқтап, исламның таралуына жол ашылды.",
+  "points": 1,
+  "translation_group": "7343a488-f1c6-5295-a637-d7486656983d"
+ },
+ {
+  "id": "16b08410-da40-5b5c-b6a1-332e1e472fd3",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_ancient",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Где в 751 году произошло крупное сражение между войсками Арабского халифата и империи Тан?",
+  "options": [
+   "Под Отраром",
+   "В низовьях Сырдарьи",
+   "На реке Или",
+   "У реки Талас (Атлах)"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "В Атлахской (Таласской) битве 751 года арабы при поддержке карлуков разбили армию Тан. Влияние Китая в Жетысу и Средней Азии прекратилось, что открыло путь распространению ислама.",
+  "points": 1,
+  "translation_group": "7343a488-f1c6-5295-a637-d7486656983d"
+ },
+ {
+  "id": "a7360348-3b44-59b6-9c8c-b93493eb044a",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_ancient",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Where did the major battle of 751 between the Arab Caliphate and the Tang Empire take place?",
+  "options": [
+   "Near Otrar",
+   "On the lower Syr Darya",
+   "On the Ili River",
+   "Near the Talas River (Atlakh)"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "At the Battle of Atlakh (Talas) in 751 the Arabs, helped by the Karluks, defeated the Tang army. Chinese influence in Zhetysu and Central Asia ended, opening the way for Islam to spread.",
+  "points": 1,
+  "translation_group": "7343a488-f1c6-5295-a637-d7486656983d"
+ },
+ {
+  "id": "101c2773-bced-5e93-a022-2b4d8b38803b",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Семей ядролық сынақ полигоны қай жылы Жарлықпен жабылды?",
+  "options": [
+   "1993 жылы",
+   "1989 жылы",
+   "1991 жылы",
+   "1986 жылы"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Полигон 1991 жылы 29 тамызда жабылды. Оған дейін 1989 жылы Олжас Сүлейменов бастаған «Невада – Семей» қозғалысы құрылып, сынақтарды тоқтатуды талап етті.",
+  "points": 1,
+  "translation_group": "f975dcb2-8f10-519f-aa28-8a7838cdf5f8"
+ },
+ {
+  "id": "3662ebe6-fbe7-509d-81e5-363ed4c35f5b",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "В каком году Указом был закрыт Семипалатинский ядерный испытательный полигон?",
+  "options": [
+   "В 1993 году",
+   "В 1989 году",
+   "В 1991 году",
+   "В 1986 году"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Полигон закрыт 29 августа 1991 года. Этому предшествовало создание в 1989 году движения «Невада — Семипалатинск» во главе с Олжасом Сулейменовым.",
+  "points": 1,
+  "translation_group": "f975dcb2-8f10-519f-aa28-8a7838cdf5f8"
+ },
+ {
+  "id": "5d56de47-2720-58a5-b90f-21c23a52dbc2",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "In which year was the Semipalatinsk nuclear test site closed by decree?",
+  "options": [
+   "1993",
+   "1989",
+   "1991",
+   "1986"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "The site was closed on 29 August 1991, after the Nevada–Semipalatinsk movement led by Olzhas Suleimenov was founded in 1989 to demand an end to testing.",
+  "points": 1,
+  "translation_group": "f975dcb2-8f10-519f-aa28-8a7838cdf5f8"
  }
 ]

@@ -100,7 +100,11 @@ const Map<String, Map<String, String>> strings = {
   },
   'password_changed': {'kk': 'Құпиясөз өзгертілді', 'ru': 'Пароль изменён', 'en': 'Password changed'},
   'logout': {'kk': 'Шығу', 'ru': 'Выйти', 'en': 'Log out'},
-  'logout_confirm': {'kk': 'Аккаунттан шығасыз ба?', 'ru': 'Выйти из аккаунта?', 'en': 'Log out of your account?'},
+  'logout_confirm': {
+    'kk': 'Аккаунттан шығасыз ба? Нәтижелеріңіз, бетбелгілер мен прогресс сақталады, кейін қайта кіре аласыз.',
+    'ru': 'Выйти из аккаунта? Результаты, закладки и прогресс сохранятся, войти снова можно в любое время.',
+    'en': 'Log out of your account? Your results, bookmarks and progress stay saved, and you can log in again any time.',
+  },
 
   // ---------------- errors ----------------
   'err_required': {'kk': 'Толтыру міндетті', 'ru': 'Обязательное поле', 'en': 'Required'},
@@ -422,5 +426,83 @@ const Map<String, Map<String, String>> strings = {
     'kk': 'Әр оқушы хабарландыруды өз тілінде көреді, сондықтан үш тілде де толтырыңыз.',
     'ru': 'Каждый ученик видит уведомление на своём языке, поэтому заполните все три языка.',
     'en': 'Each student sees the notification in their own language, so fill in all three.',
+  },
+
+  // ---------------- question rotation ----------------
+  'rotation_all_seen': {
+    'kk': 'Бұл сүзгідегі барлық сұрақты соңғы 7 күнде көрдіңіз. Басқа тақырыпты таңдаңыз немесе кейінірек оралыңыз.',
+    'ru': 'Все вопросы по этому фильтру вы видели за последние 7 дней. Выберите другую тему или вернитесь позже.',
+    'en': 'You have seen every question for this filter in the last 7 days. Pick another topic or come back later.',
+  },
+  'rotation_fewer': {
+    'kk': '{n} сұрақ дайын: қалғандарын соңғы 7 күнде көрдіңіз.',
+    'ru': 'Подобрано {n} вопросов: остальные вы видели за последние 7 дней.',
+    'en': '{n} questions ready: you saw the others in the last 7 days.',
+  },
+  'err_session_expired': {
+    'kk': 'Сессия аяқталды. Қайта кіріңіз.',
+    'ru': 'Сеанс завершён. Войдите снова.',
+    'en': 'Your session has ended. Please log in again.',
+  },
+
+  // ---------------- app updates ----------------
+  'check_updates': {'kk': 'Жаңартуды тексеру', 'ru': 'Проверить обновления', 'en': 'Check for updates'},
+  'update_available': {'kk': 'Жаңа нұсқа шықты', 'ru': 'Доступно обновление', 'en': 'Update available'},
+  'update_versions': {'kk': '{from} → {to}', 'ru': '{from} → {to}', 'en': '{from} → {to}'},
+  'update_required': {
+    'kk': 'Бұл жаңарту міндетті: қолданбаны пайдалану үшін орнатыңыз.',
+    'ru': 'Это обязательное обновление: установите его, чтобы продолжить.',
+    'en': 'This update is required to keep using the app.',
+  },
+  'update_notes': {'kk': 'Не жаңа', 'ru': 'Что нового', 'en': "What's new"},
+  'update_data_safe': {
+    'kk': 'Аккаунтыңыз, нәтижелеріңіз және прогрессіңіз сақталады.',
+    'ru': 'Аккаунт, результаты и прогресс сохранятся.',
+    'en': 'Your account, results and progress are kept.',
+  },
+  'update_now': {'kk': 'Қазір жаңарту', 'ru': 'Обновить сейчас', 'en': 'Update now'},
+  'update_later': {'kk': 'Кейінірек', 'ru': 'Позже', 'en': 'Later'},
+  'update_downloading': {'kk': 'Жаңарту жүктелуде…', 'ru': 'Загрузка обновления…', 'en': 'Downloading update…'},
+  'update_latest': {
+    'kk': 'Сізде соңғы нұсқа орнатылған ({v}).',
+    'ru': 'У вас последняя версия ({v}).',
+    'en': 'You have the latest version ({v}).',
+  },
+  'update_android_only': {
+    'kk': 'Қолданба ішіндегі жаңарту тек Android-та қолжетімді.',
+    'ru': 'Обновление внутри приложения доступно только на Android.',
+    'en': 'In-app updates are available on Android only.',
+  },
+  'update_permission': {
+    'kk': 'Жаңартуды орнату үшін баптауларда осы қолданбаға «Белгісіз қолданбаларды орнату» рұқсатын беріңіз, содан кейін «Қазір жаңарту» батырмасын қайта басыңыз.',
+    'ru': 'Чтобы установить обновление, разрешите этому приложению «Установку неизвестных приложений» в настройках, затем снова нажмите «Обновить сейчас».',
+    'en': 'To install the update, allow "Install unknown apps" for this app in Settings, then tap Update now again.',
+  },
+  'open_settings': {'kk': 'Баптауларды ашу', 'ru': 'Открыть настройки', 'en': 'Open settings'},
+  'err_update_check': {'kk': 'Жаңартуды тексеру мүмкін болмады.', 'ru': 'Не удалось проверить обновления.', 'en': 'Could not check for updates.'},
+  'err_update_download': {'kk': 'Жаңартуды жүктеу мүмкін болмады.', 'ru': 'Не удалось загрузить обновление.', 'en': 'Could not download the update.'},
+  'err_update_checksum': {
+    'kk': 'Жүктелген файл тексеруден өтпеді (SHA-256). Файл жойылды, қайталап көріңіз.',
+    'ru': 'Загруженный файл не прошёл проверку SHA-256. Файл удалён, попробуйте ещё раз.',
+    'en': 'The downloaded file failed the SHA-256 check. It was deleted; please try again.',
+  },
+  'err_update_install': {
+    'kk': 'Орнатқышты ашу мүмкін болмады.',
+    'ru': 'Не удалось открыть установщик.',
+    'en': 'Could not open the installer.',
+  },
+
+  // ---------------- question bank target ----------------
+  'bank_target': {'kk': 'Сұрақ банкі: мақсат 3000 / пән', 'ru': 'Банк вопросов: цель 3000 / предмет', 'en': 'Question bank: target 3,000 / subject'},
+  'bank_total': {'kk': 'Барлығы: {n} / {target}', 'ru': 'Всего: {n} / {target}', 'en': 'Total: {n} / {target}'},
+  'bank_missing_translation': {
+    'kk': '{n} сұрақтың аудармасы толық емес',
+    'ru': 'У {n} вопросов нет всех переводов',
+    'en': '{n} questions are missing a translation',
+  },
+  'bank_target_hint': {
+    'kk': 'Тек барлық тілде бар, тексерілген Advanced сұрақтар саналады.',
+    'ru': 'Учитываются только проверенные вопросы уровня Advanced, переведённые на все языки предмета.',
+    'en': 'Counts only validated Advanced questions available in every language of the subject.',
   },
 };

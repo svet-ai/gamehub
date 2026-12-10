@@ -11,6 +11,9 @@ import '../services/content_repository.dart';
 import '../services/env.dart';
 import '../services/local_store.dart';
 import '../services/progress_repository.dart';
+import '../services/question_history.dart';
+import '../services/secure_session_storage.dart';
+import '../services/update_service.dart';
 
 /// Application state shared through [AppScope].
 class AppState extends ChangeNotifier with WidgetsBindingObserver {
@@ -21,6 +24,9 @@ class AppState extends ChangeNotifier with WidgetsBindingObserver {
   late final AuthService auth;
   SupabaseClient? client;
   ProgressRepository? progress;
+  QuestionHistory? history;
+  final UpdateService updates = UpdateService();
+  bool autoUpdateChecked = false;
   AdminService? admin;
 
   String lang = 'kk';
@@ -34,6 +40,9 @@ class AppState extends ChangeNotifier with WidgetsBindingObserver {
   bool get loggedIn => profile != null;
   int get unreadNotifications => notifications.where((n) => !n.read).length;
 
+  StreamSubscription<AuthState>? _authSub;
+  bool _loggingOut = false;
+
   static const supportedLangs = ['kk', 'ru', 'en'];
 
   Future<void> init() async {
@@ -41,7 +50,16 @@ class AppState extends ChangeNotifier with WidgetsBindingObserver {
     lang = prefs.getString('lang') ?? 'kk';
     store = await LocalStore.open();
     if (Env.isConfigured) {
-      await Supabase.initialize(url: Env.supabaseUrl, publishableKey: Env.supabaseAnonKey);
+      // Persistent login: the session is kept in secure storage and the access token is refreshed
+      // automatically, so closing or updating the app never logs the user out.
+      await Supabase.initialize(
+        url: Env.supabaseUrl,
+        publishableKey: Env.supabaseAnonKey,
+        authOptions: FlutterAuthClientOptions(
+          autoRefreshToken: true,
+          localStorage: SecureSessionStorage(persistSessionKey: SecureSessionStorage.defaultKeyFor(Env.supabaseUrl)),
+        ),
+      );
       client = Supabase.instance.client;
     }
     content = ContentRepository(store: store, client: client);
@@ -50,11 +68,25 @@ class AppState extends ChangeNotifier with WidgetsBindingObserver {
       ..onForcedLogout = (reason) {
         forcedLogoutReason = reason;
         progress = null;
+        history = null;
         admin = null;
         notifyListeners();
       }
       ..onProfileChanged = (_) => notifyListeners();
     WidgetsBinding.instance.addObserver(this);
+    // A session revoked on the server (blocked user, password reset, refresh token invalidated)
+    // ends the login here too. Closing or pausing the app never does.
+    _authSub = client?.auth.onAuthStateChange.listen((data) {
+      if (data.event == AuthChangeEvent.signedOut && loggedIn && !_loggingOut && !auth.signingOut) {
+        unawaited(auth.logout(reason: 'revoked').then((_) {
+          forcedLogoutReason ??= 'err_session_expired';
+          progress = null;
+          history = null;
+          admin = null;
+          notifyListeners();
+        }));
+      }
+    }, onError: (_) {});
     try {
       final p = await auth.restore();
       if (p != null) await _afterLogin();
@@ -85,6 +117,8 @@ class AppState extends ChangeNotifier with WidgetsBindingObserver {
     final p = profile!;
     progress = ProgressRepository(store: store, userId: p.id, client: client);
     await progress!.load();
+    history = QuestionHistory(store: store, userId: p.id, client: client);
+    await history!.load();
     admin = (p.isAdmin && client != null) ? AdminService(client!) : null;
     notifyListeners();
     unawaited(syncAll());
@@ -97,6 +131,7 @@ class AppState extends ChangeNotifier with WidgetsBindingObserver {
     notifyListeners();
     try {
       await progress?.sync();
+      await history?.sync();
       await loadNotifications();
       try {
         await content.refreshLessons();
@@ -121,12 +156,26 @@ class AppState extends ChangeNotifier with WidgetsBindingObserver {
     unawaited(syncAll());
   }
 
+  /// Manual logout. Ends the session on the server and on this device only: results, bookmarks,
+  /// mistakes and question history stay saved (locally and in the cloud) for the next login.
   Future<void> logout() async {
+    _loggingOut = true;
+    await history?.save();
     await auth.logout();
+    _loggingOut = false;
+    history = null;
     progress = null;
     admin = null;
     notifications = [];
     notifyListeners();
+  }
+
+  /// Question rotation: remember that [q] was shown to this user.
+  void markSeen(Question q) => history?.markSeen(q);
+
+  Future<void> flushHistory() async {
+    await history?.save();
+    unawaited(history?.sync());
   }
 
   /// Rebuild listeners after an in-place change (bookmark toggles, resolved mistakes).
@@ -189,6 +238,7 @@ class AppState extends ChangeNotifier with WidgetsBindingObserver {
   void didChangeAppLifecycleState(AppLifecycleState state) {
     if (!loggedIn) return;
     if (state == AppLifecycleState.paused) {
+      unawaited(history?.save());
       unawaited(auth.onPaused());
     } else if (state == AppLifecycleState.resumed) {
       unawaited(auth.onResumed().then((_) => syncAll()));
@@ -198,6 +248,7 @@ class AppState extends ChangeNotifier with WidgetsBindingObserver {
   @override
   void dispose() {
     WidgetsBinding.instance.removeObserver(this);
+    _authSub?.cancel();
     auth.dispose();
     super.dispose();
   }

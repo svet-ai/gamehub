@@ -64,6 +64,10 @@ class AdminService {
   Future<Map<String, dynamic>> overview() =>
       _guard(() async => Map<String, dynamic>.from(await client.rpc('admin_overview') as Map));
 
+  /// Progress towards 3,000 unique Advanced questions per subject (server-side counts).
+  Future<List<Map<String, dynamic>>> bankProgress() => _guard(() async =>
+      ((await client.rpc('admin_bank_progress')) as List).map((e) => Map<String, dynamic>.from(e as Map)).toList());
+
   Future<List<Map<String, dynamic>>> users({String? search, String? status, String? role, DateTime? from, DateTime? to}) =>
       _guard(() async {
         final rows = await client.rpc('admin_list_users', params: {

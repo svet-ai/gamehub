@@ -628,5 +628,383 @@
   "explanation": "The text mentions the number of strings, how they were made and what kuis express, but says nothing about price.",
   "points": 1,
   "translation_group": "d1ea8f81-1f5e-58fa-9391-197236b0482d"
+ },
+ {
+  "id": "48a77fed-c576-501a-9bb4-eb8341c215f9",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_inference",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Мәтін: «1960 жылы Арал теңізі көлемі жағынан әлемдегі төртінші көл болды. Әмудария мен Сырдария суы мақта алқаптарын суаруға бұрылғаннан кейін теңіз бірнеше бөлікке бөлінді. 2005 жылы салынған Көкарал бөгеті Кіші Аралдың деңгейін көтеріп, онда балық қайта пайда болды.» Мәтіннен қандай қорытынды шығады?",
+  "options": [
+   "Бөгет 1960 жылы салынды",
+   "Мақта шаруашылығы климатты жақсартты",
+   "Арал теңізі толық қалпына келді",
+   "Суды қайтару зардаптың бір бөлігін жоюға мүмкіндік береді"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Бөгет Кіші Аралдың деңгейін көтеріп, балықтың оралуына әкелгені – зардаптың ішінара қалпына келгенін көрсетеді. Мәтінде теңіздің толық қалпына келгені айтылмаған, ал бөгет 2005 жылы салынған.",
+  "points": 1,
+  "translation_group": "c378e9ac-73ad-507c-88dc-7bb6ebc01eb0"
+ },
+ {
+  "id": "314459a0-7b8b-5bf6-aa10-75cb4bc51100",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_inference",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Текст: «В 1960 году Аральское море было четвёртым по площади озером мира. После того как воды Амударьи и Сырдарьи отвели на орошение хлопковых полей, море распалось на части. Построенная в 2005 году Кокаральская плотина подняла уровень Малого Арала, и туда вернулась рыба». Какой вывод следует из текста?",
+  "options": [
+   "Плотину построили в 1960 году",
+   "Хлопководство улучшило климат",
+   "Аральское море полностью восстановилось",
+   "Возвращение воды позволяет частично исправить ущерб"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Плотина подняла уровень Малого Арала, и рыба вернулась — это частичное восстановление. О полном восстановлении моря в тексте не говорится, а плотина построена в 2005 году.",
+  "points": 1,
+  "translation_group": "c378e9ac-73ad-507c-88dc-7bb6ebc01eb0"
+ },
+ {
+  "id": "9bb34d5e-d12e-5270-bd7b-e6b7607e3fce",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_inference",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Text: «In 1960 the Aral Sea was the world's fourth-largest lake. After water from the Amu Darya and Syr Darya was diverted to irrigate cotton fields, the sea split into parts. The Kokaral Dam, built in 2005, raised the level of the Small Aral, and fish returned there.» Which conclusion follows from the text?",
+  "options": [
+   "The dam was built in 1960",
+   "Cotton growing improved the climate",
+   "The Aral Sea has fully recovered",
+   "Returning water can partly reverse the damage"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "The dam raised the Small Aral and fish returned, which is a partial recovery. The text never says the whole sea recovered, and the dam dates from 2005.",
+  "points": 1,
+  "translation_group": "c378e9ac-73ad-507c-88dc-7bb6ebc01eb0"
+ },
+ {
+  "id": "fe608bce-acee-5ba3-b9cf-5582d38c64d5",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_details",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Мәтін: «2020 жылы қалада 40 км велосипед жолы болды, күн сайын 2 000 адам велосипедпен жүрді. 2023 жылы жолдардың ұзындығы 80 км-ге жетті, ал велосипедшілер саны 3 000-ға өсті.» Мәтіндегі деректер қай тұжырымды растайды?",
+  "options": [
+   "Жолдардың ұзындығы 50%-ға өсті",
+   "Әр жаңа километр бұрынғыдан көп велосипедші тартты",
+   "Велосипедшілер саны екі есе өсті",
+   "1 км жолға шаққандағы велосипедшілер саны азайды"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "2020 жылы 1 км-ге 2 000 / 40 = 50 велосипедші, 2023 жылы 3 000 / 80 = 37,5. Велосипедшілер 1,5 есе өсті, жолдар екі есе (100%-ға) ұзарды.",
+  "points": 1,
+  "translation_group": "956061ac-9335-53a6-8696-a82533509a78"
+ },
+ {
+  "id": "9339f1c4-3eee-561c-920a-70846b5a81eb",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_details",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Текст: «В 2020 году в городе было 40 км велосипедных дорожек и 2 000 велосипедистов в день. В 2023 году протяжённость дорожек выросла до 80 км, а число велосипедистов — до 3 000». Какое утверждение подтверждается данными?",
+  "options": [
+   "Протяжённость дорожек выросла на 50%",
+   "Каждый новый километр привлёк больше велосипедистов, чем прежде",
+   "Число велосипедистов выросло вдвое",
+   "Число велосипедистов на 1 км дорожек уменьшилось"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "В 2020 году на 1 км приходилось 2 000 / 40 = 50 велосипедистов, в 2023 — 3 000 / 80 = 37,5. Велосипедистов стало в 1,5 раза больше, дорожек — в 2 раза (на 100%).",
+  "points": 1,
+  "translation_group": "956061ac-9335-53a6-8696-a82533509a78"
+ },
+ {
+  "id": "3bdee6e6-0b48-5581-adda-05b14825cb1c",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_details",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Text: «In 2020 the city had 40 km of bike lanes and 2,000 cyclists a day. By 2023 the lanes had grown to 80 km and the cyclists to 3,000.» Which statement do the data support?",
+  "options": [
+   "The lanes grew by 50%",
+   "Each new kilometre attracted more cyclists than before",
+   "The number of cyclists doubled",
+   "Cyclists per km of lane decreased"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "In 2020 there were 2,000 / 40 = 50 cyclists per km; in 2023, 3,000 / 80 = 37.5. Cyclists grew 1.5 times while lanes doubled (grew by 100%).",
+  "points": 1,
+  "translation_group": "956061ac-9335-53a6-8696-a82533509a78"
+ },
+ {
+  "id": "78fefa0e-353b-5da1-9155-6839d187fec1",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_main_idea",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Мәтін: «Көпшілік қағаздан және экраннан оқу бірдей деп ойлайды. Алайда зерттеулер ұзын мәтінді қағаздан оқығандар оқиғалардың ретін жақсырақ есте сақтайтынын көрсетеді. Мүмкін, мұның себебі – қағаз беттің қолмен ұсталатын нақты орны болуы.» Автордың негізгі мақсаты қандай?",
+  "options": [
+   "Электрондық кітаптарды жарнамалау",
+   "Кең тараған пікірге зерттеу дәлелдерімен күмән келтіру",
+   "Оқырмандарды экраннан бас тартуға мәжбүрлеу",
+   "Қағаз өндірісінің тарихын баяндау"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Автор «көпшілік ойлайды» деген пікірден бастап, «алайда» деп зерттеу нәтижесін келтіреді – бұл пікірге дәлелмен қарсы шығу. Жарнама да, тыйым да, тарих та мәтінде жоқ.",
+  "points": 1,
+  "translation_group": "68e64630-957b-5056-8758-891bb7be0400"
+ },
+ {
+  "id": "08421537-627a-5ad6-9cd1-4a07a580b277",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_main_idea",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Текст: «Многие считают, что читать с бумаги и с экрана — одно и то же. Однако исследования показывают, что читатели длинных текстов на бумаге лучше запоминают последовательность событий. Возможно, дело в том, что у страницы есть физическое место, которое можно удержать в руках». Какова главная цель автора?",
+  "options": [
+   "Прорекламировать электронные книги",
+   "Опровергнуть распространённое мнение с помощью данных исследований",
+   "Заставить читателей отказаться от экранов",
+   "Рассказать историю производства бумаги"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Автор начинает с мнения «многие считают» и через «однако» приводит данные исследований — это аргументированное опровержение. Рекламы, запретов или истории в тексте нет.",
+  "points": 1,
+  "translation_group": "68e64630-957b-5056-8758-891bb7be0400"
+ },
+ {
+  "id": "52f33b31-4f43-56ae-b629-b42b17387f51",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_main_idea",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Text: «Many people believe that reading on paper and on a screen is the same. However, studies show that readers of long texts on paper remember the sequence of events better. Perhaps this is because a page has a physical place you can hold.» What is the author's main purpose?",
+  "options": [
+   "To advertise e-books",
+   "To challenge a common belief with research evidence",
+   "To make readers give up screens",
+   "To tell the history of paper production"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "The author starts from what «many people believe» and uses «however» to bring in research: an evidence-based challenge. There is no advertising, ban or history in the text.",
+  "points": 1,
+  "translation_group": "68e64630-957b-5056-8758-891bb7be0400"
+ },
+ {
+  "id": "4f064081-46c9-51ca-b28f-f358cf2534e9",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_inference",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Жарнама: «Біздің қосымша жадыңызды 300%-ға жақсартады! Мыңдаған риза пайдаланушы!» Сыни оқырман бұл мәлімдемеге неліктен күмәнмен қарауы керек?",
+  "options": [
+   "Мәлімдеме ешқандай дереккөзбен немесе зерттеумен расталмаған",
+   "Онда сандар бар",
+   "Қосымшаның бағасы көрсетілмеген",
+   "Мәтін тым қысқа"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "«300%» және «мыңдаған пайдаланушы» – тексерілмейтін мәлімдемелер: зерттеу, өлшеу әдісі, дереккөз көрсетілмеген. Сандардың болуы өздігінен күмән тудырмайды, мәселе – дәлелдің жоқтығында.",
+  "points": 1,
+  "translation_group": "1b7bf56f-a0cb-58e4-afe0-7a388d9feabf"
+ },
+ {
+  "id": "35134a3e-6400-5893-9f61-5bd273979606",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_inference",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Реклама: «Наше приложение улучшает память на 300%! Тысячи довольных пользователей!» Почему критически мыслящий читатель должен усомниться в этом утверждении?",
+  "options": [
+   "Утверждение не подкреплено ни источником, ни исследованием",
+   "В нём есть числа",
+   "Не указана цена приложения",
+   "Текст слишком короткий"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "«300%» и «тысячи пользователей» — непроверяемые заявления: нет ни исследования, ни метода измерения, ни источника. Сами числа не повод для сомнения; проблема — в отсутствии доказательств.",
+  "points": 1,
+  "translation_group": "1b7bf56f-a0cb-58e4-afe0-7a388d9feabf"
+ },
+ {
+  "id": "08243393-f590-59f6-871c-a93188afd36d",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_inference",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Advert: «Our app improves your memory by 300%! Thousands of happy users!» Why should a critical reader doubt this claim?",
+  "options": [
+   "The claim is not backed by any source or study",
+   "It contains numbers",
+   "The price of the app is not given",
+   "The text is too short"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "«300%» and «thousands of users» cannot be checked: no study, measurement method or source is given. Numbers alone are not the problem; the missing evidence is.",
+  "points": 1,
+  "translation_group": "1b7bf56f-a0cb-58e4-afe0-7a388d9feabf"
+ },
+ {
+  "id": "4b7ed210-0965-5f5b-8500-920aee7bb52f",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_inference",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Мәтін: «Әсел үйден 7:40-та шықты. Аялдамаға дейін 10 минут жаяу жүреді, автобуспен 25 минут жүреді. Сабақ 8:15-те басталады, Әсел сыныпқа қоңырау соғылған сәтте кірді.» Мәтіннен не шығаруға болады?",
+  "options": [
+   "Әсел сабаққа кешікті",
+   "Әсел аялдамада автобус күтпеген",
+   "Автобус 35 минут жүрді",
+   "Әсел үйден 8:00-де шықты"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "7:40 + 10 мин жаяу + 25 мин автобус = 8:15. Әсел дәл қоңырауда келді, демек аялдамада күтуге уақыт кетпеген. Ол кешікпеген, автобус 25 минут жүрген.",
+  "points": 1,
+  "translation_group": "52c35d91-d7bf-51f6-b5a6-8f42571a2419"
+ },
+ {
+  "id": "507d515e-79d2-5039-b027-dbf621458f14",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_inference",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Текст: «Асель вышла из дома в 7:40. До остановки она идёт пешком 10 минут, на автобусе едет 25 минут. Уроки начинаются в 8:15, и Асель вошла в класс ровно со звонком». Какой вывод можно сделать?",
+  "options": [
+   "Асель опоздала на урок",
+   "Асель не ждала автобус на остановке",
+   "Автобус ехал 35 минут",
+   "Асель вышла из дома в 8:00"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "7:40 + 10 мин пешком + 25 мин на автобусе = 8:15. Асель пришла ровно к звонку, значит, ожидание на остановке не заняло времени. Она не опоздала, автобус ехал 25 минут.",
+  "points": 1,
+  "translation_group": "52c35d91-d7bf-51f6-b5a6-8f42571a2419"
+ },
+ {
+  "id": "fbcb0e92-2b7f-5153-8795-4fd51d0a0e38",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_inference",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Text: «Asel left home at 7:40. She walks 10 minutes to the stop and the bus ride takes 25 minutes. Lessons start at 8:15, and Asel walked into class exactly as the bell rang.» What can be inferred?",
+  "options": [
+   "Asel was late for class",
+   "Asel did not wait at the bus stop",
+   "The bus ride took 35 minutes",
+   "Asel left home at 8:00"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "7:40 + 10 min walking + 25 min by bus = 8:15. She arrived exactly at the bell, so no time was spent waiting at the stop. She was not late, and the ride took 25 minutes.",
+  "points": 1,
+  "translation_group": "52c35d91-d7bf-51f6-b5a6-8f42571a2419"
+ },
+ {
+  "id": "6cd65365-5c47-5193-a2bc-3d4763da368c",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_details",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Мәтін: «Ақбөкендер Қазақстанның далалы және шөлейт аймақтарында мекендейді. 2015 жылы ерекше ыстық пен ылғалдылық тудырған бактериялық инфекциядан бірнеше апта ішінде 200 мыңнан астам ақбөкен қырылды. Қорғау шараларының арқасында 2023 жылға қарай олардың саны 1,9 миллионнан асты.» Қай тұжырым мәтінге ҚАЙШЫ келеді?",
+  "options": [
+   "Қорғау шаралары санның өсуіне ықпал етті",
+   "2015 жылғы жаппай қырылуға браконьерлер кінәлі",
+   "Ақбөкендер далалы аймақтарда мекендейді",
+   "Қырылу бірнеше апта ішінде болды"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Мәтінде қырылудың себебі – ауа райы тудырған бактериялық инфекция, браконьерлер туралы айтылмайды. Қалған үш тұжырым мәтінде тікелей бар.",
+  "points": 1,
+  "translation_group": "f97ae1d6-fca5-5427-a746-4f8fa27dd0cb"
+ },
+ {
+  "id": "2a00b91a-6782-51a3-81db-356ae8a98f60",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_details",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Текст: «Сайгаки обитают в степях и полупустынях Казахстана. В 2015 году более 200 тысяч сайгаков погибли за несколько недель от бактериальной инфекции, вызванной необычной жарой и влажностью. Благодаря мерам охраны к 2023 году их численность превысила 1,9 миллиона». Какое утверждение ПРОТИВОРЕЧИТ тексту?",
+  "options": [
+   "Меры охраны способствовали росту численности",
+   "Массовую гибель 2015 года вызвали браконьеры",
+   "Сайгаки обитают в степях",
+   "Гибель произошла за несколько недель"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "По тексту причина гибели — бактериальная инфекция, вызванная погодой; о браконьерах не говорится. Остальные три утверждения прямо есть в тексте.",
+  "points": 1,
+  "translation_group": "f97ae1d6-fca5-5427-a746-4f8fa27dd0cb"
+ },
+ {
+  "id": "0175216d-a849-527a-9f0e-0b99436088b1",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_details",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Text: «Saiga antelopes live in the steppes and semi-deserts of Kazakhstan. In 2015 more than 200,000 saigas died within a few weeks from a bacterial infection triggered by unusual heat and humidity. Thanks to protection measures, by 2023 their number exceeded 1.9 million.» Which statement CONTRADICTS the text?",
+  "options": [
+   "Protection measures helped the population grow",
+   "Poachers caused the 2015 mass death",
+   "Saigas live in the steppes",
+   "The deaths happened within a few weeks"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "The text gives a weather-triggered bacterial infection as the cause; poachers are not mentioned. The other three statements are stated directly.",
+  "points": 1,
+  "translation_group": "f97ae1d6-fca5-5427-a746-4f8fa27dd0cb"
  }
 ]

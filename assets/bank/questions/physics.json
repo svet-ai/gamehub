@@ -886,5 +886,449 @@
   "explanation": "The 7 SI base units are metre, kilogram, second, ampere, kelvin, mole and candela. The newton and joule are derived units.",
   "points": 2,
   "translation_group": "bc81cc1b-7a97-5b76-8938-2e7b665036fa"
+ },
+ {
+  "id": "64d28129-2ec0-5397-af5f-1ad24c354da9",
+  "subject_id": "physics",
+  "topic_id": "phys_mechanics",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "20 м/с жылдамдықпен келе жатқан автомобиль 5 м/с² үдеумен тежеледі. Тоқтағанға дейінгі тежелу жолы қандай?",
+  "options": [
+   "4 м",
+   "40 м",
+   "20 м",
+   "80 м"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Соңғы жылдамдық 0: s = v₀² / (2a) = 400 / 10 = 40 м.",
+  "points": 1,
+  "translation_group": "52a7642c-7c46-5ecf-95ca-4ad4a3b46b12"
+ },
+ {
+  "id": "1b2a2175-6da5-557d-9661-92d50a55ebbd",
+  "subject_id": "physics",
+  "topic_id": "phys_mechanics",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Автомобиль, едущий со скоростью 20 м/с, тормозит с ускорением 5 м/с². Каков тормозной путь до остановки?",
+  "options": [
+   "4 м",
+   "40 м",
+   "20 м",
+   "80 м"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Конечная скорость равна 0: s = v₀² / (2a) = 400 / 10 = 40 м.",
+  "points": 1,
+  "translation_group": "52a7642c-7c46-5ecf-95ca-4ad4a3b46b12"
+ },
+ {
+  "id": "2d4146c9-c73d-5a2e-a268-3711e402e0f1",
+  "subject_id": "physics",
+  "topic_id": "phys_mechanics",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "A car moving at 20 m/s brakes with a deceleration of 5 m/s². What is its stopping distance?",
+  "options": [
+   "4 m",
+   "40 m",
+   "20 m",
+   "80 m"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "The final speed is 0, so s = v₀² / (2a) = 400 / 10 = 40 m.",
+  "points": 1,
+  "translation_group": "52a7642c-7c46-5ecf-95ca-4ad4a3b46b12"
+ },
+ {
+  "id": "0c1f1de7-dd63-5c0c-89eb-dc2fdda23e98",
+  "subject_id": "physics",
+  "topic_id": "phys_mechanics",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Дене 45 м биіктіктен 10 м/с жылдамдықпен горизонталь лақтырылды. Ұшу қашықтығы қандай? (g = 10 м/с², ауа кедергісі ескерілмейді)",
+  "options": [
+   "90 м",
+   "15 м",
+   "30 м",
+   "45 м"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Құлау уақыты: h = gt²/2 ⇒ t = √(2·45/10) = 3 с. Горизонталь қашықтық: L = v₀t = 10 · 3 = 30 м.",
+  "points": 1,
+  "translation_group": "26f03246-d8de-58c5-b3ad-91c4e367f564"
+ },
+ {
+  "id": "bcffb87b-d6e5-5826-8d5e-93fe76c803c0",
+  "subject_id": "physics",
+  "topic_id": "phys_mechanics",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Тело брошено горизонтально со скоростью 10 м/с с высоты 45 м. Какова дальность полёта? (g = 10 м/с², сопротивлением воздуха пренебречь)",
+  "options": [
+   "90 м",
+   "15 м",
+   "30 м",
+   "45 м"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Время падения: h = gt²/2 ⇒ t = √(2·45/10) = 3 с. Дальность: L = v₀t = 10 · 3 = 30 м.",
+  "points": 1,
+  "translation_group": "26f03246-d8de-58c5-b3ad-91c4e367f564"
+ },
+ {
+  "id": "7b67e173-11dc-50bc-b514-9eda12fe3861",
+  "subject_id": "physics",
+  "topic_id": "phys_mechanics",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "A body is thrown horizontally at 10 m/s from a height of 45 m. What is its range? (g = 10 m/s², ignore air resistance)",
+  "options": [
+   "90 m",
+   "15 m",
+   "30 m",
+   "45 m"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Fall time: h = gt²/2 ⇒ t = √(2·45/10) = 3 s. Range: L = v₀t = 10 · 3 = 30 m.",
+  "points": 1,
+  "translation_group": "26f03246-d8de-58c5-b3ad-91c4e367f564"
+ },
+ {
+  "id": "079e3e36-7a8e-58d6-af0c-7a5f2a81884d",
+  "subject_id": "physics",
+  "topic_id": "phys_electricity",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Сыйымдылығы 2 мкФ конденсатор 100 В кернеуге дейін зарядталған. Оның электр өрісінің энергиясы қандай?",
+  "options": [
+   "200 Дж",
+   "0,1 Дж",
+   "0,01 Дж",
+   "0,02 Дж"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "W = CU²/2 = 2·10⁻⁶ · 100² / 2 = 2·10⁻⁶ · 10⁴ / 2 = 0,01 Дж.",
+  "points": 1,
+  "translation_group": "ee374bb6-e06b-5d3e-b6e5-767a563b92c3"
+ },
+ {
+  "id": "6bf57713-0c78-5e9f-833a-0ac2f9165ef6",
+  "subject_id": "physics",
+  "topic_id": "phys_electricity",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Конденсатор ёмкостью 2 мкФ заряжен до напряжения 100 В. Какова энергия его электрического поля?",
+  "options": [
+   "200 Дж",
+   "0,1 Дж",
+   "0,01 Дж",
+   "0,02 Дж"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "W = CU²/2 = 2·10⁻⁶ · 100² / 2 = 2·10⁻⁶ · 10⁴ / 2 = 0,01 Дж.",
+  "points": 1,
+  "translation_group": "ee374bb6-e06b-5d3e-b6e5-767a563b92c3"
+ },
+ {
+  "id": "e41daa91-8ab4-596d-b61a-22bce7c14cc8",
+  "subject_id": "physics",
+  "topic_id": "phys_electricity",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "A 2 μF capacitor is charged to 100 V. What is the energy stored in its electric field?",
+  "options": [
+   "200 J",
+   "0.1 J",
+   "0.01 J",
+   "0.02 J"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "W = CU²/2 = 2·10⁻⁶ · 100² / 2 = 2·10⁻⁶ · 10⁴ / 2 = 0.01 J.",
+  "points": 1,
+  "translation_group": "ee374bb6-e06b-5d3e-b6e5-767a563b92c3"
+ },
+ {
+  "id": "56869747-351e-52d4-bef9-d099e688f5dc",
+  "subject_id": "physics",
+  "topic_id": "phys_thermo_optics",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Идеал газ тұрақты температурада 6 л-ден 2 л-ге дейін сығылды. Бастапқы қысым 100 кПа болса, соңғы қысым қандай?",
+  "options": [
+   "33 кПа",
+   "200 кПа",
+   "600 кПа",
+   "300 кПа"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Изотермиялық процесс (Бойль – Мариотт заңы): p₁V₁ = p₂V₂ ⇒ p₂ = 100 · 6 / 2 = 300 кПа.",
+  "points": 1,
+  "translation_group": "1bfdc1b4-ac8b-5ee7-bb35-6df434167ee7"
+ },
+ {
+  "id": "41c41da2-ec92-54bd-93b3-680b092188ff",
+  "subject_id": "physics",
+  "topic_id": "phys_thermo_optics",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Идеальный газ изотермически сжали от 6 л до 2 л. Начальное давление 100 кПа. Каково конечное давление?",
+  "options": [
+   "33 кПа",
+   "200 кПа",
+   "600 кПа",
+   "300 кПа"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Изотермический процесс (закон Бойля — Мариотта): p₁V₁ = p₂V₂ ⇒ p₂ = 100 · 6 / 2 = 300 кПа.",
+  "points": 1,
+  "translation_group": "1bfdc1b4-ac8b-5ee7-bb35-6df434167ee7"
+ },
+ {
+  "id": "5a146576-380f-5988-bc8b-6e2c4df52024",
+  "subject_id": "physics",
+  "topic_id": "phys_thermo_optics",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "An ideal gas is compressed at constant temperature from 6 L to 2 L. The initial pressure is 100 kPa. What is the final pressure?",
+  "options": [
+   "33 kPa",
+   "200 kPa",
+   "600 kPa",
+   "300 kPa"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Isothermal process (Boyle's law): p₁V₁ = p₂V₂ ⇒ p₂ = 100 · 6 / 2 = 300 kPa.",
+  "points": 1,
+  "translation_group": "1bfdc1b4-ac8b-5ee7-bb35-6df434167ee7"
+ },
+ {
+  "id": "0195cb9b-2238-500d-bf79-bd2334df502e",
+  "subject_id": "physics",
+  "topic_id": "phys_thermo_optics",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Фокус аралығы 10 см жинағыш линзадан 15 см қашықтықта зат тұр. Кескін линзадан қандай қашықтықта пайда болады?",
+  "options": [
+   "30 см",
+   "6 см",
+   "60 см",
+   "25 см"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Жұқа линза формуласы: 1/F = 1/d + 1/f ⇒ 1/f = 1/10 − 1/15 = 1/30 ⇒ f = 30 см (шын, төңкерілген, 2 есе үлкейген кескін).",
+  "points": 1,
+  "translation_group": "0fed0d28-55a2-5064-89c5-d712239dd7fd"
+ },
+ {
+  "id": "ac09b171-d915-5e2b-a946-f86e8fb29dda",
+  "subject_id": "physics",
+  "topic_id": "phys_thermo_optics",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Предмет находится на расстоянии 15 см от собирающей линзы с фокусным расстоянием 10 см. На каком расстоянии от линзы получится изображение?",
+  "options": [
+   "30 см",
+   "6 см",
+   "60 см",
+   "25 см"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Формула тонкой линзы: 1/F = 1/d + 1/f ⇒ 1/f = 1/10 − 1/15 = 1/30 ⇒ f = 30 см (действительное, перевёрнутое, увеличенное в 2 раза).",
+  "points": 1,
+  "translation_group": "0fed0d28-55a2-5064-89c5-d712239dd7fd"
+ },
+ {
+  "id": "1ab89947-7189-5d68-990c-4c6137241c42",
+  "subject_id": "physics",
+  "topic_id": "phys_thermo_optics",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "An object is 15 cm from a converging lens with a focal length of 10 cm. How far from the lens is the image?",
+  "options": [
+   "30 cm",
+   "6 cm",
+   "60 cm",
+   "25 cm"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Thin lens formula: 1/F = 1/d + 1/f ⇒ 1/f = 1/10 − 1/15 = 1/30 ⇒ f = 30 cm (real, inverted, magnified 2 times).",
+  "points": 1,
+  "translation_group": "0fed0d28-55a2-5064-89c5-d712239dd7fd"
+ },
+ {
+  "id": "9734093d-3b28-57af-9e68-9e32fb5f6206",
+  "subject_id": "physics",
+  "topic_id": "phys_thermo_optics",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Толқын ұзындығы 663 нм фотонның энергиясы қандай? (h = 6,63·10⁻³⁴ Дж·с, c = 3·10⁸ м/с)",
+  "options": [
+   "4,4·10⁻¹⁹ Дж",
+   "1·10⁻¹⁹ Дж",
+   "3·10⁻¹⁷ Дж",
+   "3·10⁻¹⁹ Дж"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "E = hc/λ = 6,63·10⁻³⁴ · 3·10⁸ / (6,63·10⁻⁷) = 3·10⁻¹⁹ Дж.",
+  "points": 1,
+  "translation_group": "6b7267ed-987d-5f45-9db4-6c98b9c2d41a"
+ },
+ {
+  "id": "65eb28e5-ad84-5468-b93b-7d67c5400d9c",
+  "subject_id": "physics",
+  "topic_id": "phys_thermo_optics",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Какова энергия фотона с длиной волны 663 нм? (h = 6,63·10⁻³⁴ Дж·с, c = 3·10⁸ м/с)",
+  "options": [
+   "4,4·10⁻¹⁹ Дж",
+   "1·10⁻¹⁹ Дж",
+   "3·10⁻¹⁷ Дж",
+   "3·10⁻¹⁹ Дж"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "E = hc/λ = 6,63·10⁻³⁴ · 3·10⁸ / (6,63·10⁻⁷) = 3·10⁻¹⁹ Дж.",
+  "points": 1,
+  "translation_group": "6b7267ed-987d-5f45-9db4-6c98b9c2d41a"
+ },
+ {
+  "id": "4f5c6399-5535-521f-bf4f-a19a581c86db",
+  "subject_id": "physics",
+  "topic_id": "phys_thermo_optics",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "What is the energy of a photon with a wavelength of 663 nm? (h = 6.63·10⁻³⁴ J·s, c = 3·10⁸ m/s)",
+  "options": [
+   "4.4·10⁻¹⁹ J",
+   "1·10⁻¹⁹ J",
+   "3·10⁻¹⁷ J",
+   "3·10⁻¹⁹ J"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "E = hc/λ = 6.63·10⁻³⁴ · 3·10⁸ / (6.63·10⁻⁷) = 3·10⁻¹⁹ J.",
+  "points": 1,
+  "translation_group": "6b7267ed-987d-5f45-9db4-6c98b9c2d41a"
+ },
+ {
+  "id": "6cab2ed0-c595-5282-98d7-5205ee8927a1",
+  "subject_id": "physics",
+  "topic_id": "phys_thermo_optics",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "multiple",
+  "text": "Идеал газдың ішкі энергиясы қай процестерде өзгермейді? (бірнеше дұрыс жауап)",
+  "options": [
+   "Адиабаталық ұлғаю",
+   "Изобаралық қыздыру",
+   "Изотермиялық сығылу",
+   "Изотермиялық ұлғаю"
+  ],
+  "correct": [
+   2,
+   3
+  ],
+  "explanation": "Идеал газдың ішкі энергиясы тек температураға тәуелді. Изотермиялық процестерде T = const, сондықтан ΔU = 0. Адиабаталық ұлғаюда газ салқындайды, изобаралық қыздыруда қызады.",
+  "points": 2,
+  "translation_group": "4aad1729-7c54-56c3-80e1-49e5a2c00685"
+ },
+ {
+  "id": "38c238ed-f2ae-58e6-b2e5-d8124e50007a",
+  "subject_id": "physics",
+  "topic_id": "phys_thermo_optics",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "multiple",
+  "text": "В каких процессах внутренняя энергия идеального газа не изменяется? (несколько правильных ответов)",
+  "options": [
+   "Адиабатное расширение",
+   "Изобарное нагревание",
+   "Изотермическое сжатие",
+   "Изотермическое расширение"
+  ],
+  "correct": [
+   2,
+   3
+  ],
+  "explanation": "Внутренняя энергия идеального газа зависит только от температуры. В изотермических процессах T = const, поэтому ΔU = 0. При адиабатном расширении газ охлаждается, при изобарном нагревании — нагревается.",
+  "points": 2,
+  "translation_group": "4aad1729-7c54-56c3-80e1-49e5a2c00685"
+ },
+ {
+  "id": "9ea6081a-e6ab-5166-8e0e-2fc595682ed0",
+  "subject_id": "physics",
+  "topic_id": "phys_thermo_optics",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "multiple",
+  "text": "In which processes does the internal energy of an ideal gas stay the same? (more than one answer is correct)",
+  "options": [
+   "Adiabatic expansion",
+   "Isobaric heating",
+   "Isothermal compression",
+   "Isothermal expansion"
+  ],
+  "correct": [
+   2,
+   3
+  ],
+  "explanation": "An ideal gas's internal energy depends only on temperature. In isothermal processes T is constant, so ΔU = 0. Adiabatic expansion cools the gas and isobaric heating warms it.",
+  "points": 2,
+  "translation_group": "4aad1729-7c54-56c3-80e1-49e5a2c00685"
  }
 ]

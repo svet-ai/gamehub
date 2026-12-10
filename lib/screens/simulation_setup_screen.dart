@@ -37,7 +37,8 @@ class _SimulationSetupScreenState extends State<SimulationSetupScreen> {
     var required = 0;
     for (final s in subjects) {
       final pool = await state.content.questions(s.id, state.lang);
-      final picked = engine.buildSection(s, pool, profileFormat: state.content.profileFormat);
+      final picked = engine.buildSection(s, pool,
+          profileFormat: state.content.profileFormat, lastSeen: state.history?.lastSeen);
       required += s.untQuestions;
       if (picked.isNotEmpty) sections.add(QuizSection(s, picked));
     }

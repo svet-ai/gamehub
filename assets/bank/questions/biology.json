@@ -886,5 +886,449 @@
   "explanation": "Mitochondria and chloroplasts contain their own circular DNA (evidence for endosymbiosis). Ribosomes and the Golgi apparatus have no DNA.",
   "points": 2,
   "translation_group": "8e4a77a6-ea8c-5b73-9c17-f35aa666e0d6"
+ },
+ {
+  "id": "35835a9c-c1f1-5ef6-b408-c69fbaabb172",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "AaBb × AaBb дигибридті будандастыруда (гендер тәуелсіз, толық доминанттылық) екі белгісі де доминантты ұрпақтың үлесі қандай?",
+  "options": [
+   "3/4",
+   "3/16",
+   "9/16",
+   "1/16"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Әр белгі бойынша доминантты фенотип ықтималдығы 3/4. Тәуелсіз тұқым қуалауда: 3/4 · 3/4 = 9/16 (9 : 3 : 3 : 1 ажырауы).",
+  "points": 1,
+  "translation_group": "b9fd3350-633d-539a-abdf-e08511c00af8"
+ },
+ {
+  "id": "dd69fea3-5bb2-54c3-9caf-d53dce5833ca",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "При дигибридном скрещивании AaBb × AaBb (независимое наследование, полное доминирование) какова доля потомков с обоими доминантными признаками?",
+  "options": [
+   "3/4",
+   "3/16",
+   "9/16",
+   "1/16"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Вероятность доминантного фенотипа по каждому признаку 3/4. При независимом наследовании: 3/4 · 3/4 = 9/16 (расщепление 9 : 3 : 3 : 1).",
+  "points": 1,
+  "translation_group": "b9fd3350-633d-539a-abdf-e08511c00af8"
+ },
+ {
+  "id": "4b2dd10e-a824-5da8-ae3c-9773da49fc20",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "In the dihybrid cross AaBb × AaBb (independent assortment, complete dominance), what fraction of offspring shows both dominant traits?",
+  "options": [
+   "3/4",
+   "3/16",
+   "9/16",
+   "1/16"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Each trait is dominant with probability 3/4; independently, 3/4 · 3/4 = 9/16 (the 9 : 3 : 3 : 1 ratio).",
+  "points": 1,
+  "translation_group": "b9fd3350-633d-539a-abdf-e08511c00af8"
+ },
+ {
+  "id": "7b5be9d5-de11-5de8-adc0-cf56be521648",
+  "subject_id": "biology",
+  "topic_id": "bio_human",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Дальтонизм – X-хромосомамен тіркескен рецессивті белгі. Тасымалдаушы әйел мен сау ер адамның ұлдарының дальтоник болу ықтималдығы қандай?",
+  "options": [
+   "25%",
+   "100%",
+   "50%",
+   "0%"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Ана: XᴰXᵈ, әке: XᴰY. Ұл X-хромосоманы анасынан алады: жартысы Xᵈ ⇒ ұлдардың 50%-ы дальтоник.",
+  "points": 1,
+  "translation_group": "da11d0d8-653d-5ec8-b197-993b1ec826a3"
+ },
+ {
+  "id": "cac8bc3d-0bd4-5504-a352-3909d1e7af1c",
+  "subject_id": "biology",
+  "topic_id": "bio_human",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Дальтонизм — рецессивный признак, сцепленный с X-хромосомой. Мать — носительница, отец здоров. Какова вероятность дальтонизма у их сыновей?",
+  "options": [
+   "25%",
+   "100%",
+   "50%",
+   "0%"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Мать XᴰXᵈ, отец XᴰY. Сын получает X-хромосому от матери: в половине случаев Xᵈ ⇒ 50% сыновей — дальтоники.",
+  "points": 1,
+  "translation_group": "da11d0d8-653d-5ec8-b197-993b1ec826a3"
+ },
+ {
+  "id": "662ba409-e90f-514a-b379-ff4be8cd8ca8",
+  "subject_id": "biology",
+  "topic_id": "bio_human",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Colour blindness is an X-linked recessive trait. A carrier mother and an unaffected father have sons. What is the probability that a son is colour-blind?",
+  "options": [
+   "25%",
+   "100%",
+   "50%",
+   "0%"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Mother XᴰXᵈ, father XᴰY. A son gets his X from his mother, half the time Xᵈ, so 50% of sons are colour-blind.",
+  "points": 1,
+  "translation_group": "da11d0d8-653d-5ec8-b197-993b1ec826a3"
+ },
+ {
+  "id": "336e65c1-d2af-594b-8e77-0c917916930b",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Мейоздың қай фазасында гомологты хромосомалар арасында кроссинговер жүреді?",
+  "options": [
+   "II телофаза",
+   "I метафаза",
+   "II анафаза",
+   "I профаза"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Кроссинговер I профазада (пахитена сатысында) конъюгацияланған гомологты хромосомалар арасында жүреді және генетикалық әртүрлілікті арттырады.",
+  "points": 1,
+  "translation_group": "af67b723-9d6f-559f-a4aa-702ede38af5b"
+ },
+ {
+  "id": "6393724b-1ff4-5d53-b7e5-7b67688911d6",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "В какой фазе мейоза происходит кроссинговер между гомологичными хромосомами?",
+  "options": [
+   "Телофаза II",
+   "Метафаза I",
+   "Анафаза II",
+   "Профаза I"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Кроссинговер идёт в профазе I (стадия пахитены) между конъюгировавшими гомологичными хромосомами и повышает генетическое разнообразие.",
+  "points": 1,
+  "translation_group": "af67b723-9d6f-559f-a4aa-702ede38af5b"
+ },
+ {
+  "id": "ae2170d9-5015-534c-b14b-3be1ab7435bf",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "In which phase of meiosis does crossing over between homologous chromosomes occur?",
+  "options": [
+   "Telophase II",
+   "Metaphase I",
+   "Anaphase II",
+   "Prophase I"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Crossing over happens in prophase I (pachytene) between paired homologous chromosomes, increasing genetic variation.",
+  "points": 1,
+  "translation_group": "af67b723-9d6f-559f-a4aa-702ede38af5b"
+ },
+ {
+  "id": "802f979b-5892-5806-ae7f-809eaa3716a4",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Қос тізбекті ДНҚ молекуласында аденин нуклеотидтері 20% құрайды. Цитозин нуклеотидтерінің үлесі қандай?",
+  "options": [
+   "60%",
+   "20%",
+   "30%",
+   "40%"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Чаргафф ережесі: A = T = 20%, онда G + C = 60%, ал G = C = 30%.",
+  "points": 1,
+  "translation_group": "8b04ed91-af81-5bdb-9503-2d46c28b2c23"
+ },
+ {
+  "id": "183cf8ec-4b63-5938-bdea-54f2da5038b9",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "В двуцепочечной молекуле ДНК на долю адениловых нуклеотидов приходится 20%. Какова доля цитидиловых нуклеотидов?",
+  "options": [
+   "60%",
+   "20%",
+   "30%",
+   "40%"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Правило Чаргаффа: A = T = 20%, тогда G + C = 60%, а G = C = 30%.",
+  "points": 1,
+  "translation_group": "8b04ed91-af81-5bdb-9503-2d46c28b2c23"
+ },
+ {
+  "id": "453a8396-5da4-50b4-90d3-18be3f81edbb",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "In a double-stranded DNA molecule, adenine makes up 20% of the nucleotides. What percentage is cytosine?",
+  "options": [
+   "60%",
+   "20%",
+   "30%",
+   "40%"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Chargaff's rule: A = T = 20%, so G + C = 60% and G = C = 30%.",
+  "points": 1,
+  "translation_group": "8b04ed91-af81-5bdb-9503-2d46c28b2c23"
+ },
+ {
+  "id": "2bc4c33c-fba0-5fd9-b698-5799f392f930",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Фотосинтездің жарыққа тәуелсіз кезеңі (Кальвин циклі) хлоропластың қай бөлігінде жүреді?",
+  "options": [
+   "Цитоплазмада",
+   "Стромада",
+   "Тилакоид мембраналарында",
+   "Митохондрия матриксінде"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Жарық кезеңі тилакоид мембраналарында жүріп, АТФ пен НАДФ·H түзеді. Оларды пайдаланып CO₂-ні бекітетін Кальвин циклі стромада өтеді.",
+  "points": 1,
+  "translation_group": "c641ade0-1dc9-5c70-aa89-5159bfcecb2d"
+ },
+ {
+  "id": "161c70d3-d1ae-5e0e-95dc-65836cad44c7",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "В какой части хлоропласта протекает световонезависимая стадия фотосинтеза (цикл Кальвина)?",
+  "options": [
+   "В цитоплазме",
+   "В строме",
+   "В мембранах тилакоидов",
+   "В матриксе митохондрий"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Световая стадия идёт в мембранах тилакоидов и даёт АТФ и НАДФ·H. Цикл Кальвина, фиксирующий CO₂ с их помощью, протекает в строме.",
+  "points": 1,
+  "translation_group": "c641ade0-1dc9-5c70-aa89-5159bfcecb2d"
+ },
+ {
+  "id": "c715434c-5e85-588d-a11e-918abe512e2e",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Where in the chloroplast does the light-independent stage of photosynthesis (the Calvin cycle) take place?",
+  "options": [
+   "In the cytoplasm",
+   "In the stroma",
+   "In the thylakoid membranes",
+   "In the mitochondrial matrix"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "The light reactions in the thylakoid membranes make ATP and NADPH; the Calvin cycle uses them to fix CO₂ in the stroma.",
+  "points": 1,
+  "translation_group": "c641ade0-1dc9-5c70-aa89-5159bfcecb2d"
+ },
+ {
+  "id": "da502034-a8f4-5b45-a211-1980b55cc21e",
+  "subject_id": "biology",
+  "topic_id": "bio_ecology",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Популяцияда рецессивті гомозиготалар (aa) 4% құрайды. Харди – Вайнберг заңы бойынша гетерозиготалардың (Aa) үлесі қандай?",
+  "options": [
+   "0,32",
+   "0,16",
+   "0,04",
+   "0,64"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "q² = 0,04 ⇒ q = 0,2, p = 1 − q = 0,8. Гетерозиготалар: 2pq = 2 · 0,8 · 0,2 = 0,32.",
+  "points": 1,
+  "translation_group": "04256c42-685a-52b1-b10c-fa2f0d200209"
+ },
+ {
+  "id": "91b34b71-250a-5bc5-9201-65a65c0ae9ea",
+  "subject_id": "biology",
+  "topic_id": "bio_ecology",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "В популяции рецессивные гомозиготы (aa) составляют 4%. Какова доля гетерозигот (Aa) по закону Харди — Вайнберга?",
+  "options": [
+   "0,32",
+   "0,16",
+   "0,04",
+   "0,64"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "q² = 0,04 ⇒ q = 0,2, p = 1 − q = 0,8. Гетерозиготы: 2pq = 2 · 0,8 · 0,2 = 0,32.",
+  "points": 1,
+  "translation_group": "04256c42-685a-52b1-b10c-fa2f0d200209"
+ },
+ {
+  "id": "666fe3df-4356-5f72-8ea1-6f23e69abf75",
+  "subject_id": "biology",
+  "topic_id": "bio_ecology",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Recessive homozygotes (aa) make up 4% of a population. By the Hardy–Weinberg law, what is the frequency of heterozygotes (Aa)?",
+  "options": [
+   "0.32",
+   "0.16",
+   "0.04",
+   "0.64"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "q² = 0.04 ⇒ q = 0.2 and p = 1 − q = 0.8. Heterozygotes: 2pq = 2 · 0.8 · 0.2 = 0.32.",
+  "points": 1,
+  "translation_group": "04256c42-685a-52b1-b10c-fa2f0d200209"
+ },
+ {
+  "id": "2ace1587-29f1-5f48-8a35-420f5a8fff37",
+  "subject_id": "biology",
+  "topic_id": "bio_human",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "multiple",
+  "text": "Бүйрекүсті бездері бөлетін гормондарды таңдаңыз (бірнеше дұрыс жауап).",
+  "options": [
+   "Инсулин",
+   "Кортизол",
+   "Тироксин",
+   "Адреналин"
+  ],
+  "correct": [
+   1,
+   3
+  ],
+  "explanation": "Бүйрекүсті безінің милы қабаты адреналин, қыртысты қабаты кортизол бөледі. Тироксинді қалқанша без, инсулинді ұйқы безінің β-жасушалары түзеді.",
+  "points": 2,
+  "translation_group": "d4e11c0b-1c67-5373-9594-90ef4cefe30e"
+ },
+ {
+  "id": "22690c5e-1c2b-5b3b-83a1-bf239fa250d6",
+  "subject_id": "biology",
+  "topic_id": "bio_human",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "multiple",
+  "text": "Выберите гормоны, которые вырабатывают надпочечники (несколько правильных ответов).",
+  "options": [
+   "Инсулин",
+   "Кортизол",
+   "Тироксин",
+   "Адреналин"
+  ],
+  "correct": [
+   1,
+   3
+  ],
+  "explanation": "Мозговой слой надпочечников выделяет адреналин, корковый — кортизол. Тироксин вырабатывает щитовидная железа, инсулин — β-клетки поджелудочной железы.",
+  "points": 2,
+  "translation_group": "d4e11c0b-1c67-5373-9594-90ef4cefe30e"
+ },
+ {
+  "id": "1ca47b2b-e95e-5930-ac2b-686a9df87a96",
+  "subject_id": "biology",
+  "topic_id": "bio_human",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "multiple",
+  "text": "Select the hormones produced by the adrenal glands (more than one answer is correct).",
+  "options": [
+   "Insulin",
+   "Cortisol",
+   "Thyroxine",
+   "Adrenaline"
+  ],
+  "correct": [
+   1,
+   3
+  ],
+  "explanation": "The adrenal medulla secretes adrenaline and the cortex secretes cortisol. Thyroxine comes from the thyroid and insulin from pancreatic β-cells.",
+  "points": 2,
+  "translation_group": "d4e11c0b-1c67-5373-9594-90ef4cefe30e"
  }
 ]

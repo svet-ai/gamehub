@@ -294,5 +294,132 @@
   "explanation": "«They was» should be «they were», and «he don't» should be «he doesn't». The other two sentences are correct.",
   "points": 2,
   "translation_group": "b41f9e4a-159c-5c82-862a-c3789aedd552"
+ },
+ {
+  "id": "5b8ada41-baf4-5b73-a831-c074ff25c76f",
+  "subject_id": "english",
+  "topic_id": "eng_grammar",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Choose the correct option: «Hardly ___ the station when the train left.»",
+  "options": [
+   "did we reach",
+   "we reached",
+   "had we reached",
+   "we had reached"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "After the negative adverb «hardly» at the start of a sentence we use inversion, and «hardly … when» takes the past perfect: «Hardly had we reached the station when the train left.»",
+  "points": 1,
+  "translation_group": "34ba2d13-9511-50b5-84a1-446c3037f7f9"
+ },
+ {
+  "id": "b8583fc7-61bc-5bb8-9969-e9b777a6e749",
+  "subject_id": "english",
+  "topic_id": "eng_grammar",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Choose the correct option: «I'd rather you ___ smoke in the house.»",
+  "options": [
+   "didn't",
+   "don't",
+   "not",
+   "won't"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "«Would rather» + a different subject takes the past simple to talk about the present or future: «I'd rather you didn't smoke.»",
+  "points": 1,
+  "translation_group": "cb890602-edae-50c5-947b-e27a14aee0cb"
+ },
+ {
+  "id": "e19563b0-7fb6-599b-a668-67b28ada9a9d",
+  "subject_id": "english",
+  "topic_id": "eng_grammar",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Choose the correct option: «If she had accepted the job offer last year, she ___ in London now.»",
+  "options": [
+   "will live",
+   "would have lived",
+   "had lived",
+   "would be living"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "This is a mixed conditional: a past condition (had accepted) with a present result (now), so we use «would + be + -ing» or «would + infinitive».",
+  "points": 1,
+  "translation_group": "451575b4-2ba8-500a-944b-2e5fc8051506"
+ },
+ {
+  "id": "27cee7e2-d00e-544f-a575-4861bc2d162a",
+  "subject_id": "english",
+  "topic_id": "eng_grammar",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Choose the correct option: «It's high time we ___ home; it's nearly midnight.»",
+  "options": [
+   "will go",
+   "have gone",
+   "go",
+   "went"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "«It's (high) time» + subject is followed by the past simple to say something should already be happening: «It's high time we went.»",
+  "points": 1,
+  "translation_group": "7475fd4e-d44f-53c3-ac4b-5960bcbf64fe"
+ },
+ {
+  "id": "22342450-a538-585f-a5d3-7f692bfcbfc5",
+  "subject_id": "english",
+  "topic_id": "eng_vocabulary",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "What does the word «ubiquitous» mean?",
+  "options": [
+   "easily broken",
+   "extremely rare",
+   "very ancient",
+   "found everywhere"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "«Ubiquitous» means present or found everywhere, e.g. «Smartphones have become ubiquitous.» Its opposite is «rare».",
+  "points": 1,
+  "translation_group": "4ec01696-7386-5fce-90a4-70d2daf5fe06"
+ },
+ {
+  "id": "157c8598-929b-5e99-a6d0-b77b371c3b97",
+  "subject_id": "english",
+  "topic_id": "eng_grammar",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "multiple",
+  "text": "Select the sentences that use «wish» and «suggest» correctly (more than one answer is correct).",
+  "options": [
+   "She suggested that he see a doctor.",
+   "If I would know the answer, I would tell you.",
+   "I wish I had studied harder for the exam.",
+   "I wish I would have gone to the party."
+  ],
+  "correct": [
+   0,
+   2
+  ],
+  "explanation": "«I wish + past perfect» expresses regret about the past, and «suggest that + bare infinitive» is the subjunctive. «Would» is not used in the if-clause («If I knew…»), and «I wish I would have gone» should be «I wish I had gone».",
+  "points": 2,
+  "translation_group": "a55ccb5f-1431-53f8-a3ff-94e4ae14c3ca"
  }
 ]

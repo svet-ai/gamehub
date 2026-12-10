@@ -228,7 +228,23 @@ class AuthService {
     } catch (_) {}
   }
 
+  bool _signingOut = false;
+
+  /// True while this device is ending the session itself (manual logout or a detected block).
+  bool get signingOut => _signingOut;
+
+  /// Ends the session on the server and on this device. Learning data stays stored; only the
+  /// cached profile and the auth tokens are removed.
   Future<void> logout({String reason = 'logout'}) async {
+    _signingOut = true;
+    try {
+      await _logout(reason);
+    } finally {
+      _signingOut = false;
+    }
+  }
+
+  Future<void> _logout(String reason) async {
     _heartbeat?.cancel();
     final c = client;
     if (c != null) {

@@ -40,12 +40,17 @@ class _PracticeSetupScreenState extends State<PracticeSetupScreen> {
     setState(() => _starting = true);
     final pool = await state.content.questions(s.id, state.lang);
     final engine = ExamEngine();
-    var picked = engine.pick(pool, count: _count, topicId: _topicId, difficulty: _difficulty);
+    final seen = state.history?.lastSeen;
+    var picked = engine.pick(pool, count: _count, topicId: _topicId, difficulty: _difficulty, lastSeen: seen);
     if (!mounted) return;
     setState(() => _starting = false);
     if (picked.isEmpty) {
-      showSnack(context, t('no_questions_filter'), error: true);
+      final anyMatch = engine.pick(pool, count: 1, topicId: _topicId, difficulty: _difficulty).isNotEmpty;
+      showSnack(context, t(anyMatch ? 'rotation_all_seen' : 'no_questions_filter'), error: true);
       return;
+    }
+    if (picked.length < _count && seen != null) {
+      showSnack(context, t('rotation_fewer', {'n': picked.length}));
     }
     picked = picked.take(_count).toList();
     await Navigator.of(context).push(MaterialPageRoute(

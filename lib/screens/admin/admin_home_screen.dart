@@ -20,6 +20,7 @@ class AdminHomeScreen extends StatefulWidget {
 
 class _AdminHomeScreenState extends State<AdminHomeScreen> {
   Future<Map<String, dynamic>>? _future;
+  Future<List<Map<String, dynamic>>>? _bank;
 
   @override
   void didChangeDependencies() {
@@ -36,7 +37,15 @@ class _AdminHomeScreenState extends State<AdminHomeScreen> {
     if (state.admin == null) return AppPage(title: t('admin_panel'), body: EmptyView(message: t('err_ADMIN_ONLY')));
     return AppPage(
       title: t('admin_panel'),
-      actions: [IconButton(onPressed: () => setState(() => _future = state.admin!.overview()), icon: const Icon(Icons.refresh))],
+      actions: [
+        IconButton(
+          onPressed: () => setState(() {
+            _future = state.admin!.overview();
+            _bank = null;
+          }),
+          icon: const Icon(Icons.refresh),
+        ),
+      ],
       body: FutureBuilder<Map<String, dynamic>>(
         future: _future,
         builder: (context, snap) {
@@ -110,6 +119,8 @@ class _AdminHomeScreenState extends State<AdminHomeScreen> {
                   ),
               ]),
             ),
+            SectionHeader(t('bank_target')),
+            _BankProgress(future: _bank ??= state.admin!.bankProgress()),
           ]);
         },
       ),
@@ -136,4 +147,57 @@ class _NavButton extends StatelessWidget {
           ]),
         ),
       );
+}
+
+/// Verified progress per subject: unique Advanced questions available in every language of the
+/// subject, against the target of 3,000.
+class _BankProgress extends StatelessWidget {
+  const _BankProgress({required this.future});
+  final Future<List<Map<String, dynamic>>> future;
+
+  @override
+  Widget build(BuildContext context) {
+    final t = context.tr;
+    final state = AppScope.of(context);
+    return GlassCard(
+      child: FutureBuilder<List<Map<String, dynamic>>>(
+        future: future,
+        builder: (context, snap) {
+          if (snap.hasError) return Text(t.error(snap.error!), style: const TextStyle(color: AppColors.danger));
+          if (!snap.hasData) return const LoadingView();
+          final rows = snap.data!;
+          int field(Map r, String k, int d) => (r[k] as num?)?.toInt() ?? d;
+          final total = rows.fold<int>(0, (a, r) => a + field(r, 'advanced_complete', 0));
+          final totalTarget = rows.fold<int>(0, (a, r) => a + field(r, 'target', 3000));
+          return Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            for (final r in rows)
+              Builder(builder: (_) {
+                final sid = r['subject_id'] as String;
+                final done = (r['advanced_complete'] as num?)?.toInt() ?? 0;
+                final target = (r['target'] as num?)?.toInt() ?? 3000;
+                final missing = (r['missing_translation'] as num?)?.toInt() ?? 0;
+                return Padding(
+                  padding: const EdgeInsets.symmetric(vertical: 5),
+                  child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                    Row(children: [
+                      Expanded(child: Text(state.content.subject(sid)?.title(state.lang) ?? sid)),
+                      Text('$done / $target', style: const TextStyle(fontWeight: FontWeight.w700)),
+                    ]),
+                    const SizedBox(height: 4),
+                    GlowProgress(value: target == 0 ? 0 : done / target, height: 5),
+                    if (missing > 0)
+                      Text(t('bank_missing_translation', {'n': missing}),
+                          style: const TextStyle(color: AppColors.gold, fontSize: 12)),
+                  ]),
+                );
+              }),
+            const Divider(),
+            Text(t('bank_total', {'n': total, 'target': totalTarget}), style: const TextStyle(fontWeight: FontWeight.w700)),
+            const SizedBox(height: 4),
+            Text(t('bank_target_hint'), style: const TextStyle(color: AppColors.textDim, fontSize: 12)),
+          ]);
+        },
+      ),
+    );
+  }
 }

@@ -3,7 +3,9 @@ import 'package:material_ui/material_ui.dart';
 import '../l10n/strings.dart';
 import '../state/app_state.dart';
 import '../theme/app_theme.dart';
+import '../services/update_service.dart';
 import '../widgets/common.dart';
+import '../widgets/update_dialogs.dart';
 import 'admin/admin_home_screen.dart';
 import 'auth/change_password_screen.dart';
 import 'auth/login_screen.dart';
@@ -75,6 +77,13 @@ class ProfileScreen extends StatelessWidget {
                       if (context.mounted) showSnack(context, t('synced'));
                     },
             ),
+            if (UpdateService.supported)
+              ListTile(
+                leading: const Icon(Icons.system_update),
+                title: Text(t('check_updates')),
+                trailing: const Icon(Icons.chevron_right),
+                onTap: () => checkForUpdates(context, manual: true),
+              ),
             if (p.isAdmin)
               ListTile(
                 leading: const Icon(Icons.admin_panel_settings, color: AppColors.gold),

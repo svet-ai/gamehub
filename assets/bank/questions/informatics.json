@@ -886,5 +886,449 @@
   "explanation": "list and tuple are built-in Python types. Python has no built-in record or pointer types.",
   "points": 2,
   "translation_group": "12cdc0d2-3ded-5a46-b862-7d0f2879f032"
+ },
+ {
+  "id": "eb186967-14e0-57ba-ab1e-539a71898e75",
+  "subject_id": "informatics",
+  "topic_id": "inf_algorithms",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Python: s = [1, 2, 3, 4, 5]; print(s[1:4:2]) не шығарады?",
+  "options": [
+   "[1, 3]",
+   "[2, 3]",
+   "[2, 4]",
+   "[2, 3, 4]"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Кесінді 1-индекстен басталып, 4-индекске дейін (4 кірмейді) 2 қадаммен жүреді: индекстер 1 және 3, яғни элементтер 2 және 4.",
+  "points": 1,
+  "translation_group": "58ae7a57-3b98-58aa-b62d-e3debf18e7ee"
+ },
+ {
+  "id": "506e5836-1d4a-55b3-84e9-888a95b82937",
+  "subject_id": "informatics",
+  "topic_id": "inf_algorithms",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Python: s = [1, 2, 3, 4, 5]; что выведет print(s[1:4:2])?",
+  "options": [
+   "[1, 3]",
+   "[2, 3]",
+   "[2, 4]",
+   "[2, 3, 4]"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Срез начинается с индекса 1 и идёт до индекса 4 (не включая) с шагом 2: индексы 1 и 3, то есть элементы 2 и 4.",
+  "points": 1,
+  "translation_group": "58ae7a57-3b98-58aa-b62d-e3debf18e7ee"
+ },
+ {
+  "id": "9adad63f-7dfe-50fc-99b2-5288791d397e",
+  "subject_id": "informatics",
+  "topic_id": "inf_algorithms",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Python: s = [1, 2, 3, 4, 5]; what does print(s[1:4:2]) output?",
+  "options": [
+   "[1, 3]",
+   "[2, 3]",
+   "[2, 4]",
+   "[2, 3, 4]"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "The slice starts at index 1 and stops before index 4 with step 2: indexes 1 and 3, i.e. the elements 2 and 4.",
+  "points": 1,
+  "translation_group": "58ae7a57-3b98-58aa-b62d-e3debf18e7ee"
+ },
+ {
+  "id": "bfc5afcc-aa27-529f-93c1-2d4b4ec6f61f",
+  "subject_id": "informatics",
+  "topic_id": "inf_data",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "100 түрлі таңбаны бірдей ұзындықтағы екілік кодпен кодтау үшін бір таңбаға кемінде неше бит қажет?",
+  "options": [
+   "7",
+   "100",
+   "6",
+   "8"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "N бит 2ᴺ түрлі код береді. 2⁶ = 64 < 100 ≤ 128 = 2⁷, сондықтан кемінде 7 бит керек.",
+  "points": 1,
+  "translation_group": "8852d449-28ab-5fb9-8f87-9f137daeee7e"
+ },
+ {
+  "id": "e1af5c96-385d-547a-add7-7ba04f414e89",
+  "subject_id": "informatics",
+  "topic_id": "inf_data",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Какое наименьшее число бит нужно на один символ, чтобы закодировать 100 различных символов двоичным кодом одинаковой длины?",
+  "options": [
+   "7",
+   "100",
+   "6",
+   "8"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "N бит дают 2ᴺ различных кодов. 2⁶ = 64 < 100 ≤ 128 = 2⁷, поэтому нужно не меньше 7 бит.",
+  "points": 1,
+  "translation_group": "8852d449-28ab-5fb9-8f87-9f137daeee7e"
+ },
+ {
+  "id": "1f5546d9-2ff4-543c-b2ab-134648baf7bd",
+  "subject_id": "informatics",
+  "topic_id": "inf_data",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "What is the minimum number of bits per symbol needed to encode 100 different symbols with a fixed-length binary code?",
+  "options": [
+   "7",
+   "100",
+   "6",
+   "8"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "N bits give 2ᴺ codes. 2⁶ = 64 < 100 ≤ 128 = 2⁷, so at least 7 bits are needed.",
+  "points": 1,
+  "translation_group": "8852d449-28ab-5fb9-8f87-9f137daeee7e"
+ },
+ {
+  "id": "0ab1434e-0ecd-52f5-a73c-b4070b15768d",
+  "subject_id": "informatics",
+  "topic_id": "inf_data",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Өлшемі 1024 × 768 пиксель, палитрасы 256 түсті растрлық сурет қанша жад алады (сығусыз)?",
+  "options": [
+   "256 Кбайт",
+   "6144 Кбайт",
+   "96 Кбайт",
+   "768 Кбайт"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "256 = 2⁸ түс ⇒ 1 пиксельге 8 бит = 1 байт. 1024 · 768 = 786 432 байт = 786 432 / 1024 = 768 Кбайт.",
+  "points": 1,
+  "translation_group": "8caff211-7288-5476-a2be-0e7edabea56f"
+ },
+ {
+  "id": "fc9892be-1053-5bca-9136-3a624f229ea9",
+  "subject_id": "informatics",
+  "topic_id": "inf_data",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Сколько памяти (без сжатия) занимает растровое изображение 1024 × 768 пикселей с палитрой из 256 цветов?",
+  "options": [
+   "256 Кбайт",
+   "6144 Кбайт",
+   "96 Кбайт",
+   "768 Кбайт"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "256 = 2⁸ цветов ⇒ 8 бит = 1 байт на пиксель. 1024 · 768 = 786 432 байт = 786 432 / 1024 = 768 Кбайт.",
+  "points": 1,
+  "translation_group": "8caff211-7288-5476-a2be-0e7edabea56f"
+ },
+ {
+  "id": "250b9912-92c6-5b0d-b9e4-137d49779c21",
+  "subject_id": "informatics",
+  "topic_id": "inf_data",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "How much memory (uncompressed) does a 1024 × 768 pixel bitmap with a 256-colour palette take?",
+  "options": [
+   "256 KB",
+   "6144 KB",
+   "96 KB",
+   "768 KB"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "256 = 2⁸ colours ⇒ 8 bits = 1 byte per pixel. 1024 · 768 = 786,432 bytes = 786,432 / 1024 = 768 KB.",
+  "points": 1,
+  "translation_group": "8caff211-7288-5476-a2be-0e7edabea56f"
+ },
+ {
+  "id": "f327fe91-3e24-58b9-b0df-98c91e4df65c",
+  "subject_id": "informatics",
+  "topic_id": "inf_algorithms",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Python функциясы: def f(n): return 1 if n <= 1 else f(n − 1) + f(n − 2). f(6) неге тең?",
+  "options": [
+   "13",
+   "8",
+   "6",
+   "21"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "f(0) = f(1) = 1, f(2) = 2, f(3) = 3, f(4) = 5, f(5) = 8, f(6) = 13.",
+  "points": 1,
+  "translation_group": "cbb899db-851b-5222-aabf-82b10912326e"
+ },
+ {
+  "id": "26e68bc4-3b49-58fe-b8cb-24681b948f40",
+  "subject_id": "informatics",
+  "topic_id": "inf_algorithms",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Функция на Python: def f(n): return 1 if n <= 1 else f(n − 1) + f(n − 2). Чему равно f(6)?",
+  "options": [
+   "13",
+   "8",
+   "6",
+   "21"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "f(0) = f(1) = 1, f(2) = 2, f(3) = 3, f(4) = 5, f(5) = 8, f(6) = 13.",
+  "points": 1,
+  "translation_group": "cbb899db-851b-5222-aabf-82b10912326e"
+ },
+ {
+  "id": "6e215b25-0ed2-59a9-ba4a-1da787060f97",
+  "subject_id": "informatics",
+  "topic_id": "inf_algorithms",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Python function: def f(n): return 1 if n <= 1 else f(n − 1) + f(n − 2). What is f(6)?",
+  "options": [
+   "13",
+   "8",
+   "6",
+   "21"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "f(0) = f(1) = 1, f(2) = 2, f(3) = 3, f(4) = 5, f(5) = 8, f(6) = 13.",
+  "points": 1,
+  "translation_group": "cbb899db-851b-5222-aabf-82b10912326e"
+ },
+ {
+  "id": "23f34b43-1b10-57a8-82f6-efde5fb31755",
+  "subject_id": "informatics",
+  "topic_id": "inf_data",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "¬(A ∨ B) өрнегіне мәндес өрнекті таңдаңыз.",
+  "options": [
+   "¬A ∧ ¬B",
+   "A ∧ B",
+   "¬A ∨ ¬B",
+   "¬A ∨ B"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Де Морган заңы: дизъюнкцияның терістеуі терістеулердің конъюнкциясына тең: ¬(A ∨ B) = ¬A ∧ ¬B.",
+  "points": 1,
+  "translation_group": "45f7febd-7e22-571b-9888-bf08e51e0911"
+ },
+ {
+  "id": "7221aadf-dfdf-5db8-8632-a08b7cdd660f",
+  "subject_id": "informatics",
+  "topic_id": "inf_data",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Какое выражение равносильно ¬(A ∨ B)?",
+  "options": [
+   "¬A ∧ ¬B",
+   "A ∧ B",
+   "¬A ∨ ¬B",
+   "¬A ∨ B"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Закон де Моргана: отрицание дизъюнкции равно конъюнкции отрицаний: ¬(A ∨ B) = ¬A ∧ ¬B.",
+  "points": 1,
+  "translation_group": "45f7febd-7e22-571b-9888-bf08e51e0911"
+ },
+ {
+  "id": "03037a61-74ad-5afb-9a4e-4a43ef6f4cc5",
+  "subject_id": "informatics",
+  "topic_id": "inf_data",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Which expression is equivalent to ¬(A ∨ B)?",
+  "options": [
+   "¬A ∧ ¬B",
+   "A ∧ B",
+   "¬A ∨ ¬B",
+   "¬A ∨ B"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "De Morgan's law: the negation of a disjunction is the conjunction of the negations: ¬(A ∨ B) = ¬A ∧ ¬B.",
+  "points": 1,
+  "translation_group": "45f7febd-7e22-571b-9888-bf08e51e0911"
+ },
+ {
+  "id": "2be737be-70c3-57af-aa21-5836e3c898f9",
+  "subject_id": "informatics",
+  "topic_id": "inf_data",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Екілік сандарды қосыңыз: 101101₂ + 11011₂.",
+  "options": [
+   "1011000₂",
+   "1001010₂",
+   "1001000₂",
+   "1000100₂"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "101101₂ = 45, 11011₂ = 27. 45 + 27 = 72 = 64 + 8 = 1001000₂.",
+  "points": 1,
+  "translation_group": "7eeea479-b984-5d3d-ab98-f0c6123a93d8"
+ },
+ {
+  "id": "418896b6-7b95-5c63-ad27-ccef8c289d20",
+  "subject_id": "informatics",
+  "topic_id": "inf_data",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Сложите двоичные числа: 101101₂ + 11011₂.",
+  "options": [
+   "1011000₂",
+   "1001010₂",
+   "1001000₂",
+   "1000100₂"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "101101₂ = 45, 11011₂ = 27. 45 + 27 = 72 = 64 + 8 = 1001000₂.",
+  "points": 1,
+  "translation_group": "7eeea479-b984-5d3d-ab98-f0c6123a93d8"
+ },
+ {
+  "id": "8b94a14a-d2ad-5e14-a9fd-4d808feb38e0",
+  "subject_id": "informatics",
+  "topic_id": "inf_data",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Add the binary numbers 101101₂ + 11011₂.",
+  "options": [
+   "1011000₂",
+   "1001010₂",
+   "1001000₂",
+   "1000100₂"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "101101₂ = 45 and 11011₂ = 27. 45 + 27 = 72 = 64 + 8 = 1001000₂.",
+  "points": 1,
+  "translation_group": "7eeea479-b984-5d3d-ab98-f0c6123a93d8"
+ },
+ {
+  "id": "5791550d-deae-5e57-939f-6b059c338e1d",
+  "subject_id": "informatics",
+  "topic_id": "inf_algorithms",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "multiple",
+  "text": "Ең нашар жағдайда күрделілігі O(n log n) болатын сұрыптау алгоритмдерін таңдаңыз (бірнеше дұрыс жауап).",
+  "options": [
+   "Біріктіру арқылы сұрыптау (merge sort)",
+   "Жылдам сұрыптау (quicksort)",
+   "Пирамидалық сұрыптау (heap sort)",
+   "Көпіршікті сұрыптау (bubble sort)"
+  ],
+  "correct": [
+   0,
+   2
+  ],
+  "explanation": "Merge sort пен heap sort кез келген жағдайда O(n log n). Quicksort-тың ең нашар жағдайы O(n²) (тірек элемент сәтсіз таңдалғанда), bubble sort – O(n²).",
+  "points": 2,
+  "translation_group": "dd771005-56b7-568d-8816-a16e5771181d"
+ },
+ {
+  "id": "1a51354c-05a9-567e-8290-b4de560b0159",
+  "subject_id": "informatics",
+  "topic_id": "inf_algorithms",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "multiple",
+  "text": "Выберите алгоритмы сортировки со сложностью O(n log n) в худшем случае (несколько правильных ответов).",
+  "options": [
+   "Сортировка слиянием (merge sort)",
+   "Быстрая сортировка (quicksort)",
+   "Пирамидальная сортировка (heap sort)",
+   "Сортировка пузырьком (bubble sort)"
+  ],
+  "correct": [
+   0,
+   2
+  ],
+  "explanation": "Сортировка слиянием и пирамидальная всегда работают за O(n log n). У быстрой сортировки худший случай O(n²) (неудачный опорный элемент), у пузырьковой — O(n²).",
+  "points": 2,
+  "translation_group": "dd771005-56b7-568d-8816-a16e5771181d"
+ },
+ {
+  "id": "fcf79874-6be7-54e2-a612-2a3cd4931f02",
+  "subject_id": "informatics",
+  "topic_id": "inf_algorithms",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "multiple",
+  "text": "Select the sorting algorithms whose worst-case complexity is O(n log n) (more than one answer is correct).",
+  "options": [
+   "Merge sort",
+   "Quicksort",
+   "Heap sort",
+   "Bubble sort"
+  ],
+  "correct": [
+   0,
+   2
+  ],
+  "explanation": "Merge sort and heap sort are O(n log n) in every case. Quicksort degrades to O(n²) with bad pivots, and bubble sort is O(n²).",
+  "points": 2,
+  "translation_group": "dd771005-56b7-568d-8816-a16e5771181d"
  }
 ]
