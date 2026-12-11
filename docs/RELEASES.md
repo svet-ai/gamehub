@@ -32,6 +32,24 @@ an update installs over the existing app with the same application id (`kz.elanp
    downloads `version.json` and the APK anonymously. If the repository is private, host the files
    elsewhere and build with `--dart-define=UPDATE_MANIFEST_URL=https://…/version.json`.
 
+## Version numbers (single source of truth)
+
+The version lives only in `pubspec.yaml`: `version: MAJOR.MINOR.PATCH+BUILD`.
+Flutter writes it into the APK (versionName / versionCode) and **Profile → About** reads it back
+from the installed package, so the screen always matches the APK.
+
+```bash
+python3 tools/version.py bump patch   # 1.1.0+2 -> 1.1.1+3  (bug fixes)
+python3 tools/version.py bump minor   # 1.1.0+2 -> 1.2.0+3  (new features)
+python3 tools/version.py bump major   # 1.1.0+2 -> 2.0.0+3  (major changes)
+python3 tools/version.py check        # what CI runs before every build
+```
+
+`bump` raises the build number by one and adds a `CHANGELOG.md` section to fill in. CI fails when the
+newest CHANGELOG section does not match pubspec, when a version or build number repeats, when a tag
+`vX.Y.Z` already exists on another commit, when a release tag does not equal the pubspec version, or
+when the built APK's versionName/versionCode differ from pubspec.
+
 ## Releasing a version
 
 1. Draft a GitHub Release with a tag like `v1.2.3` and publish it. Release notes may be translated:
@@ -48,8 +66,10 @@ an update installs over the existing app with the same application id (`kz.elanp
 
    Add `[mandatory]` anywhere in the notes to force the update.
 
-2. The workflow builds a signed APK with version name `1.2.3` and version code `1002003`
-   (`major·1,000,000 + minor·1,000 + patch`, always increasing), and attaches to the release:
+   If the release text is empty, the CHANGELOG.md section of that version is used as release notes.
+
+2. The workflow checks that the tag equals the pubspec version and that the build number is higher
+   than the previous release's, builds a signed APK with exactly the pubspec version, and attaches:
    `elanplair-up-1.2.3.apk`, `elanplair-up-1.2.3.apk.sha256` and `version.json`.
 
 ## version.json
@@ -57,7 +77,7 @@ an update installs over the existing app with the same application id (`kz.elanp
 ```json
 {
   "version_name": "1.2.3",
-  "version_code": 1002003,
+  "version_code": 3,
   "apk_url": "https://github.com/svet-ai/gamehub/releases/download/v1.2.3/elanplair-up-1.2.3.apk",
   "release_notes": {"kk": "…", "ru": "…", "en": "…", "default": "…"},
   "min_supported_version_code": 0,

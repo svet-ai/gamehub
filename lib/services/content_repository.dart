@@ -41,6 +41,22 @@ class ContentRepository {
     if (pf != null) profileFormat = pf.map((k, v) => MapEntry(k.toString(), (v as num).toInt()));
   }
 
+  List<Map<String, dynamic>>? _formulas;
+
+  /// Formula collection bundled with the app (assets/study/formulas.json).
+  Future<List<Map<String, dynamic>>> formulas() async {
+    if (_formulas != null) return _formulas!;
+    try {
+      final raw = jsonDecode(await _loadAsset('assets/study/formulas.json')) as List;
+      return _formulas = raw.map((e) => Map<String, dynamic>.from(e as Map)).toList();
+    } catch (_) {
+      return _formulas = const [];
+    }
+  }
+
+  /// All bundled lessons in the language used for each subject.
+  List<Lesson> allLessons(String uiLang) => [for (final s in subjects) ...lessons(s.id, uiLang)];
+
   Subject? subject(String id) {
     for (final s in subjects) {
       if (s.id == id) return s;

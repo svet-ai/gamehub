@@ -17,6 +17,8 @@ import 'practice_setup_screen.dart';
 import 'search_screen.dart';
 import 'simulation_setup_screen.dart';
 import 'subjects_screen.dart';
+import 'study/countdown_card.dart';
+import 'study/study_hub_screen.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
@@ -45,6 +47,7 @@ class HomeScreen extends StatelessWidget {
       (icon: Icons.error_outline, label: t('mistakes'), color: AppColors.danger, page: const MistakesScreen()),
       (icon: Icons.bookmark_outline, label: t('bookmarks'), color: AppColors.warning, page: const BookmarksScreen()),
       (icon: Icons.search, label: t('search'), color: AppColors.violet, page: const SearchScreen()),
+      (icon: Icons.auto_awesome, label: t('study_tools'), color: AppColors.cyan, page: const StudyHubScreen()),
     ];
 
     return RefreshIndicator(
@@ -116,6 +119,8 @@ class HomeScreen extends StatelessWidget {
                 GlowProgress(value: readiness),
               ]),
             ),
+            const SizedBox(height: 14),
+            const CountdownCard(),
             if (profile.isAdmin) ...[
               const SizedBox(height: 14),
               GlassCard(

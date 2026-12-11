@@ -1,6 +1,11 @@
+import 'dart:convert';
+import 'dart:typed_data';
+
+import 'package:file_picker/file_picker.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../l10n/strings.dart';
+import '../../services/admin_service.dart';
 import '../../state/app_state.dart';
 import '../../theme/app_theme.dart';
 import '../../widgets/charts.dart';
@@ -117,6 +122,59 @@ class _AdminUserDetailScreenState extends State<AdminUserDetailScreen> {
     if (result != null) await _run(() => admin.setPermissions(_id, result), 'saved');
   }
 
+  Future<void> _untLevel() async {
+    final t = context.tr;
+    final admin = AppScope.read(context).admin!;
+    String? level = _user['unt_level'] as String?;
+    final target = TextEditingController(text: _user['target_score']?.toString() ?? '');
+    final ok = await showDialog<bool>(
+      context: context,
+      builder: (ctx) => StatefulBuilder(
+        builder: (ctx, setLocal) => AlertDialog(
+          title: Text(t('unt_level')),
+          content: Column(mainAxisSize: MainAxisSize.min, children: [
+            RadioGroup<String?>(
+              groupValue: level,
+              onChanged: (v) => setLocal(() => level = v),
+              child: Column(mainAxisSize: MainAxisSize.min, children: [
+                RadioListTile<String?>(value: null, title: Text(t('unt_level_none'))),
+                for (final l in AdminService.untLevels) RadioListTile<String?>(value: l, title: Text(t('unt_level_$l'))),
+              ]),
+            ),
+            TextField(
+              controller: target,
+              keyboardType: TextInputType.number,
+              decoration: InputDecoration(labelText: t('target_score'), helperText: '0–140'),
+            ),
+          ]),
+          actions: [
+            TextButton(onPressed: () => Navigator.pop(ctx, false), child: Text(t('cancel'))),
+            FilledButton(onPressed: () => Navigator.pop(ctx, true), child: Text(t('save'))),
+          ],
+        ),
+      ),
+    );
+    final score = int.tryParse(target.text.trim());
+    target.dispose();
+    if (ok == true) await _run(() => admin.setUntLevel(_id, level: level, targetScore: score), 'saved');
+  }
+
+  Future<void> _exportLearning() async {
+    final t = context.tr;
+    final admin = AppScope.read(context).admin!;
+    try {
+      final data = await admin.exportData(userIds: {_id});
+      final uri = await FilePicker.saveFile(
+        fileName: 'elanplair_${_user['username']}.json',
+        bytes: Uint8List.fromList(utf8.encode(jsonEncode(data))),
+        mimeType: 'application/json',
+      );
+      if (mounted && uri != null) showSnack(context, t('backup_exported', {'n': 1}));
+    } catch (e) {
+      if (mounted) showSnack(context, t.error(e), error: true);
+    }
+  }
+
   @override
   Widget build(BuildContext context) {
     final t = context.tr;
@@ -148,6 +206,10 @@ class _AdminUserDetailScreenState extends State<AdminUserDetailScreen> {
                   }
                 case 'permissions':
                   await _permissions();
+                case 'unt_level':
+                  await _untLevel();
+                case 'export':
+                  await _exportLearning();
                 case 'role':
                   final toAdmin = _user['role'] != 'admin';
                   if (await confirm(context, toAdmin ? t('make_admin_confirm') : t('make_student_confirm'))) {
@@ -168,6 +230,8 @@ class _AdminUserDetailScreenState extends State<AdminUserDetailScreen> {
               PopupMenuItem(value: 'edit', child: Text(t('edit_account'))),
               PopupMenuItem(value: 'password', child: Text(t('reset_password'))),
               PopupMenuItem(value: 'permissions', child: Text(t('permissions'))),
+              PopupMenuItem(value: 'unt_level', child: Text(t('unt_level'))),
+              PopupMenuItem(value: 'export', child: Text(t('export_learning'))),
               if (!isSelf) PopupMenuItem(value: 'block', child: Text(blocked ? t('unblock') : t('block'))),
               if (!isSelf) PopupMenuItem(value: 'role', child: Text(_user['role'] == 'admin' ? t('make_student') : t('make_admin'))),
               if (!isSelf) PopupMenuItem(value: 'delete', child: Text(t('delete'), style: const TextStyle(color: AppColors.danger))),
@@ -220,6 +284,9 @@ class _LearningTab extends StatelessWidget {
             Text('${t('last_login')}: ${fmtTs(t, user['last_login_at'])}'),
             Text('${t('login_count')}: ${user['login_count'] ?? 0}'),
             Text('${t('total_time')}: ${fmtSecs(user['total_seconds'])}'),
+            Text('${t('unt_level')}: ${user['unt_level'] == null ? t('unt_level_none') : t('unt_level_${user['unt_level']}')}'
+                '${user['target_score'] == null ? '' : ' · ${t('target_score')}: ${user['target_score']}'}',
+                style: const TextStyle(color: AppColors.cyan)),
             if (user['must_change_password'] == true) Text(t('awaiting_password_change'), style: const TextStyle(color: AppColors.warning)),
           ]),
         ]),

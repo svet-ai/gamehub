@@ -1330,5 +1330,131 @@
   "explanation": "An ideal gas's internal energy depends only on temperature. In isothermal processes T is constant, so ΔU = 0. Adiabatic expansion cools the gas and isobaric heating warms it.",
   "points": 2,
   "translation_group": "4aad1729-7c54-56c3-80e1-49e5a2c00685"
+ },
+ {
+  "id": "72e04dc7-d282-5ba7-9c26-7e64a0e3bb7f",
+  "subject_id": "physics",
+  "topic_id": "phys_mechanics",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Дене 20 м/с жылдамдықпен вертикаль жоғары лақтырылды (g = 10 м/с²). Ол қандай ең үлкен биіктікке көтеріледі?",
+  "options": [
+   "10 м",
+   "2 м",
+   "20 м",
+   "40 м"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Ең жоғарғы нүктеде v = 0. h = v₀² / (2g) = 400 / 20 = 20 м. 40 м – g-ге екіге бөлмей есептегендегі қате.",
+  "points": 1,
+  "translation_group": "7a12c177-a4b8-575f-a051-c9146f3146bd"
+ },
+ {
+  "id": "a0365240-d223-5089-9483-614d1859f004",
+  "subject_id": "physics",
+  "topic_id": "phys_mechanics",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Тело брошено вертикально вверх со скоростью 20 м/с (g = 10 м/с²). На какую наибольшую высоту оно поднимется?",
+  "options": [
+   "10 м",
+   "2 м",
+   "20 м",
+   "40 м"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "В верхней точке v = 0. h = v₀² / (2g) = 400 / 20 = 20 м. 40 м получается, если забыть множитель 2 в знаменателе.",
+  "points": 1,
+  "translation_group": "7a12c177-a4b8-575f-a051-c9146f3146bd"
+ },
+ {
+  "id": "b2d0c1ad-1ecc-529d-8723-6c183c0950a4",
+  "subject_id": "physics",
+  "topic_id": "phys_mechanics",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "A body is thrown straight up at 20 m/s (g = 10 m/s²). What maximum height does it reach?",
+  "options": [
+   "10 m",
+   "2 m",
+   "20 m",
+   "40 m"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "At the top v = 0, so h = v₀² / (2g) = 400 / 20 = 20 m. 40 m comes from forgetting the factor 2 in the denominator.",
+  "points": 1,
+  "translation_group": "7a12c177-a4b8-575f-a051-c9146f3146bd"
+ },
+ {
+  "id": "4fca1876-99c8-55c7-9d3b-389357d4f3f7",
+  "subject_id": "physics",
+  "topic_id": "phys_electricity",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Әрқайсысы 6 Ом үш резистор параллель жалғанған. Жалпы кедергі қанша?",
+  "options": [
+   "18 Ом",
+   "2 Ом",
+   "6 Ом",
+   "3 Ом"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Параллель жалғауда 1/R = 1/6 + 1/6 + 1/6 = 3/6, R = 2 Ом. 18 Ом – тізбектей жалғаудың жауабы.",
+  "points": 1,
+  "translation_group": "be04e56e-1d41-5c45-8f0c-5639079b9a93"
+ },
+ {
+  "id": "a4b8ef45-a0c6-5cfc-bdb8-cf850ac70d9c",
+  "subject_id": "physics",
+  "topic_id": "phys_electricity",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Три резистора по 6 Ом соединены параллельно. Чему равно общее сопротивление?",
+  "options": [
+   "18 Ом",
+   "2 Ом",
+   "6 Ом",
+   "3 Ом"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "При параллельном соединении 1/R = 1/6 + 1/6 + 1/6 = 3/6, R = 2 Ом. 18 Ом — ответ для последовательного соединения.",
+  "points": 1,
+  "translation_group": "be04e56e-1d41-5c45-8f0c-5639079b9a93"
+ },
+ {
+  "id": "14aa7a6a-9e9f-5dea-886d-898200cf21c6",
+  "subject_id": "physics",
+  "topic_id": "phys_electricity",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Three 6 Ω resistors are connected in parallel. What is the total resistance?",
+  "options": [
+   "18 Ω",
+   "2 Ω",
+   "6 Ω",
+   "3 Ω"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "In parallel, 1/R = 1/6 + 1/6 + 1/6 = 3/6, so R = 2 Ω. 18 Ω would be the series connection.",
+  "points": 1,
+  "translation_group": "be04e56e-1d41-5c45-8f0c-5639079b9a93"
  }
 ]

@@ -7,21 +7,21 @@ passes validation (answers, options, explanation, duplicates) and exists in ever
 
 | Subject | Languages | Verified Advanced | Target | Remaining | Other levels (kept, not counted) |
 |---|---|---:|---:|---:|---:|
-| history_kz | kk/ru/en | 6 | 3000 | 2994 | 13 |
-| reading_literacy | kk/ru/en | 8 | 3000 | 2992 | 8 |
-| math_literacy | kk/ru/en | 8 | 3000 | 2992 | 10 |
-| mathematics | kk/ru/en | 8 | 3000 | 2992 | 13 |
-| physics | kk/ru/en | 8 | 3000 | 2992 | 13 |
-| chemistry | kk/ru/en | 7 | 3000 | 2993 | 14 |
-| biology | kk/ru/en | 8 | 3000 | 2992 | 13 |
-| geography | kk/ru/en | 6 | 3000 | 2994 | 14 |
-| world_history | kk/ru/en | 6 | 3000 | 2994 | 14 |
-| law | kk/ru/en | 6 | 3000 | 2994 | 14 |
-| informatics | kk/ru/en | 7 | 3000 | 2993 | 14 |
-| english | en | 7 | 3000 | 2993 | 13 |
-| kazakh_language | kk | 6 | 3000 | 2994 | 14 |
-| kazakh_literature | kk | 9 | 3000 | 2991 | 12 |
-| russian_language | ru | 8 | 3000 | 2992 | 12 |
-| russian_literature | ru | 7 | 3000 | 2993 | 13 |
+| history_kz | kk/ru/en | 8 | 3000 | 2992 | 13 |
+| reading_literacy | kk/ru/en | 10 | 3000 | 2990 | 8 |
+| math_literacy | kk/ru/en | 10 | 3000 | 2990 | 10 |
+| mathematics | kk/ru/en | 10 | 3000 | 2990 | 13 |
+| physics | kk/ru/en | 10 | 3000 | 2990 | 13 |
+| chemistry | kk/ru/en | 9 | 3000 | 2991 | 14 |
+| biology | kk/ru/en | 10 | 3000 | 2990 | 13 |
+| geography | kk/ru/en | 8 | 3000 | 2992 | 14 |
+| world_history | kk/ru/en | 8 | 3000 | 2992 | 14 |
+| law | kk/ru/en | 8 | 3000 | 2992 | 14 |
+| informatics | kk/ru/en | 9 | 3000 | 2991 | 14 |
+| english | en | 9 | 3000 | 2991 | 13 |
+| kazakh_language | kk | 8 | 3000 | 2992 | 14 |
+| kazakh_literature | kk | 11 | 3000 | 2989 | 12 |
+| russian_language | ru | 10 | 3000 | 2990 | 12 |
+| russian_literature | ru | 9 | 3000 | 2991 | 13 |
 
-**Total verified Advanced: 115 of 48,000 (0.2%).** The target is not complete.
+**Total verified Advanced: 147 of 48,000 (0.3%).** The target is not complete.

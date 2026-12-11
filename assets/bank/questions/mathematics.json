@@ -1333,5 +1333,134 @@
   "explanation": "sin x = 1/2 ⇒ x = π/6 + 2πk or x = 5π/6 + 2πk. On [0; 2π] these are π/6 and 5π/6; at 7π/6 and 11π/6, sin x = −1/2.",
   "points": 2,
   "translation_group": "d71c8d2d-3edf-5539-af2d-111084874d61"
+ },
+ {
+  "id": "3d6ea2ec-f9a8-5c50-b492-b49e680c08eb",
+  "subject_id": "mathematics",
+  "topic_id": "math_functions",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "f(x) = x³ − 3x функциясының [0; 2] кесіндісіндегі ең кіші мәні неге тең?",
+  "options": [
+   "2",
+   "−2",
+   "−3",
+   "0"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "f′(x) = 3x² − 3 = 0, x = 1 (кесіндіде). f(0) = 0, f(1) = 1 − 3 = −2, f(2) = 8 − 6 = 2. Ең кіші мәні −2.",
+  "points": 1,
+  "translation_group": "3acdc495-9b49-5418-b87f-a304516fa8b7"
+ },
+ {
+  "id": "ffbf47f3-cf39-5b23-a93b-e458b55f29d4",
+  "subject_id": "mathematics",
+  "topic_id": "math_functions",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Чему равно наименьшее значение функции f(x) = x³ − 3x на отрезке [0; 2]?",
+  "options": [
+   "2",
+   "−2",
+   "−3",
+   "0"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "f′(x) = 3x² − 3 = 0 при x = 1 (на отрезке). f(0) = 0, f(1) = 1 − 3 = −2, f(2) = 8 − 6 = 2. Наименьшее значение −2.",
+  "points": 1,
+  "translation_group": "3acdc495-9b49-5418-b87f-a304516fa8b7"
+ },
+ {
+  "id": "6bfc4842-a587-5403-acd5-bb6a126b47d9",
+  "subject_id": "mathematics",
+  "topic_id": "math_functions",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "What is the smallest value of f(x) = x³ − 3x on the interval [0, 2]?",
+  "options": [
+   "2",
+   "−2",
+   "−3",
+   "0"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "f′(x) = 3x² − 3 = 0 at x = 1, inside the interval. f(0) = 0, f(1) = 1 − 3 = −2, f(2) = 8 − 6 = 2. The smallest value is −2.",
+  "points": 1,
+  "translation_group": "3acdc495-9b49-5418-b87f-a304516fa8b7"
+ },
+ {
+  "id": "1c4e1e1b-88fb-5011-87c0-371bb3b257db",
+  "subject_id": "mathematics",
+  "topic_id": "math_algebra",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "multiple",
+  "text": "log₂(x − 1) + log₂(x + 1) = 3 теңдеуі туралы дұрыс тұжырымдарды таңдаңыз (бірнеше дұрыс жауап).",
+  "options": [
+   "Теңдеудің түбірі жоқ",
+   "Теңдеудің екі түбірі бар",
+   "x = −3 бөгде түбір болады",
+   "Теңдеудің түбірі x = 3"
+  ],
+  "correct": [
+   2,
+   3
+  ],
+  "explanation": "Анықталу облысы x > 1. log₂((x − 1)(x + 1)) = 3, яғни x² − 1 = 8, x² = 9, x = ±3. x = −3 анықталу облысына кірмейді, сондықтан бөгде түбір. Жалғыз түбір x = 3.",
+  "points": 2,
+  "translation_group": "3851ece4-f3b8-5a33-a200-3434751ebaee"
+ },
+ {
+  "id": "7b1a9230-7421-5391-a5fc-e1294c63b307",
+  "subject_id": "mathematics",
+  "topic_id": "math_algebra",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "multiple",
+  "text": "Выберите верные утверждения об уравнении log₂(x − 1) + log₂(x + 1) = 3 (несколько верных ответов).",
+  "options": [
+   "Уравнение не имеет корней",
+   "У уравнения два корня",
+   "x = −3 — посторонний корень",
+   "Корень уравнения x = 3"
+  ],
+  "correct": [
+   2,
+   3
+  ],
+  "explanation": "Область определения x > 1. log₂((x − 1)(x + 1)) = 3, то есть x² − 1 = 8, x² = 9, x = ±3. x = −3 не входит в область определения, это посторонний корень. Единственный корень x = 3.",
+  "points": 2,
+  "translation_group": "3851ece4-f3b8-5a33-a200-3434751ebaee"
+ },
+ {
+  "id": "35cac0aa-ddd7-54b1-964b-218d01d19914",
+  "subject_id": "mathematics",
+  "topic_id": "math_algebra",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "multiple",
+  "text": "Choose the true statements about log₂(x − 1) + log₂(x + 1) = 3 (more than one answer is correct).",
+  "options": [
+   "The equation has no roots",
+   "The equation has two roots",
+   "x = −3 is an extraneous root",
+   "The root is x = 3"
+  ],
+  "correct": [
+   2,
+   3
+  ],
+  "explanation": "The domain is x > 1. log₂((x − 1)(x + 1)) = 3 gives x² − 1 = 8, x² = 9, x = ±3. x = −3 is outside the domain, so it is extraneous. The only root is x = 3.",
+  "points": 2,
+  "translation_group": "3851ece4-f3b8-5a33-a200-3434751ebaee"
  }
 ]

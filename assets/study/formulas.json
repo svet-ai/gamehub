@@ -1,0 +1,807 @@
+[
+ {
+  "id": "m_sq_sum",
+  "subject_id": "mathematics",
+  "title": {
+   "kk": "Қосындының квадраты",
+   "ru": "Квадрат суммы",
+   "en": "Square of a sum"
+  },
+  "formula": "(a + b)² = a² + 2ab + b²"
+ },
+ {
+  "id": "m_sq_diff",
+  "subject_id": "mathematics",
+  "title": {
+   "kk": "Айырманың квадраты",
+   "ru": "Квадрат разности",
+   "en": "Square of a difference"
+  },
+  "formula": "(a − b)² = a² − 2ab + b²"
+ },
+ {
+  "id": "m_diff_sq",
+  "subject_id": "mathematics",
+  "title": {
+   "kk": "Квадраттар айырмасы",
+   "ru": "Разность квадратов",
+   "en": "Difference of squares"
+  },
+  "formula": "a² − b² = (a − b)(a + b)"
+ },
+ {
+  "id": "m_cube_sum",
+  "subject_id": "mathematics",
+  "title": {
+   "kk": "Кубтар қосындысы",
+   "ru": "Сумма кубов",
+   "en": "Sum of cubes"
+  },
+  "formula": "a³ + b³ = (a + b)(a² − ab + b²)"
+ },
+ {
+  "id": "m_quad",
+  "subject_id": "mathematics",
+  "title": {
+   "kk": "Квадрат теңдеудің түбірлері",
+   "ru": "Корни квадратного уравнения",
+   "en": "Quadratic formula"
+  },
+  "formula": "x = (−b ± √D) / 2a,  D = b² − 4ac"
+ },
+ {
+  "id": "m_vieta",
+  "subject_id": "mathematics",
+  "title": {
+   "kk": "Виет теоремасы",
+   "ru": "Теорема Виета",
+   "en": "Vieta's formulas"
+  },
+  "formula": "x₁ + x₂ = −b/a,  x₁·x₂ = c/a"
+ },
+ {
+  "id": "m_ap_n",
+  "subject_id": "mathematics",
+  "title": {
+   "kk": "Арифметикалық прогрессияның n-ші мүшесі",
+   "ru": "n-й член арифметической прогрессии",
+   "en": "n-th term of an arithmetic progression"
+  },
+  "formula": "aₙ = a₁ + (n − 1)d"
+ },
+ {
+  "id": "m_ap_s",
+  "subject_id": "mathematics",
+  "title": {
+   "kk": "Арифметикалық прогрессияның қосындысы",
+   "ru": "Сумма арифметической прогрессии",
+   "en": "Sum of an arithmetic progression"
+  },
+  "formula": "Sₙ = (a₁ + aₙ)·n / 2"
+ },
+ {
+  "id": "m_gp_n",
+  "subject_id": "mathematics",
+  "title": {
+   "kk": "Геометриялық прогрессияның n-ші мүшесі",
+   "ru": "n-й член геометрической прогрессии",
+   "en": "n-th term of a geometric progression"
+  },
+  "formula": "bₙ = b₁·qⁿ⁻¹"
+ },
+ {
+  "id": "m_gp_s",
+  "subject_id": "mathematics",
+  "title": {
+   "kk": "Геометриялық прогрессияның қосындысы",
+   "ru": "Сумма геометрической прогрессии",
+   "en": "Sum of a geometric progression"
+  },
+  "formula": "Sₙ = b₁(qⁿ − 1)/(q − 1),  q ≠ 1"
+ },
+ {
+  "id": "m_gp_inf",
+  "subject_id": "mathematics",
+  "title": {
+   "kk": "Шексіз кемімелі геометриялық прогрессия",
+   "ru": "Бесконечно убывающая геом. прогрессия",
+   "en": "Infinite geometric series"
+  },
+  "formula": "S = b₁ / (1 − q),  |q| < 1"
+ },
+ {
+  "id": "m_log",
+  "subject_id": "mathematics",
+  "title": {
+   "kk": "Логарифм қасиеттері",
+   "ru": "Свойства логарифмов",
+   "en": "Logarithm rules"
+  },
+  "formula": "logₐ(xy) = logₐx + logₐy;  logₐ(x/y) = logₐx − logₐy;  logₐxⁿ = n·logₐx"
+ },
+ {
+  "id": "m_log_base",
+  "subject_id": "mathematics",
+  "title": {
+   "kk": "Логарифмнің жаңа негізге көшуі",
+   "ru": "Переход к новому основанию",
+   "en": "Change of base"
+  },
+  "formula": "logₐb = log_c b / log_c a"
+ },
+ {
+  "id": "m_trig_main",
+  "subject_id": "mathematics",
+  "title": {
+   "kk": "Негізгі тригонометриялық тепе-теңдік",
+   "ru": "Основное тригонометрическое тождество",
+   "en": "Pythagorean identity"
+  },
+  "formula": "sin²α + cos²α = 1"
+ },
+ {
+  "id": "m_sin2",
+  "subject_id": "mathematics",
+  "title": {
+   "kk": "Қос бұрыштың синусы мен косинусы",
+   "ru": "Синус и косинус двойного угла",
+   "en": "Double-angle formulas"
+  },
+  "formula": "sin 2α = 2 sin α cos α;  cos 2α = cos²α − sin²α"
+ },
+ {
+  "id": "m_deriv",
+  "subject_id": "mathematics",
+  "title": {
+   "kk": "Негізгі туындылар",
+   "ru": "Основные производные",
+   "en": "Basic derivatives"
+  },
+  "formula": "(xⁿ)′ = n·xⁿ⁻¹;  (sin x)′ = cos x;  (cos x)′ = −sin x;  (eˣ)′ = eˣ;  (ln x)′ = 1/x"
+ },
+ {
+  "id": "m_deriv_rules",
+  "subject_id": "mathematics",
+  "title": {
+   "kk": "Туынды ережелері",
+   "ru": "Правила дифференцирования",
+   "en": "Differentiation rules"
+  },
+  "formula": "(uv)′ = u′v + uv′;  (u/v)′ = (u′v − uv′)/v²;  f(g(x))′ = f′(g)·g′"
+ },
+ {
+  "id": "m_tangent",
+  "subject_id": "mathematics",
+  "title": {
+   "kk": "Жанама теңдеуі",
+   "ru": "Уравнение касательной",
+   "en": "Tangent line"
+  },
+  "formula": "y = f(x₀) + f′(x₀)(x − x₀)"
+ },
+ {
+  "id": "m_integral",
+  "subject_id": "mathematics",
+  "title": {
+   "kk": "Ньютон–Лейбниц формуласы",
+   "ru": "Формула Ньютона–Лейбница",
+   "en": "Newton–Leibniz formula"
+  },
+  "formula": "∫ₐᵇ f(x) dx = F(b) − F(a)"
+ },
+ {
+  "id": "m_pyth",
+  "subject_id": "mathematics",
+  "title": {
+   "kk": "Пифагор теоремасы",
+   "ru": "Теорема Пифагора",
+   "en": "Pythagorean theorem"
+  },
+  "formula": "c² = a² + b²"
+ },
+ {
+  "id": "m_cos_law",
+  "subject_id": "mathematics",
+  "title": {
+   "kk": "Косинустар теоремасы",
+   "ru": "Теорема косинусов",
+   "en": "Law of cosines"
+  },
+  "formula": "c² = a² + b² − 2ab·cos γ"
+ },
+ {
+  "id": "m_sin_law",
+  "subject_id": "mathematics",
+  "title": {
+   "kk": "Синустар теоремасы",
+   "ru": "Теорема синусов",
+   "en": "Law of sines"
+  },
+  "formula": "a/sin α = b/sin β = c/sin γ = 2R"
+ },
+ {
+  "id": "m_heron",
+  "subject_id": "mathematics",
+  "title": {
+   "kk": "Герон формуласы",
+   "ru": "Формула Герона",
+   "en": "Heron's formula"
+  },
+  "formula": "S = √(p(p − a)(p − b)(p − c)),  p = (a + b + c)/2"
+ },
+ {
+  "id": "m_circle",
+  "subject_id": "mathematics",
+  "title": {
+   "kk": "Шеңбер ұзындығы мен дөңгелек ауданы",
+   "ru": "Длина окружности и площадь круга",
+   "en": "Circle"
+  },
+  "formula": "C = 2πR;  S = πR²"
+ },
+ {
+  "id": "m_sphere",
+  "subject_id": "mathematics",
+  "title": {
+   "kk": "Шар көлемі мен беті",
+   "ru": "Объём и площадь шара",
+   "en": "Sphere"
+  },
+  "formula": "V = 4/3·πR³;  S = 4πR²"
+ },
+ {
+  "id": "m_cyl",
+  "subject_id": "mathematics",
+  "title": {
+   "kk": "Цилиндр көлемі",
+   "ru": "Объём цилиндра",
+   "en": "Cylinder volume"
+  },
+  "formula": "V = πR²h"
+ },
+ {
+  "id": "m_cone",
+  "subject_id": "mathematics",
+  "title": {
+   "kk": "Конус көлемі",
+   "ru": "Объём конуса",
+   "en": "Cone volume"
+  },
+  "formula": "V = 1/3·πR²h"
+ },
+ {
+  "id": "m_comb",
+  "subject_id": "mathematics",
+  "title": {
+   "kk": "Комбинаторика",
+   "ru": "Комбинаторика",
+   "en": "Combinatorics"
+  },
+  "formula": "Pₙ = n!;  Aₙᵏ = n!/(n − k)!;  Cₙᵏ = n!/(k!(n − k)!)"
+ },
+ {
+  "id": "m_prob",
+  "subject_id": "mathematics",
+  "title": {
+   "kk": "Классикалық ықтималдық",
+   "ru": "Классическая вероятность",
+   "en": "Classical probability"
+  },
+  "formula": "P(A) = m / n",
+  "where": {
+   "kk": "m – қолайлы, n – барлық тең мүмкін нәтижелер",
+   "ru": "m – благоприятные, n – все равновозможные исходы",
+   "en": "m – favourable, n – all equally likely outcomes"
+  }
+ },
+ {
+  "id": "p_v",
+  "subject_id": "physics",
+  "title": {
+   "kk": "Бірқалыпты қозғалыс",
+   "ru": "Равномерное движение",
+   "en": "Uniform motion"
+  },
+  "formula": "s = v·t"
+ },
+ {
+  "id": "p_acc",
+  "subject_id": "physics",
+  "title": {
+   "kk": "Бірқалыпты үдемелі қозғалыс",
+   "ru": "Равноускоренное движение",
+   "en": "Uniformly accelerated motion"
+  },
+  "formula": "v = v₀ + at;  s = v₀t + at²/2;  v² − v₀² = 2as"
+ },
+ {
+  "id": "p_circ",
+  "subject_id": "physics",
+  "title": {
+   "kk": "Шеңбер бойымен қозғалыс",
+   "ru": "Движение по окружности",
+   "en": "Circular motion"
+  },
+  "formula": "a = v²/R;  v = 2πR/T = ωR"
+ },
+ {
+  "id": "p_newton2",
+  "subject_id": "physics",
+  "title": {
+   "kk": "Ньютонның екінші заңы",
+   "ru": "Второй закон Ньютона",
+   "en": "Newton's second law"
+  },
+  "formula": "F = m·a"
+ },
+ {
+  "id": "p_grav",
+  "subject_id": "physics",
+  "title": {
+   "kk": "Бүкіләлемдік тартылыс заңы",
+   "ru": "Закон всемирного тяготения",
+   "en": "Law of universal gravitation"
+  },
+  "formula": "F = G·m₁m₂ / r²,  G = 6.67·10⁻¹¹ Н·м²/кг²"
+ },
+ {
+  "id": "p_hooke",
+  "subject_id": "physics",
+  "title": {
+   "kk": "Гук заңы",
+   "ru": "Закон Гука",
+   "en": "Hooke's law"
+  },
+  "formula": "F = k·|Δx|"
+ },
+ {
+  "id": "p_fric",
+  "subject_id": "physics",
+  "title": {
+   "kk": "Үйкеліс күші",
+   "ru": "Сила трения",
+   "en": "Friction force"
+  },
+  "formula": "F = μN"
+ },
+ {
+  "id": "p_mom",
+  "subject_id": "physics",
+  "title": {
+   "kk": "Импульс және оның сақталуы",
+   "ru": "Импульс и его сохранение",
+   "en": "Momentum and its conservation"
+  },
+  "formula": "p = mv;  m₁v₁ + m₂v₂ = m₁v₁′ + m₂v₂′"
+ },
+ {
+  "id": "p_energy",
+  "subject_id": "physics",
+  "title": {
+   "kk": "Кинетикалық және потенциалдық энергия",
+   "ru": "Кинетическая и потенциальная энергия",
+   "en": "Kinetic and potential energy"
+  },
+  "formula": "Eₖ = mv²/2;  Eₚ = mgh;  Eₚ = kx²/2"
+ },
+ {
+  "id": "p_work",
+  "subject_id": "physics",
+  "title": {
+   "kk": "Жұмыс және қуат",
+   "ru": "Работа и мощность",
+   "en": "Work and power"
+  },
+  "formula": "A = F·s·cos α;  N = A/t"
+ },
+ {
+  "id": "p_press",
+  "subject_id": "physics",
+  "title": {
+   "kk": "Қысым",
+   "ru": "Давление",
+   "en": "Pressure"
+  },
+  "formula": "p = F/S;  p = ρgh"
+ },
+ {
+  "id": "p_arch",
+  "subject_id": "physics",
+  "title": {
+   "kk": "Архимед күші",
+   "ru": "Сила Архимеда",
+   "en": "Buoyant force"
+  },
+  "formula": "F = ρ_ж·g·V"
+ },
+ {
+  "id": "p_mkt",
+  "subject_id": "physics",
+  "title": {
+   "kk": "Идеал газ күйінің теңдеуі",
+   "ru": "Уравнение состояния идеального газа",
+   "en": "Ideal gas law"
+  },
+  "formula": "pV = (m/M)·RT,  R = 8.31 Дж/(моль·К)"
+ },
+ {
+  "id": "p_heat",
+  "subject_id": "physics",
+  "title": {
+   "kk": "Жылу мөлшері",
+   "ru": "Количество теплоты",
+   "en": "Heat"
+  },
+  "formula": "Q = cmΔt;  Q = λm;  Q = Lm;  Q = qm"
+ },
+ {
+  "id": "p_thermo1",
+  "subject_id": "physics",
+  "title": {
+   "kk": "Термодинамиканың бірінші заңы",
+   "ru": "Первый закон термодинамики",
+   "en": "First law of thermodynamics"
+  },
+  "formula": "Q = ΔU + A"
+ },
+ {
+  "id": "p_eff",
+  "subject_id": "physics",
+  "title": {
+   "kk": "Жылу машинасының ПӘК-і",
+   "ru": "КПД тепловой машины",
+   "en": "Heat engine efficiency"
+  },
+  "formula": "η = (Q₁ − Q₂)/Q₁;  η_max = (T₁ − T₂)/T₁"
+ },
+ {
+  "id": "p_coulomb",
+  "subject_id": "physics",
+  "title": {
+   "kk": "Кулон заңы",
+   "ru": "Закон Кулона",
+   "en": "Coulomb's law"
+  },
+  "formula": "F = k·|q₁q₂| / r²,  k = 9·10⁹ Н·м²/Кл²"
+ },
+ {
+  "id": "p_ohm",
+  "subject_id": "physics",
+  "title": {
+   "kk": "Тізбек бөлігі үшін Ом заңы",
+   "ru": "Закон Ома для участка цепи",
+   "en": "Ohm's law"
+  },
+  "formula": "I = U / R"
+ },
+ {
+  "id": "p_ohm_full",
+  "subject_id": "physics",
+  "title": {
+   "kk": "Толық тізбек үшін Ом заңы",
+   "ru": "Закон Ома для полной цепи",
+   "en": "Ohm's law for a full circuit"
+  },
+  "formula": "I = ε / (R + r)"
+ },
+ {
+  "id": "p_res",
+  "subject_id": "physics",
+  "title": {
+   "kk": "Өткізгіштерді қосу",
+   "ru": "Соединение проводников",
+   "en": "Resistors in series and parallel"
+  },
+  "formula": "Тізбектей/Последовательно/Series: R = R₁ + R₂;  Параллель/Parallel: 1/R = 1/R₁ + 1/R₂"
+ },
+ {
+  "id": "p_powerel",
+  "subject_id": "physics",
+  "title": {
+   "kk": "Ток жұмысы мен қуаты",
+   "ru": "Работа и мощность тока",
+   "en": "Electric work and power"
+  },
+  "formula": "A = UIt;  P = UI = I²R = U²/R"
+ },
+ {
+  "id": "p_cap",
+  "subject_id": "physics",
+  "title": {
+   "kk": "Конденсатор",
+   "ru": "Конденсатор",
+   "en": "Capacitor"
+  },
+  "formula": "C = q/U;  C = ε₀εS/d;  W = CU²/2"
+ },
+ {
+  "id": "p_lorentz",
+  "subject_id": "physics",
+  "title": {
+   "kk": "Ампер және Лоренц күші",
+   "ru": "Сила Ампера и сила Лоренца",
+   "en": "Ampère and Lorentz force"
+  },
+  "formula": "F_A = IBl·sin α;  F_Л = qvB·sin α"
+ },
+ {
+  "id": "p_osc",
+  "subject_id": "physics",
+  "title": {
+   "kk": "Тербеліс периоды",
+   "ru": "Период колебаний",
+   "en": "Period of oscillation"
+  },
+  "formula": "T = 2π√(l/g);  T = 2π√(m/k);  T = 2π√(LC)"
+ },
+ {
+  "id": "p_wave",
+  "subject_id": "physics",
+  "title": {
+   "kk": "Толқын",
+   "ru": "Волна",
+   "en": "Wave"
+  },
+  "formula": "v = λν = λ/T"
+ },
+ {
+  "id": "p_lens",
+  "subject_id": "physics",
+  "title": {
+   "kk": "Жұқа линза формуласы",
+   "ru": "Формула тонкой линзы",
+   "en": "Thin lens equation"
+  },
+  "formula": "1/F = 1/d + 1/f;  D = 1/F"
+ },
+ {
+  "id": "p_snell",
+  "subject_id": "physics",
+  "title": {
+   "kk": "Сыну заңы",
+   "ru": "Закон преломления",
+   "en": "Snell's law"
+  },
+  "formula": "sin α / sin γ = n₂ / n₁"
+ },
+ {
+  "id": "p_photo",
+  "subject_id": "physics",
+  "title": {
+   "kk": "Фотоэффект үшін Эйнштейн теңдеуі",
+   "ru": "Уравнение Эйнштейна для фотоэффекта",
+   "en": "Einstein's photoelectric equation"
+  },
+  "formula": "hν = A_шығу + mv²/2;  E = hν"
+ },
+ {
+  "id": "p_emc",
+  "subject_id": "physics",
+  "title": {
+   "kk": "Масса мен энергия байланысы",
+   "ru": "Связь массы и энергии",
+   "en": "Mass–energy equivalence"
+  },
+  "formula": "E = mc²"
+ },
+ {
+  "id": "p_decay",
+  "subject_id": "physics",
+  "title": {
+   "kk": "Радиоактивті ыдырау заңы",
+   "ru": "Закон радиоактивного распада",
+   "en": "Radioactive decay law"
+  },
+  "formula": "N = N₀·2^(−t/T)"
+ },
+ {
+  "id": "c_mol",
+  "subject_id": "chemistry",
+  "title": {
+   "kk": "Зат мөлшері",
+   "ru": "Количество вещества",
+   "en": "Amount of substance"
+  },
+  "formula": "n = m/M = V/V_m = N/N_A;  V_m = 22.4 л/моль (қ.ж./н.у./STP),  N_A = 6.02·10²³ моль⁻¹"
+ },
+ {
+  "id": "c_massfrac",
+  "subject_id": "chemistry",
+  "title": {
+   "kk": "Заттың массалық үлесі",
+   "ru": "Массовая доля вещества",
+   "en": "Mass fraction"
+  },
+  "formula": "ω = m(зат) / m(ерітінді) · 100%"
+ },
+ {
+  "id": "c_elfrac",
+  "subject_id": "chemistry",
+  "title": {
+   "kk": "Элементтің массалық үлесі",
+   "ru": "Массовая доля элемента",
+   "en": "Mass fraction of an element"
+  },
+  "formula": "ω(Э) = n·Ar(Э) / Mr · 100%"
+ },
+ {
+  "id": "c_molar",
+  "subject_id": "chemistry",
+  "title": {
+   "kk": "Молярлық концентрация",
+   "ru": "Молярная концентрация",
+   "en": "Molar concentration"
+  },
+  "formula": "C = n / V (моль/л)"
+ },
+ {
+  "id": "c_yield",
+  "subject_id": "chemistry",
+  "title": {
+   "kk": "Өнім шығымы",
+   "ru": "Выход продукта",
+   "en": "Reaction yield"
+  },
+  "formula": "η = m(практ) / m(теор) · 100%"
+ },
+ {
+  "id": "c_dens",
+  "subject_id": "chemistry",
+  "title": {
+   "kk": "Газдың салыстырмалы тығыздығы",
+   "ru": "Относительная плотность газа",
+   "en": "Relative gas density"
+  },
+  "formula": "D = M₁ / M₂;  M = 29·D(ауа/возд./air)"
+ },
+ {
+  "id": "c_clap",
+  "subject_id": "chemistry",
+  "title": {
+   "kk": "Менделеев–Клапейрон теңдеуі",
+   "ru": "Уравнение Менделеева–Клапейрона",
+   "en": "Ideal gas equation"
+  },
+  "formula": "pV = nRT"
+ },
+ {
+  "id": "c_ph",
+  "subject_id": "chemistry",
+  "title": {
+   "kk": "Сутектік көрсеткіш",
+   "ru": "Водородный показатель",
+   "en": "pH"
+  },
+  "formula": "pH = −lg[H⁺];  pH + pOH = 14"
+ },
+ {
+  "id": "c_vanthoff",
+  "subject_id": "chemistry",
+  "title": {
+   "kk": "Вант-Гофф ережесі",
+   "ru": "Правило Вант-Гоффа",
+   "en": "Van 't Hoff rule"
+  },
+  "formula": "v₂ = v₁·γ^((t₂ − t₁)/10)"
+ },
+ {
+  "id": "c_rate",
+  "subject_id": "chemistry",
+  "title": {
+   "kk": "Реакция жылдамдығы",
+   "ru": "Скорость реакции",
+   "en": "Reaction rate"
+  },
+  "formula": "v = Δc / Δt"
+ },
+ {
+  "id": "c_alkane",
+  "subject_id": "chemistry",
+  "title": {
+   "kk": "Гомологтық қатарлардың жалпы формулалары",
+   "ru": "Общие формулы гомологических рядов",
+   "en": "General formulas of homologous series"
+  },
+  "formula": "Алкандар/Алканы/Alkanes CₙH₂ₙ₊₂;  алкендер/алкены/alkenes CₙH₂ₙ;  алкиндер/алкины/alkynes CₙH₂ₙ₋₂;  арендер/арены/arenes CₙH₂ₙ₋₆"
+ },
+ {
+  "id": "ml_pct",
+  "subject_id": "math_literacy",
+  "title": {
+   "kk": "Пайыз",
+   "ru": "Проценты",
+   "en": "Percentages"
+  },
+  "formula": "p% от a = a·p/100;  a + p% = a(1 + p/100)"
+ },
+ {
+  "id": "ml_compound",
+  "subject_id": "math_literacy",
+  "title": {
+   "kk": "Күрделі пайыз",
+   "ru": "Сложные проценты",
+   "en": "Compound interest"
+  },
+  "formula": "S = S₀·(1 + p/100)ⁿ"
+ },
+ {
+  "id": "ml_avg",
+  "subject_id": "math_literacy",
+  "title": {
+   "kk": "Орташа мән",
+   "ru": "Среднее значение",
+   "en": "Mean"
+  },
+  "formula": "x̄ = (x₁ + x₂ + … + xₙ) / n"
+ },
+ {
+  "id": "ml_speed",
+  "subject_id": "math_literacy",
+  "title": {
+   "kk": "Жол, жылдамдық, уақыт",
+   "ru": "Путь, скорость, время",
+   "en": "Distance, speed, time"
+  },
+  "formula": "s = v·t;  v_орт = s_барлық / t_барлық"
+ },
+ {
+  "id": "ml_work",
+  "subject_id": "math_literacy",
+  "title": {
+   "kk": "Бірлескен жұмыс",
+   "ru": "Совместная работа",
+   "en": "Joint work"
+  },
+  "formula": "1/t = 1/t₁ + 1/t₂"
+ },
+ {
+  "id": "i_info",
+  "subject_id": "informatics",
+  "title": {
+   "kk": "Ақпарат көлемі",
+   "ru": "Объём информации",
+   "en": "Amount of information"
+  },
+  "formula": "N = 2ⁱ;  I = K·i"
+ },
+ {
+  "id": "i_units",
+  "subject_id": "informatics",
+  "title": {
+   "kk": "Ақпарат бірліктері",
+   "ru": "Единицы информации",
+   "en": "Units of information"
+  },
+  "formula": "1 байт/byte = 8 бит/bit;  1 КБ/KB = 1024 байт;  1 МБ/MB = 1024 КБ"
+ },
+ {
+  "id": "i_image",
+  "subject_id": "informatics",
+  "title": {
+   "kk": "Растрлық сурет көлемі",
+   "ru": "Объём растрового изображения",
+   "en": "Raster image size"
+  },
+  "formula": "I = W·H·i,  N = 2ⁱ (түстер/цвета/colours)"
+ },
+ {
+  "id": "i_sound",
+  "subject_id": "informatics",
+  "title": {
+   "kk": "Дыбыс файлының көлемі",
+   "ru": "Объём звукового файла",
+   "en": "Audio file size"
+  },
+  "formula": "I = f·i·t·k (жиілік/частота/rate × разрядность/depth × уақыт/время/time × арналар/каналы/channels)"
+ },
+ {
+  "id": "i_transfer",
+  "subject_id": "informatics",
+  "title": {
+   "kk": "Деректерді беру уақыты",
+   "ru": "Время передачи данных",
+   "en": "Data transfer time"
+  },
+  "formula": "t = I / v"
+ }
+]

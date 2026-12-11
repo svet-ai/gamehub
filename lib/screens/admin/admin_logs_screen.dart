@@ -40,6 +40,7 @@ class _AuditTabState extends State<_AuditTab> {
     'account_created', 'account_updated', 'password_reset', 'account_blocked', 'account_unblocked', 'account_deleted',
     'permissions_changed', 'role_changed', 'question_created', 'question_updated', 'question_deleted',
     'questions_imported', 'notification_sent', 'admin_login', 'admin_password_changed', 'bootstrap_admin',
+    'request_submitted', 'request_approved', 'request_rejected', 'unt_level_changed', 'data_exported', 'data_imported',
   ];
 
   @override
@@ -171,7 +172,7 @@ class _LoginTabState extends State<_LoginTab> {
             hint: Text(t('event')),
             items: [
               DropdownMenuItem(value: null, child: Text(t('all_events'))),
-              for (final e in const ['login', 'logout', 'password_changed'])
+              for (final e in const ['login', 'login_failed', 'logout', 'password_changed', 'test_practice', 'test_simulation', 'test_mistakes', 'test_speed', 'test_daily', 'test_custom', 'test_sheet', 'test_arena'])
                 DropdownMenuItem(value: e, child: Text(t('event_$e'))),
             ],
             onChanged: (v) {

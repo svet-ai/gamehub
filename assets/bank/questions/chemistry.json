@@ -1330,5 +1330,134 @@
   "explanation": "Al₂O₃ is amphoteric (forms a tetrahydroxoaluminate with alkali) and CO₂ is an acidic oxide (forms a carbonate). CaO is a basic oxide and Cu is an unreactive metal; neither reacts with NaOH.",
   "points": 2,
   "translation_group": "d3b52af7-350d-5a46-a6eb-ce0b66f3b1e3"
+ },
+ {
+  "id": "7cd96e83-c9ca-5047-a12e-38dd396f3640",
+  "subject_id": "chemistry",
+  "topic_id": "chem_general",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "16 г оттегінің (O₂) қалыпты жағдайдағы көлемі қанша?",
+  "options": [
+   "5,6 л",
+   "11,2 л",
+   "16 л",
+   "22,4 л"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "M(O₂) = 32 г/моль. n = 16 / 32 = 0,5 моль. V = n · 22,4 = 0,5 · 22,4 = 11,2 л. 22,4 л – 1 моль газдың көлемі.",
+  "points": 1,
+  "translation_group": "9535281f-f976-58d2-a1b2-da4bf5f4d24c"
+ },
+ {
+  "id": "0e5b92eb-26f4-5f3e-8db0-17833e125b0f",
+  "subject_id": "chemistry",
+  "topic_id": "chem_general",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Какой объём при н. у. занимают 16 г кислорода O₂?",
+  "options": [
+   "5,6 л",
+   "11,2 л",
+   "16 л",
+   "22,4 л"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "M(O₂) = 32 г/моль. n = 16 / 32 = 0,5 моль. V = n · 22,4 = 0,5 · 22,4 = 11,2 л. 22,4 л — объём 1 моль газа.",
+  "points": 1,
+  "translation_group": "9535281f-f976-58d2-a1b2-da4bf5f4d24c"
+ },
+ {
+  "id": "76342597-6c4a-50b4-94f6-f99c29f631e9",
+  "subject_id": "chemistry",
+  "topic_id": "chem_general",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "What volume do 16 g of oxygen (O₂) occupy at STP?",
+  "options": [
+   "5.6 L",
+   "11.2 L",
+   "16 L",
+   "22.4 L"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "M(O₂) = 32 g/mol, so n = 16 / 32 = 0.5 mol. V = n · 22.4 = 0.5 · 22.4 = 11.2 L. 22.4 L is the volume of 1 mol of gas.",
+  "points": 1,
+  "translation_group": "9535281f-f976-58d2-a1b2-da4bf5f4d24c"
+ },
+ {
+  "id": "702850f9-e474-5d96-ba72-35b746d6ae6d",
+  "subject_id": "chemistry",
+  "topic_id": "chem_organic",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "multiple",
+  "text": "Бромды суды түссіздендіретін заттарды таңдаңыз (бірнеше дұрыс жауап).",
+  "options": [
+   "Бензол",
+   "Этилен",
+   "Ацетилен",
+   "Метан"
+  ],
+  "correct": [
+   1,
+   2
+  ],
+  "explanation": "Этилен (C₂H₄) мен ацетиленде (C₂H₂) қос және үш байланыс бар, олар бромды қосып алып, бромды суды түссіздендіреді. Метан – қаныққан көмірсутек, бензол қалыпты жағдайда бромды сумен әрекеттеспейді.",
+  "points": 2,
+  "translation_group": "a197f4eb-0cc5-57b4-a25c-0d32a6f4fb52"
+ },
+ {
+  "id": "093855a3-d4cf-534f-9dad-6cbe0244d4c8",
+  "subject_id": "chemistry",
+  "topic_id": "chem_organic",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "multiple",
+  "text": "Выберите вещества, которые обесцвечивают бромную воду (несколько верных ответов).",
+  "options": [
+   "Бензол",
+   "Этилен",
+   "Ацетилен",
+   "Метан"
+  ],
+  "correct": [
+   1,
+   2
+  ],
+  "explanation": "Этилен (C₂H₄) и ацетилен (C₂H₂) имеют двойную и тройную связи и присоединяют бром, обесцвечивая бромную воду. Метан — предельный углеводород, бензол с бромной водой в обычных условиях не реагирует.",
+  "points": 2,
+  "translation_group": "a197f4eb-0cc5-57b4-a25c-0d32a6f4fb52"
+ },
+ {
+  "id": "dd36a9d3-4c23-5ab3-8cb7-8a6c47309a1d",
+  "subject_id": "chemistry",
+  "topic_id": "chem_organic",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "multiple",
+  "text": "Choose the substances that decolourise bromine water (more than one answer is correct).",
+  "options": [
+   "Benzene",
+   "Ethene",
+   "Ethyne",
+   "Methane"
+  ],
+  "correct": [
+   1,
+   2
+  ],
+  "explanation": "Ethene (C₂H₄) and ethyne (C₂H₂) have double and triple bonds and add bromine, decolourising bromine water. Methane is saturated, and benzene does not react with bromine water under normal conditions.",
+  "points": 2,
+  "translation_group": "a197f4eb-0cc5-57b4-a25c-0d32a6f4fb52"
  }
 ]

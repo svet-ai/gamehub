@@ -1267,5 +1267,131 @@
   "explanation": "The Irtysh and its tributary the Ishim drain via the Ob into the Arctic Ocean. The Syr Darya flows into the Aral Sea and the Ural into the Caspian, both inland basins.",
   "points": 2,
   "translation_group": "aa8cc439-18b0-548b-b345-d9871554180d"
+ },
+ {
+  "id": "2e54bdbd-99ea-54a4-a77e-d76611f30442",
+  "subject_id": "geography",
+  "topic_id": "geo_kazakhstan",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Қазақстанның ең биік нүктесі – Хан Тәңірі шыңы қай тау жүйесінде орналасқан?",
+  "options": [
+   "Жетісу Алатауы",
+   "Алтай",
+   "Мұғалжар",
+   "Тянь-Шань"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Хан Тәңірі (шамамен 7010 м) Орталық Тянь-Шаньда, Қазақстан, Қырғызстан және Қытай шекарасында орналасқан. Алтай мен Жетісу Алатауы төменірек, Мұғалжар – аласа таулар.",
+  "points": 1,
+  "translation_group": "e3e7be47-a520-5abe-a675-b80ea215c9c8"
+ },
+ {
+  "id": "da84beae-a97c-5246-ae4a-562c6e648fcf",
+  "subject_id": "geography",
+  "topic_id": "geo_kazakhstan",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "В какой горной системе находится высшая точка Казахстана — пик Хан-Тенгри?",
+  "options": [
+   "Джунгарский Алатау",
+   "Алтай",
+   "Мугоджары",
+   "Тянь-Шань"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Хан-Тенгри (около 7010 м) расположен в Центральном Тянь-Шане на границе Казахстана, Кыргызстана и Китая. Алтай и Джунгарский Алатау ниже, Мугоджары — низкие горы.",
+  "points": 1,
+  "translation_group": "e3e7be47-a520-5abe-a675-b80ea215c9c8"
+ },
+ {
+  "id": "c3404c90-8809-5f79-80ac-5a297b868b48",
+  "subject_id": "geography",
+  "topic_id": "geo_kazakhstan",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "In which mountain system is Kazakhstan's highest point, Khan Tengri, located?",
+  "options": [
+   "Dzungarian Alatau",
+   "Altai",
+   "Mugodzhar Hills",
+   "Tian Shan"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Khan Tengri (about 7,010 m) is in the Central Tian Shan on the border of Kazakhstan, Kyrgyzstan and China. The Altai and Dzungarian Alatau are lower, and the Mugodzhar are low hills.",
+  "points": 1,
+  "translation_group": "e3e7be47-a520-5abe-a675-b80ea215c9c8"
+ },
+ {
+  "id": "06fd2697-1035-5c84-a9e5-b2630e959ead",
+  "subject_id": "geography",
+  "topic_id": "geo_world",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Жер шарындағы ең ұзын өзен қайсы (көп таралған дерек бойынша)?",
+  "options": [
+   "Миссисипи",
+   "Ніл",
+   "Янцзы",
+   "Амазонка"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Ніл өзенінің ұзындығы шамамен 6650 км, оны әлемдегі ең ұзын өзен деп есептейді. Амазонка ең суы мол өзен, ұзындығы шамамен 6400 км.",
+  "points": 1,
+  "translation_group": "44c52bc3-745e-519c-9d6f-dd6d220d4238"
+ },
+ {
+  "id": "ac922ff9-449e-5a35-af51-e60a806dee6a",
+  "subject_id": "geography",
+  "topic_id": "geo_world",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Какая река считается самой длинной на Земле (по общепринятым данным)?",
+  "options": [
+   "Миссисипи",
+   "Нил",
+   "Янцзы",
+   "Амазонка"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Длина Нила около 6650 км, его обычно называют самой длинной рекой мира. Амазонка — самая полноводная, её длина около 6400 км.",
+  "points": 1,
+  "translation_group": "44c52bc3-745e-519c-9d6f-dd6d220d4238"
+ },
+ {
+  "id": "57d7a768-1ca4-5c61-a6d7-2f89b1afe917",
+  "subject_id": "geography",
+  "topic_id": "geo_world",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Which river is usually listed as the longest on Earth?",
+  "options": [
+   "The Mississippi",
+   "The Nile",
+   "The Yangtze",
+   "The Amazon"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "The Nile, about 6,650 km long, is usually listed as the longest river. The Amazon carries the most water and is about 6,400 km long.",
+  "points": 1,
+  "translation_group": "44c52bc3-745e-519c-9d6f-dd6d220d4238"
  }
 ]

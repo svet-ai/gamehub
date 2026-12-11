@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../models/models.dart';
 import '../services/auth_service.dart';
 import '../state/app_state.dart';
+import 'feature_strings.dart';
 
 /// Translation lookup: `context.tr('key')`, `context.tr('key', {'n': 5})`.
 class Tr {
@@ -39,7 +40,9 @@ extension TrContext on BuildContext {
 }
 
 /// All UI strings in Kazakh, Russian and English. A unit test checks every key has all three.
-const Map<String, Map<String, String>> strings = {
+const Map<String, Map<String, String>> strings = {..._coreStrings, ...featureStrings};
+
+const Map<String, Map<String, String>> _coreStrings = {
   // ---------------- general ----------------
   'loading': {'kk': 'Жүктелуде…', 'ru': 'Загрузка…', 'en': 'Loading…'},
   'tagline': {'kk': 'ҰБТ-ға толық дайындық!', 'ru': 'Полная подготовка к ЕНТ!', 'en': 'Complete UNT preparation!'},
@@ -80,9 +83,9 @@ const Map<String, Map<String, String>> strings = {
   'password': {'kk': 'Құпиясөз', 'ru': 'Пароль', 'en': 'Password'},
   'sign_in': {'kk': 'Кіру', 'ru': 'Войти', 'en': 'Sign in'},
   'no_signup_note': {
-    'kk': 'Тіркелу тек әкімші арқылы. Логин мен құпиясөзді мектеп әкімшісінен алыңыз.',
-    'ru': 'Регистрация только через администратора. Логин и пароль выдаёт администратор.',
-    'en': 'Accounts are issued by an administrator only. Ask your administrator for a username and password.',
+    'kk': 'Аккаунтты тек әкімші ашады. Сұраныс жіберіңіз немесе логин мен құпиясөзді әкімшіден алыңыз.',
+    'ru': 'Аккаунты открывает только администратор. Отправьте заявку или получите логин и пароль у администратора.',
+    'en': 'Only an administrator opens accounts. Send a request, or ask your administrator for a username and password.',
   },
   'change_password': {'kk': 'Құпиясөзді өзгерту', 'ru': 'Сменить пароль', 'en': 'Change password'},
   'must_change_password': {

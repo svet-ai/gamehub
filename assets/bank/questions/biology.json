@@ -1330,5 +1330,134 @@
   "explanation": "The adrenal medulla secretes adrenaline and the cortex secretes cortisol. Thyroxine comes from the thyroid and insulin from pancreatic β-cells.",
   "points": 2,
   "translation_group": "d4e11c0b-1c67-5373-9594-90ef4cefe30e"
+ },
+ {
+  "id": "490f3d82-b99e-5b3d-9cd3-dfe6984021ac",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "ДНҚ молекуласында аденин нуклеотидтері 20% құрайды. Гуанин қанша пайыз?",
+  "options": [
+   "30%",
+   "40%",
+   "60%",
+   "20%"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Комплементарлық бойынша А = Т = 20%, барлығы 40%. Қалған 60% G мен C-ға тең бөлінеді: G = C = 30%.",
+  "points": 1,
+  "translation_group": "f424248f-5d3a-556b-a23a-5394783f8e22"
+ },
+ {
+  "id": "0fe40fe4-ca83-596a-897c-36e6606f229a",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "В молекуле ДНК адениловые нуклеотиды составляют 20%. Сколько процентов приходится на гуаниловые?",
+  "options": [
+   "30%",
+   "40%",
+   "60%",
+   "20%"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "По принципу комплементарности А = Т = 20%, вместе 40%. Оставшиеся 60% делятся поровну между Г и Ц: Г = Ц = 30%.",
+  "points": 1,
+  "translation_group": "f424248f-5d3a-556b-a23a-5394783f8e22"
+ },
+ {
+  "id": "8fd8ad4e-83ce-5e00-9b6f-bc6057416ca0",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Adenine makes up 20% of the nucleotides in a DNA molecule. What percentage is guanine?",
+  "options": [
+   "30%",
+   "40%",
+   "60%",
+   "20%"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "By base pairing A = T = 20%, together 40%. The remaining 60% is split equally between G and C, so G = C = 30%.",
+  "points": 1,
+  "translation_group": "f424248f-5d3a-556b-a23a-5394783f8e22"
+ },
+ {
+  "id": "b20b06f7-cf32-5a17-9a1f-4f0f2657ed34",
+  "subject_id": "biology",
+  "topic_id": "bio_human",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "multiple",
+  "text": "Қанның құрамына қатысты дұрыс тұжырымдарды таңдаңыз (бірнеше дұрыс жауап).",
+  "options": [
+   "Адамның жетілген эритроциттерінде ядро бар",
+   "Тромбоциттер қанның ұюына қатысады",
+   "Эритроциттер оттегін гемоглобин арқылы тасымалдайды",
+   "Лейкоциттер оттегін тасымалдайды"
+  ],
+  "correct": [
+   1,
+   2
+  ],
+  "explanation": "Эритроциттер гемоглобинмен оттегін тасиды, тромбоциттер қан ұюына қатысады. Адамның жетілген эритроцитінде ядро жоқ, ал лейкоциттер иммундық қорғаныс атқарады.",
+  "points": 2,
+  "translation_group": "a2f99a44-fd43-5cf1-a41e-873baa8cc19e"
+ },
+ {
+  "id": "5eca02ff-f90f-50cc-8348-b2369c3ff824",
+  "subject_id": "biology",
+  "topic_id": "bio_human",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "multiple",
+  "text": "Выберите верные утверждения о составе крови (несколько верных ответов).",
+  "options": [
+   "Зрелые эритроциты человека имеют ядро",
+   "Тромбоциты участвуют в свёртывании крови",
+   "Эритроциты переносят кислород с помощью гемоглобина",
+   "Лейкоциты переносят кислород"
+  ],
+  "correct": [
+   1,
+   2
+  ],
+  "explanation": "Эритроциты переносят кислород гемоглобином, тромбоциты участвуют в свёртывании крови. У зрелых эритроцитов человека нет ядра, а лейкоциты выполняют защитную функцию.",
+  "points": 2,
+  "translation_group": "a2f99a44-fd43-5cf1-a41e-873baa8cc19e"
+ },
+ {
+  "id": "a8290a9a-31f1-5a2b-8359-417496cc5437",
+  "subject_id": "biology",
+  "topic_id": "bio_human",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "multiple",
+  "text": "Choose the true statements about blood (more than one answer is correct).",
+  "options": [
+   "Mature human red blood cells have a nucleus",
+   "Platelets take part in blood clotting",
+   "Red blood cells carry oxygen with haemoglobin",
+   "White blood cells carry oxygen"
+  ],
+  "correct": [
+   1,
+   2
+  ],
+  "explanation": "Red blood cells carry oxygen bound to haemoglobin, and platelets help blood clot. Mature human red blood cells have no nucleus, and white blood cells defend the body.",
+  "points": 2,
+  "translation_group": "a2f99a44-fd43-5cf1-a41e-873baa8cc19e"
  }
 ]

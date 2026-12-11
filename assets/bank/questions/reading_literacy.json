@@ -1006,5 +1006,131 @@
   "explanation": "The text gives a weather-triggered bacterial infection as the cause; poachers are not mentioned. The other three statements are stated directly.",
   "points": 1,
   "translation_group": "f97ae1d6-fca5-5427-a746-4f8fa27dd0cb"
+ },
+ {
+  "id": "8e28d693-bc20-5947-a797-7dc8488883fc",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_inference",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Мәтін: «Ауыл мектебінде компьютер сыныбы ашылғалы олимпиадаға қатысушылар саны екі есе өсті, бірақ жүлделер саны өзгерген жоқ». Қай тұжырым мәтіннен тікелей шығады?",
+  "options": [
+   "Компьютер сыныбы жүлде алуға кедергі болды",
+   "Қатысушылар көбейді, бірақ нәтиже жақсармады",
+   "Олимпиадаға енді ешкім қатыспайды",
+   "Мұғалімдер саны екі есе азайды"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Мәтінде қатысушы екі есе көбейіп, жүлде саны өзгермегені айтылған. Демек көбірек оқушы қатысқанымен нәтиже жақсармаған. Кедергі, мұғалімдер саны туралы мәтінде ақпарат жоқ.",
+  "points": 1,
+  "translation_group": "a94239a1-9693-5780-ad64-8d5211273faa"
+ },
+ {
+  "id": "fb6f92b4-e2e6-5719-8e09-9049c4345d71",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_inference",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Текст: «После открытия компьютерного класса в сельской школе число участников олимпиад выросло вдвое, но количество призовых мест не изменилось». Какой вывод прямо следует из текста?",
+  "options": [
+   "Компьютерный класс помешал получать призы",
+   "Участников стало больше, но результаты не улучшились",
+   "В олимпиадах больше никто не участвует",
+   "Число учителей уменьшилось вдвое"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "В тексте сказано, что участников стало вдвое больше, а призовых мест — столько же. Значит, участие выросло, а результат нет. О помехах и учителях в тексте ничего не сказано.",
+  "points": 1,
+  "translation_group": "a94239a1-9693-5780-ad64-8d5211273faa"
+ },
+ {
+  "id": "db9de9b9-1925-54d8-aef4-f5fd8762619e",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_inference",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Text: \"Since the village school opened a computer lab, the number of olympiad participants has doubled, but the number of prizes has not changed.\" Which conclusion follows directly from the text?",
+  "options": [
+   "The computer lab stopped students winning prizes",
+   "More students take part, but results have not improved",
+   "Nobody takes part in olympiads any more",
+   "The number of teachers halved"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "The text says participants doubled while prizes stayed the same, so participation grew but results did not. It gives no information about obstacles or teachers.",
+  "points": 1,
+  "translation_group": "a94239a1-9693-5780-ad64-8d5211273faa"
+ },
+ {
+  "id": "fba08881-3fdd-5544-9173-e28095d50be8",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_details",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Кесте: 2023 ж. кітапхана 1200 кітап берді, 2024 ж. – 1500. Өсім пайызы қанша?",
+  "options": [
+   "25%",
+   "30%",
+   "20%",
+   "300%"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Өсім 1500 − 1200 = 300 кітап. 300 / 1200 = 0,25, яғни 25%. 20% – 300-ді 1500-ге бөлгенде шығатын қате жауап.",
+  "points": 1,
+  "translation_group": "d60bda53-c42b-568e-adb5-96169dc8bf4d"
+ },
+ {
+  "id": "a8ad1ca7-1a4f-57c6-b980-0025d3e540dc",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_details",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Таблица: в 2023 г. библиотека выдала 1200 книг, в 2024 г. — 1500. На сколько процентов выросла выдача?",
+  "options": [
+   "На 25%",
+   "На 30%",
+   "На 20%",
+   "На 300%"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Прирост 1500 − 1200 = 300 книг. 300 / 1200 = 0,25, то есть 25%. 20% получается, если ошибочно делить 300 на 1500.",
+  "points": 1,
+  "translation_group": "d60bda53-c42b-568e-adb5-96169dc8bf4d"
+ },
+ {
+  "id": "cf68651c-2f9c-562d-b7c0-2ff10f2b9eae",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_details",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Table: the library lent 1,200 books in 2023 and 1,500 in 2024. By what percentage did lending grow?",
+  "options": [
+   "25%",
+   "30%",
+   "20%",
+   "300%"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Growth is 1,500 − 1,200 = 300 books. 300 / 1,200 = 0.25, i.e. 25%. 20% comes from wrongly dividing 300 by 1,500.",
+  "points": 1,
+  "translation_group": "d60bda53-c42b-568e-adb5-96169dc8bf4d"
  }
 ]

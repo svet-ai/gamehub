@@ -47,7 +47,21 @@ class BookmarksScreen extends StatelessWidget {
             ),
             const SizedBox(height: 14),
             for (final q in qs)
-              Padding(padding: const EdgeInsets.only(bottom: 12), child: QuestionReviewCard(question: q)),
+              Padding(
+                padding: const EdgeInsets.only(bottom: 12),
+                child: QuestionReviewCard(
+                  question: q,
+                  trailing: IconButton(
+                    visualDensity: VisualDensity.compact,
+                    tooltip: t('bookmark_remove'),
+                    onPressed: () async {
+                      await state.progress?.toggleBookmark(q.id);
+                      state.refresh();
+                    },
+                    icon: const Icon(Icons.bookmark_remove_outlined),
+                  ),
+                ),
+              ),
           ]);
         },
       ),

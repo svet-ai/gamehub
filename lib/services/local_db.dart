@@ -19,6 +19,9 @@ class LocalDb {
   Map<String, List<String>> notificationReads = {};
   Map<String, Map<String, dynamic>> failedLogins = {};
 
+  /// Account requests submitted from the login screen on this device.
+  List<Map<String, dynamic>> requests = [];
+
   static const _maxLog = 5000;
 
   Future<void> load() async {
@@ -29,6 +32,7 @@ class LocalDb {
     authEvents = list(await store.read('db_auth_events'));
     audit = list(await store.read('db_audit'));
     notifications = list(await store.read('db_notifications'));
+    requests = list(await store.read('db_requests'));
     final reads = await store.read('db_notification_reads');
     notificationReads = reads is Map
         ? reads.map((k, v) => MapEntry(k.toString(), (v as List).map((e) => e.toString()).toList()))
@@ -45,6 +49,8 @@ class LocalDb {
     await store.write('db_notifications', notifications);
     await store.write('db_notification_reads', notificationReads);
   }
+
+  Future<void> saveRequests() => store.write('db_requests', requests);
 
   Future<void> saveFailedLogins() => store.write('db_failed_logins', failedLogins);
 

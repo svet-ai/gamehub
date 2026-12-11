@@ -1132,5 +1132,131 @@
   "explanation": "A: 600 / 1.5 = 400 tenge/L. B: 780 / 2 = 390 tenge/L. B is cheaper by 10 tenge per litre; 180 is the difference between pack prices.",
   "points": 1,
   "translation_group": "65d87412-23f2-52e2-81fd-bb9fecb0c159"
+ },
+ {
+  "id": "969d6e2e-1b20-5311-9f6e-2539c45dce08",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_percent",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Тауардың бағасы алдымен 20%-ға өсіп, кейін 20%-ға төмендеді. Соңғы баға бастапқымен салыстырғанда қалай өзгерді?",
+  "options": [
+   "2%-ға төмендеді",
+   "Өзгерген жоқ",
+   "4%-ға өсті",
+   "4%-ға төмендеді"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Бағаны 100 деп алайық. 20%-ға өскенде 120 болады. 120-ның 20%-ы 24, сондықтан 120 − 24 = 96. Бұл бастапқыдан 4%-ға аз.",
+  "points": 1,
+  "translation_group": "aa3ede38-0458-54f9-a404-4237586423ec"
+ },
+ {
+  "id": "8c64521e-456c-5c28-9753-557c6f9aa718",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_percent",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Цену товара сначала повысили на 20%, потом снизили на 20%. Как изменилась цена по сравнению с исходной?",
+  "options": [
+   "Снизилась на 2%",
+   "Не изменилась",
+   "Выросла на 4%",
+   "Снизилась на 4%"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Пусть цена 100. После повышения на 20% она равна 120. 20% от 120 — это 24, значит 120 − 24 = 96. Это на 4% меньше исходной.",
+  "points": 1,
+  "translation_group": "aa3ede38-0458-54f9-a404-4237586423ec"
+ },
+ {
+  "id": "4cb21ffc-a49a-50f0-be7c-202ff66c4459",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_percent",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "A price rises by 20% and then falls by 20%. How has it changed compared with the original price?",
+  "options": [
+   "Fell by 2%",
+   "Did not change",
+   "Rose by 4%",
+   "Fell by 4%"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Take the price as 100. After a 20% rise it is 120. 20% of 120 is 24, so 120 − 24 = 96. That is 4% below the original.",
+  "points": 1,
+  "translation_group": "aa3ede38-0458-54f9-a404-4237586423ec"
+ },
+ {
+  "id": "ab56f8c8-be50-5236-84ca-bf0cd7c9c0de",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_data",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "5 оқушының бағалары: 3, 4, 4, 5, 9. Медиана мен арифметикалық орта қандай?",
+  "options": [
+   "Медиана 5, орта 4",
+   "Медиана 4, орта 5",
+   "Медиана 4, орта 4",
+   "Медиана 4,5, орта 5"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Реттелген қатардың ортасындағы сан – 4, бұл медиана. Орта: (3 + 4 + 4 + 5 + 9) / 5 = 25 / 5 = 5. Үлкен мән (9) ортаны медианадан жоғары тартады.",
+  "points": 1,
+  "translation_group": "e773be2a-6851-57fd-8e22-8870ca0fc0bd"
+ },
+ {
+  "id": "c5fc31b2-c92a-53b1-a93a-12c78abfb340",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_data",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Оценки 5 учеников: 3, 4, 4, 5, 9. Чему равны медиана и среднее арифметическое?",
+  "options": [
+   "Медиана 5, среднее 4",
+   "Медиана 4, среднее 5",
+   "Медиана 4, среднее 4",
+   "Медиана 4,5, среднее 5"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Число в середине упорядоченного ряда — 4, это медиана. Среднее: (3 + 4 + 4 + 5 + 9) / 5 = 25 / 5 = 5. Большое значение 9 поднимает среднее выше медианы.",
+  "points": 1,
+  "translation_group": "e773be2a-6851-57fd-8e22-8870ca0fc0bd"
+ },
+ {
+  "id": "3d7ef277-ab74-51b0-bbb5-711fe8cd340d",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_data",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Five students scored 3, 4, 4, 5 and 9. What are the median and the mean?",
+  "options": [
+   "Median 5, mean 4",
+   "Median 4, mean 5",
+   "Median 4, mean 4",
+   "Median 4.5, mean 5"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "The middle value of the ordered list is 4, the median. The mean is (3 + 4 + 4 + 5 + 9) / 5 = 25 / 5 = 5. The large value 9 pulls the mean above the median.",
+  "points": 1,
+  "translation_group": "e773be2a-6851-57fd-8e22-8870ca0fc0bd"
  }
 ]

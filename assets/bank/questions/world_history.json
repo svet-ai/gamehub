@@ -1267,5 +1267,134 @@
   "explanation": "NATO was founded in 1949 by 12 states, including the USA and the UK. Turkey joined in 1952 and West Germany in 1955.",
   "points": 2,
   "translation_group": "2105e9b3-5121-5237-ac71-240f9b076175"
+ },
+ {
+  "id": "ce175abf-be4b-58c9-a17d-306364f3ad21",
+  "subject_id": "world_history",
+  "topic_id": "wh_contemporary",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "multiple",
+  "text": "1945 жылғы оқиғаларды таңдаңыз (бірнеше дұрыс жауап).",
+  "options": [
+   "Біріккен Ұлттар Ұйымы құрылды",
+   "Кеңес Одағы ыдырады",
+   "Ялта конференциясы өтті",
+   "Берлин қабырғасы құлады"
+  ],
+  "correct": [
+   0,
+   2
+  ],
+  "explanation": "1945 жылы ақпанда Ялта конференциясы өтіп, қазанда БҰҰ Жарғысы күшіне енді. Берлин қабырғасы 1989 жылы құлады, КСРО 1991 жылы ыдырады.",
+  "points": 2,
+  "translation_group": "2d9c36a4-1b82-5da9-b2c7-afa1085f3388"
+ },
+ {
+  "id": "b1b4664a-1284-50a4-a67c-6c1b80ea1a09",
+  "subject_id": "world_history",
+  "topic_id": "wh_contemporary",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "multiple",
+  "text": "Выберите события 1945 года (несколько верных ответов).",
+  "options": [
+   "Создана Организация Объединённых Наций",
+   "Распался Советский Союз",
+   "Прошла Ялтинская конференция",
+   "Пала Берлинская стена"
+  ],
+  "correct": [
+   0,
+   2
+  ],
+  "explanation": "В феврале 1945 года прошла Ялтинская конференция, в октябре вступил в силу Устав ООН. Берлинская стена пала в 1989 году, СССР распался в 1991 году.",
+  "points": 2,
+  "translation_group": "2d9c36a4-1b82-5da9-b2c7-afa1085f3388"
+ },
+ {
+  "id": "b3b965d2-0e4f-5aa4-ba96-0cce5e1e03b3",
+  "subject_id": "world_history",
+  "topic_id": "wh_contemporary",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "multiple",
+  "text": "Choose the events of 1945 (more than one answer is correct).",
+  "options": [
+   "The United Nations was founded",
+   "The Soviet Union broke up",
+   "The Yalta Conference took place",
+   "The Berlin Wall fell"
+  ],
+  "correct": [
+   0,
+   2
+  ],
+  "explanation": "The Yalta Conference met in February 1945 and the UN Charter came into force in October. The Berlin Wall fell in 1989 and the USSR broke up in 1991.",
+  "points": 2,
+  "translation_group": "2d9c36a4-1b82-5da9-b2c7-afa1085f3388"
+ },
+ {
+  "id": "f38c0d3c-b7e2-5120-a436-cc6dd98f07f0",
+  "subject_id": "world_history",
+  "topic_id": "wh_ancient",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Ежелгі Римде республика құлап, империя орнағанда алғашқы император кім болды?",
+  "options": [
+   "Юлий Цезарь",
+   "Октавиан Август",
+   "Марк Аврелий",
+   "Нерон"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Б. з. д. 27 жылы Октавиан «Август» атағын алып, алғашқы Рим императоры болды. Юлий Цезарь диктатор болды, бірақ император атағын алмады.",
+  "points": 1,
+  "translation_group": "86e0a327-5168-5729-9957-fbdb3de779d4"
+ },
+ {
+  "id": "6fbee503-ffd1-50ad-ba4d-74e243cb292a",
+  "subject_id": "world_history",
+  "topic_id": "wh_ancient",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Кто стал первым императором Рима после падения республики?",
+  "options": [
+   "Юлий Цезарь",
+   "Октавиан Август",
+   "Марк Аврелий",
+   "Нерон"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "В 27 году до н. э. Октавиан получил титул «Август» и стал первым римским императором. Юлий Цезарь был диктатором, но императором не был.",
+  "points": 1,
+  "translation_group": "86e0a327-5168-5729-9957-fbdb3de779d4"
+ },
+ {
+  "id": "25457d79-9036-5cde-bdf3-c3bfa153c777",
+  "subject_id": "world_history",
+  "topic_id": "wh_ancient",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Who became the first Roman emperor after the fall of the Republic?",
+  "options": [
+   "Julius Caesar",
+   "Octavian Augustus",
+   "Marcus Aurelius",
+   "Nero"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "In 27 BC Octavian received the title Augustus and became the first Roman emperor. Julius Caesar was dictator but never emperor.",
+  "points": 1,
+  "translation_group": "86e0a327-5168-5729-9957-fbdb3de779d4"
  }
 ]

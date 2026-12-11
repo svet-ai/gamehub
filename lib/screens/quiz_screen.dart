@@ -1,14 +1,18 @@
 import 'dart:async';
+import 'dart:math';
 
 import 'package:material_ui/material_ui.dart';
 
 import '../l10n/strings.dart';
 import '../logic/exam_engine.dart';
+import '../logic/study_logic.dart';
 import '../models/models.dart';
 import '../state/app_state.dart';
 import '../theme/app_theme.dart';
 import '../widgets/common.dart';
 import 'result_screen.dart';
+import 'study/notes_screen.dart';
+import 'study/step_solution.dart';
 
 class QuizSection {
   final Subject subject;
@@ -27,6 +31,8 @@ class QuizScreen extends StatefulWidget {
     this.timeLimitSeconds,
     this.instantFeedback = false,
     this.combinationId,
+    this.fiftyFiftyHints = 0,
+    this.onFinished,
   });
 
   final List<QuizSection> sections;
@@ -35,6 +41,12 @@ class QuizScreen extends StatefulWidget {
   final int? timeLimitSeconds;
   final bool instantFeedback;
   final String? combinationId;
+
+  /// 50/50 mode: how many times the student may hide wrong options in this test (0 = off).
+  final int fiftyFiftyHints;
+
+  /// Called with the saved attempt (e.g. to store the daily-challenge result).
+  final Future<void> Function(Attempt attempt)? onFinished;
 
   @override
   State<QuizScreen> createState() => _QuizScreenState();
@@ -46,6 +58,8 @@ class _QuizScreenState extends State<QuizScreen> {
   late final List<Set<int>> _selected;
   late final List<bool> _checked;
   late final List<int> _timeSpent;
+  late final List<Set<int>> _hidden;
+  late int _hintsLeft;
   final _startedAt = DateTime.now();
   final _engine = ExamEngine();
   Timer? _timer;
@@ -64,6 +78,8 @@ class _QuizScreenState extends State<QuizScreen> {
     _selected = List.generate(_items.length, (_) => <int>{});
     _checked = List.filled(_items.length, false);
     _timeSpent = List.filled(_items.length, 0);
+    _hidden = List.generate(_items.length, (_) => <int>{});
+    _hintsLeft = widget.fiftyFiftyHints;
     _timer = Timer.periodic(const Duration(seconds: 1), (_) => _tick());
     _state = AppScope.read(context);
     if (_items.isNotEmpty) _state.markSeen(_items.first.q);
@@ -91,8 +107,19 @@ class _QuizScreenState extends State<QuizScreen> {
   Question get _q => _items[_index].q;
   bool get _locked => widget.instantFeedback && _checked[_index];
 
+  void _useFiftyFifty() {
+    if (_hintsLeft <= 0 || _hidden[_index].isNotEmpty || _locked) return;
+    final hide = StudyLogic.fiftyFifty(_q, Random());
+    if (hide.isEmpty) return;
+    setState(() {
+      _hidden[_index] = hide;
+      _selected[_index].removeAll(hide);
+      _hintsLeft--;
+    });
+  }
+
   void _toggle(int optionIndex) {
-    if (_locked) return;
+    if (_locked || _hidden[_index].contains(optionIndex)) return;
     setState(() {
       final sel = _selected[_index];
       if (_q.kind == QuestionKind.single) {
@@ -152,6 +179,7 @@ class _QuizScreenState extends State<QuizScreen> {
     );
     final state = AppScope.read(context);
     await state.recordAttempt(attempt);
+    await widget.onFinished?.call(attempt);
     if (!mounted) return;
     if (timeout) showSnack(context, t('time_up'));
     await Navigator.of(context).pushReplacement(MaterialPageRoute(
@@ -208,6 +236,20 @@ class _QuizScreenState extends State<QuizScreen> {
             )
           else
             Center(child: Text(clock(_elapsed), style: const TextStyle(color: AppColors.textDim))),
+          if (widget.fiftyFiftyHints > 0)
+            TextButton.icon(
+              key: const ValueKey('fifty_fifty'),
+              onPressed: _hintsLeft > 0 && _hidden[_index].isEmpty && !_locked ? _useFiftyFifty : null,
+              icon: const Icon(Icons.exposure_neg_2, size: 18),
+              label: Text('50/50 · $_hintsLeft'),
+            ),
+          IconButton(
+            tooltip: t('note'),
+            onPressed: () => Navigator.of(context).push(MaterialPageRoute(
+              builder: (_) => NoteEditorScreen(subjectId: q.subjectId, questionId: q.id, initialTitle: q.text),
+            )),
+            icon: Icon(state.study?.noteForQuestion(q.id) != null ? Icons.sticky_note_2 : Icons.sticky_note_2_outlined),
+          ),
           IconButton(
             tooltip: t('bookmark'),
             onPressed: () async {
@@ -258,6 +300,7 @@ class _QuizScreenState extends State<QuizScreen> {
                   Text(q.text, style: const TextStyle(fontSize: 18, height: 1.4, fontWeight: FontWeight.w600)),
                   const SizedBox(height: 18),
                   for (var k = 0; k < _order[_index].length; k++)
+                    if (!_hidden[_index].contains(_order[_index][k]))
                     _OptionTile(
                       letter: String.fromCharCode(65 + k),
                       text: q.options[_order[_index][k]],
@@ -270,6 +313,8 @@ class _QuizScreenState extends State<QuizScreen> {
                   if (showResult) ...[
                     const SizedBox(height: 8),
                     _FeedbackCard(correct: isRight, explanation: q.explanation),
+                    const SizedBox(height: 8),
+                    StepSolutionButton(question: q),
                   ],
                 ],
               ),

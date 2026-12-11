@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../models/models.dart';
+import '../services/account_requests.dart';
 import '../services/admin_service.dart';
 import '../services/auth_service.dart';
 import '../services/content_repository.dart';
@@ -11,6 +12,7 @@ import '../services/local_db.dart';
 import '../services/local_store.dart';
 import '../services/progress_repository.dart';
 import '../services/question_history.dart';
+import '../services/study_repository.dart';
 import '../services/update_service.dart';
 
 /// Application state shared through [AppScope]. Everything runs on the device: there is no
@@ -24,6 +26,8 @@ class AppState extends ChangeNotifier with WidgetsBindingObserver {
   late final AuthService auth;
   ProgressRepository? progress;
   QuestionHistory? history;
+  StudyRepository? study;
+  late final AccountRequests requests;
   final UpdateService updates = UpdateService();
   bool autoUpdateChecked = false;
   AdminService? admin;
@@ -47,6 +51,7 @@ class AppState extends ChangeNotifier with WidgetsBindingObserver {
     store = localStore ?? await LocalStore.open();
     db = LocalDb(store);
     await db.load();
+    requests = AccountRequests(db);
     content = ContentRepository(store: store);
     await content.init();
     auth = AuthService(store: store, db: db)
@@ -73,6 +78,7 @@ class AppState extends ChangeNotifier with WidgetsBindingObserver {
   void _clearUser() {
     progress = null;
     history = null;
+    study = null;
     admin = null;
     notifications = [];
   }
@@ -114,6 +120,8 @@ class AppState extends ChangeNotifier with WidgetsBindingObserver {
     await progress!.load();
     history = QuestionHistory(store: store, userId: p.id);
     await history!.load();
+    study = StudyRepository(store: store, userId: p.id);
+    await study!.load();
     _updateAdmin();
     await loadNotifications();
     notifyListeners();
@@ -124,6 +132,7 @@ class AppState extends ChangeNotifier with WidgetsBindingObserver {
     if (profile == null) return;
     await auth.refreshProfile();
     await progress?.load();
+    await study?.load();
     await loadNotifications();
     notifyListeners();
   }
@@ -153,6 +162,8 @@ class AppState extends ChangeNotifier with WidgetsBindingObserver {
 
   Future<void> recordAttempt(Attempt attempt) async {
     await progress?.addAttempt(attempt);
+    final p = profile;
+    if (p != null) await db.logEvent(p.id, 'test_${attempt.mode.name}');
     notifyListeners();
   }
 

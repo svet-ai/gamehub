@@ -223,6 +223,12 @@ class Profile {
   final DateTime? createdAt;
   final DateTime? lastLoginAt;
 
+  /// UNT preparation level set by an administrator: beginner, intermediate or advanced.
+  final String? untLevel;
+
+  /// Target UNT score (0–140) set by an administrator.
+  final int? targetScore;
+
   const Profile({
     required this.id,
     required this.username,
@@ -236,6 +242,8 @@ class Profile {
     this.grade,
     this.createdAt,
     this.lastLoginAt,
+    this.untLevel,
+    this.targetScore,
   });
 
   bool get isAdmin => role == 'admin';
@@ -256,6 +264,8 @@ class Profile {
         preferredLang: j['preferred_lang'] as String? ?? 'kk',
         createdAt: DateTime.tryParse(j['created_at']?.toString() ?? ''),
         lastLoginAt: DateTime.tryParse(j['last_login_at']?.toString() ?? ''),
+        untLevel: j['unt_level'] as String?,
+        targetScore: (j['target_score'] as num?)?.toInt(),
       );
 
   Map<String, dynamic> toJson() => {
@@ -271,10 +281,15 @@ class Profile {
         'preferred_lang': preferredLang,
         'created_at': createdAt?.toIso8601String(),
         'last_login_at': lastLoginAt?.toIso8601String(),
+        'unt_level': untLevel,
+        'target_score': targetScore,
       };
 }
 
-enum TestMode { practice, simulation, mistakes }
+enum TestMode { practice, simulation, mistakes, speed, daily, custom, sheet, arena }
+
+TestMode testModeByName(String? name) =>
+    TestMode.values.firstWhere((m) => m.name == name, orElse: () => TestMode.practice);
 
 class AnswerRecord {
   final String questionId;
@@ -405,7 +420,7 @@ class Attempt {
 
   factory Attempt.fromJson(Map<String, dynamic> j) => Attempt(
         id: j['id'] as String,
-        mode: TestMode.values.byName(j['mode'] as String),
+        mode: testModeByName(j['mode'] as String?),
         lang: j['lang'] as String? ?? 'kk',
         subjectIds: ((j['subject_ids'] as List?) ?? const []).map((e) => e.toString()).toList(),
         combinationId: j['combination_id'] as String?,

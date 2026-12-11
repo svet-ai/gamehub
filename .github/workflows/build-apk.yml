@@ -20,18 +20,33 @@ env:
 
 jobs:
   bank-check:
-    name: Question bank validation
+    name: Question bank and version validation
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0 # tags are needed to make sure a version is never reused
       - name: Validate question bank and check generated files are up to date
         run: python3 tools/question_bank.py check
+      - name: Validate version (pubspec.yaml is the single source of truth)
+        env:
+          TAG: ${{ github.event.release.tag_name }}
+        run: |
+          if [ -n "$TAG" ]; then python3 tools/version.py check --tag "$TAG"; else python3 tools/version.py check; fi
+          echo "### Version $(python3 tools/version.py show)" >> "$GITHUB_STEP_SUMMARY"
 
   android:
     name: Analyze, test and build Android (APK + AAB)
+    needs: [bank-check]
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
+
+      - name: Read version from pubspec.yaml
+        id: version
+        run: |
+          echo "name=$(python3 tools/version.py name)" >> "$GITHUB_OUTPUT"
+          echo "build=$(python3 tools/version.py build)" >> "$GITHUB_OUTPUT"
 
       - uses: actions/setup-java@v5
         with:
@@ -84,11 +99,27 @@ jobs:
         if: always()
         run: rm -f "$RUNNER_TEMP/release.jks"
 
+      - name: Check the APK carries the pubspec version
+        run: |
+          APK=build/app/outputs/flutter-apk/app-release.apk
+          AAPT=$(ls "$ANDROID_HOME"/build-tools/*/aapt2 2>/dev/null | sort -V | tail -n1)
+          if [ -n "$AAPT" ]; then
+            BADGING=$("$AAPT" dump badging "$APK" | head -n1)
+            echo "$BADGING"
+            echo "$BADGING" | grep -q "versionCode='${{ steps.version.outputs.build }}'" || { echo "::error::APK versionCode differs from pubspec.yaml"; exit 1; }
+            echo "$BADGING" | grep -q "versionName='${{ steps.version.outputs.name }}'" || { echo "::error::APK versionName differs from pubspec.yaml"; exit 1; }
+          else
+            echo "::warning::aapt2 not found, skipping the APK version check"
+          fi
+          mkdir -p dist
+          cp "$APK" "dist/elanplair-up-${{ steps.version.outputs.name }}+${{ steps.version.outputs.build }}.apk"
+          echo "### APK ${{ steps.version.outputs.name }} (build ${{ steps.version.outputs.build }})" >> "$GITHUB_STEP_SUMMARY"
+
       - name: Upload APK
         uses: actions/upload-artifact@v5
         with:
           name: elanplair-up-apk
-          path: build/app/outputs/flutter-apk/app-release.apk
+          path: dist/*.apk
           if-no-files-found: error
 
       - name: Upload AAB
@@ -153,19 +184,25 @@ jobs:
           channel: stable
           cache: true
 
-      - name: Work out version from the release tag
+      - name: Read version from pubspec.yaml and check it against the tag and the last release
         id: version
         env:
           TAG: ${{ github.event.release.tag_name }}
+          GH_TOKEN: ${{ github.token }}
         run: |
-          if ! [[ "$TAG" =~ ^v?([0-9]+)\.([0-9]+)\.([0-9]+)$ ]]; then
-            echo "::error::Release tag must look like v1.2.3 (got '$TAG')"; exit 1
+          python3 tools/version.py check --tag "$TAG"
+          NAME=$(python3 tools/version.py name)
+          CODE=$(python3 tools/version.py build)
+          # The build number must be higher than every build already published, or Android refuses the update.
+          PREV=$(gh release list --repo "$GITHUB_REPOSITORY" --limit 20 --json tagName --jq '.[].tagName' | grep -v -x "$TAG" | head -n1 || true)
+          if [ -n "$PREV" ]; then
+            PREV_CODE=$(gh release download "$PREV" --repo "$GITHUB_REPOSITORY" --pattern version.json --output - 2>/dev/null | python3 -c 'import json,sys; print(json.load(sys.stdin)["version_code"])' || echo 0)
+            if [ "$CODE" -le "${PREV_CODE:-0}" ]; then
+              echo "::error::build number $CODE is not higher than $PREV_CODE of release $PREV. Run tools/version.py bump."; exit 1
+            fi
           fi
-          major=${BASH_REMATCH[1]}; minor=${BASH_REMATCH[2]}; patch=${BASH_REMATCH[3]}
-          if [ "$minor" -gt 999 ] || [ "$patch" -gt 999 ]; then echo "::error::minor/patch must be < 1000"; exit 1; fi
-          echo "name=$major.$minor.$patch" >> "$GITHUB_OUTPUT"
-          # Always increasing: v1.2.3 -> 1002003
-          echo "code=$((major * 1000000 + minor * 1000 + patch))" >> "$GITHUB_OUTPUT"
+          echo "name=$NAME" >> "$GITHUB_OUTPUT"
+          echo "code=$CODE" >> "$GITHUB_OUTPUT"
 
       - name: Decode release keystore (required for releases)
         env:
@@ -185,9 +222,8 @@ jobs:
           ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
         run: |
           flutter pub get
+          # No --build-name/--build-number: the version comes from pubspec.yaml only.
           flutter build apk --release \
-            --build-name=${{ steps.version.outputs.name }} \
-            --build-number=${{ steps.version.outputs.code }} \
             --dart-define=UPDATE_MANIFEST_URL=https://github.com/${{ github.repository }}/releases/latest/download/version.json
 
       - name: Remove keystore from disk
@@ -204,6 +240,8 @@ jobs:
           MIN_SUPPORTED_VERSION_CODE: ${{ vars.MIN_SUPPORTED_VERSION_CODE }}
           FORCE_MANDATORY: ${{ vars.UPDATE_MANDATORY }}
         run: |
+          # Release notes: the release text, or the CHANGELOG.md section of this version.
+          if [ -z "$(echo "$NOTES" | tr -d '[:space:]')" ]; then NOTES="$(python3 tools/version.py notes)"; export NOTES; fi
           mkdir -p dist
           APK="elanplair-up-$VERSION_NAME.apk"
           cp build/app/outputs/flutter-apk/app-release.apk "dist/$APK"

@@ -1270,5 +1270,131 @@
   "explanation": "The composition of a crime has four elements: object, objective side, subject and subjective side. Hypothesis and sanction are parts of the structure of a legal norm.",
   "points": 2,
   "translation_group": "437f9b7b-d7b0-5646-a453-11cb762e1199"
+ },
+ {
+  "id": "77801650-c203-5ed4-8b54-1bc9fe66d6b6",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Қазақстан Республикасы Конституциясы бойынша Президент қанша жылға сайланады (2022 жылғы өзгерістерден кейін)?",
+  "options": [
+   "5 жылға, екі реттен артық емес",
+   "4 жылға",
+   "7 жылға, екі реттен артық емес",
+   "Бір рет 7 жылға"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "2022 жылғы конституциялық реформадан кейін Президент бір рет қана 7 жыл мерзімге сайланады, қайта сайлануға болмайды.",
+  "points": 1,
+  "translation_group": "f0026341-d876-599f-8cde-64972bd1224b"
+ },
+ {
+  "id": "c97e6164-a681-5365-a242-8e55e616e1fe",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "На какой срок избирается Президент Республики Казахстан по Конституции (после изменений 2022 года)?",
+  "options": [
+   "На 5 лет, не более двух раз",
+   "На 4 года",
+   "На 7 лет, не более двух раз",
+   "Один раз на 7 лет"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "После конституционной реформы 2022 года Президент избирается на один семилетний срок без права переизбрания.",
+  "points": 1,
+  "translation_group": "f0026341-d876-599f-8cde-64972bd1224b"
+ },
+ {
+  "id": "e0e1d66f-ecb0-5c5d-81a0-f0d1a35f4a8e",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Under the Constitution of Kazakhstan (as amended in 2022), for how long is the President elected?",
+  "options": [
+   "For 5 years, at most twice",
+   "For 4 years",
+   "For 7 years, at most twice",
+   "Once, for 7 years"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Since the 2022 constitutional reform the President is elected for a single seven-year term with no re-election.",
+  "points": 1,
+  "translation_group": "f0026341-d876-599f-8cde-64972bd1224b"
+ },
+ {
+  "id": "3604ebf8-18a2-5f61-87c9-845eede93fa8",
+  "subject_id": "law",
+  "topic_id": "law_civil_family",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "ҚР Неке (ерлі-зайыптылық) және отбасы туралы кодексі бойынша некеге тұрудың жалпы жасы қанша?",
+  "options": [
+   "17 жас",
+   "16 жас",
+   "21 жас",
+   "18 жас"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Неке жасы – 18. Дәлелді себептер болғанда (мысалы, жүктілік) тіркеу органы оны екі жылдан аспайтын мерзімге төмендетуі мүмкін.",
+  "points": 1,
+  "translation_group": "7ee50498-ff43-521c-bf9d-fe1c74b66ef1"
+ },
+ {
+  "id": "09272cfb-fdae-565d-b15a-45a79eec2bf9",
+  "subject_id": "law",
+  "topic_id": "law_civil_family",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Каков общий брачный возраст по Кодексу РК «О браке (супружестве) и семье»?",
+  "options": [
+   "17 лет",
+   "16 лет",
+   "21 год",
+   "18 лет"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Брачный возраст — 18 лет. При уважительных причинах (например, беременность) регистрирующий орган может снизить его не более чем на два года.",
+  "points": 1,
+  "translation_group": "7ee50498-ff43-521c-bf9d-fe1c74b66ef1"
+ },
+ {
+  "id": "012fbebc-8278-51b5-9929-fe0b14b49ebf",
+  "subject_id": "law",
+  "topic_id": "law_civil_family",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Under Kazakhstan's Code on Marriage and Family, what is the general marriage age?",
+  "options": [
+   "17",
+   "16",
+   "21",
+   "18"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "The marriage age is 18. For good reasons, such as pregnancy, the registry office may lower it by no more than two years.",
+  "points": 1,
+  "translation_group": "7ee50498-ff43-521c-bf9d-fe1c74b66ef1"
  }
 ]

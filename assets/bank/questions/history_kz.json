@@ -1195,5 +1195,134 @@
   "explanation": "The site was closed on 29 August 1991, after the Nevada–Semipalatinsk movement led by Olzhas Suleimenov was founded in 1989 to demand an end to testing.",
   "points": 1,
   "translation_group": "f975dcb2-8f10-519f-aa28-8a7838cdf5f8"
+ },
+ {
+  "id": "836bcb7d-485b-5e5d-9e5b-200de9560268",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_ancient",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "multiple",
+  "text": "Сақтарға қатысты деректерді таңдаңыз (бірнеше дұрыс жауап).",
+  "options": [
+   "Ғұндарды Мөде шаньюй басқарды",
+   "Тұмар патшайым парсы патшасы Кирге қарсы соғысты",
+   "Тараз қаласын қарахандар салды",
+   "Есік қорғанынан «Алтын адам» табылды"
+  ],
+  "correct": [
+   1,
+   3
+  ],
+  "explanation": "«Алтын адам» 1969–1970 жж. Есік қорғанынан табылған сақ жауынгері. Тұмар (Томирис) – Кирді жеңген сақ-массагет патшайымы. Мөде – ғұндардың билеушісі, Тараз сақтарға қатысты емес.",
+  "points": 2,
+  "translation_group": "158e062d-7e5b-516a-95e2-dd8b6f84be78"
+ },
+ {
+  "id": "bbc40e4b-cb17-576a-96f9-b3724d886e22",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_ancient",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "multiple",
+  "text": "Выберите сведения, относящиеся к сакам (несколько верных ответов).",
+  "options": [
+   "Хунну возглавлял шаньюй Модэ",
+   "Царица Томирис воевала против персидского царя Кира",
+   "Город Тараз основали караханиды",
+   "В кургане Иссык найден «Золотой человек»"
+  ],
+  "correct": [
+   1,
+   3
+  ],
+  "explanation": "«Золотой человек» — сакский воин из кургана Иссык (1969–1970). Томирис — царица саков-массагетов, победившая Кира. Модэ — правитель хунну, Тараз к сакам не относится.",
+  "points": 2,
+  "translation_group": "158e062d-7e5b-516a-95e2-dd8b6f84be78"
+ },
+ {
+  "id": "806069fc-3a12-5eb8-80f5-a3d6a4fd9a34",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_ancient",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "multiple",
+  "text": "Choose the facts about the Saka (more than one answer is correct).",
+  "options": [
+   "The Xiongnu were led by the chanyu Modu",
+   "Queen Tomyris fought against the Persian king Cyrus",
+   "The city of Taraz was founded by the Karakhanids",
+   "The Golden Man was found in the Issyk kurgan"
+  ],
+  "correct": [
+   1,
+   3
+  ],
+  "explanation": "The Golden Man is a Saka warrior found in the Issyk kurgan in 1969–1970. Tomyris was the Saka-Massagetae queen who defeated Cyrus. Modu ruled the Xiongnu, and Taraz is not linked to the Saka.",
+  "points": 2,
+  "translation_group": "158e062d-7e5b-516a-95e2-dd8b6f84be78"
+ },
+ {
+  "id": "5d46fc4a-259c-5f89-895c-4867976484aa",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_khanate",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Аңырақай шайқасы қай жылы болды және кімге қарсы жүргізілді?",
+  "options": [
+   "1771 жылы, қытайларға қарсы",
+   "1680 жылы, қоқандықтарға қарсы",
+   "1723 жылы, қалмақтарға қарсы",
+   "1730 жылы, жоңғарларға қарсы"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Аңырақай шайқасы 1730 жылы Балқаш көлінің оңтүстігінде болып, қазақ жасақтары жоңғарларды жеңді. 1723 жыл – «Ақтабан шұбырынды» басталған жыл.",
+  "points": 1,
+  "translation_group": "0e718861-8e5d-513d-aa6b-692c8cb52b7d"
+ },
+ {
+  "id": "b4274af3-34ec-5c7d-88b6-f939923ae06c",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_khanate",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Когда состоялась Аныракайская битва и против кого она велась?",
+  "options": [
+   "В 1771 году, против китайцев",
+   "В 1680 году, против кокандцев",
+   "В 1723 году, против калмыков",
+   "В 1730 году, против джунгар"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Аныракайская битва произошла в 1730 году к югу от озера Балхаш, казахское ополчение разбило джунгар. 1723 год — начало «Актабан шубырынды».",
+  "points": 1,
+  "translation_group": "0e718861-8e5d-513d-aa6b-692c8cb52b7d"
+ },
+ {
+  "id": "f9a2a044-a4e8-5c72-a5cf-034479ed0386",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_khanate",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "When was the Battle of Anyrakay fought, and against whom?",
+  "options": [
+   "In 1771, against the Chinese",
+   "In 1680, against Kokand",
+   "In 1723, against the Kalmyks",
+   "In 1730, against the Dzungars"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "The Battle of Anyrakay took place in 1730 south of Lake Balkhash, where Kazakh forces defeated the Dzungars. 1723 marks the start of the Great Disaster (Aqtaban Shubyryndy).",
+  "points": 1,
+  "translation_group": "0e718861-8e5d-513d-aa6b-692c8cb52b7d"
  }
 ]

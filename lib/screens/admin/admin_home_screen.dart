@@ -5,9 +5,11 @@ import '../../state/app_state.dart';
 import '../../theme/app_theme.dart';
 import '../../widgets/charts.dart';
 import '../../widgets/common.dart';
+import 'admin_backup_screen.dart';
 import 'admin_logs_screen.dart';
 import 'admin_notifications_screen.dart';
 import 'admin_questions_screen.dart';
+import 'admin_requests_screen.dart';
 import 'admin_users_screen.dart';
 
 /// Administrator dashboard. Every number here comes from admin-only RPCs that re-check the role server-side.
@@ -28,7 +30,10 @@ class _AdminHomeScreenState extends State<AdminHomeScreen> {
     _future ??= AppScope.read(context).admin?.overview();
   }
 
-  void _open(Widget page) => Navigator.of(context).push(MaterialPageRoute(builder: (_) => page));
+  Future<void> _open(Widget page) async {
+    await Navigator.of(context).push(MaterialPageRoute(builder: (_) => page));
+    if (mounted) setState(() {});
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -61,10 +66,17 @@ class _AdminHomeScreenState extends State<AdminHomeScreen> {
           final correct = (o['correct_total'] as num?)?.toInt() ?? 0;
           return ListView(padding: const EdgeInsets.fromLTRB(16, 0, 16, 24), children: [
             Wrap(spacing: 10, runSpacing: 10, children: [
+              _NavButton(
+                icon: Icons.how_to_reg_outlined,
+                label: t('admin_requests'),
+                badge: state.admin!.pendingRequests,
+                onTap: () => _open(const AdminRequestsScreen()),
+              ),
               _NavButton(icon: Icons.people_alt_outlined, label: t('admin_users'), onTap: () => _open(const AdminUsersScreen())),
               _NavButton(icon: Icons.quiz_outlined, label: t('admin_questions'), onTap: () => _open(const AdminQuestionsScreen())),
               _NavButton(icon: Icons.history, label: t('admin_logs'), onTap: () => _open(const AdminLogsScreen())),
               _NavButton(icon: Icons.campaign_outlined, label: t('admin_notifications'), onTap: () => _open(const AdminNotificationsScreen())),
+              _NavButton(icon: Icons.import_export, label: t('admin_backup'), onTap: () => _open(const AdminBackupScreen())),
             ]),
             SectionHeader(t('account_stats')),
             StatGrid(children: [
@@ -129,10 +141,11 @@ class _AdminHomeScreenState extends State<AdminHomeScreen> {
 }
 
 class _NavButton extends StatelessWidget {
-  const _NavButton({required this.icon, required this.label, required this.onTap});
+  const _NavButton({required this.icon, required this.label, required this.onTap, this.badge = 0});
   final IconData icon;
   final String label;
   final VoidCallback onTap;
+  final int badge;
 
   @override
   Widget build(BuildContext context) => SizedBox(
@@ -141,7 +154,7 @@ class _NavButton extends StatelessWidget {
           onTap: onTap,
           padding: const EdgeInsets.all(14),
           child: Row(children: [
-            Icon(icon, color: AppColors.cyan),
+            Badge(isLabelVisible: badge > 0, label: Text('$badge'), child: Icon(icon, color: AppColors.cyan)),
             const SizedBox(width: 10),
             Expanded(child: Text(label, style: const TextStyle(fontWeight: FontWeight.w700))),
           ]),

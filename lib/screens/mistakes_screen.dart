@@ -7,16 +7,48 @@ import '../theme/app_theme.dart';
 import '../widgets/common.dart';
 import 'quiz_screen.dart';
 import 'result_screen.dart';
+import 'study/notes_screen.dart';
 
-/// Mistakes notebook: every wrongly answered question until it is answered correctly or dismissed.
-class MistakesScreen extends StatelessWidget {
+/// Mistakes notebook: every wrongly answered question until it is answered correctly or dismissed,
+/// with a subject filter and the student's own note for each mistake.
+class MistakesScreen extends StatefulWidget {
   const MistakesScreen({super.key});
+
+  @override
+  State<MistakesScreen> createState() => _MistakesScreenState();
+}
+
+class _MistakesScreenState extends State<MistakesScreen> {
+  String? _subject;
+
+  Future<void> _editNote(String questionId) async {
+    final t = context.tr;
+    final state = AppScope.read(context);
+    final c = TextEditingController(text: state.study?.mistakeNote(questionId) ?? '');
+    final ok = await showDialog<bool>(
+      context: context,
+      builder: (ctx) => AlertDialog(
+        title: Text(t('mistake_note')),
+        content: TextField(controller: c, maxLines: 5, minLines: 2, decoration: InputDecoration(hintText: t('mistake_note_hint'))),
+        actions: [
+          TextButton(onPressed: () => Navigator.pop(ctx, false), child: Text(t('cancel'))),
+          FilledButton(onPressed: () => Navigator.pop(ctx, true), child: Text(t('save'))),
+        ],
+      ),
+    );
+    final text = c.text;
+    c.dispose();
+    if (ok == true) {
+      await state.study?.setMistakeNote(questionId, text);
+      setState(() {});
+    }
+  }
 
   @override
   Widget build(BuildContext context) {
     final t = context.tr;
     final state = AppScope.of(context);
-    final open = state.progress?.openMistakes ?? const [];
+    final open = (state.progress?.openMistakes ?? const []).where((m) => _subject == null || m.subjectId == _subject).toList();
     return AppPage(
       title: t('mistakes'),
       body: FutureBuilder<Map<String, Question>>(
@@ -25,8 +57,16 @@ class MistakesScreen extends StatelessWidget {
           if (!snap.hasData) return const LoadingView();
           final byId = snap.data!;
           final items = open.where((m) => byId.containsKey(m.questionId)).toList();
-          if (items.isEmpty) return EmptyView(message: t('no_mistakes'), icon: Icons.celebration_outlined);
+          final filter = SubjectFilter(value: _subject, onChanged: (v) => setState(() => _subject = v));
+          if (items.isEmpty) {
+            return Column(children: [
+              Padding(padding: const EdgeInsets.symmetric(horizontal: 16), child: filter),
+              Expanded(child: EmptyView(message: t('no_mistakes'), icon: Icons.celebration_outlined)),
+            ]);
+          }
           return ListView(padding: const EdgeInsets.fromLTRB(16, 0, 16, 24), children: [
+            filter,
+            const SizedBox(height: 10),
             GradientButton(
               label: t('practice_mistakes_n', {'n': items.length}),
               icon: Icons.replay,
@@ -62,16 +102,30 @@ class MistakesScreen extends StatelessWidget {
                   ),
                   QuestionReviewCard(
                     question: byId[m.questionId]!,
-                    trailing: IconButton(
-                      visualDensity: VisualDensity.compact,
-                      tooltip: t('mark_learned'),
-                      onPressed: () async {
-                        await state.progress?.resolveMistake(m.questionId);
-                        state.refresh();
-                      },
-                      icon: const Icon(Icons.done_all, color: AppColors.success),
-                    ),
+                    trailing: Row(mainAxisSize: MainAxisSize.min, children: [
+                      IconButton(
+                        visualDensity: VisualDensity.compact,
+                        tooltip: t('mistake_note'),
+                        onPressed: () => _editNote(m.questionId),
+                        icon: Icon(state.study?.mistakeNote(m.questionId) == null ? Icons.edit_note : Icons.sticky_note_2,
+                            color: AppColors.warning),
+                      ),
+                      IconButton(
+                        visualDensity: VisualDensity.compact,
+                        tooltip: t('mark_learned'),
+                        onPressed: () async {
+                          await state.progress?.resolveMistake(m.questionId);
+                          state.refresh();
+                        },
+                        icon: const Icon(Icons.done_all, color: AppColors.success),
+                      ),
+                    ]),
                   ),
+                  if (state.study?.mistakeNote(m.questionId) != null)
+                    Padding(
+                      padding: const EdgeInsets.only(top: 6, left: 4),
+                      child: Text('✎ ${state.study!.mistakeNote(m.questionId)}', style: const TextStyle(color: AppColors.warning)),
+                    ),
                 ]),
               ),
           ]);

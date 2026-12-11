@@ -1,6 +1,7 @@
 import '../logic/exam_engine.dart';
 import '../logic/question_io.dart';
 import '../models/models.dart';
+import 'account_requests.dart';
 import 'auth_service.dart';
 import 'content_repository.dart';
 import 'local_db.dart';
@@ -135,7 +136,7 @@ class AdminService {
     if (a['role'] == 'admin' && _activeAdmins <= 1 && a['status'] == 'active') throw const AppError('err_LAST_ADMIN');
     db.accounts.removeWhere((x) => x['id'] == userId);
     await db.saveAccounts();
-    for (final key in ['attempts_$userId', 'bookmarks_$userId', 'mistakes_$userId', 'question_history_$userId']) {
+    for (final key in learningKeys(userId)) {
       await store.delete(key);
     }
     await db.logAudit(me, 'account_deleted', target: a);
@@ -157,6 +158,232 @@ class AdminService {
     a['role'] = role == 'admin' ? 'admin' : 'student';
     await db.saveAccounts();
     await db.logAudit(me, 'role_changed', target: a, details: {'role': a['role']});
+  }
+
+  /// Sets the student's UNT preparation level (beginner, intermediate, advanced) and target score.
+  Future<void> setUntLevel(String userId, {String? level, int? targetScore}) async {
+    final me = _requireAdmin();
+    final a = _target(userId);
+    if (level != null && !untLevels.contains(level)) throw const AppError('err_VALIDATION');
+    if (targetScore != null && (targetScore < 0 || targetScore > 140)) throw const AppError('err_VALIDATION');
+    a['unt_level'] = level;
+    a['target_score'] = targetScore;
+    await db.saveAccounts();
+    await db.logAudit(me, 'unt_level_changed', target: a, details: {'level': level, 'target_score': targetScore});
+  }
+
+  static const untLevels = ['beginner', 'intermediate', 'advanced'];
+
+  // ---------------- account requests ----------------
+
+  List<Map<String, dynamic>> requests({String? status}) {
+    _requireAdmin();
+    return [
+      for (final r in db.requests.reversed)
+        if (status == null || status.isEmpty || r['status'] == status) AccountRequests.publicRequest(r),
+    ];
+  }
+
+  int get pendingRequests => db.requests.where((r) => r['status'] == AccountRequests.pending).length;
+
+  Map<String, dynamic> _pendingRequest(String requestId) {
+    for (final r in db.requests) {
+      if (r['id'] == requestId) {
+        if (r['status'] != AccountRequests.pending) throw const AppError('err_REQUEST_DECIDED');
+        return r;
+      }
+    }
+    throw const AppError('err_REQUEST_NOT_FOUND');
+  }
+
+  /// Approves a pending request and creates the student account with the password the student
+  /// chose when requesting it (stored only as a hash). Returns the new account id.
+  Future<String> approveRequest(String requestId, {String? untLevel}) async {
+    final me = _requireAdmin();
+    final r = _pendingRequest(requestId);
+    final name = r['username'] as String;
+    if (db.accountByUsername(name) != null) throw const AppError('err_USERNAME_TAKEN');
+    final hash = r['password'];
+    if (hash is! Map) throw const AppError('err_REQUEST_NOT_FOUND');
+    final now = DateTime.now().toUtc().toIso8601String();
+    final account = <String, dynamic>{
+      'id': newUuid(),
+      'username': name,
+      'full_name': r['full_name'],
+      'school': r['school'],
+      'grade': r['grade'],
+      'role': 'student',
+      'status': 'active',
+      'must_change_password': false,
+      'permissions': <String, bool>{},
+      'preferred_lang': 'kk',
+      'created_at': now,
+      'created_by': me['id'],
+      'request_id': r['id'],
+      'unt_level': untLevel != null && untLevels.contains(untLevel) ? untLevel : null,
+      'login_count': 0,
+      'total_seconds': 0,
+      'password': Map<String, dynamic>.from(hash),
+    };
+    db.accounts.add(account);
+    await db.saveAccounts();
+    r
+      ..['status'] = AccountRequests.approved
+      ..['decided_at'] = now
+      ..['decided_by'] = me['username']
+      ..['account_id'] = account['id']
+      ..remove('password');
+    await db.saveRequests();
+    await db.logAudit(me, 'request_approved', target: account);
+    return account['id'] as String;
+  }
+
+  Future<void> rejectRequest(String requestId, {String? reason}) async {
+    final me = _requireAdmin();
+    final r = _pendingRequest(requestId);
+    r
+      ..['status'] = AccountRequests.rejected
+      ..['decided_at'] = DateTime.now().toUtc().toIso8601String()
+      ..['decided_by'] = me['username']
+      ..['reason'] = _clean(reason)
+      ..remove('password');
+    await db.saveRequests();
+    await db.logAudit(me, 'request_rejected', target: {'username': r['username']}, details: {'reason': _clean(reason)});
+  }
+
+  // ---------------- backup: accounts and learning data ----------------
+
+  /// Store keys that hold one account's learning data.
+  static List<String> learningKeys(String userId) => [
+        'attempts_$userId',
+        'bookmarks_$userId',
+        'mistakes_$userId',
+        'question_history_$userId',
+        'study_$userId',
+      ];
+
+  static const backupFormat = 'elanplair-up-backup';
+
+  /// Exports accounts (with password hashes, never plaintext) and their learning data. When
+  /// [userIds] is given, only those accounts are included.
+  Future<Map<String, dynamic>> exportData({Set<String>? userIds, bool includeLearning = true}) async {
+    final me = _requireAdmin();
+    final accounts = [
+      for (final a in db.accounts)
+        if (userIds == null || userIds.contains(a['id'])) Map<String, dynamic>.from(a),
+    ];
+    final learning = <String, dynamic>{};
+    if (includeLearning) {
+      for (final a in accounts) {
+        final id = a['id'] as String;
+        final data = <String, dynamic>{};
+        for (final key in learningKeys(id)) {
+          final v = await store.read(key);
+          if (v != null) data[key.substring(0, key.length - id.length - 1)] = v;
+        }
+        learning[id] = data;
+      }
+    }
+    await db.logAudit(me, 'data_exported', details: {'accounts': accounts.length, 'learning': includeLearning});
+    return {
+      'format': backupFormat,
+      'version': 1,
+      'exported_at': DateTime.now().toUtc().toIso8601String(),
+      'accounts': accounts,
+      'learning': learning,
+    };
+  }
+
+  /// Imports a backup made by [exportData]. New accounts are added with their learning data.
+  /// An account that already exists with the same id gets the learning data merged; a different
+  /// account with the same username is skipped. Nothing is overwritten.
+  Future<Map<String, dynamic>> importData(Map<String, dynamic> backup) async {
+    final me = _requireAdmin();
+    if (backup['format'] != backupFormat || backup['accounts'] is! List) throw const AppError('err_BACKUP_FORMAT');
+    final learning = backup['learning'] is Map ? Map<String, dynamic>.from(backup['learning'] as Map) : <String, dynamic>{};
+    var added = 0, merged = 0;
+    final skipped = <String>[];
+    for (final raw in (backup['accounts'] as List)) {
+      if (raw is! Map) continue;
+      final a = Map<String, dynamic>.from(raw);
+      final id = a['id']?.toString() ?? '';
+      final name = a['username']?.toString() ?? '';
+      final hash = a['password'];
+      final validHash = hash is Map && hash['hash'] is String && hash['salt'] is String;
+      if (id.isEmpty || !usernamePattern.hasMatch(name) || !validHash) {
+        skipped.add(name.isEmpty ? '?' : name);
+        continue;
+      }
+      final existing = db.accountById(id);
+      if (existing != null) {
+        await _mergeLearning(id, learning[id]);
+        merged++;
+        continue;
+      }
+      if (db.accountByUsername(name) != null) {
+        skipped.add(name);
+        continue;
+      }
+      a['role'] = a['role'] == 'admin' ? 'admin' : 'student';
+      a['status'] = a['status'] == 'blocked' ? 'blocked' : 'active';
+      a['imported_at'] = DateTime.now().toUtc().toIso8601String();
+      a['imported_by'] = me['id'];
+      db.accounts.add(a);
+      await _mergeLearning(id, learning[id]);
+      added++;
+    }
+    await db.saveAccounts();
+    await db.logAudit(me, 'data_imported', details: {'added': added, 'merged': merged, 'skipped': skipped.length});
+    return {'added': added, 'merged': merged, 'skipped': skipped};
+  }
+
+  Future<void> _mergeLearning(String userId, Object? data) async {
+    if (data is! Map) return;
+    final d = Map<String, dynamic>.from(data);
+    // attempts: union by id
+    if (d['attempts'] is List) {
+      final current = await store.read('attempts_$userId');
+      final list = current is List ? [...current] : <dynamic>[];
+      final ids = {for (final x in list) (x as Map)['id']};
+      for (final x in d['attempts'] as List) {
+        if (x is Map && !ids.contains(x['id'])) list.add(x);
+      }
+      await store.write('attempts_$userId', list);
+    }
+    if (d['bookmarks'] is Map) {
+      final current = await store.read('bookmarks_$userId');
+      final ids = <String>{
+        if (current is Map) ...((current['ids'] as List?) ?? const []).map((e) => e.toString()),
+        ...(((d['bookmarks'] as Map)['ids'] as List?) ?? const []).map((e) => e.toString()),
+      };
+      await store.write('bookmarks_$userId', {'ids': ids.toList()});
+    }
+    if (d['mistakes'] is List) {
+      final current = await store.read('mistakes_$userId');
+      final byId = <String, dynamic>{
+        if (current is List)
+          for (final m in current) (m as Map)['question_id'].toString(): m,
+      };
+      for (final m in d['mistakes'] as List) {
+        if (m is Map) byId.putIfAbsent(m['question_id'].toString(), () => m);
+      }
+      await store.write('mistakes_$userId', byId.values.toList());
+    }
+    if (d['question_history'] is Map) {
+      Map<String, String> seenOf(Object? v) => v is Map && v['seen'] is Map
+          ? (v['seen'] as Map).map((k, x) => MapEntry(k.toString(), x.toString()))
+          : <String, String>{};
+      final merged = seenOf(await store.read('question_history_$userId'));
+      seenOf(d['question_history']).forEach((k, v) {
+        final cur = merged[k];
+        if (cur == null || v.compareTo(cur) > 0) merged[k] = v;
+      });
+      await store.write('question_history_$userId', {'seen': merged});
+    }
+    if (d['study'] is Map) {
+      final current = await store.read('study_$userId');
+      if (current == null) await store.write('study_$userId', d['study']);
+    }
   }
 
   // ---------------- analytics ----------------

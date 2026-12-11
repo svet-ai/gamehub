@@ -129,6 +129,11 @@ class _HistoryTile extends StatelessWidget {
       TestMode.simulation => Icons.timer_outlined,
       TestMode.mistakes => Icons.replay,
       TestMode.practice => Icons.fact_check_outlined,
+      TestMode.speed => Icons.bolt,
+      TestMode.daily => Icons.today,
+      TestMode.custom => Icons.tune,
+      TestMode.sheet => Icons.grid_on,
+      TestMode.arena => Icons.sports_esports_outlined,
     };
     return Padding(
       padding: const EdgeInsets.only(bottom: 8),

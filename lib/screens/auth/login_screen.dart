@@ -5,8 +5,10 @@ import '../../main.dart';
 import '../../state/app_state.dart';
 import '../../theme/app_theme.dart';
 import '../../widgets/common.dart';
+import 'request_account_screen.dart';
 
-/// Sign-in only. There is intentionally NO sign-up: accounts are issued by an administrator.
+/// Sign-in. There is intentionally no direct sign-up: a student can only send an account request,
+/// and an administrator approves it.
 class LoginScreen extends StatefulWidget {
   const LoginScreen({super.key});
 
@@ -112,7 +114,19 @@ class _LoginScreenState extends State<LoginScreen> {
                       ),
                     ),
                   ),
-                  const SizedBox(height: 18),
+                  const SizedBox(height: 14),
+                  OutlinedButton.icon(
+                    key: const ValueKey('request_account_button'),
+                    style: OutlinedButton.styleFrom(
+                      foregroundColor: AppColors.cyan,
+                      side: const BorderSide(color: AppColors.cyan),
+                      padding: const EdgeInsets.symmetric(vertical: 14),
+                    ),
+                    onPressed: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const RequestAccountScreen())),
+                    icon: const Icon(Icons.person_add_alt_1_outlined),
+                    label: Text(t('request_account')),
+                  ),
+                  const SizedBox(height: 14),
                   GlassCard(
                     padding: const EdgeInsets.all(14),
                     child: Row(children: [

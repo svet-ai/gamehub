@@ -1330,5 +1330,131 @@
   "explanation": "Merge sort and heap sort are O(n log n) in every case. Quicksort degrades to O(n²) with bad pivots, and bubble sort is O(n²).",
   "points": 2,
   "translation_group": "dd771005-56b7-568d-8816-a16e5771181d"
+ },
+ {
+  "id": "afc31034-fbd5-562d-a593-1ffae0d68109",
+  "subject_id": "informatics",
+  "topic_id": "inf_data",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Екілік 101101₂ санының ондық жазылуы қандай?",
+  "options": [
+   "43",
+   "53",
+   "45",
+   "37"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "101101₂ = 1·32 + 0·16 + 1·8 + 1·4 + 0·2 + 1·1 = 32 + 8 + 4 + 1 = 45.",
+  "points": 1,
+  "translation_group": "0d07e5b0-ac8d-50dc-9bf8-9bf4f9f2736c"
+ },
+ {
+  "id": "61cb3428-2bc3-5367-857b-ceb5e396e118",
+  "subject_id": "informatics",
+  "topic_id": "inf_data",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Чему равно двоичное число 101101₂ в десятичной системе?",
+  "options": [
+   "43",
+   "53",
+   "45",
+   "37"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "101101₂ = 1·32 + 0·16 + 1·8 + 1·4 + 0·2 + 1·1 = 32 + 8 + 4 + 1 = 45.",
+  "points": 1,
+  "translation_group": "0d07e5b0-ac8d-50dc-9bf8-9bf4f9f2736c"
+ },
+ {
+  "id": "1804a80d-592b-5935-a935-effafabc5f6e",
+  "subject_id": "informatics",
+  "topic_id": "inf_data",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "What is the binary number 101101₂ in decimal?",
+  "options": [
+   "43",
+   "53",
+   "45",
+   "37"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "101101₂ = 1·32 + 0·16 + 1·8 + 1·4 + 0·2 + 1·1 = 32 + 8 + 4 + 1 = 45.",
+  "points": 1,
+  "translation_group": "0d07e5b0-ac8d-50dc-9bf8-9bf4f9f2736c"
+ },
+ {
+  "id": "8a5dfea9-0c28-5760-bd47-ef1839c3e890",
+  "subject_id": "informatics",
+  "topic_id": "inf_algorithms",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Python: s = 0; for i in range(1, 6): s += i * i. Циклден кейін s неге тең?",
+  "options": [
+   "91",
+   "15",
+   "30",
+   "55"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "range(1, 6) 1-ден 5-ке дейінгі сандарды береді. 1 + 4 + 9 + 16 + 25 = 55. 91 – 6-ны да қосқанда шығатын қате.",
+  "points": 1,
+  "translation_group": "d80e210c-85a7-5d08-9cc0-32b4cb1bb746"
+ },
+ {
+  "id": "4209eec9-2102-5998-84a9-808c593093b2",
+  "subject_id": "informatics",
+  "topic_id": "inf_algorithms",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Python: s = 0; for i in range(1, 6): s += i * i. Чему равно s после цикла?",
+  "options": [
+   "91",
+   "15",
+   "30",
+   "55"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "range(1, 6) даёт числа от 1 до 5. 1 + 4 + 9 + 16 + 25 = 55. 91 получается, если ошибочно включить 6.",
+  "points": 1,
+  "translation_group": "d80e210c-85a7-5d08-9cc0-32b4cb1bb746"
+ },
+ {
+  "id": "744c80ff-41c5-5c54-911a-654e5e8e2947",
+  "subject_id": "informatics",
+  "topic_id": "inf_algorithms",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Python: s = 0; for i in range(1, 6): s += i * i. What is s after the loop?",
+  "options": [
+   "91",
+   "15",
+   "30",
+   "55"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "range(1, 6) gives 1 to 5. 1 + 4 + 9 + 16 + 25 = 55. 91 would come from wrongly including 6.",
+  "points": 1,
+  "translation_group": "d80e210c-85a7-5d08-9cc0-32b4cb1bb746"
  }
 ]
