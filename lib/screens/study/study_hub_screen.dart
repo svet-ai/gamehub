@@ -8,6 +8,7 @@ import '../mistakes_screen.dart';
 import '../practice_setup_screen.dart';
 import 'answer_sheet_screen.dart';
 import 'arena_screen.dart';
+import 'calculator_screen.dart';
 import 'calendar_screen.dart';
 import 'compare_screen.dart';
 import 'countdown_card.dart';
@@ -18,6 +19,7 @@ import 'formulas_screen.dart';
 import 'library_screen.dart';
 import 'mind_maps_screen.dart';
 import 'notes_screen.dart';
+import 'periodic_table_screen.dart';
 import 'prediction_screen.dart';
 import 'reports_screen.dart';
 import 'speed_mode_screen.dart';
@@ -28,6 +30,8 @@ class StudyHubScreen extends StatelessWidget {
   const StudyHubScreen({super.key});
 
   static List<({IconData icon, String key, Color color, Widget Function() page})> tools() => [
+    (icon: Icons.calculate_outlined, key: 'calculator', color: AppColors.cyan, page: () => const CalculatorScreen()),
+    (icon: Icons.science_outlined, key: 'periodic_table', color: AppColors.success, page: () => const PeriodicTableScreen()),
     (icon: Icons.today, key: 'daily_challenge', color: AppColors.gold, page: () => const DailyChallengeScreen()),
     (icon: Icons.account_tree_outlined, key: 'mind_maps', color: AppColors.violet, page: () => const MindMapsScreen()),
     (icon: Icons.grid_on, key: 'answer_sheet', color: AppColors.cyan, page: () => const AnswerSheetSetupScreen()),

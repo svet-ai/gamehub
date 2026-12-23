@@ -54,6 +54,15 @@ class ContentRepository {
     }
   }
 
+  List<ChemElement>? _elements;
+
+  /// The 118 chemical elements bundled with the app (assets/study/elements.json).
+  Future<List<ChemElement>> elements() async {
+    if (_elements != null) return _elements!;
+    final raw = jsonDecode(await _loadAsset('assets/study/elements.json')) as List;
+    return _elements = raw.map((e) => ChemElement.fromJson(Map<String, dynamic>.from(e as Map))).toList();
+  }
+
   /// All bundled lessons in the language used for each subject.
   List<Lesson> allLessons(String uiLang) => [for (final s in subjects) ...lessons(s.id, uiLang)];
 

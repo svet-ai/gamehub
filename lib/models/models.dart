@@ -453,3 +453,66 @@ class AppNotification {
     required this.personal,
   });
 }
+
+/// A chemical element of the periodic table.
+class ChemElement {
+  final int z;
+  final String symbol;
+  final Map<String, dynamic> name;
+  final String mass;
+
+  /// True when [mass] is the mass number of the most stable isotope (radioactive elements).
+  final bool massNumberOnly;
+  final int period;
+
+  /// Group 1–18, or null for the f-block (Ce–Lu, Th–Lr).
+  final int? group;
+  final String category;
+  final String config;
+  final bool configPredicted;
+  final Map<String, dynamic> uses;
+  final Map<String, dynamic> description;
+
+  const ChemElement({
+    required this.z,
+    required this.symbol,
+    required this.name,
+    required this.mass,
+    required this.massNumberOnly,
+    required this.period,
+    required this.group,
+    required this.category,
+    required this.config,
+    required this.configPredicted,
+    required this.uses,
+    required this.description,
+  });
+
+  String title(String lang) => pickLang(name, lang);
+
+  bool get isFBlock => (z >= 57 && z <= 71) || (z >= 89 && z <= 103);
+
+  factory ChemElement.fromJson(Map<String, dynamic> j) => ChemElement(
+        z: (j['z'] as num).toInt(),
+        symbol: j['symbol'] as String,
+        name: Map<String, dynamic>.from(j['name'] as Map),
+        mass: j['mass'] as String,
+        massNumberOnly: j['mass_number_only'] as bool? ?? false,
+        period: (j['period'] as num).toInt(),
+        group: (j['group'] as num?)?.toInt(),
+        category: j['category'] as String,
+        config: j['config'] as String,
+        configPredicted: j['config_predicted'] as bool? ?? false,
+        uses: Map<String, dynamic>.from(j['uses'] as Map),
+        description: Map<String, dynamic>.from(j['description'] as Map),
+      );
+
+  /// Search by name in any language, symbol or atomic number.
+  bool matches(String query) {
+    final q = query.trim().toLowerCase();
+    if (q.isEmpty) return true;
+    if (int.tryParse(q) == z) return true;
+    if (symbol.toLowerCase() == q || symbol.toLowerCase().startsWith(q)) return true;
+    return name.values.any((n) => n.toString().toLowerCase().contains(q));
+  }
+}

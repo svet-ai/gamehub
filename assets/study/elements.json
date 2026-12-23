@@ -1,0 +1,3070 @@
+[
+{
+"z": 1,
+"symbol": "H",
+"name": {
+"kk": "Сутек",
+"ru": "Водород",
+"en": "Hydrogen"
+},
+"mass": "1.008",
+"mass_number_only": false,
+"period": 1,
+"group": 1,
+"category": "nonmetal",
+"config": "1s1",
+"config_predicted": false,
+"uses": {
+"kk": "зымыран отыны; аммиак өндірісі; отын элементтері",
+"ru": "ракетное топливо; производство аммиака; топливные элементы",
+"en": "rocket fuel; ammonia production; fuel cells"
+},
+"description": {
+"kk": "Әлемдегі ең жеңіл әрі ең көп таралған элемент.",
+"ru": "Самый лёгкий и самый распространённый элемент во Вселенной.",
+"en": "The lightest and most abundant element in the Universe."
+}
+},
+{
+"z": 2,
+"symbol": "He",
+"name": {
+"kk": "Гелий",
+"ru": "Гелий",
+"en": "Helium"
+},
+"mass": "4.0026",
+"mass_number_only": false,
+"period": 1,
+"group": 18,
+"category": "noble_gas",
+"config": "1s2",
+"config_predicted": false,
+"uses": {
+"kk": "әуе шарлары; МРТ магниттерін салқындату; сүңгуірлер газ қоспасы",
+"ru": "воздушные шары; охлаждение магнитов МРТ; дыхательные смеси для дайверов",
+"en": "balloons; cooling MRI magnets; diving gas mixtures"
+},
+"description": {
+"kk": "Инертті газ, жеңілдігі бойынша екінші элемент.",
+"ru": "Инертный газ, второй по лёгкости элемент.",
+"en": "An inert gas, the second lightest element."
+}
+},
+{
+"z": 3,
+"symbol": "Li",
+"name": {
+"kk": "Литий",
+"ru": "Литий",
+"en": "Lithium"
+},
+"mass": "6.94",
+"mass_number_only": false,
+"period": 2,
+"group": 1,
+"category": "alkali",
+"config": "[He] 2s1",
+"config_predicted": false,
+"uses": {
+"kk": "аккумуляторлар; көңіл-күйді тұрақтандыратын дәрілер; керамика",
+"ru": "аккумуляторы; лекарства-нормотимики; керамика",
+"en": "rechargeable batteries; mood-stabilising medicine; ceramics"
+},
+"description": {
+"kk": "Ең жеңіл металл, жұмсақ әрі өте белсенді.",
+"ru": "Самый лёгкий металл, мягкий и очень активный.",
+"en": "The lightest metal; soft and very reactive."
+}
+},
+{
+"z": 4,
+"symbol": "Be",
+"name": {
+"kk": "Бериллий",
+"ru": "Бериллий",
+"en": "Beryllium"
+},
+"mass": "9.0122",
+"mass_number_only": false,
+"period": 2,
+"group": 2,
+"category": "alkaline_earth",
+"config": "[He] 2s2",
+"config_predicted": false,
+"uses": {
+"kk": "әуе-ғарыш қорытпалары; рентген түтіктерінің терезелері; ядролық реакторлар",
+"ru": "авиакосмические сплавы; окна рентгеновских трубок; ядерные реакторы",
+"en": "aerospace alloys; X-ray windows; nuclear reactors"
+},
+"description": {
+"kk": "Жеңіл әрі қатты металл; шаңы улы.",
+"ru": "Лёгкий и жёсткий металл; его пыль токсична.",
+"en": "A light, stiff metal; its dust is toxic."
+}
+},
+{
+"z": 5,
+"symbol": "B",
+"name": {
+"kk": "Бор",
+"ru": "Бор",
+"en": "Boron"
+},
+"mass": "10.81",
+"mass_number_only": false,
+"period": 2,
+"group": 13,
+"category": "metalloid",
+"config": "[He] 2s2 2p1",
+"config_predicted": false,
+"uses": {
+"kk": "боросиликат шыны; жуғыш заттар; нейтрон жұтқыштар",
+"ru": "боросиликатное стекло; моющие средства; поглотители нейтронов",
+"en": "borosilicate glass; detergents; neutron absorbers"
+},
+"description": {
+"kk": "Бура құрамындағы металлоид; өсімдіктерге қажет.",
+"ru": "Металлоид, входит в состав буры; нужен растениям.",
+"en": "A metalloid found in borax; essential for plants."
+}
+},
+{
+"z": 6,
+"symbol": "C",
+"name": {
+"kk": "Көміртек",
+"ru": "Углерод",
+"en": "Carbon"
+},
+"mass": "12.011",
+"mass_number_only": false,
+"period": 2,
+"group": 14,
+"category": "nonmetal",
+"config": "[He] 2s2 2p2",
+"config_predicted": false,
+"uses": {
+"kk": "болат өндірісі; отын; графит қарындаштар; бүкіл органикалық химия",
+"ru": "производство стали; топливо; графитовые карандаши; вся органическая химия",
+"en": "steel making; fuels; graphite pencils; all organic chemistry"
+},
+"description": {
+"kk": "Барлық тіршіліктің негізі; алмаз бен графит түзеді.",
+"ru": "Основа всего живого; образует алмаз и графит.",
+"en": "The basis of all life; forms diamond and graphite."
+}
+},
+{
+"z": 7,
+"symbol": "N",
+"name": {
+"kk": "Азот",
+"ru": "Азот",
+"en": "Nitrogen"
+},
+"mass": "14.007",
+"mass_number_only": false,
+"period": 2,
+"group": 15,
+"category": "nonmetal",
+"config": "[He] 2s2 2p3",
+"config_predicted": false,
+"uses": {
+"kk": "тыңайтқыштар; азық-түлік орау; сұйық азотпен салқындату",
+"ru": "удобрения; упаковка продуктов; охлаждение жидким азотом",
+"en": "fertilisers; food packaging; liquid-nitrogen cooling"
+},
+"description": {
+"kk": "Ауаның шамамен 78%-ын құрайды.",
+"ru": "Составляет около 78% воздуха.",
+"en": "Makes up about 78% of the air."
+}
+},
+{
+"z": 8,
+"symbol": "O",
+"name": {
+"kk": "Оттек",
+"ru": "Кислород",
+"en": "Oxygen"
+},
+"mass": "15.999",
+"mass_number_only": false,
+"period": 2,
+"group": 16,
+"category": "nonmetal",
+"config": "[He] 2s2 2p4",
+"config_predicted": false,
+"uses": {
+"kk": "медицинада тыныс алу; болат өндірісі; дәнекерлеу",
+"ru": "дыхание в медицине; производство стали; сварка",
+"en": "breathing in medicine; steel making; welding"
+},
+"description": {
+"kk": "Тыныс алу мен жануды қамтамасыз етеді; ауаның шамамен 21%-ы.",
+"ru": "Поддерживает дыхание и горение; около 21% воздуха.",
+"en": "Supports respiration and combustion; about 21% of the air."
+}
+},
+{
+"z": 9,
+"symbol": "F",
+"name": {
+"kk": "Фтор",
+"ru": "Фтор",
+"en": "Fluorine"
+},
+"mass": "18.998",
+"mass_number_only": false,
+"period": 2,
+"group": 17,
+"category": "halogen",
+"config": "[He] 2s2 2p5",
+"config_predicted": false,
+"uses": {
+"kk": "тіс пастасындағы фторидтер; тефлон; уранды байыту",
+"ru": "фториды в зубной пасте; тефлон; обогащение урана",
+"en": "toothpaste fluorides; Teflon; uranium enrichment"
+},
+"description": {
+"kk": "Ең электртеріс әрі ең белсенді элемент.",
+"ru": "Самый электроотрицательный и активный элемент.",
+"en": "The most electronegative and reactive element."
+}
+},
+{
+"z": 10,
+"symbol": "Ne",
+"name": {
+"kk": "Неон",
+"ru": "Неон",
+"en": "Neon"
+},
+"mass": "20.180",
+"mass_number_only": false,
+"period": 2,
+"group": 18,
+"category": "noble_gas",
+"config": "[He] 2s2 2p6",
+"config_predicted": false,
+"uses": {
+"kk": "жарнама маңдайшалары; лазерлер; криогеника",
+"ru": "рекламные вывески; лазеры; криогеника",
+"en": "advertising signs; lasers; cryogenics"
+},
+"description": {
+"kk": "Газразрядты түтіктерде қызғылт сары жарқырайтын асыл газ.",
+"ru": "Благородный газ, светится красно-оранжевым в газоразрядных трубках.",
+"en": "A noble gas that glows red-orange in discharge tubes."
+}
+},
+{
+"z": 11,
+"symbol": "Na",
+"name": {
+"kk": "Натрий",
+"ru": "Натрий",
+"en": "Sodium"
+},
+"mass": "22.990",
+"mass_number_only": false,
+"period": 3,
+"group": 1,
+"category": "alkali",
+"config": "[Ne] 3s1",
+"config_predicted": false,
+"uses": {
+"kk": "ас тұзы; көше шамдары; сабын жасау",
+"ru": "поваренная соль; уличные лампы; мыловарение",
+"en": "table salt; street lamps; soap making"
+},
+"description": {
+"kk": "Сумен қатты әрекеттесетін жұмсақ сілтілік металл.",
+"ru": "Мягкий щелочной металл, бурно реагирует с водой.",
+"en": "A soft alkali metal that reacts violently with water."
+}
+},
+{
+"z": 12,
+"symbol": "Mg",
+"name": {
+"kk": "Магний",
+"ru": "Магний",
+"en": "Magnesium"
+},
+"mass": "24.305",
+"mass_number_only": false,
+"period": 3,
+"group": 2,
+"category": "alkaline_earth",
+"config": "[Ne] 3s2",
+"config_predicted": false,
+"uses": {
+"kk": "жеңіл қорытпалар; отшашу; медицина",
+"ru": "лёгкие сплавы; фейерверки; медицина",
+"en": "light alloys; fireworks; medicine"
+},
+"description": {
+"kk": "Ақ жалынмен жанатын жеңіл металл; хлорофилл құрамында.",
+"ru": "Лёгкий металл, горит ярким белым пламенем; входит в хлорофилл.",
+"en": "A light metal that burns with a bright white flame; in chlorophyll."
+}
+},
+{
+"z": 13,
+"symbol": "Al",
+"name": {
+"kk": "Алюминий",
+"ru": "Алюминий",
+"en": "Aluminium"
+},
+"mass": "26.982",
+"mass_number_only": false,
+"period": 3,
+"group": 13,
+"category": "post_transition",
+"config": "[Ne] 3s2 3p1",
+"config_predicted": false,
+"uses": {
+"kk": "ұшақтар; банкілер мен фольга; электр желілері",
+"ru": "самолёты; банки и фольга; линии электропередачи",
+"en": "aircraft; cans and foil; power lines"
+},
+"description": {
+"kk": "Жер қыртысындағы ең көп таралған металл.",
+"ru": "Самый распространённый металл в земной коре.",
+"en": "The most abundant metal in the Earth's crust."
+}
+},
+{
+"z": 14,
+"symbol": "Si",
+"name": {
+"kk": "Кремний",
+"ru": "Кремний",
+"en": "Silicon"
+},
+"mass": "28.085",
+"mass_number_only": false,
+"period": 3,
+"group": 14,
+"category": "metalloid",
+"config": "[Ne] 3s2 3p2",
+"config_predicted": false,
+"uses": {
+"kk": "микросхемалар; күн батареялары; шыны мен бетон",
+"ru": "микросхемы; солнечные батареи; стекло и бетон",
+"en": "computer chips; solar cells; glass and concrete"
+},
+"description": {
+"kk": "Жартылай өткізгіш металлоид; жер қыртысында екінші орында.",
+"ru": "Металлоид-полупроводник; второй по распространённости элемент коры.",
+"en": "A semiconductor metalloid; the second most abundant element in the crust."
+}
+},
+{
+"z": 15,
+"symbol": "P",
+"name": {
+"kk": "Фосфор",
+"ru": "Фосфор",
+"en": "Phosphorus"
+},
+"mass": "30.974",
+"mass_number_only": false,
+"period": 3,
+"group": 15,
+"category": "nonmetal",
+"config": "[Ne] 3s2 3p3",
+"config_predicted": false,
+"uses": {
+"kk": "тыңайтқыштар; сіріңке; жуғыш заттар",
+"ru": "удобрения; спички; моющие средства",
+"en": "fertilisers; matches; detergents"
+},
+"description": {
+"kk": "Ақ және қызыл түрлері бар; ДНҚ мен сүйекке маңызды.",
+"ru": "Существует в белой и красной формах; важен для ДНК и костей.",
+"en": "Exists as white and red forms; vital in DNA and bones."
+}
+},
+{
+"z": 16,
+"symbol": "S",
+"name": {
+"kk": "Күкірт",
+"ru": "Сера",
+"en": "Sulfur"
+},
+"mass": "32.06",
+"mass_number_only": false,
+"period": 3,
+"group": 16,
+"category": "nonmetal",
+"config": "[Ne] 3s2 3p4",
+"config_predicted": false,
+"uses": {
+"kk": "күкірт қышқылы; резеңкені вулкандау; фунгицидтер",
+"ru": "серная кислота; вулканизация резины; фунгициды",
+"en": "sulfuric acid; rubber vulcanisation; fungicides"
+},
+"description": {
+"kk": "Жанартаулар маңында кездесетін сары бейметалл.",
+"ru": "Жёлтый неметалл, встречается у вулканов.",
+"en": "A yellow non-metal found near volcanoes."
+}
+},
+{
+"z": 17,
+"symbol": "Cl",
+"name": {
+"kk": "Хлор",
+"ru": "Хлор",
+"en": "Chlorine"
+},
+"mass": "35.45",
+"mass_number_only": false,
+"period": 3,
+"group": 17,
+"category": "halogen",
+"config": "[Ne] 3s2 3p5",
+"config_predicted": false,
+"uses": {
+"kk": "суды зарарсыздандыру; ПВХ; ағартқыштар",
+"ru": "обеззараживание воды; ПВХ; отбеливатели",
+"en": "water disinfection; PVC plastic; bleach"
+},
+"description": {
+"kk": "Улы сарғыш-жасыл галоген газ.",
+"ru": "Ядовитый жёлто-зелёный газ-галоген.",
+"en": "A toxic yellow-green halogen gas."
+}
+},
+{
+"z": 18,
+"symbol": "Ar",
+"name": {
+"kk": "Аргон",
+"ru": "Аргон",
+"en": "Argon"
+},
+"mass": "39.95",
+"mass_number_only": false,
+"period": 3,
+"group": 18,
+"category": "noble_gas",
+"config": "[Ne] 3s2 3p6",
+"config_predicted": false,
+"uses": {
+"kk": "дәнекерлеуде қорғаныш газ; қыздыру шамдары; шыны пакеттер",
+"ru": "защитный газ при сварке; лампы накаливания; стеклопакеты",
+"en": "welding shield gas; light bulbs; double glazing"
+},
+"description": {
+"kk": "Ауадағы ең көп асыл газ (шамамен 0,9%).",
+"ru": "Самый распространённый благородный газ в воздухе (около 0,9%).",
+"en": "The most common noble gas in air (about 0.9%)."
+}
+},
+{
+"z": 19,
+"symbol": "K",
+"name": {
+"kk": "Калий",
+"ru": "Калий",
+"en": "Potassium"
+},
+"mass": "39.098",
+"mass_number_only": false,
+"period": 4,
+"group": 1,
+"category": "alkali",
+"config": "[Ar] 4s1",
+"config_predicted": false,
+"uses": {
+"kk": "тыңайтқыштар; сабын; жүйке мен бұлшықет жұмысы",
+"ru": "удобрения; мыло; работа нервов и мышц",
+"en": "fertilisers; soap; nerve and muscle function"
+},
+"description": {
+"kk": "Тірі жасушаларға қажет өте белсенді сілтілік металл.",
+"ru": "Очень активный щелочной металл, необходимый живым клеткам.",
+"en": "A very reactive alkali metal essential for living cells."
+}
+},
+{
+"z": 20,
+"symbol": "Ca",
+"name": {
+"kk": "Кальций",
+"ru": "Кальций",
+"en": "Calcium"
+},
+"mass": "40.078",
+"mass_number_only": false,
+"period": 4,
+"group": 2,
+"category": "alkaline_earth",
+"config": "[Ar] 4s2",
+"config_predicted": false,
+"uses": {
+"kk": "цемент пен әк; сүйек пен тіс; болатты тазарту",
+"ru": "цемент и известь; кости и зубы; очистка стали",
+"en": "cement and lime; bones and teeth; steel refining"
+},
+"description": {
+"kk": "Сілтілік жер металы; сүйектің негізгі минералы.",
+"ru": "Щёлочноземельный металл; главный минерал костей.",
+"en": "An alkaline earth metal; the main mineral in bones."
+}
+},
+{
+"z": 21,
+"symbol": "Sc",
+"name": {
+"kk": "Скандий",
+"ru": "Скандий",
+"en": "Scandium"
+},
+"mass": "44.956",
+"mass_number_only": false,
+"period": 4,
+"group": 3,
+"category": "transition",
+"config": "[Ar] 3d1 4s2",
+"config_predicted": false,
+"uses": {
+"kk": "алюминий-скандий қорытпалары; стадион шамдары",
+"ru": "алюминиево-скандиевые сплавы; стадионные лампы",
+"en": "aluminium-scandium alloys; stadium lamps"
+},
+"description": {
+"kk": "Жеңіл, сирек кездесетін ауыспалы металл.",
+"ru": "Лёгкий редкий переходный металл.",
+"en": "A light, rare transition metal."
+}
+},
+{
+"z": 22,
+"symbol": "Ti",
+"name": {
+"kk": "Титан",
+"ru": "Титан",
+"en": "Titanium"
+},
+"mass": "47.867",
+"mass_number_only": false,
+"period": 4,
+"group": 4,
+"category": "transition",
+"config": "[Ar] 3d2 4s2",
+"config_predicted": false,
+"uses": {
+"kk": "ұшақтар мен импланттар; ақ бояу (TiO₂)",
+"ru": "самолёты и импланты; белая краска (TiO₂)",
+"en": "aircraft and implants; white paint (TiO₂)"
+},
+"description": {
+"kk": "Берік, жеңіл, коррозияға төзімді металл.",
+"ru": "Прочный, лёгкий и коррозионностойкий металл.",
+"en": "Strong, light and corrosion-resistant metal."
+}
+},
+{
+"z": 23,
+"symbol": "V",
+"name": {
+"kk": "Ванадий",
+"ru": "Ванадий",
+"en": "Vanadium"
+},
+"mass": "50.942",
+"mass_number_only": false,
+"period": 4,
+"group": 5,
+"category": "transition",
+"config": "[Ar] 3d3 4s2",
+"config_predicted": false,
+"uses": {
+"kk": "аспап болаты; күкірт қышқылы катализаторлары; ағынды батареялар",
+"ru": "инструментальная сталь; катализаторы серной кислоты; проточные батареи",
+"en": "tool steel; catalysts for sulfuric acid; flow batteries"
+},
+"description": {
+"kk": "Болатты беріктендіретін қатты металл; Қазақстанда кен орындары бар.",
+"ru": "Твёрдый металл, упрочняет сталь; есть месторождения в Казахстане.",
+"en": "A hard metal that strengthens steel; Kazakhstan has deposits."
+}
+},
+{
+"z": 24,
+"symbol": "Cr",
+"name": {
+"kk": "Хром",
+"ru": "Хром",
+"en": "Chromium"
+},
+"mass": "51.996",
+"mass_number_only": false,
+"period": 4,
+"group": 6,
+"category": "transition",
+"config": "[Ar] 3d5 4s1",
+"config_predicted": false,
+"uses": {
+"kk": "тот баспайтын болат; хромдау; пигменттер",
+"ru": "нержавеющая сталь; хромирование; пигменты",
+"en": "stainless steel; chrome plating; pigments"
+},
+"description": {
+"kk": "Қатты жылтыр металл; Қазақстан – хромиттің ірі өндірушісі.",
+"ru": "Твёрдый блестящий металл; Казахстан — крупный производитель хромита.",
+"en": "A hard shiny metal; Kazakhstan is a major chromite producer."
+}
+},
+{
+"z": 25,
+"symbol": "Mn",
+"name": {
+"kk": "Марганец",
+"ru": "Марганец",
+"en": "Manganese"
+},
+"mass": "54.938",
+"mass_number_only": false,
+"period": 4,
+"group": 7,
+"category": "transition",
+"config": "[Ar] 3d5 4s2",
+"config_predicted": false,
+"uses": {
+"kk": "болат өндірісі; батареялар; тыңайтқыштар",
+"ru": "производство стали; батарейки; удобрения",
+"en": "steel making; batteries; fertilisers"
+},
+"description": {
+"kk": "Болат пен ферменттерге маңызды морт металл.",
+"ru": "Хрупкий металл, важен для стали и ферментов.",
+"en": "A brittle metal essential for steel and for enzymes."
+}
+},
+{
+"z": 26,
+"symbol": "Fe",
+"name": {
+"kk": "Темір",
+"ru": "Железо",
+"en": "Iron"
+},
+"mass": "55.845",
+"mass_number_only": false,
+"period": 4,
+"group": 8,
+"category": "transition",
+"config": "[Ar] 3d6 4s2",
+"config_predicted": false,
+"uses": {
+"kk": "болат; құрылыс; машина жасау",
+"ru": "сталь; строительство; машиностроение",
+"en": "steel; construction; machinery"
+},
+"description": {
+"kk": "Ең көп қолданылатын металл; гемоглобинде оттек тасиды.",
+"ru": "Самый используемый металл; переносит кислород в гемоглобине.",
+"en": "The most used metal; carries oxygen in haemoglobin."
+}
+},
+{
+"z": 27,
+"symbol": "Co",
+"name": {
+"kk": "Кобальт",
+"ru": "Кобальт",
+"en": "Cobalt"
+},
+"mass": "58.933",
+"mass_number_only": false,
+"period": 4,
+"group": 9,
+"category": "transition",
+"config": "[Ar] 3d7 4s2",
+"config_predicted": false,
+"uses": {
+"kk": "аккумулятор катодтары; ыстыққа төзімді қорытпалар; көк пигмент",
+"ru": "катоды аккумуляторов; жаропрочные сплавы; синий пигмент",
+"en": "battery cathodes; superalloys; blue pigment"
+},
+"description": {
+"kk": "Қатты магнитті металл; B12 дәрумені құрамында.",
+"ru": "Твёрдый магнитный металл; входит в витамин B12.",
+"en": "A hard magnetic metal; part of vitamin B12."
+}
+},
+{
+"z": 28,
+"symbol": "Ni",
+"name": {
+"kk": "Никель",
+"ru": "Никель",
+"en": "Nickel"
+},
+"mass": "58.693",
+"mass_number_only": false,
+"period": 4,
+"group": 10,
+"category": "transition",
+"config": "[Ar] 3d8 4s2",
+"config_predicted": false,
+"uses": {
+"kk": "тот баспайтын болат; тиындар; аккумуляторлар",
+"ru": "нержавеющая сталь; монеты; аккумуляторы",
+"en": "stainless steel; coins; batteries"
+},
+"description": {
+"kk": "Коррозияға төзімді магнитті металл.",
+"ru": "Коррозионностойкий магнитный металл.",
+"en": "A corrosion-resistant magnetic metal."
+}
+},
+{
+"z": 29,
+"symbol": "Cu",
+"name": {
+"kk": "Мыс",
+"ru": "Медь",
+"en": "Copper"
+},
+"mass": "63.546",
+"mass_number_only": false,
+"period": 4,
+"group": 11,
+"category": "transition",
+"config": "[Ar] 3d10 4s1",
+"config_predicted": false,
+"uses": {
+"kk": "электр сымдары; су құбырлары; қола мен жез",
+"ru": "электропроводка; водопровод; бронза и латунь",
+"en": "electrical wiring; plumbing; bronze and brass"
+},
+"description": {
+"kk": "Өте жақсы өткізгіш; Қазақстанда көп өндіріледі.",
+"ru": "Отличный проводник; в Казахстане добывается в больших объёмах.",
+"en": "An excellent conductor; Kazakhstan mines large amounts."
+}
+},
+{
+"z": 30,
+"symbol": "Zn",
+"name": {
+"kk": "Мырыш",
+"ru": "Цинк",
+"en": "Zinc"
+},
+"mass": "65.38",
+"mass_number_only": false,
+"period": 4,
+"group": 12,
+"category": "transition",
+"config": "[Ar] 3d10 4s2",
+"config_predicted": false,
+"uses": {
+"kk": "болатты мырыштау; жез; батареялар",
+"ru": "оцинковка стали; латунь; батарейки",
+"en": "galvanising steel; brass; batteries"
+},
+"description": {
+"kk": "Болатты таттан қорғайтын көкшіл металл.",
+"ru": "Голубоватый металл, защищает сталь от ржавчины.",
+"en": "A bluish metal that protects steel from rust."
+}
+},
+{
+"z": 31,
+"symbol": "Ga",
+"name": {
+"kk": "Галлий",
+"ru": "Галлий",
+"en": "Gallium"
+},
+"mass": "69.723",
+"mass_number_only": false,
+"period": 4,
+"group": 13,
+"category": "post_transition",
+"config": "[Ar] 3d10 4s2 4p1",
+"config_predicted": false,
+"uses": {
+"kk": "жарықдиодтар; жартылай өткізгіштер (GaAs); термометрлер",
+"ru": "светодиоды; полупроводники (GaAs); термометры",
+"en": "LEDs; semiconductors (GaAs); thermometers"
+},
+"description": {
+"kk": "Алақанда еритін металл (шамамен 30 °C).",
+"ru": "Металл, плавящийся в руке (около 30 °C).",
+"en": "A metal that melts in the hand (about 30 °C)."
+}
+},
+{
+"z": 32,
+"symbol": "Ge",
+"name": {
+"kk": "Германий",
+"ru": "Германий",
+"en": "Germanium"
+},
+"mass": "72.630",
+"mass_number_only": false,
+"period": 4,
+"group": 14,
+"category": "metalloid",
+"config": "[Ar] 3d10 4s2 4p2",
+"config_predicted": false,
+"uses": {
+"kk": "оптикалық талшық; ИҚ линзалар; транзисторлар",
+"ru": "оптоволокно; ИК-линзы; транзисторы",
+"en": "fibre optics; infrared lenses; transistors"
+},
+"description": {
+"kk": "Менделеев алдын ала болжаған жартылай өткізгіш металлоид.",
+"ru": "Металлоид-полупроводник, предсказанный Менделеевым.",
+"en": "A metalloid semiconductor predicted by Mendeleev."
+}
+},
+{
+"z": 33,
+"symbol": "As",
+"name": {
+"kk": "Күшән",
+"ru": "Мышьяк",
+"en": "Arsenic"
+},
+"mass": "74.922",
+"mass_number_only": false,
+"period": 4,
+"group": 15,
+"category": "metalloid",
+"config": "[Ar] 3d10 4s2 4p3",
+"config_predicted": false,
+"uses": {
+"kk": "жартылай өткізгіштер (GaAs); ағашты консервілеу",
+"ru": "полупроводники (GaAs); консерванты древесины",
+"en": "semiconductors (GaAs); wood preservatives"
+},
+"description": {
+"kk": "Улы металлоид.",
+"ru": "Ядовитый металлоид.",
+"en": "A poisonous metalloid."
+}
+},
+{
+"z": 34,
+"symbol": "Se",
+"name": {
+"kk": "Селен",
+"ru": "Селен",
+"en": "Selenium"
+},
+"mass": "78.971",
+"mass_number_only": false,
+"period": 4,
+"group": 16,
+"category": "nonmetal",
+"config": "[Ar] 3d10 4s2 4p4",
+"config_predicted": false,
+"uses": {
+"kk": "шыны бояу; электроника; тағамдық қоспалар",
+"ru": "окраска стекла; электроника; пищевые добавки",
+"en": "glass colouring; electronics; dietary supplement"
+},
+"description": {
+"kk": "Жарықта өткізгіштігі артатын бейметалл.",
+"ru": "Неметалл, проводимость которого растёт на свету.",
+"en": "A non-metal whose conductivity rises with light."
+}
+},
+{
+"z": 35,
+"symbol": "Br",
+"name": {
+"kk": "Бром",
+"ru": "Бром",
+"en": "Bromine"
+},
+"mass": "79.904",
+"mass_number_only": false,
+"period": 4,
+"group": 17,
+"category": "halogen",
+"config": "[Ar] 3d10 4s2 4p5",
+"config_predicted": false,
+"uses": {
+"kk": "жануды тежегіштер; суды тазарту; дәрілер",
+"ru": "антипирены; очистка воды; лекарства",
+"en": "flame retardants; water treatment; medicines"
+},
+"description": {
+"kk": "Бөлме температурасында сұйық жалғыз бейметалл.",
+"ru": "Единственный неметалл, жидкий при комнатной температуре.",
+"en": "The only non-metal liquid at room temperature."
+}
+},
+{
+"z": 36,
+"symbol": "Kr",
+"name": {
+"kk": "Криптон",
+"ru": "Криптон",
+"en": "Krypton"
+},
+"mass": "83.798",
+"mass_number_only": false,
+"period": 4,
+"group": 18,
+"category": "noble_gas",
+"config": "[Ar] 3d10 4s2 4p6",
+"config_predicted": false,
+"uses": {
+"kk": "энергия үнемдейтін шамдар; фотожарқыл; лазерлер",
+"ru": "энергосберегающие лампы; фотовспышки; лазеры",
+"en": "energy-saving lamps; photography flashes; lasers"
+},
+"description": {
+"kk": "Сирек кездесетін ауыр асыл газ.",
+"ru": "Редкий тяжёлый благородный газ.",
+"en": "A rare, heavy noble gas."
+}
+},
+{
+"z": 37,
+"symbol": "Rb",
+"name": {
+"kk": "Рубидий",
+"ru": "Рубидий",
+"en": "Rubidium"
+},
+"mass": "85.468",
+"mass_number_only": false,
+"period": 5,
+"group": 1,
+"category": "alkali",
+"config": "[Kr] 5s1",
+"config_predicted": false,
+"uses": {
+"kk": "атомдық сағаттар; фотоэлементтер; зерттеулер",
+"ru": "атомные часы; фотоэлементы; исследования",
+"en": "atomic clocks; photocells; research"
+},
+"description": {
+"kk": "Өте белсенді жұмсақ сілтілік металл.",
+"ru": "Очень активный мягкий щелочной металл.",
+"en": "A very reactive, soft alkali metal."
+}
+},
+{
+"z": 38,
+"symbol": "Sr",
+"name": {
+"kk": "Стронций",
+"ru": "Стронций",
+"en": "Strontium"
+},
+"mass": "87.62",
+"mass_number_only": false,
+"period": 5,
+"group": 2,
+"category": "alkaline_earth",
+"config": "[Kr] 5s2",
+"config_predicted": false,
+"uses": {
+"kk": "қызыл отшашу; феррит магниттер",
+"ru": "красные фейерверки; ферритовые магниты",
+"en": "red fireworks; ferrite magnets"
+},
+"description": {
+"kk": "Жалынды қызылға бояйтын сілтілік жер металы.",
+"ru": "Щёлочноземельный металл, окрашивает пламя в красный.",
+"en": "An alkaline earth metal giving a red flame colour."
+}
+},
+{
+"z": 39,
+"symbol": "Y",
+"name": {
+"kk": "Иттрий",
+"ru": "Иттрий",
+"en": "Yttrium"
+},
+"mass": "88.906",
+"mass_number_only": false,
+"period": 5,
+"group": 3,
+"category": "transition",
+"config": "[Kr] 4d1 5s2",
+"config_predicted": false,
+"uses": {
+"kk": "жарықдиод пен экран люминофорлары; лазерлер; асқын өткізгіштер",
+"ru": "люминофоры светодиодов и экранов; лазеры; сверхпроводники",
+"en": "LED and screen phosphors; lasers; superconductors"
+},
+"description": {
+"kk": "Сирек жер элементтерімен бірге кездесетін күміс түсті металл.",
+"ru": "Серебристый переходный металл, встречается с редкоземельными.",
+"en": "A silvery transition metal found with rare earths."
+}
+},
+{
+"z": 40,
+"symbol": "Zr",
+"name": {
+"kk": "Цирконий",
+"ru": "Цирконий",
+"en": "Zirconium"
+},
+"mass": "91.224",
+"mass_number_only": false,
+"period": 5,
+"group": 4,
+"category": "transition",
+"config": "[Kr] 4d2 5s2",
+"config_predicted": false,
+"uses": {
+"kk": "ядролық отын қабықтары; керамика; жасанды асыл тастар",
+"ru": "оболочки ядерного топлива; керамика; искусственные камни",
+"en": "nuclear fuel cladding; ceramics; artificial gems"
+},
+"description": {
+"kk": "Нейтрондарды өткізетін, коррозияға төзімді металл.",
+"ru": "Коррозионностойкий металл, пропускающий нейтроны.",
+"en": "A corrosion-resistant metal transparent to neutrons."
+}
+},
+{
+"z": 41,
+"symbol": "Nb",
+"name": {
+"kk": "Ниобий",
+"ru": "Ниобий",
+"en": "Niobium"
+},
+"mass": "92.906",
+"mass_number_only": false,
+"period": 5,
+"group": 5,
+"category": "transition",
+"config": "[Kr] 4d4 5s1",
+"config_predicted": false,
+"uses": {
+"kk": "асқын өткізгіш магниттер; аса берік болат",
+"ru": "сверхпроводящие магниты; высокопрочная сталь",
+"en": "superconducting magnets; high-strength steel"
+},
+"description": {
+"kk": "Асқын өткізгіштерде қолданылатын жұмсақ металл.",
+"ru": "Мягкий металл, применяемый в сверхпроводниках.",
+"en": "A soft metal used in superconductors."
+}
+},
+{
+"z": 42,
+"symbol": "Mo",
+"name": {
+"kk": "Молибден",
+"ru": "Молибден",
+"en": "Molybdenum"
+},
+"mass": "95.95",
+"mass_number_only": false,
+"period": 5,
+"group": 6,
+"category": "transition",
+"config": "[Kr] 4d5 5s1",
+"config_predicted": false,
+"uses": {
+"kk": "аса берік болат; катализаторлар; қыздыру элементтері",
+"ru": "высокопрочная сталь; катализаторы; нагревательные элементы",
+"en": "high-strength steel; catalysts; heating elements"
+},
+"description": {
+"kk": "Балқу температурасы өте жоғары металл.",
+"ru": "Металл с очень высокой температурой плавления.",
+"en": "A metal with a very high melting point."
+}
+},
+{
+"z": 43,
+"symbol": "Tc",
+"name": {
+"kk": "Технеций",
+"ru": "Технеций",
+"en": "Technetium"
+},
+"mass": "98",
+"mass_number_only": true,
+"period": 5,
+"group": 7,
+"category": "transition",
+"config": "[Kr] 4d5 5s2",
+"config_predicted": false,
+"uses": {
+"kk": "медициналық диагностика (Tc-99m)",
+"ru": "медицинская диагностика (Tc-99m)",
+"en": "medical imaging (Tc-99m)"
+},
+"description": {
+"kk": "Тұрақты изотоптары жоқ ең жеңіл элемент.",
+"ru": "Самый лёгкий элемент без стабильных изотопов.",
+"en": "The lightest element with no stable isotopes."
+}
+},
+{
+"z": 44,
+"symbol": "Ru",
+"name": {
+"kk": "Рутений",
+"ru": "Рутений",
+"en": "Ruthenium"
+},
+"mass": "101.07",
+"mass_number_only": false,
+"period": 5,
+"group": 8,
+"category": "transition",
+"config": "[Kr] 4d7 5s1",
+"config_predicted": false,
+"uses": {
+"kk": "қатқыл диск жабындары; электр түйіспелері; катализаторлар",
+"ru": "покрытия жёстких дисков; электроконтакты; катализаторы",
+"en": "hard-disk coatings; electrical contacts; catalysts"
+},
+"description": {
+"kk": "Платина тобының қатты металы.",
+"ru": "Твёрдый металл платиновой группы.",
+"en": "A hard platinum-group metal."
+}
+},
+{
+"z": 45,
+"symbol": "Rh",
+"name": {
+"kk": "Родий",
+"ru": "Родий",
+"en": "Rhodium"
+},
+"mass": "102.91",
+"mass_number_only": false,
+"period": 5,
+"group": 9,
+"category": "transition",
+"config": "[Kr] 4d8 5s1",
+"config_predicted": false,
+"uses": {
+"kk": "автомобиль катализаторлары; айналар; әшекей жабыны",
+"ru": "автомобильные катализаторы; зеркала; покрытие украшений",
+"en": "car catalytic converters; mirrors; jewellery plating"
+},
+"description": {
+"kk": "Ең сирек әрі ең қымбат металдардың бірі.",
+"ru": "Один из самых редких и дорогих металлов.",
+"en": "One of the rarest and most expensive metals."
+}
+},
+{
+"z": 46,
+"symbol": "Pd",
+"name": {
+"kk": "Палладий",
+"ru": "Палладий",
+"en": "Palladium"
+},
+"mass": "106.42",
+"mass_number_only": false,
+"period": 5,
+"group": 10,
+"category": "transition",
+"config": "[Kr] 4d10",
+"config_predicted": false,
+"uses": {
+"kk": "автокатализаторлар; электроника; стоматология",
+"ru": "автокатализаторы; электроника; стоматология",
+"en": "catalytic converters; electronics; dentistry"
+},
+"description": {
+"kk": "Сутекті сіңіретін платина тобының металы.",
+"ru": "Металл платиновой группы, поглощает водород.",
+"en": "A platinum-group metal that absorbs hydrogen."
+}
+},
+{
+"z": 47,
+"symbol": "Ag",
+"name": {
+"kk": "Күміс",
+"ru": "Серебро",
+"en": "Silver"
+},
+"mass": "107.87",
+"mass_number_only": false,
+"period": 5,
+"group": 11,
+"category": "transition",
+"config": "[Kr] 4d10 5s1",
+"config_predicted": false,
+"uses": {
+"kk": "әшекейлер мен тиындар; электроника; айналар",
+"ru": "украшения и монеты; электроника; зеркала",
+"en": "jewellery and coins; electronics; mirrors"
+},
+"description": {
+"kk": "Электр мен жылуды ең жақсы өткізетін металл.",
+"ru": "Лучший проводник электричества и тепла.",
+"en": "The best conductor of electricity and heat."
+}
+},
+{
+"z": 48,
+"symbol": "Cd",
+"name": {
+"kk": "Кадмий",
+"ru": "Кадмий",
+"en": "Cadmium"
+},
+"mass": "112.41",
+"mass_number_only": false,
+"period": 5,
+"group": 12,
+"category": "transition",
+"config": "[Kr] 4d10 5s2",
+"config_predicted": false,
+"uses": {
+"kk": "Ni-Cd аккумуляторлары; пигменттер; күн элементтері",
+"ru": "Ni-Cd аккумуляторы; пигменты; солнечные элементы",
+"en": "Ni-Cd batteries; pigments; solar cells"
+},
+"description": {
+"kk": "Жұмсақ, улы металл.",
+"ru": "Мягкий токсичный металл.",
+"en": "A soft, toxic metal."
+}
+},
+{
+"z": 49,
+"symbol": "In",
+"name": {
+"kk": "Индий",
+"ru": "Индий",
+"en": "Indium"
+},
+"mass": "114.82",
+"mass_number_only": false,
+"period": 5,
+"group": 13,
+"category": "post_transition",
+"config": "[Kr] 4d10 5s2 5p1",
+"config_predicted": false,
+"uses": {
+"kk": "сенсорлы экрандар (ITO); дәнекерлер; жартылай өткізгіштер",
+"ru": "сенсорные экраны (ITO); припои; полупроводники",
+"en": "touchscreens (ITO); solders; semiconductors"
+},
+"description": {
+"kk": "Пышақпен кесілетін өте жұмсақ металл.",
+"ru": "Очень мягкий металл, режется ножом.",
+"en": "A very soft metal that can be cut with a knife."
+}
+},
+{
+"z": 50,
+"symbol": "Sn",
+"name": {
+"kk": "Қалайы",
+"ru": "Олово",
+"en": "Tin"
+},
+"mass": "118.71",
+"mass_number_only": false,
+"period": 5,
+"group": 14,
+"category": "post_transition",
+"config": "[Kr] 4d10 5s2 5p2",
+"config_predicted": false,
+"uses": {
+"kk": "дәнекер; консерві банкілері; қола",
+"ru": "припой; консервные банки; бронза",
+"en": "solder; tin cans; bronze"
+},
+"description": {
+"kk": "Ежелден белгілі жұмсақ металл.",
+"ru": "Мягкий металл, известный с древности.",
+"en": "A soft metal known since antiquity."
+}
+},
+{
+"z": 51,
+"symbol": "Sb",
+"name": {
+"kk": "Сүрме",
+"ru": "Сурьма",
+"en": "Antimony"
+},
+"mass": "121.76",
+"mass_number_only": false,
+"period": 5,
+"group": 15,
+"category": "metalloid",
+"config": "[Kr] 4d10 5s2 5p3",
+"config_predicted": false,
+"uses": {
+"kk": "жануды тежегіштер; қорғасын аккумуляторлары; қорытпалар",
+"ru": "антипирены; свинцовые аккумуляторы; сплавы",
+"en": "flame retardants; lead-acid batteries; alloys"
+},
+"description": {
+"kk": "Морт металлоид.",
+"ru": "Хрупкий металлоид.",
+"en": "A brittle metalloid."
+}
+},
+{
+"z": 52,
+"symbol": "Te",
+"name": {
+"kk": "Теллур",
+"ru": "Теллур",
+"en": "Tellurium"
+},
+"mass": "127.60",
+"mass_number_only": false,
+"period": 5,
+"group": 16,
+"category": "metalloid",
+"config": "[Kr] 4d10 5s2 5p4",
+"config_predicted": false,
+"uses": {
+"kk": "күн панельдері (CdTe); термоэлектрика; қорытпалар",
+"ru": "солнечные панели (CdTe); термоэлектрика; сплавы",
+"en": "solar panels (CdTe); thermoelectric devices; alloys"
+},
+"description": {
+"kk": "Сирек, морт металлоид.",
+"ru": "Редкий хрупкий металлоид.",
+"en": "A rare, brittle metalloid."
+}
+},
+{
+"z": 53,
+"symbol": "I",
+"name": {
+"kk": "Йод",
+"ru": "Иод",
+"en": "Iodine"
+},
+"mass": "126.90",
+"mass_number_only": false,
+"period": 5,
+"group": 17,
+"category": "halogen",
+"config": "[Kr] 4d10 5s2 5p5",
+"config_predicted": false,
+"uses": {
+"kk": "антисептиктер; йодталған тұз; рентгенконтраст",
+"ru": "антисептики; йодированная соль; рентгеноконтраст",
+"en": "antiseptics; iodised salt; X-ray contrast"
+},
+"description": {
+"kk": "Күлгін буға айналатын қара қатты галоген; қалқанша безге қажет.",
+"ru": "Тёмный твёрдый галоген, возгоняется в фиолетовый пар; нужен щитовидной железе.",
+"en": "A dark solid halogen that sublimes to violet vapour; needed by the thyroid."
+}
+},
+{
+"z": 54,
+"symbol": "Xe",
+"name": {
+"kk": "Ксенон",
+"ru": "Ксенон",
+"en": "Xenon"
+},
+"mass": "131.29",
+"mass_number_only": false,
+"period": 5,
+"group": 18,
+"category": "noble_gas",
+"config": "[Kr] 4d10 5s2 5p6",
+"config_predicted": false,
+"uses": {
+"kk": "автомобиль шамдары; иондық қозғалтқыштар; анестезия",
+"ru": "автомобильные фары; ионные двигатели; анестезия",
+"en": "car headlights; ion thrusters; anaesthesia"
+},
+"description": {
+"kk": "Қосылыстар түзе алатын ауыр асыл газ.",
+"ru": "Тяжёлый благородный газ, способный образовывать соединения.",
+"en": "A heavy noble gas that can form compounds."
+}
+},
+{
+"z": 55,
+"symbol": "Cs",
+"name": {
+"kk": "Цезий",
+"ru": "Цезий",
+"en": "Caesium"
+},
+"mass": "132.91",
+"mass_number_only": false,
+"period": 6,
+"group": 1,
+"category": "alkali",
+"config": "[Xe] 6s1",
+"config_predicted": false,
+"uses": {
+"kk": "атомдық сағаттар (секунд анықтамасы); бұрғылау ерітінділері",
+"ru": "атомные часы (определение секунды); буровые растворы",
+"en": "atomic clocks (define the second); drilling fluids"
+},
+"description": {
+"kk": "Тұрақты сілтілік металдардың ең белсендісі.",
+"ru": "Самый активный из стабильных щелочных металлов.",
+"en": "The most reactive alkali metal that is stable."
+}
+},
+{
+"z": 56,
+"symbol": "Ba",
+"name": {
+"kk": "Барий",
+"ru": "Барий",
+"en": "Barium"
+},
+"mass": "137.33",
+"mass_number_only": false,
+"period": 6,
+"group": 2,
+"category": "alkaline_earth",
+"config": "[Xe] 6s2",
+"config_predicted": false,
+"uses": {
+"kk": "рентгенконтраст (BaSO₄); жасыл отшашу; бұрғылау ерітінділері",
+"ru": "рентгеноконтраст (BaSO₄); зелёные фейерверки; буровые растворы",
+"en": "X-ray contrast (BaSO₄); green fireworks; drilling mud"
+},
+"description": {
+"kk": "Жалынды жасылға бояйтын сілтілік жер металы.",
+"ru": "Щёлочноземельный металл, окрашивает пламя в зелёный.",
+"en": "An alkaline earth metal giving a green flame."
+}
+},
+{
+"z": 57,
+"symbol": "La",
+"name": {
+"kk": "Лантан",
+"ru": "Лантан",
+"en": "Lanthanum"
+},
+"mass": "138.91",
+"mass_number_only": false,
+"period": 6,
+"group": 3,
+"category": "lanthanide",
+"config": "[Xe] 5d1 6s2",
+"config_predicted": false,
+"uses": {
+"kk": "камера объективтері; гибрид көлік аккумуляторлары; катализаторлар",
+"ru": "объективы камер; аккумуляторы гибридов; катализаторы",
+"en": "camera lenses; hybrid-car batteries; catalysts"
+},
+"description": {
+"kk": "Қатарға атау берген алғашқы лантаноид.",
+"ru": "Первый лантаноид, давший название ряду.",
+"en": "The first lanthanide, giving the series its name."
+}
+},
+{
+"z": 58,
+"symbol": "Ce",
+"name": {
+"kk": "Церий",
+"ru": "Церий",
+"en": "Cerium"
+},
+"mass": "140.12",
+"mass_number_only": false,
+"period": 6,
+"group": null,
+"category": "lanthanide",
+"config": "[Xe] 4f1 5d1 6s2",
+"config_predicted": false,
+"uses": {
+"kk": "шыны жылтырату; оттық тастары; автокатализаторлар",
+"ru": "полировка стекла; кремни зажигалок; автокатализаторы",
+"en": "glass polishing; lighter flints; catalytic converters"
+},
+"description": {
+"kk": "Ең көп таралған сирек жер элементі.",
+"ru": "Самый распространённый редкоземельный элемент.",
+"en": "The most abundant rare-earth element."
+}
+},
+{
+"z": 59,
+"symbol": "Pr",
+"name": {
+"kk": "Празеодим",
+"ru": "Празеодим",
+"en": "Praseodymium"
+},
+"mass": "140.91",
+"mass_number_only": false,
+"period": 6,
+"group": null,
+"category": "lanthanide",
+"config": "[Xe] 4f3 6s2",
+"config_predicted": false,
+"uses": {
+"kk": "күшті магниттер; дәнекерлеуші көзілдірігі; ұшақ қозғалтқыштары",
+"ru": "сильные магниты; очки сварщиков; авиадвигатели",
+"en": "strong magnets; welders' goggles; aircraft engines"
+},
+"description": {
+"kk": "Шыныны сарғыш-жасылға бояйтын жұмсақ лантаноид.",
+"ru": "Мягкий лантаноид, окрашивает стекло в жёлто-зелёный.",
+"en": "A soft lanthanide that colours glass yellow-green."
+}
+},
+{
+"z": 60,
+"symbol": "Nd",
+"name": {
+"kk": "Неодим",
+"ru": "Неодим",
+"en": "Neodymium"
+},
+"mass": "144.24",
+"mass_number_only": false,
+"period": 6,
+"group": null,
+"category": "lanthanide",
+"config": "[Xe] 4f4 6s2",
+"config_predicted": false,
+"uses": {
+"kk": "қозғалтқыш пен құлаққаптағы NdFeB магниттері; лазерлер",
+"ru": "магниты NdFeB в моторах и наушниках; лазеры",
+"en": "NdFeB magnets in motors and headphones; lasers"
+},
+"description": {
+"kk": "Ең күшті тұрақты магниттерде қолданылады.",
+"ru": "Используется в самых сильных постоянных магнитах.",
+"en": "Used in the strongest permanent magnets."
+}
+},
+{
+"z": 61,
+"symbol": "Pm",
+"name": {
+"kk": "Прометий",
+"ru": "Прометий",
+"en": "Promethium"
+},
+"mass": "145",
+"mass_number_only": true,
+"period": 6,
+"group": null,
+"category": "lanthanide",
+"config": "[Xe] 4f5 6s2",
+"config_predicted": false,
+"uses": {
+"kk": "ядролық батареялар; жарқырайтын бояулар",
+"ru": "ядерные батарейки; светящиеся краски",
+"en": "nuclear batteries; luminous paint"
+},
+"description": {
+"kk": "Тұрақты изотоптары жоқ радиоактивті лантаноид.",
+"ru": "Радиоактивный лантаноид без стабильных изотопов.",
+"en": "A radioactive lanthanide with no stable isotopes."
+}
+},
+{
+"z": 62,
+"symbol": "Sm",
+"name": {
+"kk": "Самарий",
+"ru": "Самарий",
+"en": "Samarium"
+},
+"mass": "150.36",
+"mass_number_only": false,
+"period": 6,
+"group": null,
+"category": "lanthanide",
+"config": "[Xe] 4f6 6s2",
+"config_predicted": false,
+"uses": {
+"kk": "самарий-кобальт магниттері; ісікті емдеу",
+"ru": "самарий-кобальтовые магниты; лечение рака",
+"en": "samarium-cobalt magnets; cancer treatment"
+},
+"description": {
+"kk": "Ыстыққа төзімді магниттерге арналған лантаноид.",
+"ru": "Лантаноид для термостойких магнитов.",
+"en": "A lanthanide used in heat-resistant magnets."
+}
+},
+{
+"z": 63,
+"symbol": "Eu",
+"name": {
+"kk": "Европий",
+"ru": "Европий",
+"en": "Europium"
+},
+"mass": "151.96",
+"mass_number_only": false,
+"period": 6,
+"group": null,
+"category": "lanthanide",
+"config": "[Xe] 4f7 6s2",
+"config_predicted": false,
+"uses": {
+"kk": "экрандағы қызыл люминофорлар; банкноттарды қорғау",
+"ru": "красные люминофоры экранов; защита банкнот",
+"en": "red phosphors in screens; anti-forgery marks on banknotes"
+},
+"description": {
+"kk": "Ең белсенді лантаноид.",
+"ru": "Самый активный лантаноид.",
+"en": "The most reactive lanthanide."
+}
+},
+{
+"z": 64,
+"symbol": "Gd",
+"name": {
+"kk": "Гадолиний",
+"ru": "Гадолиний",
+"en": "Gadolinium"
+},
+"mass": "157.25",
+"mass_number_only": false,
+"period": 6,
+"group": null,
+"category": "lanthanide",
+"config": "[Xe] 4f7 5d1 6s2",
+"config_predicted": false,
+"uses": {
+"kk": "МРТ контраст заттары; нейтроннан қорғау",
+"ru": "контраст для МРТ; защита от нейтронов",
+"en": "MRI contrast agents; neutron shielding"
+},
+"description": {
+"kk": "Бөлме температурасына жақын жерде магнитті лантаноид.",
+"ru": "Лантаноид, магнитный около комнатной температуры.",
+"en": "A lanthanide that is magnetic near room temperature."
+}
+},
+{
+"z": 65,
+"symbol": "Tb",
+"name": {
+"kk": "Тербий",
+"ru": "Тербий",
+"en": "Terbium"
+},
+"mass": "158.93",
+"mass_number_only": false,
+"period": 6,
+"group": null,
+"category": "lanthanide",
+"config": "[Xe] 4f9 6s2",
+"config_predicted": false,
+"uses": {
+"kk": "жасыл люминофорлар; магнитострикциялық қорытпалар",
+"ru": "зелёные люминофоры; магнитострикционные сплавы",
+"en": "green phosphors; magnetostrictive alloys"
+},
+"description": {
+"kk": "Жасыл флуоресценция беретін жұмсақ лантаноид.",
+"ru": "Мягкий лантаноид с зелёной флуоресценцией.",
+"en": "A soft lanthanide giving green fluorescence."
+}
+},
+{
+"z": 66,
+"symbol": "Dy",
+"name": {
+"kk": "Диспрозий",
+"ru": "Диспрозий",
+"en": "Dysprosium"
+},
+"mass": "162.50",
+"mass_number_only": false,
+"period": 6,
+"group": null,
+"category": "lanthanide",
+"config": "[Xe] 4f10 6s2",
+"config_predicted": false,
+"uses": {
+"kk": "электр қозғалтқыш магниттері; реактор басқару өзектері",
+"ru": "магниты электромоторов; управляющие стержни реакторов",
+"en": "magnets for electric motors; nuclear control rods"
+},
+"description": {
+"kk": "Қызған магниттің күшін сақтайтын лантаноид.",
+"ru": "Лантаноид, сохраняющий силу магнитов при нагреве.",
+"en": "A lanthanide that keeps magnets strong when hot."
+}
+},
+{
+"z": 67,
+"symbol": "Ho",
+"name": {
+"kk": "Гольмий",
+"ru": "Гольмий",
+"en": "Holmium"
+},
+"mass": "164.93",
+"mass_number_only": false,
+"period": 6,
+"group": null,
+"category": "lanthanide",
+"config": "[Xe] 4f11 6s2",
+"config_predicted": false,
+"uses": {
+"kk": "медициналық лазерлер; магнит полюстері",
+"ru": "медицинские лазеры; полюсные наконечники магнитов",
+"en": "medical lasers; magnet pole pieces"
+},
+"description": {
+"kk": "Магниттік моменті ең үлкен элемент.",
+"ru": "Элемент с наибольшим магнитным моментом.",
+"en": "The element with the highest magnetic moment."
+}
+},
+{
+"z": 68,
+"symbol": "Er",
+"name": {
+"kk": "Эрбий",
+"ru": "Эрбий",
+"en": "Erbium"
+},
+"mass": "167.26",
+"mass_number_only": false,
+"period": 6,
+"group": null,
+"category": "lanthanide",
+"config": "[Xe] 4f12 6s2",
+"config_predicted": false,
+"uses": {
+"kk": "оптикалық талшық күшейткіштері; қызғылт шыны; лазерлер",
+"ru": "усилители оптоволокна; розовое стекло; лазеры",
+"en": "fibre-optic amplifiers; pink glass; lasers"
+},
+"description": {
+"kk": "Интернет кабельдеріндегі жарықты күшейтетін лантаноид.",
+"ru": "Лантаноид, усиливающий свет в интернет-кабелях.",
+"en": "A lanthanide that amplifies light in internet cables."
+}
+},
+{
+"z": 69,
+"symbol": "Tm",
+"name": {
+"kk": "Тулий",
+"ru": "Тулий",
+"en": "Thulium"
+},
+"mass": "168.93",
+"mass_number_only": false,
+"period": 6,
+"group": null,
+"category": "lanthanide",
+"config": "[Xe] 4f13 6s2",
+"config_predicted": false,
+"uses": {
+"kk": "тасымалы рентген көздері; лазерлер",
+"ru": "портативные рентгеновские источники; лазеры",
+"en": "portable X-ray sources; lasers"
+},
+"description": {
+"kk": "Ең сирек лантаноидтардың бірі.",
+"ru": "Один из самых редких лантаноидов.",
+"en": "One of the rarest lanthanides."
+}
+},
+{
+"z": 70,
+"symbol": "Yb",
+"name": {
+"kk": "Иттербий",
+"ru": "Иттербий",
+"en": "Ytterbium"
+},
+"mass": "173.05",
+"mass_number_only": false,
+"period": 6,
+"group": null,
+"category": "lanthanide",
+"config": "[Xe] 4f14 6s2",
+"config_predicted": false,
+"uses": {
+"kk": "атомдық сағаттар; талшықты лазерлер; тот баспайтын болат",
+"ru": "атомные часы; волоконные лазеры; нержавеющая сталь",
+"en": "atomic clocks; fibre lasers; stainless steel"
+},
+"description": {
+"kk": "Иттербю ауылының атымен аталған жұмсақ лантаноид.",
+"ru": "Мягкий лантаноид, назван в честь деревни Иттербю.",
+"en": "A soft lanthanide named after the village Ytterby."
+}
+},
+{
+"z": 71,
+"symbol": "Lu",
+"name": {
+"kk": "Лютеций",
+"ru": "Лютеций",
+"en": "Lutetium"
+},
+"mass": "174.97",
+"mass_number_only": false,
+"period": 6,
+"group": null,
+"category": "lanthanide",
+"config": "[Xe] 4f14 5d1 6s2",
+"config_predicted": false,
+"uses": {
+"kk": "ПЭТ детекторлары; ісікті емдеу",
+"ru": "детекторы ПЭТ; терапия рака",
+"en": "PET scanner detectors; cancer therapy"
+},
+"description": {
+"kk": "Соңғы әрі ең тығыз лантаноид.",
+"ru": "Последний и самый плотный лантаноид.",
+"en": "The last and densest lanthanide."
+}
+},
+{
+"z": 72,
+"symbol": "Hf",
+"name": {
+"kk": "Гафний",
+"ru": "Гафний",
+"en": "Hafnium"
+},
+"mass": "178.49",
+"mass_number_only": false,
+"period": 6,
+"group": 4,
+"category": "transition",
+"config": "[Xe] 4f14 5d2 6s2",
+"config_predicted": false,
+"uses": {
+"kk": "реактор басқару өзектері; микросхема бекітпелері; ыстыққа төзімді қорытпалар",
+"ru": "управляющие стержни реакторов; затворы микросхем; жаропрочные сплавы",
+"en": "nuclear control rods; microchip gates; superalloys"
+},
+"description": {
+"kk": "Нейтрондарды күшті жұтатын металл.",
+"ru": "Металл, сильно поглощающий нейтроны.",
+"en": "A metal that strongly absorbs neutrons."
+}
+},
+{
+"z": 73,
+"symbol": "Ta",
+"name": {
+"kk": "Тантал",
+"ru": "Тантал",
+"en": "Tantalum"
+},
+"mass": "180.95",
+"mass_number_only": false,
+"period": 6,
+"group": 5,
+"category": "transition",
+"config": "[Xe] 4f14 5d3 6s2",
+"config_predicted": false,
+"uses": {
+"kk": "телефондағы конденсаторлар; хирургиялық импланттар",
+"ru": "конденсаторы в телефонах; хирургические импланты",
+"en": "capacitors in phones; surgical implants"
+},
+"description": {
+"kk": "Коррозияға өте төзімді тығыз металл.",
+"ru": "Очень коррозионностойкий плотный металл.",
+"en": "A very corrosion-resistant, dense metal."
+}
+},
+{
+"z": 74,
+"symbol": "W",
+"name": {
+"kk": "Вольфрам",
+"ru": "Вольфрам",
+"en": "Tungsten"
+},
+"mass": "183.84",
+"mass_number_only": false,
+"period": 6,
+"group": 6,
+"category": "transition",
+"config": "[Xe] 4f14 5d4 6s2",
+"config_predicted": false,
+"uses": {
+"kk": "шам қылдары; кесу құралдары (WC); ауыр қорытпалар",
+"ru": "нити ламп; режущий инструмент (WC); тяжёлые сплавы",
+"en": "lamp filaments; cutting tools (WC); heavy alloys"
+},
+"description": {
+"kk": "Балқу температурасы ең жоғары металл (3422 °C).",
+"ru": "Металл с самой высокой температурой плавления (3422 °C).",
+"en": "The metal with the highest melting point (3422 °C)."
+}
+},
+{
+"z": 75,
+"symbol": "Re",
+"name": {
+"kk": "Рений",
+"ru": "Рений",
+"en": "Rhenium"
+},
+"mass": "186.21",
+"mass_number_only": false,
+"period": 6,
+"group": 7,
+"category": "transition",
+"config": "[Xe] 4f14 5d5 6s2",
+"config_predicted": false,
+"uses": {
+"kk": "реактивті қозғалтқыш қорытпалары; катализаторлар",
+"ru": "жаропрочные сплавы для реактивных двигателей; катализаторы",
+"en": "jet-engine superalloys; catalysts"
+},
+"description": {
+"kk": "Жер қыртысындағы ең сирек элементтердің бірі.",
+"ru": "Один из самых редких элементов земной коры.",
+"en": "One of the rarest elements in the Earth's crust."
+}
+},
+{
+"z": 76,
+"symbol": "Os",
+"name": {
+"kk": "Осмий",
+"ru": "Осмий",
+"en": "Osmium"
+},
+"mass": "190.23",
+"mass_number_only": false,
+"period": 6,
+"group": 8,
+"category": "transition",
+"config": "[Xe] 4f14 5d6 6s2",
+"config_predicted": false,
+"uses": {
+"kk": "қаламұш ұштары; электр түйіспелері",
+"ru": "кончики перьевых ручек; электроконтакты",
+"en": "fountain-pen tips; electrical contacts"
+},
+"description": {
+"kk": "Табиғатта кездесетін ең тығыз элемент.",
+"ru": "Самый плотный природный элемент.",
+"en": "The densest naturally occurring element."
+}
+},
+{
+"z": 77,
+"symbol": "Ir",
+"name": {
+"kk": "Иридий",
+"ru": "Иридий",
+"en": "Iridium"
+},
+"mass": "192.22",
+"mass_number_only": false,
+"period": 6,
+"group": 9,
+"category": "transition",
+"config": "[Xe] 4f14 5d7 6s2",
+"config_predicted": false,
+"uses": {
+"kk": "оталдыру білтелері; тигельдер; килограмм эталонының қорытпасы",
+"ru": "свечи зажигания; тигли; сплав эталона килограмма",
+"en": "spark plugs; crucibles; standard kilogram alloy"
+},
+"description": {
+"kk": "Коррозияға ең төзімді металл.",
+"ru": "Самый коррозионностойкий металл.",
+"en": "The most corrosion-resistant metal."
+}
+},
+{
+"z": 78,
+"symbol": "Pt",
+"name": {
+"kk": "Платина",
+"ru": "Платина",
+"en": "Platinum"
+},
+"mass": "195.08",
+"mass_number_only": false,
+"period": 6,
+"group": 10,
+"category": "transition",
+"config": "[Xe] 4f14 5d9 6s1",
+"config_predicted": false,
+"uses": {
+"kk": "автокатализаторлар; әшекейлер; ісікке қарсы дәрілер",
+"ru": "автокатализаторы; украшения; противоопухолевые препараты",
+"en": "catalytic converters; jewellery; anticancer drugs"
+},
+"description": {
+"kk": "Асыл, белсенділігі төмен металл және тамаша катализатор.",
+"ru": "Драгоценный инертный металл и отличный катализатор.",
+"en": "A precious, unreactive metal and an excellent catalyst."
+}
+},
+{
+"z": 79,
+"symbol": "Au",
+"name": {
+"kk": "Алтын",
+"ru": "Золото",
+"en": "Gold"
+},
+"mass": "196.97",
+"mass_number_only": false,
+"period": 6,
+"group": 11,
+"category": "transition",
+"config": "[Xe] 4f14 5d10 6s1",
+"config_predicted": false,
+"uses": {
+"kk": "әшекейлер; электроника түйіспелері; стоматология; қорлар",
+"ru": "украшения; контакты в электронике; стоматология; резервы",
+"en": "jewellery; electronics contacts; dentistry; reserves"
+},
+"description": {
+"kk": "Ешқашан күңгірттенбейтін асыл металл.",
+"ru": "Драгоценный металл, который не тускнеет.",
+"en": "A precious metal that never tarnishes."
+}
+},
+{
+"z": 80,
+"symbol": "Hg",
+"name": {
+"kk": "Сынап",
+"ru": "Ртуть",
+"en": "Mercury"
+},
+"mass": "200.59",
+"mass_number_only": false,
+"period": 6,
+"group": 12,
+"category": "transition",
+"config": "[Xe] 4f14 5d10 6s2",
+"config_predicted": false,
+"uses": {
+"kk": "ескі термометрлер; люминесцентті шамдар; амальгама",
+"ru": "старые термометры; люминесцентные лампы; амальгама",
+"en": "old thermometers; fluorescent lamps; dental amalgam"
+},
+"description": {
+"kk": "Бөлме температурасында сұйық жалғыз металл; улы.",
+"ru": "Единственный металл, жидкий при комнатной температуре; ядовит.",
+"en": "The only metal liquid at room temperature; toxic."
+}
+},
+{
+"z": 81,
+"symbol": "Tl",
+"name": {
+"kk": "Таллий",
+"ru": "Таллий",
+"en": "Thallium"
+},
+"mass": "204.38",
+"mass_number_only": false,
+"period": 6,
+"group": 13,
+"category": "post_transition",
+"config": "[Xe] 4f14 5d10 6s2 6p1",
+"config_predicted": false,
+"uses": {
+"kk": "ИҚ оптика; жүректі зерттеу (Tl-201)",
+"ru": "ИК-оптика; исследование сердца (Tl-201)",
+"en": "infrared optics; heart imaging (Tl-201)"
+},
+"description": {
+"kk": "Жұмсақ, өте улы металл.",
+"ru": "Мягкий, очень ядовитый металл.",
+"en": "A soft, highly toxic metal."
+}
+},
+{
+"z": 82,
+"symbol": "Pb",
+"name": {
+"kk": "Қорғасын",
+"ru": "Свинец",
+"en": "Lead"
+},
+"mass": "207.2",
+"mass_number_only": false,
+"period": 6,
+"group": 14,
+"category": "post_transition",
+"config": "[Xe] 4f14 5d10 6s2 6p2",
+"config_predicted": false,
+"uses": {
+"kk": "автомобиль аккумуляторлары; сәулеленуден қорғау; жүктер",
+"ru": "автомобильные аккумуляторы; защита от излучения; грузы",
+"en": "car batteries; radiation shielding; weights"
+},
+"description": {
+"kk": "Тығыз, жұмсақ, улы металл.",
+"ru": "Плотный мягкий токсичный металл.",
+"en": "A dense, soft, toxic metal."
+}
+},
+{
+"z": 83,
+"symbol": "Bi",
+"name": {
+"kk": "Висмут",
+"ru": "Висмут",
+"en": "Bismuth"
+},
+"mass": "208.98",
+"mass_number_only": false,
+"period": 6,
+"group": 15,
+"category": "post_transition",
+"config": "[Xe] 4f14 5d10 6s2 6p3",
+"config_predicted": false,
+"uses": {
+"kk": "асқазан дәрілері; қорғасынсыз дәнекерлер; косметика",
+"ru": "лекарства для желудка; бессвинцовые припои; косметика",
+"en": "stomach medicines; lead-free solders; cosmetics"
+},
+"description": {
+"kk": "Кемпірқосақ түсті кристалды, уыттылығы төмен ауыр металл.",
+"ru": "Тяжёлый малотоксичный металл с радужными кристаллами.",
+"en": "A heavy metal with low toxicity and rainbow-coloured crystals."
+}
+},
+{
+"z": 84,
+"symbol": "Po",
+"name": {
+"kk": "Полоний",
+"ru": "Полоний",
+"en": "Polonium"
+},
+"mass": "209",
+"mass_number_only": true,
+"period": 6,
+"group": 16,
+"category": "post_transition",
+"config": "[Xe] 4f14 5d10 6s2 6p4",
+"config_predicted": false,
+"uses": {
+"kk": "антистатикалық щеткалар; ғарыштағы жылу көздері",
+"ru": "антистатические щётки; источники тепла в космосе",
+"en": "antistatic brushes; space heat sources"
+},
+"description": {
+"kk": "Мария Кюри ашқан, қатты радиоактивті сирек элемент.",
+"ru": "Редкий сильно радиоактивный элемент, открыт Марией Кюри.",
+"en": "A rare, intensely radioactive element discovered by Marie Curie."
+}
+},
+{
+"z": 85,
+"symbol": "At",
+"name": {
+"kk": "Астат",
+"ru": "Астат",
+"en": "Astatine"
+},
+"mass": "210",
+"mass_number_only": true,
+"period": 6,
+"group": 17,
+"category": "halogen",
+"config": "[Xe] 4f14 5d10 6s2 6p5",
+"config_predicted": false,
+"uses": {
+"kk": "ісікті нысаналы емдеуге арналған зерттеулер",
+"ru": "исследования в таргетной терапии рака",
+"en": "research in targeted cancer therapy"
+},
+"description": {
+"kk": "Табиғаттағы ең сирек галоген; радиоактивті.",
+"ru": "Самый редкий природный галоген; радиоактивен.",
+"en": "The rarest naturally occurring halogen; radioactive."
+}
+},
+{
+"z": 86,
+"symbol": "Rn",
+"name": {
+"kk": "Радон",
+"ru": "Радон",
+"en": "Radon"
+},
+"mass": "222",
+"mass_number_only": true,
+"period": 6,
+"group": 18,
+"category": "noble_gas",
+"config": "[Xe] 4f14 5d10 6s2 6p6",
+"config_predicted": false,
+"uses": {
+"kk": "бұрынғы радиотерапия; жерсілкіністі зерттеу",
+"ru": "радиотерапия в прошлом; исследования землетрясений",
+"en": "radiotherapy in the past; earthquake research"
+},
+"description": {
+"kk": "Жертөлелерде жиналатын радиоактивті асыл газ.",
+"ru": "Радиоактивный благородный газ, скапливается в подвалах.",
+"en": "A radioactive noble gas that can collect in basements."
+}
+},
+{
+"z": 87,
+"symbol": "Fr",
+"name": {
+"kk": "Франций",
+"ru": "Франций",
+"en": "Francium"
+},
+"mass": "223",
+"mass_number_only": true,
+"period": 7,
+"group": 1,
+"category": "alkali",
+"config": "[Rn] 7s1",
+"config_predicted": false,
+"uses": {
+"kk": "тек ғылыми зерттеулер",
+"ru": "только научные исследования",
+"en": "scientific research only"
+},
+"description": {
+"kk": "Өте сирек, радиоактивті сілтілік металл.",
+"ru": "Крайне редкий радиоактивный щелочной металл.",
+"en": "An extremely rare, radioactive alkali metal."
+}
+},
+{
+"z": 88,
+"symbol": "Ra",
+"name": {
+"kk": "Радий",
+"ru": "Радий",
+"en": "Radium"
+},
+"mass": "226",
+"mass_number_only": true,
+"period": 7,
+"group": 2,
+"category": "alkaline_earth",
+"config": "[Rn] 7s2",
+"config_predicted": false,
+"uses": {
+"kk": "ісікті сәулемен емдеу (Ra-223); бұрын жарқырайтын циферблаттар",
+"ru": "лучевая терапия рака (Ra-223); ранее светящиеся циферблаты",
+"en": "cancer radiotherapy (Ra-223); formerly luminous dials"
+},
+"description": {
+"kk": "Кюри ерлі-зайыптылары ашқан радиоактивті сілтілік жер металы.",
+"ru": "Радиоактивный щёлочноземельный металл, открыт супругами Кюри.",
+"en": "A radioactive alkaline earth metal discovered by the Curies."
+}
+},
+{
+"z": 89,
+"symbol": "Ac",
+"name": {
+"kk": "Актиний",
+"ru": "Актиний",
+"en": "Actinium"
+},
+"mass": "227",
+"mass_number_only": true,
+"period": 7,
+"group": 3,
+"category": "actinide",
+"config": "[Rn] 6d1 7s2",
+"config_predicted": false,
+"uses": {
+"kk": "ісікті нысаналы емдеу (Ac-225); нейтрон көздері",
+"ru": "таргетная терапия рака (Ac-225); источники нейтронов",
+"en": "targeted cancer therapy (Ac-225); neutron sources"
+},
+"description": {
+"kk": "Қараңғыда көгілдір жарқырайтын алғашқы актиноид.",
+"ru": "Первый актиноид; светится в темноте голубым.",
+"en": "The first actinide; glows blue in the dark."
+}
+},
+{
+"z": 90,
+"symbol": "Th",
+"name": {
+"kk": "Торий",
+"ru": "Торий",
+"en": "Thorium"
+},
+"mass": "232.04",
+"mass_number_only": false,
+"period": 7,
+"group": null,
+"category": "actinide",
+"config": "[Rn] 6d2 7s2",
+"config_predicted": false,
+"uses": {
+"kk": "болашақ ядролық отын; қыздыру торлары; дәнекерлеу электродтары",
+"ru": "возможное ядерное топливо; калильные сетки; сварочные электроды",
+"en": "possible nuclear fuel; gas mantles; welding electrodes"
+},
+"description": {
+"kk": "Қалайыдан көп таралған әлсіз радиоактивті актиноид.",
+"ru": "Слабо радиоактивный актиноид, распространён больше олова.",
+"en": "A weakly radioactive actinide more common than tin."
+}
+},
+{
+"z": 91,
+"symbol": "Pa",
+"name": {
+"kk": "Протактиний",
+"ru": "Протактиний",
+"en": "Protactinium"
+},
+"mass": "231.04",
+"mass_number_only": false,
+"period": 7,
+"group": null,
+"category": "actinide",
+"config": "[Rn] 5f2 6d1 7s2",
+"config_predicted": false,
+"uses": {
+"kk": "ғылыми зерттеулер; теңіз шөгінділерін мерзімдеу",
+"ru": "научные исследования; датирование морских осадков",
+"en": "scientific research; dating ocean sediments"
+},
+"description": {
+"kk": "Сирек, улы, радиоактивті актиноид.",
+"ru": "Редкий токсичный радиоактивный актиноид.",
+"en": "A rare, toxic, radioactive actinide."
+}
+},
+{
+"z": 92,
+"symbol": "U",
+"name": {
+"kk": "Уран",
+"ru": "Уран",
+"en": "Uranium"
+},
+"mass": "238.03",
+"mass_number_only": false,
+"period": 7,
+"group": null,
+"category": "actinide",
+"config": "[Rn] 5f3 6d1 7s2",
+"config_predicted": false,
+"uses": {
+"kk": "АЭС отыны; кеме кильдері (сарқылған уран)",
+"ru": "топливо АЭС; кили судов (обеднённый уран)",
+"en": "nuclear power fuel; ship keels (depleted U)"
+},
+"description": {
+"kk": "Радиоактивті актиноид; Қазақстан – әлемдегі ең ірі өндіруші.",
+"ru": "Радиоактивный актиноид; Казахстан — крупнейший в мире производитель.",
+"en": "A radioactive actinide; Kazakhstan is the world's largest producer."
+}
+},
+{
+"z": 93,
+"symbol": "Np",
+"name": {
+"kk": "Нептуний",
+"ru": "Нептуний",
+"en": "Neptunium"
+},
+"mass": "237",
+"mass_number_only": true,
+"period": 7,
+"group": null,
+"category": "actinide",
+"config": "[Rn] 5f4 6d1 7s2",
+"config_predicted": false,
+"uses": {
+"kk": "нейтрон детекторлары; плутоний-238 алу",
+"ru": "детекторы нейтронов; получение плутония-238",
+"en": "neutron detectors; source for plutonium-238"
+},
+"description": {
+"kk": "1940 жылы алынған алғашқы трансуран элемент.",
+"ru": "Первый трансурановый элемент, получен в 1940 году.",
+"en": "The first transuranium element, made in 1940."
+}
+},
+{
+"z": 94,
+"symbol": "Pu",
+"name": {
+"kk": "Плутоний",
+"ru": "Плутоний",
+"en": "Plutonium"
+},
+"mass": "244",
+"mass_number_only": true,
+"period": 7,
+"group": null,
+"category": "actinide",
+"config": "[Rn] 5f6 7s2",
+"config_predicted": false,
+"uses": {
+"kk": "ядролық реакторлар мен қару; ғарыш батареялары (Pu-238)",
+"ru": "ядерные реакторы и оружие; космические батареи (Pu-238)",
+"en": "nuclear reactors and weapons; space batteries (Pu-238)"
+},
+"description": {
+"kk": "Ядролық отын ретінде қолданылатын радиоактивті актиноид.",
+"ru": "Радиоактивный актиноид, ядерное топливо.",
+"en": "A radioactive actinide used as nuclear fuel."
+}
+},
+{
+"z": 95,
+"symbol": "Am",
+"name": {
+"kk": "Америций",
+"ru": "Америций",
+"en": "Americium"
+},
+"mass": "243",
+"mass_number_only": true,
+"period": 7,
+"group": null,
+"category": "actinide",
+"config": "[Rn] 5f7 7s2",
+"config_predicted": false,
+"uses": {
+"kk": "тұрмыстық түтін датчиктері (Am-241)",
+"ru": "бытовые датчики дыма (Am-241)",
+"en": "household smoke detectors (Am-241)"
+},
+"description": {
+"kk": "Түтін датчиктерінде кездесетін синтетикалық актиноид.",
+"ru": "Синтетический актиноид из датчиков дыма.",
+"en": "A synthetic actinide found in smoke alarms."
+}
+},
+{
+"z": 96,
+"symbol": "Cm",
+"name": {
+"kk": "Кюрий",
+"ru": "Кюрий",
+"en": "Curium"
+},
+"mass": "247",
+"mass_number_only": true,
+"period": 7,
+"group": null,
+"category": "actinide",
+"config": "[Rn] 5f7 6d1 7s2",
+"config_predicted": false,
+"uses": {
+"kk": "ғарыш зондтарын қоректендіру; марсоходтардағы альфа көздер",
+"ru": "питание космических зондов; альфа-источники марсоходов",
+"en": "power for space probes; alpha sources in Mars rovers"
+},
+"description": {
+"kk": "Мария мен Пьер Кюри құрметіне аталған синтетикалық актиноид.",
+"ru": "Синтетический актиноид, назван в честь Марии и Пьера Кюри.",
+"en": "A synthetic actinide named after Marie and Pierre Curie."
+}
+},
+{
+"z": 97,
+"symbol": "Bk",
+"name": {
+"kk": "Берклий",
+"ru": "Берклий",
+"en": "Berkelium"
+},
+"mass": "247",
+"mass_number_only": true,
+"period": 7,
+"group": null,
+"category": "actinide",
+"config": "[Rn] 5f9 7s2",
+"config_predicted": false,
+"uses": {
+"kk": "ауыр элементтерді синтездеу; зерттеулер",
+"ru": "синтез более тяжёлых элементов; исследования",
+"en": "making heavier elements; research"
+},
+"description": {
+"kk": "1949 жылы Берклиде алынған синтетикалық актиноид.",
+"ru": "Синтетический актиноид, получен в Беркли в 1949 году.",
+"en": "A synthetic actinide made in Berkeley in 1949."
+}
+},
+{
+"z": 98,
+"symbol": "Cf",
+"name": {
+"kk": "Калифорний",
+"ru": "Калифорний",
+"en": "Californium"
+},
+"mass": "251",
+"mass_number_only": true,
+"period": 7,
+"group": null,
+"category": "actinide",
+"config": "[Rn] 5f10 7s2",
+"config_predicted": false,
+"uses": {
+"kk": "реакторды іске қосу мен кенді талдауға арналған нейтрон көздері",
+"ru": "источники нейтронов для запуска реакторов и анализа руд",
+"en": "neutron sources for reactor start-up and ore analysis"
+},
+"description": {
+"kk": "Нейтрондарды күшті шығаратын синтетикалық актиноид.",
+"ru": "Синтетический актиноид — мощный источник нейтронов.",
+"en": "A synthetic actinide that is a strong neutron emitter."
+}
+},
+{
+"z": 99,
+"symbol": "Es",
+"name": {
+"kk": "Эйнштейний",
+"ru": "Эйнштейний",
+"en": "Einsteinium"
+},
+"mass": "252",
+"mass_number_only": true,
+"period": 7,
+"group": null,
+"category": "actinide",
+"config": "[Rn] 5f11 7s2",
+"config_predicted": false,
+"uses": {
+"kk": "тек ғылыми зерттеулер",
+"ru": "только научные исследования",
+"en": "scientific research only"
+},
+"description": {
+"kk": "Алғашқы сутегі бомбасын сынаудың (1952) қалдықтарынан табылған.",
+"ru": "Обнаружен в продуктах первого испытания водородной бомбы (1952).",
+"en": "Found in the debris of the first hydrogen-bomb test (1952)."
+}
+},
+{
+"z": 100,
+"symbol": "Fm",
+"name": {
+"kk": "Фермий",
+"ru": "Фермий",
+"en": "Fermium"
+},
+"mass": "257",
+"mass_number_only": true,
+"period": 7,
+"group": null,
+"category": "actinide",
+"config": "[Rn] 5f12 7s2",
+"config_predicted": false,
+"uses": {
+"kk": "тек ғылыми зерттеулер",
+"ru": "только научные исследования",
+"en": "scientific research only"
+},
+"description": {
+"kk": "Энрико Ферми құрметіне аталған синтетикалық актиноид.",
+"ru": "Синтетический актиноид, назван в честь Энрико Ферми.",
+"en": "A synthetic actinide named after Enrico Fermi."
+}
+},
+{
+"z": 101,
+"symbol": "Md",
+"name": {
+"kk": "Менделевий",
+"ru": "Менделевий",
+"en": "Mendelevium"
+},
+"mass": "258",
+"mass_number_only": true,
+"period": 7,
+"group": null,
+"category": "actinide",
+"config": "[Rn] 5f13 7s2",
+"config_predicted": false,
+"uses": {
+"kk": "тек ғылыми зерттеулер",
+"ru": "только научные исследования",
+"en": "scientific research only"
+},
+"description": {
+"kk": "Периодтық кестені жасаған Д. И. Менделеев құрметіне аталған.",
+"ru": "Назван в честь Д. И. Менделеева, создателя периодической таблицы.",
+"en": "Named after Dmitri Mendeleev, creator of the periodic table."
+}
+},
+{
+"z": 102,
+"symbol": "No",
+"name": {
+"kk": "Нобелий",
+"ru": "Нобелий",
+"en": "Nobelium"
+},
+"mass": "259",
+"mass_number_only": true,
+"period": 7,
+"group": null,
+"category": "actinide",
+"config": "[Rn] 5f14 7s2",
+"config_predicted": false,
+"uses": {
+"kk": "тек ғылыми зерттеулер",
+"ru": "только научные исследования",
+"en": "scientific research only"
+},
+"description": {
+"kk": "Альфред Нобель құрметіне аталған синтетикалық актиноид.",
+"ru": "Синтетический актиноид, назван в честь Альфреда Нобеля.",
+"en": "A synthetic actinide named after Alfred Nobel."
+}
+},
+{
+"z": 103,
+"symbol": "Lr",
+"name": {
+"kk": "Лоуренсий",
+"ru": "Лоуренсий",
+"en": "Lawrencium"
+},
+"mass": "266",
+"mass_number_only": true,
+"period": 7,
+"group": null,
+"category": "actinide",
+"config": "[Rn] 5f14 7s2 7p1",
+"config_predicted": false,
+"uses": {
+"kk": "тек ғылыми зерттеулер",
+"ru": "только научные исследования",
+"en": "scientific research only"
+},
+"description": {
+"kk": "Эрнест Лоуренс құрметіне аталған соңғы актиноид.",
+"ru": "Последний актиноид, назван в честь Эрнеста Лоуренса.",
+"en": "The last actinide, named after Ernest Lawrence."
+}
+},
+{
+"z": 104,
+"symbol": "Rf",
+"name": {
+"kk": "Резерфордий",
+"ru": "Резерфордий",
+"en": "Rutherfordium"
+},
+"mass": "267",
+"mass_number_only": true,
+"period": 7,
+"group": 4,
+"category": "transition",
+"config": "[Rn] 5f14 6d2 7s2",
+"config_predicted": true,
+"uses": {
+"kk": "тек ғылыми зерттеулер",
+"ru": "только научные исследования",
+"en": "scientific research only"
+},
+"description": {
+"kk": "1960 жылдары Дубна мен Берклиде алғаш алынған синтетикалық элемент.",
+"ru": "Синтетический элемент, впервые получен в Дубне и Беркли в 1960-х.",
+"en": "A synthetic element first made in Dubna and Berkeley in the 1960s."
+}
+},
+{
+"z": 105,
+"symbol": "Db",
+"name": {
+"kk": "Дубний",
+"ru": "Дубний",
+"en": "Dubnium"
+},
+"mass": "268",
+"mass_number_only": true,
+"period": 7,
+"group": 5,
+"category": "transition",
+"config": "[Rn] 5f14 6d3 7s2",
+"config_predicted": true,
+"uses": {
+"kk": "тек ғылыми зерттеулер",
+"ru": "только научные исследования",
+"en": "scientific research only"
+},
+"description": {
+"kk": "Дубна қаласының атымен аталған синтетикалық элемент.",
+"ru": "Синтетический элемент, назван в честь Дубны.",
+"en": "A synthetic element named after Dubna, Russia."
+}
+},
+{
+"z": 106,
+"symbol": "Sg",
+"name": {
+"kk": "Сиборгий",
+"ru": "Сиборгий",
+"en": "Seaborgium"
+},
+"mass": "269",
+"mass_number_only": true,
+"period": 7,
+"group": 6,
+"category": "transition",
+"config": "[Rn] 5f14 6d4 7s2",
+"config_predicted": true,
+"uses": {
+"kk": "тек ғылыми зерттеулер",
+"ru": "только научные исследования",
+"en": "scientific research only"
+},
+"description": {
+"kk": "Гленн Сиборг құрметіне аталған синтетикалық элемент.",
+"ru": "Синтетический элемент, назван в честь Гленна Сиборга.",
+"en": "A synthetic element named after Glenn Seaborg."
+}
+},
+{
+"z": 107,
+"symbol": "Bh",
+"name": {
+"kk": "Борий",
+"ru": "Борий",
+"en": "Bohrium"
+},
+"mass": "270",
+"mass_number_only": true,
+"period": 7,
+"group": 7,
+"category": "transition",
+"config": "[Rn] 5f14 6d5 7s2",
+"config_predicted": true,
+"uses": {
+"kk": "тек ғылыми зерттеулер",
+"ru": "только научные исследования",
+"en": "scientific research only"
+},
+"description": {
+"kk": "Нильс Бор құрметіне аталған синтетикалық элемент.",
+"ru": "Синтетический элемент, назван в честь Нильса Бора.",
+"en": "A synthetic element named after Niels Bohr."
+}
+},
+{
+"z": 108,
+"symbol": "Hs",
+"name": {
+"kk": "Хассий",
+"ru": "Хассий",
+"en": "Hassium"
+},
+"mass": "269",
+"mass_number_only": true,
+"period": 7,
+"group": 8,
+"category": "transition",
+"config": "[Rn] 5f14 6d6 7s2",
+"config_predicted": true,
+"uses": {
+"kk": "тек ғылыми зерттеулер",
+"ru": "только научные исследования",
+"en": "scientific research only"
+},
+"description": {
+"kk": "Германиядағы Гессен жерінің атымен аталған синтетикалық элемент.",
+"ru": "Синтетический элемент, назван в честь земли Гессен.",
+"en": "A synthetic element named after the German state of Hesse."
+}
+},
+{
+"z": 109,
+"symbol": "Mt",
+"name": {
+"kk": "Мейтнерий",
+"ru": "Мейтнерий",
+"en": "Meitnerium"
+},
+"mass": "278",
+"mass_number_only": true,
+"period": 7,
+"group": 9,
+"category": "unknown",
+"config": "[Rn] 5f14 6d7 7s2",
+"config_predicted": true,
+"uses": {
+"kk": "тек ғылыми зерттеулер",
+"ru": "только научные исследования",
+"en": "scientific research only"
+},
+"description": {
+"kk": "Физик Лиза Мейтнер құрметіне аталған синтетикалық элемент.",
+"ru": "Синтетический элемент, назван в честь Лизы Мейтнер.",
+"en": "A synthetic element named after physicist Lise Meitner."
+}
+},
+{
+"z": 110,
+"symbol": "Ds",
+"name": {
+"kk": "Дармштадтий",
+"ru": "Дармштадтий",
+"en": "Darmstadtium"
+},
+"mass": "281",
+"mass_number_only": true,
+"period": 7,
+"group": 10,
+"category": "unknown",
+"config": "[Rn] 5f14 6d8 7s2",
+"config_predicted": true,
+"uses": {
+"kk": "тек ғылыми зерттеулер",
+"ru": "только научные исследования",
+"en": "scientific research only"
+},
+"description": {
+"kk": "1994 жылы Дармштадтта алғаш алынған синтетикалық элемент.",
+"ru": "Синтетический элемент, впервые получен в Дармштадте в 1994 году.",
+"en": "A synthetic element first made in Darmstadt in 1994."
+}
+},
+{
+"z": 111,
+"symbol": "Rg",
+"name": {
+"kk": "Рентгений",
+"ru": "Рентгений",
+"en": "Roentgenium"
+},
+"mass": "282",
+"mass_number_only": true,
+"period": 7,
+"group": 11,
+"category": "unknown",
+"config": "[Rn] 5f14 6d9 7s2",
+"config_predicted": true,
+"uses": {
+"kk": "тек ғылыми зерттеулер",
+"ru": "только научные исследования",
+"en": "scientific research only"
+},
+"description": {
+"kk": "Вильгельм Рентген құрметіне аталған синтетикалық элемент.",
+"ru": "Синтетический элемент, назван в честь Вильгельма Рентгена.",
+"en": "A synthetic element named after Wilhelm Röntgen."
+}
+},
+{
+"z": 112,
+"symbol": "Cn",
+"name": {
+"kk": "Коперниций",
+"ru": "Коперниций",
+"en": "Copernicium"
+},
+"mass": "285",
+"mass_number_only": true,
+"period": 7,
+"group": 12,
+"category": "unknown",
+"config": "[Rn] 5f14 6d10 7s2",
+"config_predicted": true,
+"uses": {
+"kk": "тек ғылыми зерттеулер",
+"ru": "только научные исследования",
+"en": "scientific research only"
+},
+"description": {
+"kk": "Николай Коперник құрметіне аталған синтетикалық элемент.",
+"ru": "Синтетический элемент, назван в честь Николая Коперника.",
+"en": "A synthetic element named after Nicolaus Copernicus."
+}
+},
+{
+"z": 113,
+"symbol": "Nh",
+"name": {
+"kk": "Нихоний",
+"ru": "Нихоний",
+"en": "Nihonium"
+},
+"mass": "286",
+"mass_number_only": true,
+"period": 7,
+"group": 13,
+"category": "unknown",
+"config": "[Rn] 5f14 6d10 7s2 7p1",
+"config_predicted": true,
+"uses": {
+"kk": "тек ғылыми зерттеулер",
+"ru": "только научные исследования",
+"en": "scientific research only"
+},
+"description": {
+"kk": "Жапонияда (Нихон) ашылған алғашқы элемент.",
+"ru": "Первый элемент, открытый в Японии (Нихон).",
+"en": "The first element discovered in Japan (Nihon)."
+}
+},
+{
+"z": 114,
+"symbol": "Fl",
+"name": {
+"kk": "Флеровий",
+"ru": "Флеровий",
+"en": "Flerovium"
+},
+"mass": "289",
+"mass_number_only": true,
+"period": 7,
+"group": 14,
+"category": "unknown",
+"config": "[Rn] 5f14 6d10 7s2 7p2",
+"config_predicted": true,
+"uses": {
+"kk": "тек ғылыми зерттеулер",
+"ru": "только научные исследования",
+"en": "scientific research only"
+},
+"description": {
+"kk": "Дубнадағы Флёров зертханасының атымен аталған синтетикалық элемент.",
+"ru": "Синтетический элемент, назван в честь Лаборатории Флёрова в Дубне.",
+"en": "A synthetic element named after the Flerov Laboratory in Dubna."
+}
+},
+{
+"z": 115,
+"symbol": "Mc",
+"name": {
+"kk": "Московий",
+"ru": "Московий",
+"en": "Moscovium"
+},
+"mass": "290",
+"mass_number_only": true,
+"period": 7,
+"group": 15,
+"category": "unknown",
+"config": "[Rn] 5f14 6d10 7s2 7p3",
+"config_predicted": true,
+"uses": {
+"kk": "тек ғылыми зерттеулер",
+"ru": "только научные исследования",
+"en": "scientific research only"
+},
+"description": {
+"kk": "Мәскеу облысының атымен аталған синтетикалық элемент.",
+"ru": "Синтетический элемент, назван в честь Московской области.",
+"en": "A synthetic element named after the Moscow region."
+}
+},
+{
+"z": 116,
+"symbol": "Lv",
+"name": {
+"kk": "Ливерморий",
+"ru": "Ливерморий",
+"en": "Livermorium"
+},
+"mass": "293",
+"mass_number_only": true,
+"period": 7,
+"group": 16,
+"category": "unknown",
+"config": "[Rn] 5f14 6d10 7s2 7p4",
+"config_predicted": true,
+"uses": {
+"kk": "тек ғылыми зерттеулер",
+"ru": "только научные исследования",
+"en": "scientific research only"
+},
+"description": {
+"kk": "Ливермор зертханасының атымен аталған синтетикалық элемент.",
+"ru": "Синтетический элемент, назван в честь Ливерморской лаборатории.",
+"en": "A synthetic element named after the Livermore laboratory."
+}
+},
+{
+"z": 117,
+"symbol": "Ts",
+"name": {
+"kk": "Теннессин",
+"ru": "Теннессин",
+"en": "Tennessine"
+},
+"mass": "294",
+"mass_number_only": true,
+"period": 7,
+"group": 17,
+"category": "unknown",
+"config": "[Rn] 5f14 6d10 7s2 7p5",
+"config_predicted": true,
+"uses": {
+"kk": "тек ғылыми зерттеулер",
+"ru": "только научные исследования",
+"en": "scientific research only"
+},
+"description": {
+"kk": "АҚШ-тағы Теннесси штатының атымен аталған синтетикалық элемент.",
+"ru": "Синтетический элемент, назван в честь штата Теннесси.",
+"en": "A synthetic element named after the US state of Tennessee."
+}
+},
+{
+"z": 118,
+"symbol": "Og",
+"name": {
+"kk": "Оганесон",
+"ru": "Оганесон",
+"en": "Oganesson"
+},
+"mass": "294",
+"mass_number_only": true,
+"period": 7,
+"group": 18,
+"category": "unknown",
+"config": "[Rn] 5f14 6d10 7s2 7p6",
+"config_predicted": true,
+"uses": {
+"kk": "тек ғылыми зерттеулер",
+"ru": "только научные исследования",
+"en": "scientific research only"
+},
+"description": {
+"kk": "Белгілі ең ауыр элемент, Юрий Оганесян құрметіне аталған.",
+"ru": "Самый тяжёлый известный элемент, назван в честь Юрия Оганесяна.",
+"en": "The heaviest known element, named after Yuri Oganessian."
+}
+}
+]

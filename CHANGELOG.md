@@ -5,6 +5,18 @@ must match the `version:` line of `pubspec.yaml` (checked by `tools/version.py c
 Notes may be written per language with `[kk]`, `[ru]` and `[en]` lines; the in-app updater shows
 the section in the user's language.
 
+## [1.2.0] (build 3) - 2026-12-23
+
+[kk]
+- Калькулятор: +, −, ×, ÷, пайыз, жақшалар, ондық бөлшектер, түбір, есептеу тарихы; нөлге бөлу мен қате өрнектер қауіпсіз өңделеді.
+- Интерактивті периодтық кесте: 118 элемент, санаттар бойынша түстер, атауы/таңбасы/нөмірі бойынша іздеу, сүзгілер және әр элемент туралы толық ақпарат (қазақша, орысша, ағылшынша).
+[ru]
+- Калькулятор: +, −, ×, ÷, проценты, скобки, десятичные дроби, корень, история вычислений; деление на ноль и неверные выражения обрабатываются безопасно.
+- Интерактивная периодическая таблица: 118 элементов, цвета по категориям, поиск по названию/символу/номеру, фильтры и подробная карточка элемента (на казахском, русском и английском).
+[en]
+- Calculator: +, −, ×, ÷, percent, brackets, decimals, square root and calculation history; division by zero and invalid expressions are handled safely.
+- Interactive periodic table: all 118 elements, category colours, search by name/symbol/number, filters and a detailed element card (in Kazakh, Russian and English).
+
 ## [1.1.0] (build 2) - 2026-12-11
 
 [kk]

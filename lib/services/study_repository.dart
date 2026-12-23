@@ -298,4 +298,22 @@ class StudyRepository {
     if (list.length > 100) list.removeRange(0, list.length - 100);
     await _save();
   }
+
+  // ---------------- calculator ----------------
+
+  static const calcHistoryLimit = 50;
+
+  /// Calculator history, newest first: {expression, result, at}.
+  List<Map<String, dynamic>> get calcHistory => _list('calc_history');
+
+  Future<void> addCalc(String expression, String result) async {
+    final list = _list('calc_history')..insert(0, {'expression': expression, 'result': result, 'at': _now()});
+    if (list.length > calcHistoryLimit) list.removeRange(calcHistoryLimit, list.length);
+    await _save();
+  }
+
+  Future<void> clearCalcHistory() async {
+    _list('calc_history').clear();
+    await _save();
+  }
 }

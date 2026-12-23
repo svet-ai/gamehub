@@ -58,7 +58,7 @@ void main() {
     await tester.pumpWidget(host(state, const StudyHubScreen()));
     await tester.pump();
     final tools = StudyHubScreen.tools();
-    expect(tools.length, 19); // + adaptive / 50-50 are also practice options, 21 features in total
+    expect(tools.length, 21); // 19 study tools + calculator + periodic table
     for (final tool in tools) {
       final tile = find.byKey(ValueKey('tool_${tool.key}'));
       await tester.scrollUntilVisible(tile, 200, scrollable: find.byType(Scrollable).first);
