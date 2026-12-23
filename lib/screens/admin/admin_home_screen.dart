@@ -27,7 +27,10 @@ class _AdminHomeScreenState extends State<AdminHomeScreen> {
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
-    _future ??= AppScope.read(context).admin?.overview();
+    _future ??= AppScope.read(context).admin?.overview().then((v) {
+      if (mounted) setState(() {}); // online: the request badge uses the freshly downloaded data
+      return v;
+    });
   }
 
   Future<void> _open(Widget page) async {
@@ -162,8 +165,8 @@ class _NavButton extends StatelessWidget {
       );
 }
 
-/// Verified progress per subject: unique Advanced questions available in every language of the
-/// subject, against the target of 3,000.
+/// Progress per subject: unique validated questions (any level) available in every language of
+/// the subject, against the target of 2,000.
 class _BankProgress extends StatelessWidget {
   const _BankProgress({required this.future});
   final Future<List<Map<String, dynamic>>> future;
@@ -180,14 +183,14 @@ class _BankProgress extends StatelessWidget {
           if (!snap.hasData) return const LoadingView();
           final rows = snap.data!;
           int field(Map r, String k, int d) => (r[k] as num?)?.toInt() ?? d;
-          final total = rows.fold<int>(0, (a, r) => a + field(r, 'advanced_complete', 0));
-          final totalTarget = rows.fold<int>(0, (a, r) => a + field(r, 'target', 3000));
+          final total = rows.fold<int>(0, (a, r) => a + field(r, 'complete', 0));
+          final totalTarget = rows.fold<int>(0, (a, r) => a + field(r, 'target', 2000));
           return Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             for (final r in rows)
               Builder(builder: (_) {
                 final sid = r['subject_id'] as String;
-                final done = (r['advanced_complete'] as num?)?.toInt() ?? 0;
-                final target = (r['target'] as num?)?.toInt() ?? 3000;
+                final done = (r['complete'] as num?)?.toInt() ?? 0;
+                final target = (r['target'] as num?)?.toInt() ?? 2000;
                 final missing = (r['missing_translation'] as num?)?.toInt() ?? 0;
                 return Padding(
                   padding: const EdgeInsets.symmetric(vertical: 5),

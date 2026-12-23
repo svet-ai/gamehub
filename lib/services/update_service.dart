@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:crypto/crypto.dart';
+import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/services.dart';
 import 'package:package_info_plus/package_info_plus.dart';
 import 'package:path_provider/path_provider.dart';
@@ -84,7 +85,7 @@ class UpdateService {
   final Uri manifestUrl;
   final HttpClient Function() _http;
 
-  static bool get supported => Platform.isAndroid;
+  static bool get supported => !kIsWeb && Platform.isAndroid;
 
   Future<UpdateCheck?> check() async {
     if (!supported) return null;

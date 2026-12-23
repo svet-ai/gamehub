@@ -491,7 +491,7 @@ const Map<String, Map<String, String>> _coreStrings = {
   },
 
   // ---------------- question bank target ----------------
-  'bank_target': {'kk': 'Сұрақ банкі: мақсат 3000 / пән', 'ru': 'Банк вопросов: цель 3000 / предмет', 'en': 'Question bank: target 3,000 / subject'},
+  'bank_target': {'kk': 'Сұрақ банкі: мақсат 2000 / пән', 'ru': 'Банк вопросов: цель 2000 / предмет', 'en': 'Question bank: target 2,000 / subject'},
   'bank_total': {'kk': 'Барлығы: {n} / {target}', 'ru': 'Всего: {n} / {target}', 'en': 'Total: {n} / {target}'},
   'bank_missing_translation': {
     'kk': '{n} сұрақтың аудармасы толық емес',
@@ -499,9 +499,9 @@ const Map<String, Map<String, String>> _coreStrings = {
     'en': '{n} questions are missing a translation',
   },
   'bank_target_hint': {
-    'kk': 'Тек барлық тілде бар, тексерілген Advanced сұрақтар саналады.',
-    'ru': 'Учитываются только проверенные вопросы уровня Advanced, переведённые на все языки предмета.',
-    'en': 'Counts only validated Advanced questions available in every language of the subject.',
+    'kk': 'Пәннің барлық тілінде бар, тексерілген бірегей сұрақтар саналады (кез келген деңгей).',
+    'ru': 'Учитываются уникальные проверенные вопросы любого уровня, переведённые на все языки предмета.',
+    'en': 'Counts unique validated questions of any level available in every language of the subject.',
   },
 
   // ---------------- on-device accounts ----------------

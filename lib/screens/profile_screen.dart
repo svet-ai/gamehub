@@ -5,6 +5,7 @@ import '../l10n/strings.dart';
 import '../state/app_state.dart';
 import '../theme/app_theme.dart';
 import '../services/update_service.dart';
+import '../widgets/download_app.dart';
 import '../widgets/common.dart';
 import '../widgets/update_dialogs.dart';
 import 'admin/admin_home_screen.dart';
@@ -81,6 +82,7 @@ class ProfileScreen extends StatelessWidget {
                 onTap: () => checkForUpdates(context, manual: true),
               ),
             const AboutTile(),
+            const DownloadAppButton(compact: true),
             if (p.isAdmin)
               ListTile(
                 leading: const Icon(Icons.admin_panel_settings, color: AppColors.gold),

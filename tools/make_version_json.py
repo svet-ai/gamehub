@@ -2,7 +2,8 @@
 """Prints version.json for the in-app updater (used by .github/workflows/build-apk.yml).
 
 Environment: TAG, REPO, APK (file name), SHA (hex sha256), VERSION_NAME, VERSION_CODE,
-NOTES (release body), MIN_SUPPORTED_VERSION_CODE (optional), FORCE_MANDATORY (optional "true").
+NOTES (release body), MIN_SUPPORTED_VERSION_CODE (optional), FORCE_MANDATORY (optional "true"),
+APK_URL (optional: full https address of the APK, e.g. on the website, instead of the release).
 
 Release notes may contain per-language sections:
     [kk] ... [ru] ... [en] ...
@@ -43,7 +44,7 @@ def main() -> int:
     doc = {
         "version_name": e["VERSION_NAME"],
         "version_code": int(e["VERSION_CODE"]),
-        "apk_url": f"https://github.com/{e['REPO']}/releases/download/{e['TAG']}/{e['APK']}",
+        "apk_url": e.get("APK_URL") or f"https://github.com/{e['REPO']}/releases/download/{e['TAG']}/{e['APK']}",
         "release_notes": notes,
         "min_supported_version_code": min_supported,
         "mandatory": mandatory or (e.get("FORCE_MANDATORY", "").lower() == "true"),

@@ -2,6 +2,7 @@ import '../logic/exam_engine.dart';
 import '../logic/question_io.dart';
 import '../models/models.dart';
 import 'account_requests.dart';
+import 'api_client.dart';
 import 'auth_service.dart';
 import 'content_repository.dart';
 import 'local_db.dart';
@@ -9,18 +10,76 @@ import 'local_store.dart';
 import 'password_hasher.dart';
 import 'progress_repository.dart';
 
-/// Administrator operations on the on-device database. Every method re-checks that the signed-in
-/// account is an active administrator who has changed the temporary password, so hiding the
-/// admin screens is never the only protection.
+/// Administrator operations. Every method re-checks that the signed-in account is an active
+/// administrator who has changed the temporary password, so hiding the admin screens is never the
+/// only protection.
+///
+/// Online ([api] set), changes are made by the server, which checks the administrator role again,
+/// and [db]/[store] are an in-memory copy of the shared database ([refresh] downloads it, only
+/// what changed), so the statistics below work the same way for both versions.
 class AdminService {
-  AdminService({required this.db, required this.store, required this.content, required this.currentUserId});
+  AdminService({
+    required this.db,
+    required this.store,
+    required this.content,
+    required this.currentUserId,
+    this.api,
+    this.onQuestionsChanged,
+  });
 
   final LocalDb db;
   final LocalStore store;
   final ContentRepository content;
   final String Function() currentUserId;
+  final ApiClient? api;
+
+  /// Online: downloads question changes to this device after an administrator edit.
+  final Future<void> Function()? onQuestionsChanged;
+
+  bool get online => api != null;
+  DateTime? _refreshedAt;
+  final Map<String, int> _docRevisions = {};
+
+  /// Online: downloads accounts, logs, requests and learning data from the shared database
+  /// (learning data only when it changed). Calls within a few seconds reuse the last copy.
+  Future<void> refresh({bool force = false}) async {
+    if (!online) return;
+    if (!force && _refreshedAt != null && DateTime.now().difference(_refreshedAt!) < const Duration(seconds: 10)) return;
+    final res = await api!.post('admin/snapshot', {'known': _docRevisions}, const Duration(seconds: 90));
+    List<Map<String, dynamic>> list(Object? v) =>
+        v is List ? v.map((e) => Map<String, dynamic>.from(e as Map)).toList() : <Map<String, dynamic>>[];
+    db.accounts = list(res['accounts']);
+    db.sessions = list(res['sessions']);
+    db.authEvents = list(res['auth_events']);
+    db.audit = list(res['audit']);
+    db.requests = list(res['requests']);
+    db.notifications = list(res['notifications']);
+    final revisions = Map<String, dynamic>.from((res['revisions'] as Map?) ?? const {});
+    final docs = Map<String, dynamic>.from((res['docs'] as Map?) ?? const {});
+    for (final e in docs.entries) {
+      final parts = e.key.split('|');
+      if (parts.length != 2 || e.value is! Map) continue;
+      final doc = e.value as Map;
+      await store.writeRaw('${parts[1]}_${parts[0]}', doc['data']);
+      _docRevisions[e.key] = (doc['revision'] as num).toInt();
+    }
+    for (final k in _docRevisions.keys.where((k) => !revisions.containsKey(k)).toList()) {
+      final parts = k.split('|');
+      await store.deleteRaw('${parts[1]}_${parts[0]}');
+      _docRevisions.remove(k);
+    }
+    _refreshedAt = DateTime.now();
+  }
+
+  Future<Map<String, dynamic>> _call(String route, Map<String, dynamic> body) async {
+    final res = await api!.post(route, body);
+    _refreshedAt = null;
+    await refresh();
+    return res;
+  }
 
   Map<String, dynamic> _requireAdmin() {
+    if (online) return db.accountById(currentUserId()) ?? {'id': currentUserId()}; // the server checks
     final me = db.accountById(currentUserId());
     if (me == null || me['role'] != 'admin' || me['status'] != 'active') throw const AppError('err_ADMIN_ONLY');
     if (me['must_change_password'] == true) throw const AppError('err_PASSWORD_CHANGE_REQUIRED');
@@ -52,6 +111,18 @@ class AdminService {
     Map<String, bool>? permissions,
   }) async {
     final me = _requireAdmin();
+    if (online) {
+      final r = await _call('admin/user_create', {
+        'username': username.trim(),
+        'password': password,
+        'full_name': _clean(fullName),
+        'school': _clean(school),
+        'grade': _clean(grade),
+        'role': role,
+        'permissions': permissions ?? <String, bool>{},
+      });
+      return {'id': r['id'], 'username': r['username']};
+    }
     final name = username.trim();
     if (!usernamePattern.hasMatch(name)) throw const AppError('err_INVALID_USERNAME');
     if (db.accountByUsername(name) != null) throw const AppError('err_USERNAME_TAKEN');
@@ -83,6 +154,16 @@ class AdminService {
 
   Future<void> updateUser(String userId, {String? username, String? fullName, String? school, String? grade}) async {
     final me = _requireAdmin();
+    if (online) {
+      await _call('admin/user_update', {
+        'user_id': userId,
+        'username': username?.trim(),
+        'full_name': _clean(fullName),
+        'school': _clean(school),
+        'grade': _clean(grade),
+      });
+      return;
+    }
     final a = _target(userId);
     if (username != null && username.trim() != a['username']) {
       final name = username.trim();
@@ -100,6 +181,11 @@ class AdminService {
 
   Future<void> resetPassword(String userId, String password) async {
     final me = _requireAdmin();
+    if (online) {
+      _checkPassword(password);
+      await _call('admin/password_reset', {'user_id': userId, 'password': password});
+      return;
+    }
     final a = _target(userId);
     _checkPassword(password);
     a['password'] = PasswordHasher.hash(password);
@@ -110,6 +196,10 @@ class AdminService {
 
   Future<void> setBlocked(String userId, bool blocked) async {
     final me = _requireAdmin();
+    if (online) {
+      await _call('admin/user_block', {'user_id': userId, 'blocked': blocked});
+      return;
+    }
     final a = _target(userId);
     if (blocked && a['id'] == me['id']) throw const AppError('err_CANNOT_BLOCK_SELF');
     if (blocked && a['role'] == 'admin' && _activeAdmins <= 1) throw const AppError('err_LAST_ADMIN');
@@ -131,6 +221,10 @@ class AdminService {
   /// Deletes the account. Its learning data files are removed too.
   Future<void> deleteUser(String userId) async {
     final me = _requireAdmin();
+    if (online) {
+      await _call('admin/user_delete', {'user_id': userId});
+      return;
+    }
     final a = _target(userId);
     if (a['id'] == me['id']) throw const AppError('err_CANNOT_DELETE_SELF');
     if (a['role'] == 'admin' && _activeAdmins <= 1 && a['status'] == 'active') throw const AppError('err_LAST_ADMIN');
@@ -144,6 +238,10 @@ class AdminService {
 
   Future<void> setPermissions(String userId, Map<String, bool> permissions) async {
     final me = _requireAdmin();
+    if (online) {
+      await _call('admin/permissions', {'user_id': userId, 'permissions': permissions});
+      return;
+    }
     final a = _target(userId);
     a['permissions'] = permissions;
     await db.saveAccounts();
@@ -152,6 +250,10 @@ class AdminService {
 
   Future<void> setRole(String userId, String role) async {
     final me = _requireAdmin();
+    if (online) {
+      await _call('admin/role', {'user_id': userId, 'role': role});
+      return;
+    }
     final a = _target(userId);
     if (a['id'] == me['id']) throw const AppError('err_CANNOT_CHANGE_OWN_ROLE');
     if (a['role'] == 'admin' && role != 'admin' && _activeAdmins <= 1) throw const AppError('err_LAST_ADMIN');
@@ -163,6 +265,10 @@ class AdminService {
   /// Sets the student's UNT preparation level (beginner, intermediate, advanced) and target score.
   Future<void> setUntLevel(String userId, {String? level, int? targetScore}) async {
     final me = _requireAdmin();
+    if (online) {
+      await _call('admin/unt_level', {'user_id': userId, 'level': level, 'target_score': targetScore});
+      return;
+    }
     final a = _target(userId);
     if (level != null && !untLevels.contains(level)) throw const AppError('err_VALIDATION');
     if (targetScore != null && (targetScore < 0 || targetScore > 140)) throw const AppError('err_VALIDATION');
@@ -200,6 +306,10 @@ class AdminService {
   /// chose when requesting it (stored only as a hash). Returns the new account id.
   Future<String> approveRequest(String requestId, {String? untLevel}) async {
     final me = _requireAdmin();
+    if (online) {
+      final r = await _call('admin/request_approve', {'request_id': requestId, 'unt_level': untLevel});
+      return r['account_id'] as String;
+    }
     final r = _pendingRequest(requestId);
     final name = r['username'] as String;
     if (db.accountByUsername(name) != null) throw const AppError('err_USERNAME_TAKEN');
@@ -240,6 +350,10 @@ class AdminService {
 
   Future<void> rejectRequest(String requestId, {String? reason}) async {
     final me = _requireAdmin();
+    if (online) {
+      await _call('admin/request_reject', {'request_id': requestId, 'reason': _clean(reason)});
+      return;
+    }
     final r = _pendingRequest(requestId);
     r
       ..['status'] = AccountRequests.rejected
@@ -267,6 +381,7 @@ class AdminService {
   /// Exports accounts (with password hashes, never plaintext) and their learning data. When
   /// [userIds] is given, only those accounts are included.
   Future<Map<String, dynamic>> exportData({Set<String>? userIds, bool includeLearning = true}) async {
+    await refresh();
     final me = _requireAdmin();
     final accounts = [
       for (final a in db.accounts)
@@ -299,6 +414,11 @@ class AdminService {
   /// account with the same username is skipped. Nothing is overwritten.
   Future<Map<String, dynamic>> importData(Map<String, dynamic> backup) async {
     final me = _requireAdmin();
+    if (online) {
+      if (backup['format'] != backupFormat || backup['accounts'] is! List) throw const AppError('err_BACKUP_FORMAT');
+      final r = await _call('admin/import_backup', {'backup': backup});
+      return {'added': r['added'], 'merged': r['merged'], 'skipped': (r['skipped'] as List? ?? const []).map((e) => '$e').toList()};
+    }
     if (backup['format'] != backupFormat || backup['accounts'] is! List) throw const AppError('err_BACKUP_FORMAT');
     final learning = backup['learning'] is Map ? Map<String, dynamic>.from(backup['learning'] as Map) : <String, dynamic>{};
     var added = 0, merged = 0;
@@ -420,6 +540,7 @@ class AdminService {
   }
 
   Future<Map<String, dynamic>> overview() async {
+    await refresh();
     _requireAdmin();
     final now = DateTime.now().toUtc();
     final today = DateTime.now();
@@ -469,7 +590,11 @@ class AdminService {
     };
   }
 
-  /// Progress towards 3,000 unique Advanced questions per subject.
+  /// Questions needed per subject: unique questions (one translation group) at any level that
+  /// are available in every language of the subject.
+  static const bankTarget = 2000;
+
+  /// Progress towards [bankTarget] unique questions per subject.
   Future<List<Map<String, dynamic>>> bankProgress() async {
     _requireAdmin();
     final out = <Map<String, dynamic>>[];
@@ -482,8 +607,9 @@ class AdminService {
       bool complete(List<Question> g) => s.languages.every((l) => g.any((q) => q.lang == l));
       out.add({
         'subject_id': s.id,
-        'target': 3000,
+        'target': bankTarget,
         'unique_questions': groups.length,
+        'complete': groups.values.where(complete).length,
         'advanced_unique': groups.values.where(advanced).length,
         'advanced_complete': groups.values.where((g) => advanced(g) && complete(g)).length,
         'missing_translation': groups.values.where((g) => !complete(g)).length,
@@ -507,6 +633,7 @@ class AdminService {
   }
 
   Future<List<Map<String, dynamic>>> users({String? search, String? status, String? role, DateTime? from, DateTime? to}) async {
+    await refresh();
     _requireAdmin();
     final rows = <Map<String, dynamic>>[];
     for (final a in db.accounts) {
@@ -533,6 +660,7 @@ class AdminService {
   }
 
   Future<Map<String, dynamic>> userDetail(String userId) async {
+    await refresh();
     _requireAdmin();
     final attempts = await _attemptsOf(userId);
     final sims = attempts.where((a) => a.mode == TestMode.simulation).toList();
@@ -580,6 +708,7 @@ class AdminService {
 
   Future<List<Map<String, dynamic>>> authEvents(
       {String? search, String? event, DateTime? from, DateTime? to, bool adminsOnly = false}) async {
+    await refresh();
     _requireAdmin();
     final rows = <Map<String, dynamic>>[];
     for (final e in db.authEvents.reversed) {
@@ -596,6 +725,7 @@ class AdminService {
   }
 
   Future<List<Map<String, dynamic>>> audit({String? search, String? action, DateTime? from, DateTime? to}) async {
+    await refresh();
     _requireAdmin();
     final rows = <Map<String, dynamic>>[];
     for (final l in db.audit.reversed) {
@@ -655,6 +785,17 @@ class AdminService {
 
   Future<void> saveQuestion(Question q, {required bool isNew}) async {
     final me = _requireAdmin();
+    if (online) {
+      final item = _asItem(q);
+      final errors = QuestionIO.validate(item, subjects: content.subjects.map((s) => s.id).toSet());
+      if (errors.isNotEmpty) throw AppError('err_VALIDATION', errors.join('; '));
+      await api!.post('admin/question_save', {
+        'question': {...item, if (!isNew) 'id': q.id, 'is_active': q.isActive},
+        'is_new': isNew,
+      });
+      await onQuestionsChanged?.call();
+      return;
+    }
     final errors = QuestionIO.validate(_asItem(q), subjects: content.subjects.map((s) => s.id).toSet());
     if (errors.isNotEmpty) throw AppError('err_VALIDATION', errors.join('; '));
     final key = QuestionIO.duplicateKey(_asItem(q));
@@ -684,6 +825,11 @@ class AdminService {
 
   Future<void> deleteQuestion(String id) async {
     final me = _requireAdmin();
+    if (online) {
+      await api!.post('admin/question_delete', {'id': id});
+      await onQuestionsChanged?.call();
+      return;
+    }
     await content.deleteQuestion(id);
     await db.logAudit(me, 'question_deleted', details: {'question_id': id});
   }
@@ -707,6 +853,13 @@ class AdminService {
 
   Future<Map<String, dynamic>> _import(List<Map<String, dynamic>> items, {required bool dryRun}) async {
     final me = _requireAdmin();
+    if (online) {
+      final r = await api!.post('admin/questions_import', {'items': items, 'dry_run': dryRun}, const Duration(seconds: 120));
+      if (!dryRun) await onQuestionsChanged?.call();
+      List<Map<String, dynamic>> rows(Object? v) =>
+          v is List ? v.map((e) => Map<String, dynamic>.from(e as Map)).toList() : <Map<String, dynamic>>[];
+      return {'inserted': r['inserted'], 'duplicates': rows(r['duplicates']), 'invalid': rows(r['invalid']), 'dry_run': dryRun};
+    }
     final subjects = content.subjects.map((s) => s.id).toSet();
     final existing = <String>{};
     for (final q in await _bank()) {
@@ -758,6 +911,10 @@ class AdminService {
 
   Future<void> sendNotification({String? targetUserId, required Map<String, String> title, required Map<String, String> body}) async {
     final me = _requireAdmin();
+    if (online) {
+      await _call('admin/notify', {'target_user_id': targetUserId, 'title': title, 'body': body});
+      return;
+    }
     db.notifications.insert(0, {
       'id': newUuid(),
       'target_user_id': targetUserId,

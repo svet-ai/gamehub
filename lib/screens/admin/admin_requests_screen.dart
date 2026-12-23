@@ -22,6 +22,22 @@ class _AdminRequestsScreenState extends State<AdminRequestsScreen> {
   String _status = AccountRequests.pending;
   bool _busy = false;
 
+  @override
+  void initState() {
+    super.initState();
+    // Online: fetch the latest requests from the shared database.
+    WidgetsBinding.instance.addPostFrameCallback((_) async {
+      final admin = AppScope.read(context).admin;
+      if (admin == null || !admin.online) return;
+      try {
+        await admin.refresh(force: true);
+      } catch (e) {
+        if (mounted) showSnack(context, context.tr.error(e), error: true);
+      }
+      if (mounted) setState(() {});
+    });
+  }
+
   Future<void> _approve(Map<String, dynamic> r) async {
     final t = context.tr;
     final admin = AppScope.read(context).admin!;

@@ -1,9 +1,11 @@
+import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:material_ui/material_ui.dart';
 
 import '../../l10n/strings.dart';
 import '../../main.dart';
 import '../../state/app_state.dart';
 import '../../theme/app_theme.dart';
+import '../../widgets/download_app.dart';
 import '../../widgets/common.dart';
 import 'request_account_screen.dart';
 
@@ -126,6 +128,7 @@ class _LoginScreenState extends State<LoginScreen> {
                     icon: const Icon(Icons.person_add_alt_1_outlined),
                     label: Text(t('request_account')),
                   ),
+                  if (kIsWeb) ...[const SizedBox(height: 10), const DownloadAppButton()],
                   const SizedBox(height: 14),
                   GlassCard(
                     padding: const EdgeInsets.all(14),

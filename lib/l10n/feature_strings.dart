@@ -491,4 +491,38 @@ const Map<String, Map<String, String>> featureStrings = {
   'cat_lanthanide': {'kk': 'Лантаноидтар', 'ru': 'Лантаноиды', 'en': 'Lanthanides'},
   'cat_actinide': {'kk': 'Актиноидтар', 'ru': 'Актиноиды', 'en': 'Actinides'},
   'cat_unknown': {'kk': 'Қасиеттері зерттелмеген', 'ru': 'Свойства не изучены', 'en': 'Properties unknown'},
+
+  // ---------------- online version ----------------
+  'request_status_password': {
+    'kk': 'Сұраныстағы құпиясөз',
+    'ru': 'Пароль из заявки',
+    'en': 'Password from the request',
+  },
+  'offline_upload_title': {
+    'kk': 'Офлайн нұсқадағы деректерді жүктеу',
+    'ru': 'Загрузить данные офлайн-версии',
+    'en': 'Upload data from the offline version',
+  },
+  'offline_upload_hint': {
+    'kk': 'Бұл құрылғыда офлайн нұсқадан {n} аккаунт бар. Оларды нәтижелерімен бірге ортақ базаға жүктеңіз: оқушылар бұрынғы құпиясөзімен сайтқа да, қосымшаға да кіре алады.',
+    'ru': 'На этом устройстве {n} аккаунтов из офлайн-версии. Загрузите их вместе с результатами в общую базу: ученики смогут входить на сайт и в приложение со своими прежними паролями.',
+    'en': 'This device has {n} accounts from the offline version. Upload them with their results to the shared database, and students can sign in on the website and in the app with their old passwords.',
+  },
+  'offline_upload_button': {'kk': 'Ортақ базаға жүктеу', 'ru': 'Загрузить в общую базу', 'en': 'Upload to the shared database'},
+  'offline_upload_confirm': {
+    'kk': '{n} аккаунт пен олардың оқу деректері жүктеледі. Ештеңе өшірілмейді. Жалғастыру керек пе?',
+    'ru': 'Будут загружены {n} аккаунтов и их учебные данные. Ничего не удаляется. Продолжить?',
+    'en': '{n} accounts and their learning data will be uploaded. Nothing is deleted. Continue?',
+  },
+  'backup_export_hint_online': {
+    'kk': 'Ортақ базадағы аккаунттар мен оқу деректері (құпиясөздерсіз). Сервер әр өзгерістің алдында өз сақтық көшірмесін жасайды.',
+    'ru': 'Аккаунты и учебные данные из общей базы (без паролей). Сервер сам делает резервную копию перед каждым обновлением базы.',
+    'en': 'Accounts and learning data from the shared database (without passwords). The server makes its own backup before every database update.',
+  },
+  'download_android_app': {'kk': 'Android қосымшасын жүктеу', 'ru': 'Скачать приложение для Android', 'en': 'Download the Android app'},
+  'download_android_hint': {
+    'kk': 'Сол аккаунт, сол деректер: сайт пен қосымша бір базамен жұмыс істейді.',
+    'ru': 'Тот же аккаунт и те же данные: сайт и приложение работают с одной базой.',
+    'en': 'Same account, same data: the website and the app share one database.',
+  },
 };
