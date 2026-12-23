@@ -1963,5 +1963,635 @@
   "explanation": "n = c·V = 0.2 · 0.5 = 0.1 mol; m = n·M = 0.1 · 40 = 4 g.",
   "points": 1,
   "translation_group": "e3977da7-0f20-5116-9c57-b9f2104a5310"
+ },
+ {
+  "id": "380e0221-7543-5644-8d7e-df69b30bdafd",
+  "subject_id": "chemistry",
+  "topic_id": "chem_general",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Хлор-37 изотопының ядросында неше нейтрон бар? (Z = 17)",
+  "options": [
+   "18",
+   "17",
+   "37",
+   "20"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Нейтрон саны N = A − Z = 37 − 17 = 20.",
+  "points": 1,
+  "translation_group": "4cb029c4-3c6c-55c4-8c98-f3e627c4c01e"
+ },
+ {
+  "id": "72fca7c7-2177-5744-9e1c-921bb525e97d",
+  "subject_id": "chemistry",
+  "topic_id": "chem_general",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Сколько нейтронов в ядре изотопа хлор-37? (Z = 17)",
+  "options": [
+   "18",
+   "17",
+   "37",
+   "20"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Число нейтронов N = A − Z = 37 − 17 = 20.",
+  "points": 1,
+  "translation_group": "4cb029c4-3c6c-55c4-8c98-f3e627c4c01e"
+ },
+ {
+  "id": "4e8f6e3f-3235-59a6-8bb5-78bee5915da0",
+  "subject_id": "chemistry",
+  "topic_id": "chem_general",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "How many neutrons are in a chlorine-37 nucleus? (Z = 17)",
+  "options": [
+   "18",
+   "17",
+   "37",
+   "20"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "The number of neutrons is N = A − Z = 37 − 17 = 20.",
+  "points": 1,
+  "translation_group": "4cb029c4-3c6c-55c4-8c98-f3e627c4c01e"
+ },
+ {
+  "id": "0ff2ab33-1e56-5b77-98cd-eae47202f405",
+  "subject_id": "chemistry",
+  "topic_id": "chem_inorganic",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Қай теңдеу бейтараптану реакциясын көрсетеді?",
+  "options": [
+   "KOH + HNO₃ → KNO₃ + H₂O",
+   "2H₂O₂ → 2H₂O + O₂",
+   "CaO + CO₂ → CaCO₃",
+   "Fe + CuSO₄ → FeSO₄ + Cu"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Бейтараптану – қышқыл мен негізден тұз бен су түзілуі: KOH + HNO₃. Қалғандары – орынбасу, айырылу және қосылу.",
+  "points": 1,
+  "translation_group": "33537d65-80cf-5a7f-a279-8c90c1110f1c"
+ },
+ {
+  "id": "911cd4d4-a366-5e0c-8772-28c53e307da0",
+  "subject_id": "chemistry",
+  "topic_id": "chem_inorganic",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Какое уравнение описывает реакцию нейтрализации?",
+  "options": [
+   "KOH + HNO₃ → KNO₃ + H₂O",
+   "2H₂O₂ → 2H₂O + O₂",
+   "CaO + CO₂ → CaCO₃",
+   "Fe + CuSO₄ → FeSO₄ + Cu"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Нейтрализация — реакция кислоты с основанием с образованием соли и воды: KOH + HNO₃. Остальные — замещение, разложение и соединение.",
+  "points": 1,
+  "translation_group": "33537d65-80cf-5a7f-a279-8c90c1110f1c"
+ },
+ {
+  "id": "b9d7371a-5e5e-5dda-bf11-929db8ae4486",
+  "subject_id": "chemistry",
+  "topic_id": "chem_inorganic",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Which equation shows a neutralisation reaction?",
+  "options": [
+   "KOH + HNO₃ → KNO₃ + H₂O",
+   "2H₂O₂ → 2H₂O + O₂",
+   "CaO + CO₂ → CaCO₃",
+   "Fe + CuSO₄ → FeSO₄ + Cu"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Neutralisation is an acid and a base giving a salt and water: KOH + HNO₃. The others are displacement, decomposition and combination.",
+  "points": 1,
+  "translation_group": "33537d65-80cf-5a7f-a279-8c90c1110f1c"
+ },
+ {
+  "id": "42d43f44-a167-55df-ae9c-c102e97b202c",
+  "subject_id": "chemistry",
+  "topic_id": "chem_inorganic",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Қай тұздың судағы ерітіндісі сілтілік орта береді?",
+  "options": [
+   "NH₄Cl",
+   "NaCl",
+   "KNO₃",
+   "Na₂CO₃"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Na₂CO₃ – күшті негіз бен әлсіз қышқылдың тұзы, анионы гидролизденіп, OH⁻ түзеді. NH₄Cl ерітіндісі қышқыл, NaCl мен KNO₃ – бейтарап.",
+  "points": 1,
+  "translation_group": "967b2797-df1b-5b60-97b3-8c05e74bbc99"
+ },
+ {
+  "id": "20b5a7f9-b60c-51af-b79d-6996ca149d8b",
+  "subject_id": "chemistry",
+  "topic_id": "chem_inorganic",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Водный раствор какой соли имеет щелочную среду?",
+  "options": [
+   "NH₄Cl",
+   "NaCl",
+   "KNO₃",
+   "Na₂CO₃"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Na₂CO₃ — соль сильного основания и слабой кислоты, при гидролизе аниона образуются ионы OH⁻. Раствор NH₄Cl кислый, NaCl и KNO₃ — нейтральные.",
+  "points": 1,
+  "translation_group": "967b2797-df1b-5b60-97b3-8c05e74bbc99"
+ },
+ {
+  "id": "f7483b67-2d52-50db-93c6-c9edacf2f6cc",
+  "subject_id": "chemistry",
+  "topic_id": "chem_inorganic",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Which salt gives an alkaline solution in water?",
+  "options": [
+   "NH₄Cl",
+   "NaCl",
+   "KNO₃",
+   "Na₂CO₃"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Na₂CO₃ is a salt of a strong base and a weak acid; its anion hydrolyses and forms OH⁻. NH₄Cl gives an acidic solution, NaCl and KNO₃ neutral ones.",
+  "points": 1,
+  "translation_group": "967b2797-df1b-5b60-97b3-8c05e74bbc99"
+ },
+ {
+  "id": "bad15855-59d5-5cae-99b3-fa25cb111032",
+  "subject_id": "chemistry",
+  "topic_id": "chem_inorganic",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Қай оксид амфотерлі?",
+  "options": [
+   "ZnO",
+   "Na₂O",
+   "SO₃",
+   "CaO"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "ZnO қышқылдармен де, сілтілермен де әрекеттеседі. Na₂O мен CaO – негіздік, SO₃ – қышқылдық оксид.",
+  "points": 1,
+  "translation_group": "8e359a70-a99a-5a94-b90e-07ba0cdb995d"
+ },
+ {
+  "id": "c89d7172-2316-518e-9572-3805c74b8326",
+  "subject_id": "chemistry",
+  "topic_id": "chem_inorganic",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Какой оксид амфотерный?",
+  "options": [
+   "ZnO",
+   "Na₂O",
+   "SO₃",
+   "CaO"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "ZnO реагирует и с кислотами, и со щелочами. Na₂O и CaO — основные оксиды, SO₃ — кислотный.",
+  "points": 1,
+  "translation_group": "8e359a70-a99a-5a94-b90e-07ba0cdb995d"
+ },
+ {
+  "id": "1600548e-b86b-57a1-919e-9780444837cd",
+  "subject_id": "chemistry",
+  "topic_id": "chem_inorganic",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Which oxide is amphoteric?",
+  "options": [
+   "ZnO",
+   "Na₂O",
+   "SO₃",
+   "CaO"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "ZnO reacts with both acids and alkalis. Na₂O and CaO are basic oxides, SO₃ is acidic.",
+  "points": 1,
+  "translation_group": "8e359a70-a99a-5a94-b90e-07ba0cdb995d"
+ },
+ {
+  "id": "900f7ad2-53bd-54f9-86d1-84064368b9b4",
+  "subject_id": "chemistry",
+  "topic_id": "chem_organic",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Полиэтилен алуға қолданылатын мономерді атаңыз.",
+  "options": [
+   "Ацетилен",
+   "Этилен",
+   "Стирол",
+   "Пропилен"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Этиленнің полимерленуі: nCH₂=CH₂ → (–CH₂–CH₂–)ₙ.",
+  "points": 1,
+  "translation_group": "730683bb-aeb1-54c1-96d0-4b9cce7b7963"
+ },
+ {
+  "id": "202afaee-362f-56f8-9d85-3d5aa5a21084",
+  "subject_id": "chemistry",
+  "topic_id": "chem_organic",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Из какого мономера получают полиэтилен?",
+  "options": [
+   "Ацетилен",
+   "Этилен",
+   "Стирол",
+   "Пропилен"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Полимеризация этилена: nCH₂=CH₂ → (–CH₂–CH₂–)ₙ.",
+  "points": 1,
+  "translation_group": "730683bb-aeb1-54c1-96d0-4b9cce7b7963"
+ },
+ {
+  "id": "166ed58d-3432-57bd-bccc-5468fc5f5f0f",
+  "subject_id": "chemistry",
+  "topic_id": "chem_organic",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Which monomer is polyethylene made from?",
+  "options": [
+   "Acetylene",
+   "Ethylene",
+   "Styrene",
+   "Propylene"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Ethylene polymerises: nCH₂=CH₂ → (–CH₂–CH₂–)ₙ.",
+  "points": 1,
+  "translation_group": "730683bb-aeb1-54c1-96d0-4b9cce7b7963"
+ },
+ {
+  "id": "fbb025cd-f739-56d9-be17-451a6bd6cdb0",
+  "subject_id": "chemistry",
+  "topic_id": "chem_general",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Метандағы (CH₄) көміртектің массалық үлесін есептеңіз.",
+  "options": [
+   "75%",
+   "25%",
+   "20%",
+   "80%"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "M(CH₄) = 12 + 4 = 16 г/моль. ω(C) = 12/16 = 0,75 = 75%.",
+  "points": 1,
+  "translation_group": "f48e0f45-4963-5251-a8f6-e1de72619f3f"
+ },
+ {
+  "id": "1b6531eb-9c38-5d12-bd00-6d82a79f9c9d",
+  "subject_id": "chemistry",
+  "topic_id": "chem_general",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Вычислите массовую долю углерода в метане (CH₄).",
+  "options": [
+   "75%",
+   "25%",
+   "20%",
+   "80%"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "M(CH₄) = 12 + 4 = 16 г/моль. ω(C) = 12/16 = 0,75 = 75%.",
+  "points": 1,
+  "translation_group": "f48e0f45-4963-5251-a8f6-e1de72619f3f"
+ },
+ {
+  "id": "ba7f6708-d36e-5f9d-b1cd-2e0d1d258d2d",
+  "subject_id": "chemistry",
+  "topic_id": "chem_general",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Calculate the mass fraction of carbon in methane (CH₄).",
+  "options": [
+   "75%",
+   "25%",
+   "20%",
+   "80%"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "M(CH₄) = 12 + 4 = 16 g/mol, so ω(C) = 12/16 = 0.75 = 75%.",
+  "points": 1,
+  "translation_group": "f48e0f45-4963-5251-a8f6-e1de72619f3f"
+ },
+ {
+  "id": "9ba576bb-d14e-51da-a1ed-eeba5ee8ba46",
+  "subject_id": "chemistry",
+  "topic_id": "chem_inorganic",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Тұз ерітіндісіне сілті қосқанда қызыл қоңыр тұнба түзілді. Бұл қай зат?",
+  "options": [
+   "Mg(OH)₂",
+   "Al(OH)₃",
+   "Fe(OH)₃",
+   "Cu(OH)₂"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Fe³⁺ + 3OH⁻ → Fe(OH)₃↓ – қызыл қоңыр тұнба. Cu(OH)₂ көк, Mg(OH)₂ мен Al(OH)₃ ақ түсті.",
+  "points": 1,
+  "translation_group": "8fef6ce4-a734-564f-aa30-21e72381f0e5"
+ },
+ {
+  "id": "e3840086-b392-5e16-a1e2-a36581d9b7ab",
+  "subject_id": "chemistry",
+  "topic_id": "chem_inorganic",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "При добавлении щёлочи к раствору соли выпал красно-бурый осадок. Какое это вещество?",
+  "options": [
+   "Mg(OH)₂",
+   "Al(OH)₃",
+   "Fe(OH)₃",
+   "Cu(OH)₂"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Fe³⁺ + 3OH⁻ → Fe(OH)₃↓ — красно-бурый осадок. Cu(OH)₂ голубой, Mg(OH)₂ и Al(OH)₃ белые.",
+  "points": 1,
+  "translation_group": "8fef6ce4-a734-564f-aa30-21e72381f0e5"
+ },
+ {
+  "id": "30b14fe8-18e8-5de9-bbf0-239705d8f9a9",
+  "subject_id": "chemistry",
+  "topic_id": "chem_inorganic",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Adding alkali to a salt solution gives a red-brown precipitate. What is it?",
+  "options": [
+   "Mg(OH)₂",
+   "Al(OH)₃",
+   "Fe(OH)₃",
+   "Cu(OH)₂"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Fe³⁺ + 3OH⁻ → Fe(OH)₃↓ is red-brown. Cu(OH)₂ is blue; Mg(OH)₂ and Al(OH)₃ are white.",
+  "points": 1,
+  "translation_group": "8fef6ce4-a734-564f-aa30-21e72381f0e5"
+ },
+ {
+  "id": "523b5582-f62d-5d61-b415-4dcfc50999ce",
+  "subject_id": "chemistry",
+  "topic_id": "chem_general",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Реакцияның температуралық коэффициенті 2. Температураны 30 °C-қа арттырса, жылдамдық неше есе өседі?",
+  "options": [
+   "6 есе",
+   "60 есе",
+   "9 есе",
+   "8 есе"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Вант-Гофф ережесі: γ^(Δt/10) = 2³ = 8 есе.",
+  "points": 1,
+  "translation_group": "08217902-07d1-5b49-a380-9617ef335ebe"
+ },
+ {
+  "id": "ec957d69-06f8-5af8-b086-b30c8a62c574",
+  "subject_id": "chemistry",
+  "topic_id": "chem_general",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Температурный коэффициент реакции равен 2. Во сколько раз вырастет скорость при повышении температуры на 30 °C?",
+  "options": [
+   "6 раз",
+   "60 раз",
+   "9 раз",
+   "8 раз"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Правило Вант-Гоффа: γ^(Δt/10) = 2³ = 8 раз.",
+  "points": 1,
+  "translation_group": "08217902-07d1-5b49-a380-9617ef335ebe"
+ },
+ {
+  "id": "931848d4-e2db-57ea-b8e7-f29c6267c8f2",
+  "subject_id": "chemistry",
+  "topic_id": "chem_general",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "A reaction has a temperature coefficient of 2. How many times faster is it after a 30 °C rise?",
+  "options": [
+   "6 times",
+   "60 times",
+   "9 times",
+   "8 times"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Van 't Hoff's rule: γ^(Δt/10) = 2³ = 8 times.",
+  "points": 1,
+  "translation_group": "08217902-07d1-5b49-a380-9617ef335ebe"
+ },
+ {
+  "id": "cc871b17-9d9a-5801-b4d9-2d7928866f41",
+  "subject_id": "chemistry",
+  "topic_id": "chem_organic",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Глюкозаның спирттік ашуы кезінде қандай өнімдер түзіледі?",
+  "options": [
+   "Этанол және көмірқышқыл газы",
+   "Сірке қышқылы және сутек",
+   "Метанол және су",
+   "Сүт қышқылы"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂ (ашытқы ферменттері қатысында). Сүт қышқылы – сүтқышқылды ашудың өнімі.",
+  "points": 1,
+  "translation_group": "04e74252-1ca8-526c-946e-38eff8829f86"
+ },
+ {
+  "id": "9ee87ae6-0a20-50c8-9585-638b7e3c089d",
+  "subject_id": "chemistry",
+  "topic_id": "chem_organic",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Какие продукты образуются при спиртовом брожении глюкозы?",
+  "options": [
+   "Этанол и углекислый газ",
+   "Уксусная кислота и водород",
+   "Метанол и вода",
+   "Молочная кислота"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂ (под действием ферментов дрожжей). Молочная кислота — продукт молочнокислого брожения.",
+  "points": 1,
+  "translation_group": "04e74252-1ca8-526c-946e-38eff8829f86"
+ },
+ {
+  "id": "e44ce1a8-7b12-574b-a90c-3f785415eb12",
+  "subject_id": "chemistry",
+  "topic_id": "chem_organic",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "What are the products of the alcoholic fermentation of glucose?",
+  "options": [
+   "Ethanol and carbon dioxide",
+   "Acetic acid and hydrogen",
+   "Methanol and water",
+   "Lactic acid"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂, catalysed by yeast enzymes. Lactic acid comes from lactic fermentation.",
+  "points": 1,
+  "translation_group": "04e74252-1ca8-526c-946e-38eff8829f86"
+ },
+ {
+  "id": "dbae1a66-f25c-5520-ae00-8c3d4f4a8cf2",
+  "subject_id": "chemistry",
+  "topic_id": "chem_general",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Электртерістілігі ең жоғары элемент қайсы?",
+  "options": [
+   "Азот",
+   "Фтор",
+   "Хлор",
+   "Оттек"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Полинг шкаласы бойынша фтордың электртерістілігі ең жоғары – шамамен 4,0; оттектікі 3,4, хлордікі 3,2, азоттыкі 3,0.",
+  "points": 1,
+  "translation_group": "76ae300f-2edc-5fa2-ba83-1e07354d1a02"
+ },
+ {
+  "id": "c59efddf-d519-55d9-8dc7-0a60934b841b",
+  "subject_id": "chemistry",
+  "topic_id": "chem_general",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "У какого элемента самая высокая электроотрицательность?",
+  "options": [
+   "Азот",
+   "Фтор",
+   "Хлор",
+   "Кислород"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "По шкале Полинга у фтора наибольшая электроотрицательность — около 4,0; у кислорода 3,4, у хлора 3,2, у азота 3,0.",
+  "points": 1,
+  "translation_group": "76ae300f-2edc-5fa2-ba83-1e07354d1a02"
+ },
+ {
+  "id": "475bab7b-25c1-5881-9922-c5e0d0f6f01b",
+  "subject_id": "chemistry",
+  "topic_id": "chem_general",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Which element has the highest electronegativity?",
+  "options": [
+   "Nitrogen",
+   "Fluorine",
+   "Chlorine",
+   "Oxygen"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "On the Pauling scale fluorine is highest at about 4.0; oxygen is 3.4, chlorine 3.2 and nitrogen 3.0.",
+  "points": 1,
+  "translation_group": "76ae300f-2edc-5fa2-ba83-1e07354d1a02"
  }
 ]

@@ -2029,5 +2029,635 @@
   "explanation": "f′(x) = 3x² − 12x + 9 = 3(x − 1)(x − 3). The derivative is negative on (1; 3), so f decreases there.",
   "points": 1,
   "translation_group": "ac9822cc-034b-5c41-8c1d-6f95a34db22e"
+ },
+ {
+  "id": "31d12811-7507-569a-b14e-7cbe6a207421",
+  "subject_id": "mathematics",
+  "topic_id": "math_functions",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "cos α = −3/5 және α – II ширек бұрышы. tg α мәнін табыңыз.",
+  "options": [
+   "−4/3",
+   "4/3",
+   "3/4",
+   "−3/4"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "II ширекте синус оң: sin α = √(1 − 9/25) = 4/5. tg α = sin α / cos α = −4/3.",
+  "points": 1,
+  "translation_group": "79880cd2-9530-54f4-a34a-d5a2e09f675b"
+ },
+ {
+  "id": "3ee4af58-da57-5ac2-a45d-54447ff16399",
+  "subject_id": "mathematics",
+  "topic_id": "math_functions",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "cos α = −3/5, α — угол II четверти. Найдите tg α.",
+  "options": [
+   "−4/3",
+   "4/3",
+   "3/4",
+   "−3/4"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Во II четверти синус положителен: sin α = √(1 − 9/25) = 4/5. tg α = sin α / cos α = −4/3.",
+  "points": 1,
+  "translation_group": "79880cd2-9530-54f4-a34a-d5a2e09f675b"
+ },
+ {
+  "id": "f560f43d-fc21-5134-ab7b-ec12e091e325",
+  "subject_id": "mathematics",
+  "topic_id": "math_functions",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "cos α = −3/5 and α lies in the second quadrant. Find tan α.",
+  "options": [
+   "−4/3",
+   "4/3",
+   "3/4",
+   "−3/4"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Sine is positive in the second quadrant: sin α = √(1 − 9/25) = 4/5, so tan α = −4/3.",
+  "points": 1,
+  "translation_group": "79880cd2-9530-54f4-a34a-d5a2e09f675b"
+ },
+ {
+  "id": "ac4e8912-ed9a-585b-a7d8-27428fb0abd0",
+  "subject_id": "mathematics",
+  "topic_id": "math_algebra",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Алғашқы 20 тақ натурал санның қосындысын табыңыз.",
+  "options": [
+   "400",
+   "420",
+   "380",
+   "210"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "1 + 3 + … + 39 – арифметикалық прогрессия: (1 + 39)/2 · 20 = 400. Жалпы, алғашқы n тақ санның қосындысы n².",
+  "points": 1,
+  "translation_group": "7fbe3ee1-8cb5-5168-8ff3-151a950a271c"
+ },
+ {
+  "id": "560d8333-38d3-5195-a2aa-a3d3378c687b",
+  "subject_id": "mathematics",
+  "topic_id": "math_algebra",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Найдите сумму первых 20 нечётных натуральных чисел.",
+  "options": [
+   "400",
+   "420",
+   "380",
+   "210"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "1 + 3 + … + 39 — арифметическая прогрессия: (1 + 39)/2 · 20 = 400. Вообще сумма первых n нечётных чисел равна n².",
+  "points": 1,
+  "translation_group": "7fbe3ee1-8cb5-5168-8ff3-151a950a271c"
+ },
+ {
+  "id": "712273d2-aacf-5089-aa58-40ae85deade1",
+  "subject_id": "mathematics",
+  "topic_id": "math_algebra",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Find the sum of the first 20 odd natural numbers.",
+  "options": [
+   "400",
+   "420",
+   "380",
+   "210"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "1 + 3 + … + 39 is an arithmetic progression: (1 + 39)/2 · 20 = 400. In general the first n odd numbers sum to n².",
+  "points": 1,
+  "translation_group": "7fbe3ee1-8cb5-5168-8ff3-151a950a271c"
+ },
+ {
+  "id": "c76c11f2-9796-555e-9235-f9e6e05c7698",
+  "subject_id": "mathematics",
+  "topic_id": "math_geometry",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Кубтың диагоналі 6√3 см. Оның көлемін табыңыз.",
+  "options": [
+   "216 см³",
+   "72 см³",
+   "36 см³",
+   "108 см³"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Қыры a болса, диагоналі a√3, сондықтан a = 6 см. V = 6³ = 216 см³.",
+  "points": 1,
+  "translation_group": "c63da8c6-a494-553f-89cd-ab6e6cccb934"
+ },
+ {
+  "id": "faf0fdf1-860c-5e14-b0ee-e8715320ad05",
+  "subject_id": "mathematics",
+  "topic_id": "math_geometry",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Диагональ куба равна 6√3 см. Найдите его объём.",
+  "options": [
+   "216 см³",
+   "72 см³",
+   "36 см³",
+   "108 см³"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Диагональ куба с ребром a равна a√3, значит a = 6 см. V = 6³ = 216 см³.",
+  "points": 1,
+  "translation_group": "c63da8c6-a494-553f-89cd-ab6e6cccb934"
+ },
+ {
+  "id": "213e0f02-e7dd-5ce3-b8a9-f1824ad6b23b",
+  "subject_id": "mathematics",
+  "topic_id": "math_geometry",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "The space diagonal of a cube is 6√3 cm. Find its volume.",
+  "options": [
+   "216 cm³",
+   "72 cm³",
+   "36 cm³",
+   "108 cm³"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "A cube with edge a has diagonal a√3, so a = 6 cm and V = 6³ = 216 cm³.",
+  "points": 1,
+  "translation_group": "c63da8c6-a494-553f-89cd-ab6e6cccb934"
+ },
+ {
+  "id": "361aa3c2-aab8-5fd7-87ed-224f119545f7",
+  "subject_id": "mathematics",
+  "topic_id": "math_functions",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "y = 1/x қисығымен, Ox осімен, x = 1 және x = e түзулерімен шектелген фигураның ауданын табыңыз.",
+  "options": [
+   "1/e",
+   "e − 1",
+   "e",
+   "1"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "S = ∫₁ᵉ dx/x = ln e − ln 1 = 1.",
+  "points": 1,
+  "translation_group": "ed35a1a6-be59-58fd-817b-4f370be6bfe0"
+ },
+ {
+  "id": "4b6dbeab-f8af-5c6c-bd25-169650d37616",
+  "subject_id": "mathematics",
+  "topic_id": "math_functions",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Найдите площадь фигуры, ограниченной кривой y = 1/x, осью Ox и прямыми x = 1 и x = e.",
+  "options": [
+   "1/e",
+   "e − 1",
+   "e",
+   "1"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "S = ∫₁ᵉ dx/x = ln e − ln 1 = 1.",
+  "points": 1,
+  "translation_group": "ed35a1a6-be59-58fd-817b-4f370be6bfe0"
+ },
+ {
+  "id": "7aca2988-c71f-5260-8274-518f0df19704",
+  "subject_id": "mathematics",
+  "topic_id": "math_functions",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Find the area bounded by y = 1/x, the x-axis and the lines x = 1 and x = e.",
+  "options": [
+   "1/e",
+   "e − 1",
+   "e",
+   "1"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "S = ∫₁ᵉ dx/x = ln e − ln 1 = 1.",
+  "points": 1,
+  "translation_group": "ed35a1a6-be59-58fd-817b-4f370be6bfe0"
+ },
+ {
+  "id": "4a115863-fd5c-5323-94c8-575932729abe",
+  "subject_id": "mathematics",
+  "topic_id": "math_geometry",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Шеңбер доғасына тірелген центрлік бұрыш 130°. Сол доғаға тірелген іштей сызылған бұрышты табыңыз.",
+  "options": [
+   "115°",
+   "65°",
+   "130°",
+   "50°"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Іштей сызылған бұрыш сол доғаға тірелген центрлік бұрыштың жартысына тең: 130° : 2 = 65°.",
+  "points": 1,
+  "translation_group": "44b27cbd-49e6-5b96-acf1-3d7b8cde5a0b"
+ },
+ {
+  "id": "6c11fd6b-a708-56da-8359-1dc88d728288",
+  "subject_id": "mathematics",
+  "topic_id": "math_geometry",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Центральный угол, опирающийся на дугу, равен 130°. Найдите вписанный угол, опирающийся на ту же дугу.",
+  "options": [
+   "115°",
+   "65°",
+   "130°",
+   "50°"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Вписанный угол равен половине центрального угла, опирающегося на ту же дугу: 130° : 2 = 65°.",
+  "points": 1,
+  "translation_group": "44b27cbd-49e6-5b96-acf1-3d7b8cde5a0b"
+ },
+ {
+  "id": "24f53a27-7ebd-58cb-84cb-c9a899ef653f",
+  "subject_id": "mathematics",
+  "topic_id": "math_geometry",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "A central angle standing on an arc is 130°. Find the inscribed angle on the same arc.",
+  "options": [
+   "115°",
+   "65°",
+   "130°",
+   "50°"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "An inscribed angle is half the central angle on the same arc: 130° ÷ 2 = 65°.",
+  "points": 1,
+  "translation_group": "44b27cbd-49e6-5b96-acf1-3d7b8cde5a0b"
+ },
+ {
+  "id": "e8a24989-dabd-5b4d-9c4a-f180ae5f4087",
+  "subject_id": "mathematics",
+  "topic_id": "math_algebra",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Негіздері әртүрлі екі логарифмнің көбейтіндісін ықшамдаңыз: log₂3 · log₃8.",
+  "options": [
+   "24",
+   "8",
+   "3",
+   "2"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Негізді ауыстыру формуласы: log₂3 · log₃8 = log₂8 = 3.",
+  "points": 1,
+  "translation_group": "64062f59-f903-558e-b2ef-ffce0bebe187"
+ },
+ {
+  "id": "1d77572e-e076-577d-83c7-b7edcb49554c",
+  "subject_id": "mathematics",
+  "topic_id": "math_algebra",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Упростите произведение двух логарифмов с разными основаниями: log₂3 · log₃8.",
+  "options": [
+   "24",
+   "8",
+   "3",
+   "2"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "По формуле перехода к другому основанию log₂3 · log₃8 = log₂8 = 3.",
+  "points": 1,
+  "translation_group": "64062f59-f903-558e-b2ef-ffce0bebe187"
+ },
+ {
+  "id": "41117a14-6109-506a-8816-b9e3d6c514bc",
+  "subject_id": "mathematics",
+  "topic_id": "math_algebra",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Simplify the product of two logarithms with different bases: log₂3 · log₃8.",
+  "options": [
+   "24",
+   "8",
+   "3",
+   "2"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "By the change-of-base rule, log₂3 · log₃8 = log₂8 = 3.",
+  "points": 1,
+  "translation_group": "64062f59-f903-558e-b2ef-ffce0bebe187"
+ },
+ {
+  "id": "f17b888f-813e-5642-9fb1-91ab77b29d0f",
+  "subject_id": "mathematics",
+  "topic_id": "math_algebra",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "2x + y = 8 және x − y = 1 теңдеулер жүйесінің шешімі (x; y) болса, x · y неге тең?",
+  "options": [
+   "5",
+   "12",
+   "7",
+   "6"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Теңдеулерді қоссақ, 3x = 9, x = 3, y = 2. Көбейтінді 3 · 2 = 6.",
+  "points": 1,
+  "translation_group": "93ffc9d7-29e7-530b-b62f-756073d3df81"
+ },
+ {
+  "id": "59566b44-04d7-5cef-b5fc-a0419f6ae83c",
+  "subject_id": "mathematics",
+  "topic_id": "math_algebra",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Пара (x; y) — решение системы 2x + y = 8, x − y = 1. Чему равно x · y?",
+  "options": [
+   "5",
+   "12",
+   "7",
+   "6"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Сложим уравнения: 3x = 9, x = 3, y = 2. Произведение 3 · 2 = 6.",
+  "points": 1,
+  "translation_group": "93ffc9d7-29e7-530b-b62f-756073d3df81"
+ },
+ {
+  "id": "2344d74c-952e-5879-aabb-2fdb750372df",
+  "subject_id": "mathematics",
+  "topic_id": "math_algebra",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "(x; y) solves the system 2x + y = 8, x − y = 1. What is x · y?",
+  "options": [
+   "5",
+   "12",
+   "7",
+   "6"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Adding the equations gives 3x = 9, so x = 3 and y = 2. The product is 3 · 2 = 6.",
+  "points": 1,
+  "translation_group": "93ffc9d7-29e7-530b-b62f-756073d3df81"
+ },
+ {
+  "id": "67ef56dd-6cfa-59ce-a348-4d88ad5beb07",
+  "subject_id": "mathematics",
+  "topic_id": "math_geometry",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Параллелограмның қабырғалары 6 см және 8 см, араларындағы бұрыш 30°. Ауданын табыңыз.",
+  "options": [
+   "24 см²",
+   "12 см²",
+   "48 см²",
+   "28 см²"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "S = ab·sin α = 6 · 8 · 0,5 = 24 см².",
+  "points": 1,
+  "translation_group": "a2f56e9a-51f3-558e-a491-3891d32aeef3"
+ },
+ {
+  "id": "e1b81ffe-66cd-5b09-bb44-1cb686617903",
+  "subject_id": "mathematics",
+  "topic_id": "math_geometry",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Стороны параллелограмма 6 см и 8 см, угол между ними 30°. Найдите площадь.",
+  "options": [
+   "24 см²",
+   "12 см²",
+   "48 см²",
+   "28 см²"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "S = ab·sin α = 6 · 8 · 0,5 = 24 см².",
+  "points": 1,
+  "translation_group": "a2f56e9a-51f3-558e-a491-3891d32aeef3"
+ },
+ {
+  "id": "2ec65373-1260-5955-983d-fd142dd41760",
+  "subject_id": "mathematics",
+  "topic_id": "math_geometry",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "A parallelogram has sides 6 cm and 8 cm with a 30° angle between them. Find its area.",
+  "options": [
+   "24 cm²",
+   "12 cm²",
+   "48 cm²",
+   "28 cm²"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "S = ab·sin α = 6 · 8 · 0.5 = 24 cm².",
+  "points": 1,
+  "translation_group": "a2f56e9a-51f3-558e-a491-3891d32aeef3"
+ },
+ {
+  "id": "e42f6d3a-de06-57ae-abb5-2bbe063e30a8",
+  "subject_id": "mathematics",
+  "topic_id": "math_algebra",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "(2 + i)(3 − 2i) комплекс сандарының көбейтіндісін табыңыз.",
+  "options": [
+   "8 − i",
+   "6 − 2i",
+   "8 + i",
+   "4 − i"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "6 − 4i + 3i − 2i² = 6 − i + 2 = 8 − i, себебі i² = −1.",
+  "points": 1,
+  "translation_group": "be255493-571b-5c1f-a73c-d417189f688a"
+ },
+ {
+  "id": "0eafe006-28da-546e-bb8f-213fa8ed2e96",
+  "subject_id": "mathematics",
+  "topic_id": "math_algebra",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Найдите произведение комплексных чисел (2 + i)(3 − 2i).",
+  "options": [
+   "8 − i",
+   "6 − 2i",
+   "8 + i",
+   "4 − i"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "6 − 4i + 3i − 2i² = 6 − i + 2 = 8 − i, так как i² = −1.",
+  "points": 1,
+  "translation_group": "be255493-571b-5c1f-a73c-d417189f688a"
+ },
+ {
+  "id": "90333b09-87ef-5c51-83ac-585a0f4a331f",
+  "subject_id": "mathematics",
+  "topic_id": "math_algebra",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Find the product of the complex numbers (2 + i)(3 − 2i).",
+  "options": [
+   "8 − i",
+   "6 − 2i",
+   "8 + i",
+   "4 − i"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "6 − 4i + 3i − 2i² = 6 − i + 2 = 8 − i, because i² = −1.",
+  "points": 1,
+  "translation_group": "be255493-571b-5c1f-a73c-d417189f688a"
+ },
+ {
+  "id": "c76e10b4-c8a4-5f3f-8a2d-0e7aba6eb0cb",
+  "subject_id": "mathematics",
+  "topic_id": "math_functions",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "f(x) = ln(2x − 1) функциясы берілген. f′(1) мәнін табыңыз.",
+  "options": [
+   "0,5",
+   "0",
+   "2",
+   "1"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Күрделі функция туындысы: f′(x) = 2/(2x − 1). f′(1) = 2/1 = 2.",
+  "points": 1,
+  "translation_group": "4483185c-a20f-5516-9d24-0bc0793deefc"
+ },
+ {
+  "id": "98545d5e-6c47-53f4-8cfb-ee521e51c337",
+  "subject_id": "mathematics",
+  "topic_id": "math_functions",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Дана функция f(x) = ln(2x − 1). Найдите f′(1).",
+  "options": [
+   "0,5",
+   "0",
+   "2",
+   "1"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Производная сложной функции: f′(x) = 2/(2x − 1). f′(1) = 2/1 = 2.",
+  "points": 1,
+  "translation_group": "4483185c-a20f-5516-9d24-0bc0793deefc"
+ },
+ {
+  "id": "ed8bd119-0254-5688-abf6-8f11a473f6b2",
+  "subject_id": "mathematics",
+  "topic_id": "math_functions",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Given f(x) = ln(2x − 1), find f′(1).",
+  "options": [
+   "0.5",
+   "0",
+   "2",
+   "1"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "By the chain rule f′(x) = 2/(2x − 1), so f′(1) = 2/1 = 2.",
+  "points": 1,
+  "translation_group": "4483185c-a20f-5516-9d24-0bc0793deefc"
  }
 ]

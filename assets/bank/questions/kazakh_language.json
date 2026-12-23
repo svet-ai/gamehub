@@ -757,5 +757,215 @@
   "explanation": "Қаратпа сөз тыңдаушыны атап, назарын аударады, сөйлем мүшесі болмайды және үтірмен бөлінеді.",
   "points": 1,
   "translation_group": "8010ea4e-5f5f-5570-a981-b14c99e7ff71"
+ },
+ {
+  "id": "3ccacebf-5bfb-59f7-a985-2800afb06723",
+  "subject_id": "kazakh_language",
+  "topic_id": "kzl_phonetics",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "«Жазшы» сөзінің айтылуы [жашшы] болып өзгеруі қандай құбылыс?",
+  "options": [
+   "Кейінді ықпал",
+   "Буын үндестігі",
+   "Ілгерінді ықпал",
+   "Екпін түсуі"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Кейінгі дыбыс [ш] алдыңғы [з] дыбысын өзіне ұқсатып тұр, бұл – кейінді ықпал.",
+  "points": 1,
+  "translation_group": "479068e8-63e6-56f6-a4b1-a4828ed3c7f1"
+ },
+ {
+  "id": "91c65c17-0cbd-5792-8f55-02b8ad6cb458",
+  "subject_id": "kazakh_language",
+  "topic_id": "kzl_phonetics",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Ашық буынды көрсетіңіз.",
+  "options": [
+   "тас",
+   "ат",
+   "қант",
+   "ба"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Ашық буын дауыссыздан басталып, дауыстыға аяқталады: ба. «Ат» – тұйық, «тас», «қант» – бітеу буын.",
+  "points": 1,
+  "translation_group": "b5606e10-087c-58ca-afa6-3b8a48949312"
+ },
+ {
+  "id": "efbaf90b-a979-5aa6-835d-89d1b2bf8c0f",
+  "subject_id": "kazakh_language",
+  "topic_id": "kzl_phonetics",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Диалект сөзге қатысты дұрыс анықтаманы табыңыз.",
+  "options": [
+   "Белгілі бір аймақ тұрғындары ғана қолданатын сөз",
+   "Қолданыстан шығып, ескірген сөз",
+   "Жаңадан пайда болған сөз",
+   "Белгілі бір ғылым саласының атауы"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Диалект – жергілікті сөз. Ескірген сөз – архаизм не историзм, жаңа сөз – неологизм, ғылым атауы – термин.",
+  "points": 1,
+  "translation_group": "af87d8f6-2a6f-5d7a-a2b7-59c12996cdd5"
+ },
+ {
+  "id": "7944cfda-1482-5b09-97f2-5c935cbfdebc",
+  "subject_id": "kazakh_language",
+  "topic_id": "kzl_phonetics",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "«Төбесі көкке жетті» тіркесі адамның қандай күйін білдіреді?",
+  "options": [
+   "Қатты қорқуын",
+   "Ренжуін",
+   "Шаршауын",
+   "Қатты қуануын"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "«Төбесі көкке жету» – шексіз қуану мағынасындағы тұрақты тіркес.",
+  "points": 1,
+  "translation_group": "73ee1593-a1ce-5165-9022-85f6d02d7258"
+ },
+ {
+  "id": "d5719776-1ad7-529b-b053-020873e94878",
+  "subject_id": "kazakh_language",
+  "topic_id": "kzl_morphology",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "«Айтқанымдай» сөзінің түбірін көрсетіңіз.",
+  "options": [
+   "айт",
+   "айтқан",
+   "айтқаным",
+   "ай"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Түбір – сөздің ары қарай бөлшектенбейтін мағыналы бөлігі: айт + қан + ым + дай.",
+  "points": 1,
+  "translation_group": "e5ad3029-73d3-5a82-8a78-47cdb1f08f7b"
+ },
+ {
+  "id": "149bf7ef-5b20-51bd-94d2-7ffa265d9fe0",
+  "subject_id": "kazakh_language",
+  "topic_id": "kzl_morphology",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "«Кітаптан» сөзі қай септікте тұр?",
+  "options": [
+   "Көмектес септік",
+   "Жатыс септік",
+   "Ілік септік",
+   "Шығыс септік"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "-нан/-нен, -дан/-ден, -тан/-тен – шығыс септігінің жалғаулары (кімнен? неден? қайдан?).",
+  "points": 1,
+  "translation_group": "32754ba4-4739-58b7-8a55-c8ddacb0ec4d"
+ },
+ {
+  "id": "60d80534-4e01-531e-a93b-631642fa835c",
+  "subject_id": "kazakh_language",
+  "topic_id": "kzl_morphology",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Күшейткіш үстеу тұрған сөйлемді табыңыз.",
+  "options": [
+   "Ол кеше келді.",
+   "Біз жоғары шықтық.",
+   "Бүгін күн тым суық.",
+   "Ол әдейі айтты."
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "«Тым» – күшейткіш үстеу. «Кеше» – мезгіл, «жоғары» – мекен, «әдейі» – мақсат үстеуі.",
+  "points": 1,
+  "translation_group": "e083c7d1-1966-55eb-8ec4-c8d30cb9b684"
+ },
+ {
+  "id": "7d9ced17-38f7-5e9a-9d7e-b3826302c4c0",
+  "subject_id": "kazakh_language",
+  "topic_id": "kzl_morphology",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Қай сөйлемде «мен» сөзі есімдік емес, жалғаулық шылау болып тұр?",
+  "options": [
+   "Бұл жұмысты мен істедім.",
+   "Ертең мен барамын.",
+   "Мен оқушымын.",
+   "Асан мен Үсен дос."
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "«Асан мен Үсен» тіркесінде «мен» екі сөзді салаластыра байланыстыратын жалғаулық. Қалған сөйлемдерде – жіктеу есімдігі.",
+  "points": 1,
+  "translation_group": "d129fd63-c089-5730-af6a-1ffcf3b7078b"
+ },
+ {
+  "id": "56987496-9e81-56e2-8d78-fe6c1d9efd10",
+  "subject_id": "kazakh_language",
+  "topic_id": "kzl_syntax",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Хабарлы сөйлемді көрсетіңіз.",
+  "options": [
+   "Көктемде құстар оралады.",
+   "Құстарға жем бер!",
+   "Паһ, қандай әдемі құс!",
+   "Құстар қашан оралады?"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Хабарлы сөйлем бір оқиғаны баяндайды. Қалғандары – сұраулы, бұйрықты және лепті сөйлемдер.",
+  "points": 1,
+  "translation_group": "f58a4e46-a3c4-54fe-8d6b-c0da2a6033d6"
+ },
+ {
+  "id": "2f17edd2-d23a-59d7-891c-1b6b17ca774d",
+  "subject_id": "kazakh_language",
+  "topic_id": "kzl_syntax",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "«Жаңбыр жауды да, жер көгерді» сөйлемі құрмаластың қай түріне жатады?",
+  "options": [
+   "Ыңғайлас салалас",
+   "Қарсылықты салалас",
+   "Шартты бағыныңқы сабақтас",
+   "Талғаулы салалас"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "«Да» жалғаулығы мезгілі іргелес оқиғаларды байланыстырып тұр, бұл – ыңғайлас салалас. Қарсылықтыда «бірақ, алайда», талғаулыда «не, немесе» қолданылады.",
+  "points": 1,
+  "translation_group": "18e8959c-36cd-5cf5-818a-9b902e86bf98"
  }
 ]

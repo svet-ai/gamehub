@@ -1900,5 +1900,635 @@
   "explanation": "Seventeen African countries became independent in 1960, most of them former French colonies.",
   "points": 1,
   "translation_group": "73f2493c-92a3-5c0a-a883-998f665aca02"
+ },
+ {
+  "id": "7a7e3122-ba44-51a6-aab1-20794abb8e4a",
+  "subject_id": "world_history",
+  "topic_id": "wh_ancient",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "1822 жылы Розетта тасының көмегімен мысыр иероглифтерінің құпиясын ашқан ғалым кім?",
+  "options": [
+   "Говард Картер",
+   "Жан-Франсуа Шампольон",
+   "Генрих Шлиман",
+   "Артур Эванс"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Жан-Франсуа Шампольон тастағы бір мәтіннің грек және мысыр нұсқаларын салыстырды. Г. Картер 1922 жылы Тутанхамон қабірін тапты.",
+  "points": 1,
+  "translation_group": "7ccedc5a-d0dd-5361-862d-afda9654ae7e"
+ },
+ {
+  "id": "1db201ef-63be-5df9-a428-cb89817fafbb",
+  "subject_id": "world_history",
+  "topic_id": "wh_ancient",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Кто в 1822 году расшифровал египетские иероглифы с помощью Розеттского камня?",
+  "options": [
+   "Говард Картер",
+   "Жан-Франсуа Шампольон",
+   "Генрих Шлиман",
+   "Артур Эванс"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Жан-Франсуа Шампольон сопоставил греческий и египетский варианты одного текста. Г. Картер нашёл гробницу Тутанхамона в 1922 году.",
+  "points": 1,
+  "translation_group": "7ccedc5a-d0dd-5361-862d-afda9654ae7e"
+ },
+ {
+  "id": "c469bbd9-c05d-5375-9c50-c805985c0fd4",
+  "subject_id": "world_history",
+  "topic_id": "wh_ancient",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Who deciphered Egyptian hieroglyphs in 1822 with the help of the Rosetta Stone?",
+  "options": [
+   "Howard Carter",
+   "Jean-François Champollion",
+   "Heinrich Schliemann",
+   "Arthur Evans"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Jean-François Champollion compared the Greek and Egyptian versions of the same text. Howard Carter found Tutankhamun's tomb in 1922.",
+  "points": 1,
+  "translation_group": "7ccedc5a-d0dd-5361-862d-afda9654ae7e"
+ },
+ {
+  "id": "c7b11b93-64f1-5a7d-9a49-6f2acecd1a54",
+  "subject_id": "world_history",
+  "topic_id": "wh_ancient",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Афина демократиясының «алтын ғасыры» қай қайраткердің билігімен байланысты?",
+  "options": [
+   "Леонид",
+   "Филипп II",
+   "Перикл",
+   "Дракон"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Перикл тұсында (б.з.д. V ғ.) азаматтар мемлекеттік қызметі үшін ақы ала бастады, Парфенон салынды.",
+  "points": 1,
+  "translation_group": "5b1ee240-59e7-5b50-b145-89af5dab796d"
+ },
+ {
+  "id": "c677f19e-4c14-585b-8e85-c1557d236fb6",
+  "subject_id": "world_history",
+  "topic_id": "wh_ancient",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "С правлением какого деятеля связан «золотой век» афинской демократии?",
+  "options": [
+   "Леонид",
+   "Филипп II",
+   "Перикл",
+   "Драконт"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "При Перикле (V в. до н. э.) граждане стали получать плату за исполнение государственных должностей, был построен Парфенон.",
+  "points": 1,
+  "translation_group": "5b1ee240-59e7-5b50-b145-89af5dab796d"
+ },
+ {
+  "id": "1c9ece67-73b7-58bb-96a7-56b3f0e5ac80",
+  "subject_id": "world_history",
+  "topic_id": "wh_ancient",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Whose leadership is linked with the “golden age” of Athenian democracy?",
+  "options": [
+   "Leonidas",
+   "Philip II",
+   "Pericles",
+   "Draco"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Under Pericles (5th century BC) citizens began to be paid for public service, and the Parthenon was built.",
+  "points": 1,
+  "translation_group": "5b1ee240-59e7-5b50-b145-89af5dab796d"
+ },
+ {
+  "id": "bf4fac0c-fa34-597b-9df6-e9f62892f3bd",
+  "subject_id": "world_history",
+  "topic_id": "wh_medieval_modern",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "800 жылы Римде император тәжін киген франк королі кім?",
+  "options": [
+   "Ұлы Карл",
+   "Хлодвиг",
+   "Карл Мартелл",
+   "Гуго Капет"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Рим папасы Лев III Ұлы Карлға тәж кигізді. 843 жылғы Верден шарты империяны немерелері арасында бөлді.",
+  "points": 1,
+  "translation_group": "f6e885e6-f620-5d80-8df9-19e5c72fd95f"
+ },
+ {
+  "id": "f1515991-183d-55b3-94e4-4e0ff6036ce0",
+  "subject_id": "world_history",
+  "topic_id": "wh_medieval_modern",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Какой франкский король был коронован императором в Риме в 800 году?",
+  "options": [
+   "Карл Великий",
+   "Хлодвиг",
+   "Карл Мартелл",
+   "Гуго Капет"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Папа римский Лев III короновал Карла Великого. Верденский договор 843 года разделил империю между его внуками.",
+  "points": 1,
+  "translation_group": "f6e885e6-f620-5d80-8df9-19e5c72fd95f"
+ },
+ {
+  "id": "37e5f23b-e7b2-5243-b134-d57c2c91f898",
+  "subject_id": "world_history",
+  "topic_id": "wh_medieval_modern",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Which Frankish king was crowned emperor in Rome in 800?",
+  "options": [
+   "Charlemagne",
+   "Clovis",
+   "Charles Martel",
+   "Hugh Capet"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Pope Leo III crowned Charlemagne. The Treaty of Verdun in 843 divided the empire among his grandsons.",
+  "points": 1,
+  "translation_group": "f6e885e6-f620-5d80-8df9-19e5c72fd95f"
+ },
+ {
+  "id": "b0e9a76e-c96b-5093-b803-6ce475ed09e2",
+  "subject_id": "world_history",
+  "topic_id": "wh_medieval_modern",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Тарихтағы алғашқы дүниежүзін айналу сапарын (1519–1522) кім бастады?",
+  "options": [
+   "Фернан Магеллан",
+   "Фрэнсис Дрейк",
+   "Васко да Гама",
+   "Джеймс Кук"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Экспедицияны Фернан Магеллан бастады, ол 1521 жылы Филиппинде қаза тапты; сапарды Хуан Себастьян Элькано аяқтады.",
+  "points": 1,
+  "translation_group": "f6867f7d-07c0-5979-819c-4a9687c2356b"
+ },
+ {
+  "id": "4e4e673a-25bf-5246-836a-ec24cc8551c3",
+  "subject_id": "world_history",
+  "topic_id": "wh_medieval_modern",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Кто возглавил экспедицию, совершившую первое кругосветное плавание (1519–1522)?",
+  "options": [
+   "Фернан Магеллан",
+   "Фрэнсис Дрейк",
+   "Васко да Гама",
+   "Джеймс Кук"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Экспедицию начал Фернан Магеллан, погибший на Филиппинах в 1521 году; завершил плавание Хуан Себастьян Элькано.",
+  "points": 1,
+  "translation_group": "f6867f7d-07c0-5979-819c-4a9687c2356b"
+ },
+ {
+  "id": "90aed81b-95aa-5e1d-87d5-3d25f4a04a45",
+  "subject_id": "world_history",
+  "topic_id": "wh_medieval_modern",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Who set out as leader of the expedition that first sailed around the world (1519–1522)?",
+  "options": [
+   "Ferdinand Magellan",
+   "Francis Drake",
+   "Vasco da Gama",
+   "James Cook"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Ferdinand Magellan led it until he was killed in the Philippines in 1521; Juan Sebastián Elcano completed the voyage.",
+  "points": 1,
+  "translation_group": "f6867f7d-07c0-5979-819c-4a9687c2356b"
+ },
+ {
+  "id": "ac8a75d0-171d-5de5-8b2f-6987751e38aa",
+  "subject_id": "world_history",
+  "topic_id": "wh_medieval_modern",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "1776 жылғы АҚШ Тәуелсіздік декларациясының негізгі авторы кім?",
+  "options": [
+   "Томас Джефферсон",
+   "Джордж Вашингтон",
+   "Александр Гамильтон",
+   "Джон Локк"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Декларация жобасын Томас Джефферсон жазды, ол 1776 жылы 4 шілдеде қабылданды.",
+  "points": 1,
+  "translation_group": "b6564d23-c76d-5222-9972-c4cf684b71cb"
+ },
+ {
+  "id": "fdde1f9c-2148-57ed-9f5a-b5e30cfe2b64",
+  "subject_id": "world_history",
+  "topic_id": "wh_medieval_modern",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Кто был основным автором Декларации независимости США 1776 года?",
+  "options": [
+   "Томас Джефферсон",
+   "Джордж Вашингтон",
+   "Александр Гамильтон",
+   "Джон Локк"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Проект Декларации написал Томас Джефферсон, её приняли 4 июля 1776 года.",
+  "points": 1,
+  "translation_group": "b6564d23-c76d-5222-9972-c4cf684b71cb"
+ },
+ {
+  "id": "37f9248b-1065-5526-ad37-c121db520501",
+  "subject_id": "world_history",
+  "topic_id": "wh_medieval_modern",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Who was the main author of the US Declaration of Independence of 1776?",
+  "options": [
+   "Thomas Jefferson",
+   "George Washington",
+   "Alexander Hamilton",
+   "John Locke"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Thomas Jefferson drafted the Declaration, adopted on 4 July 1776.",
+  "points": 1,
+  "translation_group": "b6564d23-c76d-5222-9972-c4cf684b71cb"
+ },
+ {
+  "id": "9b031c9e-df73-50ad-ad7b-06d4f95be469",
+  "subject_id": "world_history",
+  "topic_id": "wh_medieval_modern",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "1871 жылы Германия империясының құрылуына қай соғыс тікелей алып келді?",
+  "options": [
+   "Қырым соғысы",
+   "Отызжылдық соғыс",
+   "Франция – Пруссия соғысы",
+   "Жетіжылдық соғыс"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Франция – Пруссия соғысындағы жеңістен кейін 1871 жылы 18 қаңтарда Версальда империя жарияланды. Біріктіруді О. фон Бисмарк басқарды.",
+  "points": 1,
+  "translation_group": "deaaed84-3d2d-568f-82e8-b77f16c5a216"
+ },
+ {
+  "id": "43172733-d7b7-5a2f-ad87-b3affe2bb6f0",
+  "subject_id": "world_history",
+  "topic_id": "wh_medieval_modern",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Какая война непосредственно привела к провозглашению Германской империи в 1871 году?",
+  "options": [
+   "Крымская война",
+   "Тридцатилетняя война",
+   "Франко-прусская война",
+   "Семилетняя война"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "После побед во Франко-прусской войне 18 января 1871 года в Версале провозгласили империю. Объединением руководил О. фон Бисмарк.",
+  "points": 1,
+  "translation_group": "deaaed84-3d2d-568f-82e8-b77f16c5a216"
+ },
+ {
+  "id": "8c10c70a-2bc9-5e38-94fc-f27081729ece",
+  "subject_id": "world_history",
+  "topic_id": "wh_medieval_modern",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Which war led directly to the proclamation of the German Empire in 1871?",
+  "options": [
+   "The Crimean War",
+   "The Thirty Years' War",
+   "The Franco-Prussian War",
+   "The Seven Years' War"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "After victories in the Franco-Prussian War the empire was proclaimed at Versailles on 18 January 1871. Otto von Bismarck led the unification.",
+  "points": 1,
+  "translation_group": "deaaed84-3d2d-568f-82e8-b77f16c5a216"
+ },
+ {
+  "id": "affba197-8559-5131-8276-abda4872ebec",
+  "subject_id": "world_history",
+  "topic_id": "wh_contemporary",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "1929 жылы қазанда басталған Ұлы дағдарысқа қандай оқиға түрткі болды?",
+  "options": [
+   "Перл-Харборға шабуыл",
+   "Веймар республикасының құлауы",
+   "Мұнай эмбаргосы",
+   "Нью-Йорк қор биржасының күйреуі"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Нью-Йорк қор биржасының (Уолл-стрит) күйреуі банктердің банкрот болуына, өндірістің құлдырауына және жаппай жұмыссыздыққа ұласты.",
+  "points": 1,
+  "translation_group": "d200743a-e45e-537a-bb5f-39119f7ff19c"
+ },
+ {
+  "id": "60992d4e-a36e-5d6b-ab16-ebb1b619090d",
+  "subject_id": "world_history",
+  "topic_id": "wh_contemporary",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Какое событие октября 1929 года дало толчок Великой депрессии?",
+  "options": [
+   "Нападение на Пёрл-Харбор",
+   "Падение Веймарской республики",
+   "Нефтяное эмбарго",
+   "Крах Нью-Йоркской фондовой биржи"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Крах Нью-Йоркской фондовой биржи (Уолл-стрит) привёл к банкротству банков, падению производства и массовой безработице.",
+  "points": 1,
+  "translation_group": "d200743a-e45e-537a-bb5f-39119f7ff19c"
+ },
+ {
+  "id": "bcc80787-2b87-5efa-abff-001b909a5cdd",
+  "subject_id": "world_history",
+  "topic_id": "wh_contemporary",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Which event of October 1929 triggered the Great Depression?",
+  "options": [
+   "The attack on Pearl Harbor",
+   "The fall of the Weimar Republic",
+   "The oil embargo",
+   "The crash of the New York Stock Exchange"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "The Wall Street stock market crash led to bank failures, falling output and mass unemployment.",
+  "points": 1,
+  "translation_group": "d200743a-e45e-537a-bb5f-39119f7ff19c"
+ },
+ {
+  "id": "e67c1e56-9e8e-574b-b031-1d69a2f43e4f",
+  "subject_id": "world_history",
+  "topic_id": "wh_contemporary",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "1943 жылы ақпанда фельдмаршал Паулюстің 6-армиясы қай шайқаста берілді?",
+  "options": [
+   "Сталинград шайқасы",
+   "Эль-Аламейн шайқасы",
+   "Курск шайқасы",
+   "Мәскеу шайқасы"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Сталинград шайқасы (1942 жылғы шілде – 1943 жылғы ақпан) соғыс барысындағы түбегейлі бетбұрыстың басы болды.",
+  "points": 1,
+  "translation_group": "94ba4212-3e17-5088-b2c7-3bc3093826e2"
+ },
+ {
+  "id": "3d606a35-8c16-5aab-bcda-9ee0fd947110",
+  "subject_id": "world_history",
+  "topic_id": "wh_contemporary",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "В каком сражении в феврале 1943 года капитулировала 6-я армия фельдмаршала Паулюса?",
+  "options": [
+   "Сталинградская битва",
+   "Битва при Эль-Аламейне",
+   "Курская битва",
+   "Битва за Москву"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Сталинградская битва (июль 1942 — февраль 1943) положила начало коренному перелому в войне.",
+  "points": 1,
+  "translation_group": "94ba4212-3e17-5088-b2c7-3bc3093826e2"
+ },
+ {
+  "id": "709d07e5-332b-572c-8f76-abeea4777a05",
+  "subject_id": "world_history",
+  "topic_id": "wh_contemporary",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "In which battle did Field Marshal Paulus's 6th Army surrender in February 1943?",
+  "options": [
+   "The Battle of Stalingrad",
+   "The Battle of El Alamein",
+   "The Battle of Kursk",
+   "The Battle of Moscow"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "The Battle of Stalingrad (July 1942 to February 1943) began the turning point of the war.",
+  "points": 1,
+  "translation_group": "94ba4212-3e17-5088-b2c7-3bc3093826e2"
+ },
+ {
+  "id": "345699d8-7e39-54d1-a9fd-4c51f9bd63a4",
+  "subject_id": "world_history",
+  "topic_id": "wh_contemporary",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Апартеидке қарсы күрескен, 1994 жылы ОАР президенті болып сайланған қайраткер кім?",
+  "options": [
+   "Патрис Лумумба",
+   "Кваме Нкрума",
+   "Нельсон Мандела",
+   "Джомо Кеньятта"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Нельсон Мандела 27 жыл түрмеде отырды, 1994 жылғы алғашқы жалпыға бірдей сайлаудан кейін президент болды.",
+  "points": 1,
+  "translation_group": "fab81b7e-564b-513a-a708-79f277028269"
+ },
+ {
+  "id": "1c977e92-2d95-5ce6-8e7a-e6dfb6fa91cc",
+  "subject_id": "world_history",
+  "topic_id": "wh_contemporary",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Какой борец против апартеида стал президентом ЮАР в 1994 году?",
+  "options": [
+   "Патрис Лумумба",
+   "Кваме Нкрума",
+   "Нельсон Мандела",
+   "Джомо Кеньятта"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Нельсон Мандела провёл в заключении 27 лет и стал президентом после первых всеобщих выборов 1994 года.",
+  "points": 1,
+  "translation_group": "fab81b7e-564b-513a-a708-79f277028269"
+ },
+ {
+  "id": "75d4fea9-064e-5e2a-9466-96b63aca4d0c",
+  "subject_id": "world_history",
+  "topic_id": "wh_contemporary",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Which anti-apartheid leader became president of South Africa in 1994?",
+  "options": [
+   "Patrice Lumumba",
+   "Kwame Nkrumah",
+   "Nelson Mandela",
+   "Jomo Kenyatta"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Nelson Mandela spent 27 years in prison and became president after the first election open to all races in 1994.",
+  "points": 1,
+  "translation_group": "fab81b7e-564b-513a-a708-79f277028269"
+ },
+ {
+  "id": "ce286e97-086c-5aee-96b7-3bb73156f718",
+  "subject_id": "world_history",
+  "topic_id": "wh_contemporary",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "1947 жылы Британдық Үндістан қандай екі мемлекетке бөлінді?",
+  "options": [
+   "Үндістан мен Непал",
+   "Пәкістан мен Ауғанстан",
+   "Үндістан мен Бангладеш",
+   "Үндістан мен Пәкістан"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "1947 жылғы тамызда Үнді Одағы мен Пәкістан құрылды. Бангладеш (Шығыс Пәкістан) 1971 жылы бөлініп шықты.",
+  "points": 1,
+  "translation_group": "57edd226-d87e-56c3-b6f8-68345ef116cc"
+ },
+ {
+  "id": "5a4e2efb-3638-5bd1-b1e3-21be0d522010",
+  "subject_id": "world_history",
+  "topic_id": "wh_contemporary",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "На какие два государства была разделена Британская Индия в 1947 году?",
+  "options": [
+   "Индия и Непал",
+   "Пакистан и Афганистан",
+   "Индия и Бангладеш",
+   "Индия и Пакистан"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "В августе 1947 года возникли Индийский Союз и Пакистан. Бангладеш (Восточный Пакистан) отделился в 1971 году.",
+  "points": 1,
+  "translation_group": "57edd226-d87e-56c3-b6f8-68345ef116cc"
+ },
+ {
+  "id": "f83f66ba-256b-5bbd-b80e-b4028fda05f6",
+  "subject_id": "world_history",
+  "topic_id": "wh_contemporary",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Into which two states was British India divided in 1947?",
+  "options": [
+   "India and Nepal",
+   "Pakistan and Afghanistan",
+   "India and Bangladesh",
+   "India and Pakistan"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "India and Pakistan came into being in August 1947. Bangladesh, formerly East Pakistan, broke away in 1971.",
+  "points": 1,
+  "translation_group": "57edd226-d87e-56c3-b6f8-68345ef116cc"
  }
 ]

@@ -1897,5 +1897,635 @@
   "explanation": "The Peru (Humboldt) Current carries cold water along western South America, adding to the dryness of the Atacama. The others are warm.",
   "points": 1,
   "translation_group": "df752898-f038-5f38-a2cc-5c9cac845f54"
+ },
+ {
+  "id": "6c9b0980-ee9c-54a0-8814-645157310909",
+  "subject_id": "geography",
+  "topic_id": "geo_physical",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Мәрмәр қай тау жынысының метаморфизмі нәтижесінде түзіледі?",
+  "options": [
+   "Гранит",
+   "Базальт",
+   "Құмтас",
+   "Әктас"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Әктас жоғары температура мен қысымда қайта кристалданып, мәрмәрға айналады. Құмтастан кварцит түзіледі.",
+  "points": 1,
+  "translation_group": "fdbe111c-afd7-561d-a42d-238afc74d77d"
+ },
+ {
+  "id": "1cc5ba51-ef18-5a16-b2de-106d42be8d34",
+  "subject_id": "geography",
+  "topic_id": "geo_physical",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Из какой породы в результате метаморфизма образуется мрамор?",
+  "options": [
+   "Гранит",
+   "Базальт",
+   "Песчаник",
+   "Известняк"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Известняк при высокой температуре и давлении перекристаллизуется в мрамор. Из песчаника образуется кварцит.",
+  "points": 1,
+  "translation_group": "fdbe111c-afd7-561d-a42d-238afc74d77d"
+ },
+ {
+  "id": "7872ac4c-1ba6-5350-b71c-f1e7ac4a1dfb",
+  "subject_id": "geography",
+  "topic_id": "geo_physical",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Which rock turns into marble through metamorphism?",
+  "options": [
+   "Granite",
+   "Basalt",
+   "Sandstone",
+   "Limestone"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Limestone recrystallises into marble under high temperature and pressure. Sandstone becomes quartzite.",
+  "points": 1,
+  "translation_group": "fdbe111c-afd7-561d-a42d-238afc74d77d"
+ },
+ {
+  "id": "8b20efab-4ca1-5f95-9f70-1ac6636a682c",
+  "subject_id": "geography",
+  "topic_id": "geo_physical",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Ауа райы картасындағы изобаралар нені көрсетеді?",
+  "options": [
+   "Биіктігі бірдей нүктелерді",
+   "Атмосфералық қысымы бірдей нүктелерді",
+   "Жауын-шашыны бірдей нүктелерді",
+   "Температурасы бірдей нүктелерді"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Изобара – атмосфералық қысымы бірдей нүктелерді қосатын сызық. Изотерма – температура, изогиета – жауын-шашын.",
+  "points": 1,
+  "translation_group": "00478467-cd64-556d-9323-9e883aab1e45"
+ },
+ {
+  "id": "37eff4f4-2906-5a67-b4ea-2a03096d19b9",
+  "subject_id": "geography",
+  "topic_id": "geo_physical",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Что показывают изобары на карте погоды?",
+  "options": [
+   "Точки с одинаковой высотой",
+   "Точки с одинаковым атмосферным давлением",
+   "Точки с одинаковым количеством осадков",
+   "Точки с одинаковой температурой"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Изобара соединяет точки с одинаковым атмосферным давлением. Изотерма — температура, изогиета — осадки.",
+  "points": 1,
+  "translation_group": "00478467-cd64-556d-9323-9e883aab1e45"
+ },
+ {
+  "id": "516f673c-1684-5bcc-811e-dfab54d85f6d",
+  "subject_id": "geography",
+  "topic_id": "geo_physical",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "What do isobars show on a weather map?",
+  "options": [
+   "Points of equal height",
+   "Points of equal atmospheric pressure",
+   "Points of equal precipitation",
+   "Points of equal temperature"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "An isobar joins points of equal atmospheric pressure. Isotherms show temperature and isohyets precipitation.",
+  "points": 1,
+  "translation_group": "00478467-cd64-556d-9323-9e883aab1e45"
+ },
+ {
+  "id": "51fd1052-8e09-5b81-880f-fbd9ad9faec9",
+  "subject_id": "geography",
+  "topic_id": "geo_world",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Жер шарындағы ауданы ең үлкен ыстық шөл қайсы?",
+  "options": [
+   "Сахара",
+   "Гоби",
+   "Калахари",
+   "Атакама"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Сахараның ауданы шамамен 9 млн км². Антарктида одан үлкен, бірақ ол – суық шөл.",
+  "points": 1,
+  "translation_group": "4b1733b3-a4b4-586e-b07d-910acc5775c5"
+ },
+ {
+  "id": "80ab40b2-7f3d-5356-b6dd-b69ff7b84b48",
+  "subject_id": "geography",
+  "topic_id": "geo_world",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Какая жаркая пустыня самая большая по площади?",
+  "options": [
+   "Сахара",
+   "Гоби",
+   "Калахари",
+   "Атакама"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Площадь Сахары около 9 млн км². Антарктида больше, но это холодная пустыня.",
+  "points": 1,
+  "translation_group": "4b1733b3-a4b4-586e-b07d-910acc5775c5"
+ },
+ {
+  "id": "7e3db435-a2a0-5cd9-bf71-983c9813d559",
+  "subject_id": "geography",
+  "topic_id": "geo_world",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Which is the largest hot desert on Earth?",
+  "options": [
+   "Sahara",
+   "Gobi",
+   "Kalahari",
+   "Atacama"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "The Sahara covers about 9 million km². Antarctica is larger but is a cold desert.",
+  "points": 1,
+  "translation_group": "4b1733b3-a4b4-586e-b07d-910acc5775c5"
+ },
+ {
+  "id": "4d4d79f0-faff-58b5-bba3-dc1051911fa1",
+  "subject_id": "geography",
+  "topic_id": "geo_kazakhstan",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Қоқиқаздардың солтүстіктегі ұя салатын мекенімен әйгілі, Теңіз көлін қамтитын қорық қайсы?",
+  "options": [
+   "Ақсу-Жабағылы қорығы",
+   "Қорғалжын қорығы",
+   "Барсакелмес қорығы",
+   "Марқакөл қорығы"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Қорғалжын қорығы Ақмола және Қарағанды облыстарында орналасқан, 2008 жылдан ЮНЕСКО-ның Дүниежүзілік мұрасы «Сарыарқа» құрамында.",
+  "points": 1,
+  "translation_group": "5cc1278d-c3ee-593b-9a14-5b63f3a128ff"
+ },
+ {
+  "id": "3667bdce-e2ef-582f-b6eb-4e2054214f6b",
+  "subject_id": "geography",
+  "topic_id": "geo_kazakhstan",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Какой заповедник, включающий озеро Тенгиз, известен северной гнездовой колонией фламинго?",
+  "options": [
+   "Аксу-Жабаглинский",
+   "Коргалжынский",
+   "Барсакельмесский",
+   "Маркакольский"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Коргалжынский заповедник находится в Акмолинской и Карагандинской областях, с 2008 года входит в объект ЮНЕСКО «Сарыарка».",
+  "points": 1,
+  "translation_group": "5cc1278d-c3ee-593b-9a14-5b63f3a128ff"
+ },
+ {
+  "id": "d26ad1dc-58d7-5043-9bc6-6899c7e48e1a",
+  "subject_id": "geography",
+  "topic_id": "geo_kazakhstan",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Which nature reserve, which includes Lake Tengiz, is known for its northern nesting colony of flamingos?",
+  "options": [
+   "Aksu-Zhabagly",
+   "Korgalzhyn",
+   "Barsakelmes",
+   "Markakol"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Korgalzhyn Reserve lies in the Akmola and Karaganda regions and has been part of the UNESCO site “Saryarka” since 2008.",
+  "points": 1,
+  "translation_group": "5cc1278d-c3ee-593b-9a14-5b63f3a128ff"
+ },
+ {
+  "id": "aa32c87a-cde4-5486-a0fe-0cedfefaaf4a",
+  "subject_id": "geography",
+  "topic_id": "geo_kazakhstan",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Каспий теңізіндегі Қазақстанның негізгі халықаралық сауда портын атаңыз.",
+  "options": [
+   "Балқаш",
+   "Атырау",
+   "Арал",
+   "Ақтау"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Ақтау порты мұнай, металл, астық тасымалдайды және Транскаспий бағытының буыны. Атырау – Жайық бойындағы қала.",
+  "points": 1,
+  "translation_group": "7ed1c1fa-af95-55f4-a06b-5ed6837a4a7b"
+ },
+ {
+  "id": "85c043ef-84f6-5f2b-aa06-2e4fbfb10649",
+  "subject_id": "geography",
+  "topic_id": "geo_kazakhstan",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Назовите главный международный торговый порт Казахстана на Каспийском море.",
+  "options": [
+   "Балхаш",
+   "Атырау",
+   "Аральск",
+   "Актау"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Порт Актау перевозит нефть, металл и зерно, он звено Транскаспийского маршрута. Атырау стоит на реке Урал.",
+  "points": 1,
+  "translation_group": "7ed1c1fa-af95-55f4-a06b-5ed6837a4a7b"
+ },
+ {
+  "id": "80e2aa0c-55fe-5e23-89b4-11f1d58794d2",
+  "subject_id": "geography",
+  "topic_id": "geo_kazakhstan",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Name Kazakhstan's main international trading port on the Caspian Sea.",
+  "options": [
+   "Balkhash",
+   "Atyrau",
+   "Aralsk",
+   "Aktau"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Aktau handles oil, metal and grain and is a link in the Trans-Caspian route. Atyrau stands on the Ural River.",
+  "points": 1,
+  "translation_group": "7ed1c1fa-af95-55f4-a06b-5ed6837a4a7b"
+ },
+ {
+  "id": "20d7f4b7-0802-5c9b-90c7-5294dd18eb6b",
+  "subject_id": "geography",
+  "topic_id": "geo_kazakhstan",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Қазақстанның солтүстігіндегі астықты аудандарда қандай топырақ таралған?",
+  "options": [
+   "Қызыл-сары топырақ",
+   "Сұр топырақ",
+   "Күлгін топырақ",
+   "Қара топырақ"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Солтүстіктегі дала зонасында қарашірікке бай қара топырақ басым, сондықтан мұнда бидай өсіріледі. Шөлейт пен шөлде қоңыр топырақтар таралған.",
+  "points": 1,
+  "translation_group": "b37b5c8c-776d-5c61-b191-1eeac95c8e2c"
+ },
+ {
+  "id": "cb00f821-614d-5c67-93fc-652af341ae94",
+  "subject_id": "geography",
+  "topic_id": "geo_kazakhstan",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Какие почвы распространены в зерновых районах севера Казахстана?",
+  "options": [
+   "Красно-жёлтые почвы",
+   "Серозёмы",
+   "Подзолистые почвы",
+   "Чернозёмы"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "В степной зоне севера преобладают богатые гумусом чернозёмы, поэтому там выращивают пшеницу. В полупустынях и пустынях — бурые почвы.",
+  "points": 1,
+  "translation_group": "b37b5c8c-776d-5c61-b191-1eeac95c8e2c"
+ },
+ {
+  "id": "0dedbdae-0a58-506c-8111-89a701e20c5d",
+  "subject_id": "geography",
+  "topic_id": "geo_kazakhstan",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Which soils are found in the grain-growing north of Kazakhstan?",
+  "options": [
+   "Red-yellow soil",
+   "Serozem (grey desert soil)",
+   "Podzol",
+   "Chernozem"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Humus-rich chernozem dominates the northern steppe, which is why wheat is grown there. Brown soils are found in semi-deserts and deserts.",
+  "points": 1,
+  "translation_group": "b37b5c8c-776d-5c61-b191-1eeac95c8e2c"
+ },
+ {
+  "id": "7f159d3f-9a45-5287-b22a-56ae3244620f",
+  "subject_id": "geography",
+  "topic_id": "geo_world",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Оңтүстік Американың теңізге шығатын жері жоқ мемлекетін көрсетіңіз.",
+  "options": [
+   "Уругвай",
+   "Перу",
+   "Боливия",
+   "Эквадор"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Оңтүстік Америкада теңізге шыға алмайтын екі ел бар: Боливия мен Парагвай.",
+  "points": 1,
+  "translation_group": "8abcafe8-ee37-5bf4-a7a1-467cc549c1b9"
+ },
+ {
+  "id": "7c7b255b-e8da-5bcb-9f32-2af161c16f86",
+  "subject_id": "geography",
+  "topic_id": "geo_world",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Укажите государство Южной Америки, не имеющее выхода к морю.",
+  "options": [
+   "Уругвай",
+   "Перу",
+   "Боливия",
+   "Эквадор"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "В Южной Америке нет выхода к морю у двух стран: Боливии и Парагвая.",
+  "points": 1,
+  "translation_group": "8abcafe8-ee37-5bf4-a7a1-467cc549c1b9"
+ },
+ {
+  "id": "a6eedf93-211c-5f67-8c42-52f70232fd74",
+  "subject_id": "geography",
+  "topic_id": "geo_world",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Which of these South American countries is landlocked?",
+  "options": [
+   "Uruguay",
+   "Peru",
+   "Bolivia",
+   "Ecuador"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Two South American countries have no coast: Bolivia and Paraguay.",
+  "points": 1,
+  "translation_group": "8abcafe8-ee37-5bf4-a7a1-467cc549c1b9"
+ },
+ {
+  "id": "ce857f22-13a7-5553-ac35-51b3287895ec",
+  "subject_id": "geography",
+  "topic_id": "geo_world",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Елде 20 млн адам тұрады, оның 12 миллионы – қала тұрғындары. Урбандалу деңгейін есептеңіз.",
+  "options": [
+   "167%",
+   "40%",
+   "12%",
+   "60%"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Урбандалу деңгейі – қала халқының үлесі: 12/20 = 0,6 = 60%.",
+  "points": 1,
+  "translation_group": "9675f6fe-c45c-5784-9c02-af6942e4f015"
+ },
+ {
+  "id": "d48bd24b-fa53-5d73-b0f9-294bee5d74b0",
+  "subject_id": "geography",
+  "topic_id": "geo_world",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "В стране живёт 20 млн человек, из них 12 млн — горожане. Рассчитайте уровень урбанизации.",
+  "options": [
+   "167%",
+   "40%",
+   "12%",
+   "60%"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Уровень урбанизации — доля городского населения: 12/20 = 0,6 = 60%.",
+  "points": 1,
+  "translation_group": "9675f6fe-c45c-5784-9c02-af6942e4f015"
+ },
+ {
+  "id": "cdf36d6a-9f1a-5de2-b2ac-52f7ecc21c0a",
+  "subject_id": "geography",
+  "topic_id": "geo_world",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "A country has 20 million people, 12 million of them in cities. Calculate its level of urbanisation.",
+  "options": [
+   "167%",
+   "40%",
+   "12%",
+   "60%"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Urbanisation is the share of city dwellers: 12/20 = 0.6 = 60%.",
+  "points": 1,
+  "translation_group": "9675f6fe-c45c-5784-9c02-af6942e4f015"
+ },
+ {
+  "id": "802a8f31-2a36-59d7-bffa-73bf31dd6cf1",
+  "subject_id": "geography",
+  "topic_id": "geo_world",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Панама каналы қай мұхиттарды қосады?",
+  "options": [
+   "Атлант және Тынық",
+   "Атлант және Үнді",
+   "Тынық және Солтүстік Мұзды",
+   "Үнді және Тынық"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Панама каналы (1914) Атлант және Тынық мұхиттарын қосады. Суэц каналы Жерорта теңізі мен Қызыл теңізді жалғайды.",
+  "points": 1,
+  "translation_group": "061d4cc2-4877-5f57-ae85-ddcc6be821d1"
+ },
+ {
+  "id": "97b12a8e-9999-522f-ab7e-6ad8396ade1f",
+  "subject_id": "geography",
+  "topic_id": "geo_world",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Какие океаны соединяет Панамский канал?",
+  "options": [
+   "Атлантический и Тихий",
+   "Атлантический и Индийский",
+   "Тихий и Северный Ледовитый",
+   "Индийский и Тихий"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Панамский канал (1914) соединяет Атлантический и Тихий океаны. Суэцкий канал связывает Средиземное и Красное моря.",
+  "points": 1,
+  "translation_group": "061d4cc2-4877-5f57-ae85-ddcc6be821d1"
+ },
+ {
+  "id": "e49d382f-c57d-536d-96a8-e985f299a8c1",
+  "subject_id": "geography",
+  "topic_id": "geo_world",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Which oceans does the Panama Canal connect?",
+  "options": [
+   "Atlantic and Pacific",
+   "Atlantic and Indian",
+   "Pacific and Arctic",
+   "Indian and Pacific"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "The Panama Canal (1914) joins the Atlantic and the Pacific. The Suez Canal links the Mediterranean and Red seas.",
+  "points": 1,
+  "translation_group": "061d4cc2-4877-5f57-ae85-ddcc6be821d1"
+ },
+ {
+  "id": "609e7ffb-fa29-5de9-9ffe-1222d7506e51",
+  "subject_id": "geography",
+  "topic_id": "geo_physical",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Материктердің жылжуы туралы гипотезаны 1912 жылы кім ұсынды?",
+  "options": [
+   "Чарлз Лайель",
+   "Альфред Вегенер",
+   "Александр Гумбольдт",
+   "Василий Докучаев"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Альфред Вегенер материктер бір кезде Пангея деген біртұтас құрлық болғанын болжады. Кейін бұл идея тақталар тектоникасына негіз болды.",
+  "points": 1,
+  "translation_group": "82d456ea-7afb-5383-a3eb-14bb4a7203b2"
+ },
+ {
+  "id": "eb3b6e86-fb4b-5a38-8c4a-466acb97f2d8",
+  "subject_id": "geography",
+  "topic_id": "geo_physical",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Кто в 1912 году выдвинул гипотезу дрейфа материков?",
+  "options": [
+   "Чарлз Лайель",
+   "Альфред Вегенер",
+   "Александр Гумбольдт",
+   "Василий Докучаев"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Альфред Вегенер предположил, что материки когда-то составляли единую сушу — Пангею. Позже идея легла в основу тектоники плит.",
+  "points": 1,
+  "translation_group": "82d456ea-7afb-5383-a3eb-14bb4a7203b2"
+ },
+ {
+  "id": "27a2237a-26f2-558a-86af-4f111e50a711",
+  "subject_id": "geography",
+  "topic_id": "geo_physical",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Who proposed the hypothesis of continental drift in 1912?",
+  "options": [
+   "Charles Lyell",
+   "Alfred Wegener",
+   "Alexander von Humboldt",
+   "Vasily Dokuchaev"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Alfred Wegener suggested that the continents once formed a single landmass, Pangaea. The idea later fed into plate tectonics.",
+  "points": 1,
+  "translation_group": "82d456ea-7afb-5383-a3eb-14bb4a7203b2"
  }
 ]

@@ -1897,5 +1897,635 @@
   "explanation": "U₂/U₁ = N₂/N₁, so U₂ = 220 · 60/1100 = 12 V. It is a step-down transformer.",
   "points": 1,
   "translation_group": "ed0e4786-5207-50fe-9745-d4899c1e539a"
+ },
+ {
+  "id": "28bdbe34-4c79-5e79-8c92-2a16ffa1e328",
+  "subject_id": "physics",
+  "topic_id": "phys_mechanics",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Массасы 60 кг адам 10 с ішінде 5 м биіктікке көтерілді. Оның ауырлық күшіне қарсы дамытқан қуаты қандай? (g = 10 м/с²)",
+  "options": [
+   "3000 Вт",
+   "30 Вт",
+   "300 Вт",
+   "120 Вт"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "P = mgh/t = 60 · 10 · 5 / 10 = 300 Вт.",
+  "points": 1,
+  "translation_group": "d8306f2f-6fd0-5d0a-8a68-98de4ff5b23c"
+ },
+ {
+  "id": "f9cb92fd-14fa-5e96-a82e-da04e6519c0b",
+  "subject_id": "physics",
+  "topic_id": "phys_mechanics",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Человек массой 60 кг поднялся на высоту 5 м за 10 с. Какую мощность он развил против силы тяжести? (g = 10 м/с²)",
+  "options": [
+   "3000 Вт",
+   "30 Вт",
+   "300 Вт",
+   "120 Вт"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "P = mgh/t = 60 · 10 · 5 / 10 = 300 Вт.",
+  "points": 1,
+  "translation_group": "d8306f2f-6fd0-5d0a-8a68-98de4ff5b23c"
+ },
+ {
+  "id": "01f2566d-18be-58f0-bc00-7b8472bb0fd6",
+  "subject_id": "physics",
+  "topic_id": "phys_mechanics",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "A 60 kg person climbs 5 m in 10 s. What power is developed against gravity? (g = 10 m/s²)",
+  "options": [
+   "3000 W",
+   "30 W",
+   "300 W",
+   "120 W"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "P = mgh/t = 60 · 10 · 5 / 10 = 300 W.",
+  "points": 1,
+  "translation_group": "d8306f2f-6fd0-5d0a-8a68-98de4ff5b23c"
+ },
+ {
+  "id": "69cb1c65-6a43-5cbb-a5c0-82e5807f921b",
+  "subject_id": "physics",
+  "topic_id": "phys_mechanics",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Қатаңдығы 200 Н/м серіппе 5 см-ге созылды. Оның потенциалдық энергиясы қандай?",
+  "options": [
+   "2500 Дж",
+   "0,5 Дж",
+   "5 Дж",
+   "0,25 Дж"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "E = kx²/2 = 200 · 0,05² / 2 = 0,25 Дж. Сантиметрді метрге айналдыру керек.",
+  "points": 1,
+  "translation_group": "a4687daf-f791-5314-8d12-f5690ad4d938"
+ },
+ {
+  "id": "f1241d2b-fa00-5f7a-a57d-84f509fc007a",
+  "subject_id": "physics",
+  "topic_id": "phys_mechanics",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Пружину жёсткостью 200 Н/м растянули на 5 см. Какова её потенциальная энергия?",
+  "options": [
+   "2500 Дж",
+   "0,5 Дж",
+   "5 Дж",
+   "0,25 Дж"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "E = kx²/2 = 200 · 0,05² / 2 = 0,25 Дж. Сантиметры нужно перевести в метры.",
+  "points": 1,
+  "translation_group": "a4687daf-f791-5314-8d12-f5690ad4d938"
+ },
+ {
+  "id": "ae2d4021-c7b9-52e0-ad73-19cbe1d86fa9",
+  "subject_id": "physics",
+  "topic_id": "phys_mechanics",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "A spring of stiffness 200 N/m is stretched by 5 cm. What is its potential energy?",
+  "options": [
+   "2500 J",
+   "0.5 J",
+   "5 J",
+   "0.25 J"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "E = kx²/2 = 200 · 0.05² / 2 = 0.25 J. The centimetres must be converted to metres.",
+  "points": 1,
+  "translation_group": "a4687daf-f791-5314-8d12-f5690ad4d938"
+ },
+ {
+  "id": "719729a5-0302-5051-b9d6-1ed9beeee21c",
+  "subject_id": "physics",
+  "topic_id": "phys_mechanics",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Айда еркін түсу үдеуі 1,6 м/с². Массасы 50 кг дененің Айдағы ауырлық күшін табыңыз.",
+  "options": [
+   "8 Н",
+   "500 Н",
+   "31,25 Н",
+   "80 Н"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "F = mg = 50 · 1,6 = 80 Н. Масса өзгермейді, ауырлық күші азаяды.",
+  "points": 1,
+  "translation_group": "368ba3bf-be38-5e1d-90c5-aaa5dc443c24"
+ },
+ {
+  "id": "0e966ee8-5f45-5a2c-b41a-8a258ecc9998",
+  "subject_id": "physics",
+  "topic_id": "phys_mechanics",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Ускорение свободного падения на Луне 1,6 м/с². Какая сила тяжести действует там на тело массой 50 кг?",
+  "options": [
+   "8 Н",
+   "500 Н",
+   "31,25 Н",
+   "80 Н"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "F = mg = 50 · 1,6 = 80 Н. Масса не меняется, а сила тяжести меньше.",
+  "points": 1,
+  "translation_group": "368ba3bf-be38-5e1d-90c5-aaa5dc443c24"
+ },
+ {
+  "id": "60888233-97a4-5554-be20-10a7e276653c",
+  "subject_id": "physics",
+  "topic_id": "phys_mechanics",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Gravitational acceleration on the Moon is 1.6 m/s². What is the force of gravity on a 50 kg body there?",
+  "options": [
+   "8 N",
+   "500 N",
+   "31.25 N",
+   "80 N"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "F = mg = 50 · 1.6 = 80 N. The mass is unchanged but the weight is smaller.",
+  "points": 1,
+  "translation_group": "368ba3bf-be38-5e1d-90c5-aaa5dc443c24"
+ },
+ {
+  "id": "635c87eb-acff-5ca9-ac2a-c7a8fa5e3d5f",
+  "subject_id": "physics",
+  "topic_id": "phys_electricity",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "ЭҚК-і 12 В, ішкі кедергісі 1 Ом ток көзіне 5 Ом резистор қосылған. Тізбектегі ток күшін табыңыз.",
+  "options": [
+   "2 А",
+   "3 А",
+   "2,4 А",
+   "12 А"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Толық тізбек үшін Ом заңы: I = ε/(R + r) = 12/(5 + 1) = 2 А.",
+  "points": 1,
+  "translation_group": "9c5c2f4c-41ff-5c5b-bbad-020d0019798a"
+ },
+ {
+  "id": "755a7919-6a47-5f19-a949-d39329eaaac7",
+  "subject_id": "physics",
+  "topic_id": "phys_electricity",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "К источнику с ЭДС 12 В и внутренним сопротивлением 1 Ом подключён резистор 5 Ом. Найдите силу тока.",
+  "options": [
+   "2 А",
+   "3 А",
+   "2,4 А",
+   "12 А"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Закон Ома для полной цепи: I = ε/(R + r) = 12/(5 + 1) = 2 А.",
+  "points": 1,
+  "translation_group": "9c5c2f4c-41ff-5c5b-bbad-020d0019798a"
+ },
+ {
+  "id": "87cf5b3e-29b6-5805-8b27-628c7a24f561",
+  "subject_id": "physics",
+  "topic_id": "phys_electricity",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "A 5 Ω resistor is connected to a source with EMF 12 V and internal resistance 1 Ω. Find the current.",
+  "options": [
+   "2 A",
+   "3 A",
+   "2.4 A",
+   "12 A"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Ohm's law for the whole circuit: I = ε/(R + r) = 12/(5 + 1) = 2 A.",
+  "points": 1,
+  "translation_group": "9c5c2f4c-41ff-5c5b-bbad-020d0019798a"
+ },
+ {
+  "id": "2d42ea12-2a6d-58b8-bc3f-761c98c52edc",
+  "subject_id": "physics",
+  "topic_id": "phys_thermo_optics",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "0 °C-тағы 0,5 кг мұзды еріту үшін қанша жылу керек? (λ = 330 кДж/кг)",
+  "options": [
+   "660 кДж",
+   "16,5 кДж",
+   "330 кДж",
+   "165 кДж"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Q = λm = 330 · 0,5 = 165 кДж. Балқу кезінде температура өзгермейді.",
+  "points": 1,
+  "translation_group": "1d42f805-efcd-5e25-ae8b-8a94d2a09463"
+ },
+ {
+  "id": "5be35f7d-b946-5df9-a09c-444846693ae8",
+  "subject_id": "physics",
+  "topic_id": "phys_thermo_optics",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Сколько теплоты нужно, чтобы расплавить 0,5 кг льда при 0 °C? (λ = 330 кДж/кг)",
+  "options": [
+   "660 кДж",
+   "16,5 кДж",
+   "330 кДж",
+   "165 кДж"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Q = λm = 330 · 0,5 = 165 кДж. При плавлении температура не меняется.",
+  "points": 1,
+  "translation_group": "1d42f805-efcd-5e25-ae8b-8a94d2a09463"
+ },
+ {
+  "id": "ae1ffa1e-4795-5567-a491-4c907bd89e0e",
+  "subject_id": "physics",
+  "topic_id": "phys_thermo_optics",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "How much heat is needed to melt 0.5 kg of ice at 0 °C? (λ = 330 kJ/kg)",
+  "options": [
+   "660 kJ",
+   "16.5 kJ",
+   "330 kJ",
+   "165 kJ"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Q = λm = 330 · 0.5 = 165 kJ. The temperature stays constant during melting.",
+  "points": 1,
+  "translation_group": "1d42f805-efcd-5e25-ae8b-8a94d2a09463"
+ },
+ {
+  "id": "7a80cf0a-7515-5d33-a060-4c0889debfd4",
+  "subject_id": "physics",
+  "topic_id": "phys_mechanics",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Ауада дыбыс 340 м/с жылдамдықпен тарайды. Жиілігі 170 Гц дыбыс толқынының ұзындығы қандай?",
+  "options": [
+   "0,5 м",
+   "170 м",
+   "2 м",
+   "510 м"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "λ = v/ν = 340/170 = 2 м.",
+  "points": 1,
+  "translation_group": "b3beb701-7848-5c83-ae25-e7280240198d"
+ },
+ {
+  "id": "caa0bdc6-8970-5ff8-953d-9b2e1d75eb08",
+  "subject_id": "physics",
+  "topic_id": "phys_mechanics",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Звук в воздухе распространяется со скоростью 340 м/с. Какова длина звуковой волны частотой 170 Гц?",
+  "options": [
+   "0,5 м",
+   "170 м",
+   "2 м",
+   "510 м"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "λ = v/ν = 340/170 = 2 м.",
+  "points": 1,
+  "translation_group": "b3beb701-7848-5c83-ae25-e7280240198d"
+ },
+ {
+  "id": "fae8ea27-417e-522d-a81e-5c0c0c38a558",
+  "subject_id": "physics",
+  "topic_id": "phys_mechanics",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Sound travels through air at 340 m/s. What is the wavelength of a 170 Hz sound?",
+  "options": [
+   "0.5 m",
+   "170 m",
+   "2 m",
+   "510 m"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "λ = v/ν = 340/170 = 2 m.",
+  "points": 1,
+  "translation_group": "b3beb701-7848-5c83-ae25-e7280240198d"
+ },
+ {
+  "id": "12db3500-f6af-53bc-8a03-ca29aa33fe78",
+  "subject_id": "physics",
+  "topic_id": "phys_thermo_optics",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Энергиясы 5 эВ фотон шығу жұмысы 3 эВ металға түседі. Фотоэлектронның ең үлкен кинетикалық энергиясы қандай?",
+  "options": [
+   "2 эВ",
+   "15 эВ",
+   "3 эВ",
+   "8 эВ"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Эйнштейн теңдеуі: hν = A + Eₖ, Eₖ = 5 − 3 = 2 эВ.",
+  "points": 1,
+  "translation_group": "47f1bb6a-f068-5e63-9b91-198178a6bc34"
+ },
+ {
+  "id": "070ca9ff-7792-518e-9d58-0f5f4a34c167",
+  "subject_id": "physics",
+  "topic_id": "phys_thermo_optics",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Фотон с энергией 5 эВ падает на металл с работой выхода 3 эВ. Какова максимальная кинетическая энергия фотоэлектрона?",
+  "options": [
+   "2 эВ",
+   "15 эВ",
+   "3 эВ",
+   "8 эВ"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Уравнение Эйнштейна: hν = A + Eₖ, Eₖ = 5 − 3 = 2 эВ.",
+  "points": 1,
+  "translation_group": "47f1bb6a-f068-5e63-9b91-198178a6bc34"
+ },
+ {
+  "id": "57157dd7-63d1-5b70-8451-100b193b6ece",
+  "subject_id": "physics",
+  "topic_id": "phys_thermo_optics",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "A 5 eV photon strikes a metal with a work function of 3 eV. What is the maximum kinetic energy of the photoelectron?",
+  "options": [
+   "2 eV",
+   "15 eV",
+   "3 eV",
+   "8 eV"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Einstein's equation: hν = A + Eₖ, so Eₖ = 5 − 3 = 2 eV.",
+  "points": 1,
+  "translation_group": "47f1bb6a-f068-5e63-9b91-198178a6bc34"
+ },
+ {
+  "id": "99ea45ad-6922-549a-8d56-34d6a101e06b",
+  "subject_id": "physics",
+  "topic_id": "phys_electricity",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Контурды тесіп өтетін магнит ағыны 0,02 с ішінде 0,06 Вб-ге бірқалыпты кеміді. Контурдағы индукция ЭҚК-ін табыңыз.",
+  "options": [
+   "30 В",
+   "3 В",
+   "0,33 В",
+   "0,0012 В"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Фарадей заңы: |ε| = ΔΦ/Δt = 0,06/0,02 = 3 В.",
+  "points": 1,
+  "translation_group": "30a79c19-7828-5158-9377-3cb5a8ef975a"
+ },
+ {
+  "id": "55b5c6d7-6759-50a8-bd2b-e97172d8385b",
+  "subject_id": "physics",
+  "topic_id": "phys_electricity",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Магнитный поток через контур равномерно уменьшился на 0,06 Вб за 0,02 с. Найдите ЭДС индукции в контуре.",
+  "options": [
+   "30 В",
+   "3 В",
+   "0,33 В",
+   "0,0012 В"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Закон Фарадея: |ε| = ΔΦ/Δt = 0,06/0,02 = 3 В.",
+  "points": 1,
+  "translation_group": "30a79c19-7828-5158-9377-3cb5a8ef975a"
+ },
+ {
+  "id": "bb9ab3a1-d535-50d6-bb29-fff8f38e16d0",
+  "subject_id": "physics",
+  "topic_id": "phys_electricity",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "The magnetic flux through a loop falls steadily by 0.06 Wb in 0.02 s. Find the induced EMF.",
+  "options": [
+   "30 V",
+   "3 V",
+   "0.33 V",
+   "0.0012 V"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Faraday's law: |ε| = ΔΦ/Δt = 0.06/0.02 = 3 V.",
+  "points": 1,
+  "translation_group": "30a79c19-7828-5158-9377-3cb5a8ef975a"
+ },
+ {
+  "id": "cbbe6c5a-f2be-5972-9b99-c85dcc8b47f1",
+  "subject_id": "physics",
+  "topic_id": "phys_thermo_optics",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Жабық ыдыстағы газдың қысымы 300 К-де 200 кПа. Газды 450 К-ге дейін қыздырса, қысымы қандай болады?",
+  "options": [
+   "300 кПа",
+   "450 кПа",
+   "350 кПа",
+   "133 кПа"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Көлем тұрақты: p₁/T₁ = p₂/T₂, p₂ = 200 · 450/300 = 300 кПа.",
+  "points": 1,
+  "translation_group": "63ef7ccb-7601-5bb7-b829-6d82a6f409e7"
+ },
+ {
+  "id": "0284ab1b-cc2e-562f-ba9f-33465d0bdb66",
+  "subject_id": "physics",
+  "topic_id": "phys_thermo_optics",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Давление газа в закрытом сосуде при 300 К равно 200 кПа. Каким оно станет при нагревании до 450 К?",
+  "options": [
+   "300 кПа",
+   "450 кПа",
+   "350 кПа",
+   "133 кПа"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Объём постоянен: p₁/T₁ = p₂/T₂, p₂ = 200 · 450/300 = 300 кПа.",
+  "points": 1,
+  "translation_group": "63ef7ccb-7601-5bb7-b829-6d82a6f409e7"
+ },
+ {
+  "id": "87a0dd6b-3219-5d36-8396-781cd84b0121",
+  "subject_id": "physics",
+  "topic_id": "phys_thermo_optics",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Gas in a sealed vessel has a pressure of 200 kPa at 300 K. What is the pressure at 450 K?",
+  "options": [
+   "300 kPa",
+   "450 kPa",
+   "350 kPa",
+   "133 kPa"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "At constant volume p₁/T₁ = p₂/T₂, so p₂ = 200 · 450/300 = 300 kPa.",
+  "points": 1,
+  "translation_group": "63ef7ccb-7601-5bb7-b829-6d82a6f409e7"
+ },
+ {
+  "id": "8c2bee29-58cf-5307-8f7f-4562b4681a79",
+  "subject_id": "physics",
+  "topic_id": "phys_thermo_optics",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Уран-238 ядросы (Z = 92) бір альфа-бөлшек шығарады. Түзілген ядроның массалық саны A мен зарядтық саны Z қандай?",
+  "options": [
+   "A = 236, Z = 88",
+   "A = 238, Z = 93",
+   "A = 234, Z = 92",
+   "A = 234, Z = 90"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Альфа-бөлшек – A = 4, Z = 2. Сондықтан A = 238 − 4 = 234, Z = 92 − 2 = 90, бұл – торий-234.",
+  "points": 1,
+  "translation_group": "ef36ac1c-086a-5175-8bc1-426a242222a5"
+ },
+ {
+  "id": "a0f84af8-2ef6-5923-9d21-017784b18ded",
+  "subject_id": "physics",
+  "topic_id": "phys_thermo_optics",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Ядро урана-238 (Z = 92) испускает одну альфа-частицу. Каковы массовое число A и зарядовое число Z нового ядра?",
+  "options": [
+   "A = 236, Z = 88",
+   "A = 238, Z = 93",
+   "A = 234, Z = 92",
+   "A = 234, Z = 90"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "У альфа-частицы A = 4, Z = 2. Поэтому A = 238 − 4 = 234, Z = 92 − 2 = 90 — это торий-234.",
+  "points": 1,
+  "translation_group": "ef36ac1c-086a-5175-8bc1-426a242222a5"
+ },
+ {
+  "id": "b0efcc9b-c1eb-508d-abcd-eced82054e28",
+  "subject_id": "physics",
+  "topic_id": "phys_thermo_optics",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "A uranium-238 nucleus (Z = 92) emits one alpha particle. What are the mass number A and atomic number Z of the new nucleus?",
+  "options": [
+   "A = 236, Z = 88",
+   "A = 238, Z = 93",
+   "A = 234, Z = 92",
+   "A = 234, Z = 90"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "An alpha particle has A = 4 and Z = 2, so A = 238 − 4 = 234 and Z = 92 − 2 = 90: thorium-234.",
+  "points": 1,
+  "translation_group": "ef36ac1c-086a-5175-8bc1-426a242222a5"
  }
 ]

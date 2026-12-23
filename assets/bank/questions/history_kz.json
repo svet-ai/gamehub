@@ -1765,5 +1765,635 @@
   "explanation": "Toktar Aubakirov lifted off from Baikonur on 2 October 1991. Talgat Musabayev first flew in 1994.",
   "points": 1,
   "translation_group": "bba4db15-aa36-5f26-9e2a-9479e1db99e9"
+ },
+ {
+  "id": "8119eef4-5111-5ac3-8a09-c91317013f72",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_ancient",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Үйсін мемлекетінің астанасы қалай аталды?",
+  "options": [
+   "Чигу",
+   "Битянь",
+   "Суяб",
+   "Сығанақ"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Қытай деректерінде үйсіндердің астанасы Чигу (Қызыл Аңғар) Ыстықкөл маңында орналасқаны айтылады. Битянь – қаңлылардың орталығы.",
+  "points": 1,
+  "translation_group": "c27fc187-5e69-56cb-9073-6f21220fee57"
+ },
+ {
+  "id": "c4b22681-fc03-50c4-a26f-8a73e27d71b8",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_ancient",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Как называлась столица государства усуней?",
+  "options": [
+   "Чигу",
+   "Битянь",
+   "Суяб",
+   "Сыганак"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "По китайским источникам, столица усуней Чигу (Кызыл-Ангар) находилась близ озера Иссык-Куль. Битянь — центр кангюев.",
+  "points": 1,
+  "translation_group": "c27fc187-5e69-56cb-9073-6f21220fee57"
+ },
+ {
+  "id": "3d2f7cb8-be8a-5311-9695-bc01b3464fa5",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_ancient",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "What was the capital of the Wusun state called?",
+  "options": [
+   "Chigu",
+   "Bityan",
+   "Suyab",
+   "Syganak"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Chinese sources place the Wusun capital, Chigu (Kyzyl-Angar), near Lake Issyk-Kul. Bityan was the centre of the Kangju.",
+  "points": 1,
+  "translation_group": "c27fc187-5e69-56cb-9073-6f21220fee57"
+ },
+ {
+  "id": "e179eae2-880c-5b0b-b308-55c9b5d10f11",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_ancient",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "960 жылы исламды мемлекеттік дін деп жариялаған түркі мемлекеті қайсы?",
+  "options": [
+   "Қарахан мемлекеті",
+   "Қимақ қағанаты",
+   "Батыс Түрік қағанаты",
+   "Түргеш қағанаты"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Қарахан мемлекетінде Боғра хан Мұса 960 жылы исламды мемлекеттік дін деп жариялады.",
+  "points": 1,
+  "translation_group": "59ebd909-f047-593d-9507-2fa41a5446ed"
+ },
+ {
+  "id": "e0c45e91-ce28-53ba-8b1d-158a3c47cb9d",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_ancient",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Какое тюркское государство в 960 году объявило ислам государственной религией?",
+  "options": [
+   "Государство Караханидов",
+   "Кимакский каганат",
+   "Западно-Тюркский каганат",
+   "Тюргешский каганат"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "В государстве Караханидов Богра-хан Муса в 960 году объявил ислам государственной религией.",
+  "points": 1,
+  "translation_group": "59ebd909-f047-593d-9507-2fa41a5446ed"
+ },
+ {
+  "id": "c8367842-e21b-5e03-96ec-ad868c25de25",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_ancient",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Which Turkic state declared Islam its state religion in 960?",
+  "options": [
+   "The Karakhanid state",
+   "The Kimek Khaganate",
+   "The Western Turkic Khaganate",
+   "The Turgesh Khaganate"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "In the Karakhanid state, Bogra Khan Musa declared Islam the state religion in 960.",
+  "points": 1,
+  "translation_group": "59ebd909-f047-593d-9507-2fa41a5446ed"
+ },
+ {
+  "id": "38ffcacb-3027-50d7-8d8e-1e650561613b",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_ancient",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Түркістандағы Қожа Ахмет Яссауи кесенесі XIV ғасырдың соңында кімнің бұйрығымен салынды?",
+  "options": [
+   "Батый хан",
+   "Әмір Темір",
+   "Абылай хан",
+   "Шыңғыс хан"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Кесене Әмір Темірдің бұйрығымен салынды. 2003 жылы ол ЮНЕСКО-ның Дүниежүзілік мұра тізіміне енді.",
+  "points": 1,
+  "translation_group": "3093ccc2-4e0b-5774-9fe3-932bdde05ad4"
+ },
+ {
+  "id": "8b4460cc-7cb8-57b6-b89c-d3f8a2e2370e",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_ancient",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "По чьему приказу в конце XIV века был построен мавзолей Ходжи Ахмеда Ясави в Туркестане?",
+  "options": [
+   "Хана Батыя",
+   "Амира Темура",
+   "Абылай-хана",
+   "Чингисхана"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Мавзолей возвели по приказу Амира Темура (Тамерлана). В 2003 году он вошёл в Список всемирного наследия ЮНЕСКО.",
+  "points": 1,
+  "translation_group": "3093ccc2-4e0b-5774-9fe3-932bdde05ad4"
+ },
+ {
+  "id": "3fca2fe2-13f5-558e-9914-1a65b3649ba0",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_ancient",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "On whose orders was the Mausoleum of Khoja Ahmed Yasawi in Turkistan built in the late 14th century?",
+  "options": [
+   "Batu Khan",
+   "Amir Timur",
+   "Abylai Khan",
+   "Genghis Khan"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "It was built on the orders of Amir Timur (Tamerlane) and joined the UNESCO World Heritage List in 2003.",
+  "points": 1,
+  "translation_group": "3093ccc2-4e0b-5774-9fe3-932bdde05ad4"
+ },
+ {
+  "id": "5a17b527-d6f7-5b1e-913b-8d49a069b802",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_khanate",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "«Қасқа жол» атанған заңдар жинағы қай ханның есімімен байланысты?",
+  "options": [
+   "Хақназар хан",
+   "Қасым хан",
+   "Есім хан",
+   "Тәуке хан"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "«Қасым ханның қасқа жолы» XVI ғасырдың басында қалыптасты. «Ескі жол» – Есім ханның, «Жеті жарғы» – Тәуке ханның заңдары.",
+  "points": 1,
+  "translation_group": "fade7484-e98b-5cab-99e4-28463634c4a1"
+ },
+ {
+  "id": "21d22790-5348-5d2c-b300-ffc599fb5f24",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_khanate",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "С именем какого хана связан свод законов «Қасқа жол» («Светлый путь»)?",
+  "options": [
+   "Хакназар-хан",
+   "Касым-хан",
+   "Есим-хан",
+   "Тауке-хан"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "«Светлый путь Касым-хана» сложился в начале XVI века. «Ескі жол» («Древний путь») — законы Есим-хана, «Жеті жарғы» — Тауке-хана.",
+  "points": 1,
+  "translation_group": "fade7484-e98b-5cab-99e4-28463634c4a1"
+ },
+ {
+  "id": "a64638ac-3f1f-5557-b3d7-2b1f59635ad7",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_khanate",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Which khan is the law code “Qasqa zhol” (the Bright Path) associated with?",
+  "options": [
+   "Haqnazar Khan",
+   "Qasym Khan",
+   "Esim Khan",
+   "Tauke Khan"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "“The Bright Path of Qasym Khan” dates to the early 16th century. “Eski zhol” belongs to Esim Khan and “Zheti Zhargy” to Tauke Khan.",
+  "points": 1,
+  "translation_group": "fade7484-e98b-5cab-99e4-28463634c4a1"
+ },
+ {
+  "id": "4f728f2f-bb1c-5635-b629-5f9c9b9760bb",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_khanate",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Абылай қай жылы үш жүздің ханы болып сайланды?",
+  "options": [
+   "1748",
+   "1730",
+   "1771",
+   "1822"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "1771 жылы Әбілмәмбет хан қайтыс болғаннан кейін Абылай Түркістанда үш жүздің ханы болып жарияланды.",
+  "points": 1,
+  "translation_group": "5f4b7289-89ee-5624-9f7a-3db4d8b8d06f"
+ },
+ {
+  "id": "af7e0841-f608-5852-9634-2e1bd6e3ea53",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_khanate",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "В каком году Абылай был избран ханом трёх жузов?",
+  "options": [
+   "1748",
+   "1730",
+   "1771",
+   "1822"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "В 1771 году, после смерти хана Абулмамбета, Абылая провозгласили в Туркестане ханом трёх жузов.",
+  "points": 1,
+  "translation_group": "5f4b7289-89ee-5624-9f7a-3db4d8b8d06f"
+ },
+ {
+  "id": "ca1411f4-fd9d-5fb0-b287-29181b190e86",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_khanate",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "In which year was Abylai elected khan of the three zhuzes?",
+  "options": [
+   "1748",
+   "1730",
+   "1771",
+   "1822"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "In 1771, after the death of Khan Abulmambet, Abylai was proclaimed khan of all three zhuzes in Turkistan.",
+  "points": 1,
+  "translation_group": "5f4b7289-89ee-5624-9f7a-3db4d8b8d06f"
+ },
+ {
+  "id": "17f4ec78-0cd2-5911-9bf4-f8402a3acae6",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "1867–1868 жылдардағы реформа қазақ жерінің құқықтық жағдайын қалай өзгертті?",
+  "options": [
+   "Жер мемлекет меншігі деп жарияланды",
+   "Жер мешіттердің меншігіне өтті",
+   "Жер рулардың жеке меншігіне берілді",
+   "Жер шаруаларға тегін үлестірілді"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Реформа бойынша қазақ жері мемлекет меншігі деп жарияланып, қазақтарға уақытша пайдалануға берілді. Бұл жерді тартып алуға жол ашты.",
+  "points": 1,
+  "translation_group": "cd270c28-5df7-55c5-82d8-f0ec410a9f1e"
+ },
+ {
+  "id": "66186b0c-4760-5e62-a1c2-8330ce2cc12a",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Как реформа 1867–1868 годов изменила правовое положение казахских земель?",
+  "options": [
+   "Земли объявили государственной собственностью",
+   "Земли перешли в собственность мечетей",
+   "Земли передали родам в частную собственность",
+   "Земли бесплатно раздали крестьянам"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Земли объявили государственной собственностью и передали казахам во временное пользование. Это открыло путь к их изъятию.",
+  "points": 1,
+  "translation_group": "cd270c28-5df7-55c5-82d8-f0ec410a9f1e"
+ },
+ {
+  "id": "1a386e2e-b330-5f0a-9d03-173ac61a17b5",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "How did the reform of 1867–1868 change the legal status of Kazakh lands?",
+  "options": [
+   "The land was declared state property",
+   "The land passed to the mosques",
+   "The land became private property of the clans",
+   "The land was given to peasants for free"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "The land was declared state property and left to the Kazakhs for temporary use, which opened the way to its seizure.",
+  "points": 1,
+  "translation_group": "cd270c28-5df7-55c5-82d8-f0ec410a9f1e"
+ },
+ {
+  "id": "2fe56e4e-32d6-5013-8d53-1d434eab8617",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_khanate",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Еділ мен Жайық аралығында 1801 жылы қандай хандық құрылды?",
+  "options": [
+   "Бөкей Ордасы",
+   "Ақ Орда",
+   "Ноғай Ордасы",
+   "Қоқан хандығы"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Бөкей сұлтан бастаған қазақтар I Павелдің рұқсатымен Жайықтың батысына өтіп, Бөкей (Ішкі) Ордасын құрды.",
+  "points": 1,
+  "translation_group": "5a8ad0ca-c839-544f-8c98-ad8671666cc4"
+ },
+ {
+  "id": "3dcfeb18-e1e5-50b8-aa9e-9869a4e985f4",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_khanate",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Какое ханство образовалось в 1801 году в междуречье Волги и Урала?",
+  "options": [
+   "Букеевская Орда",
+   "Ак-Орда",
+   "Ногайская Орда",
+   "Кокандское ханство"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Казахи во главе с султаном Бокеем с разрешения Павла I перешли на запад от Урала и образовали Букеевскую (Внутреннюю) Орду.",
+  "points": 1,
+  "translation_group": "5a8ad0ca-c839-544f-8c98-ad8671666cc4"
+ },
+ {
+  "id": "d628bca6-d101-5875-981f-d3099aa60910",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_khanate",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Which khanate was formed between the Volga and Ural rivers in 1801?",
+  "options": [
+   "The Bokei Horde",
+   "The Ak Orda",
+   "The Nogai Horde",
+   "The Kokand Khanate"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "With the permission of Paul I, Kazakhs led by Sultan Bokei crossed west of the Ural and formed the Bokei (Inner) Horde.",
+  "points": 1,
+  "translation_group": "5a8ad0ca-c839-544f-8c98-ad8671666cc4"
+ },
+ {
+  "id": "e9e485ce-94b8-5b4c-9940-7c6f0fb9fd5d",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "1927–1930 жылдары салынған Түрксіб теміржолы қай аймақтарды байланыстырды?",
+  "options": [
+   "Сібір мен Орта Азияны",
+   "Алтай мен Қиыр Шығысты",
+   "Каспий мен Қара теңізді",
+   "Орал мен Кавказды"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Түркістан – Сібір магистралі Сібірді Қазақстан арқылы Орта Азиямен жалғады. Құрылысқа Тұрар Рысқұлов көп еңбек сіңірді.",
+  "points": 1,
+  "translation_group": "f01bc54c-1eaa-5c1e-8fe4-bf831ddd4043"
+ },
+ {
+  "id": "8fbf5bf0-dcc7-5d20-8343-8a0afca65cff",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Какие регионы соединила железная дорога Турксиб, построенная в 1927–1930 годах?",
+  "options": [
+   "Сибирь и Среднюю Азию",
+   "Алтай и Дальний Восток",
+   "Каспий и Чёрное море",
+   "Урал и Кавказ"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Туркестано-Сибирская магистраль связала Сибирь через Казахстан со Средней Азией. Большой вклад в строительство внёс Турар Рыскулов.",
+  "points": 1,
+  "translation_group": "f01bc54c-1eaa-5c1e-8fe4-bf831ddd4043"
+ },
+ {
+  "id": "d26a7ad5-8148-52b5-8bdd-e99bcd11b580",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Which regions did the Turksib railway, built in 1927–1930, connect?",
+  "options": [
+   "Siberia and Central Asia",
+   "Altai and the Far East",
+   "The Caspian and the Black Sea",
+   "The Urals and the Caucasus"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "The Turkestan–Siberia railway linked Siberia with Central Asia through Kazakhstan. Turar Ryskulov did much to get it built.",
+  "points": 1,
+  "translation_group": "f01bc54c-1eaa-5c1e-8fe4-bf831ddd4043"
+ },
+ {
+  "id": "6fc3a6f7-0a59-5934-863e-392a8e22acfa",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Алматыда жасақталған 316-атқыштар дивизиясы (генерал И. В. Панфилов) 1941 жылы қай шайқаста танылды?",
+  "options": [
+   "Мәскеу шайқасы",
+   "Берлин операциясы",
+   "Курск шайқасы",
+   "Сталинград шайқасы"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Дивизия 1941 жылдың күзінде Мәскеу түбінде, Волоколамск бағытында қорғанып, 8-гвардиялық дивизия атанды.",
+  "points": 1,
+  "translation_group": "7c6512ef-c2ce-5790-89e2-9e584b5133a0"
+ },
+ {
+  "id": "2026e9fe-2b14-50ec-8c00-249945914744",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "В каком сражении 1941 года прославилась сформированная в Алма-Ате 316-я стрелковая дивизия генерала И. В. Панфилова?",
+  "options": [
+   "Битва за Москву",
+   "Берлинская операция",
+   "Курская битва",
+   "Сталинградская битва"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Осенью 1941 года дивизия оборонялась под Москвой на волоколамском направлении и стала 8-й гвардейской.",
+  "points": 1,
+  "translation_group": "7c6512ef-c2ce-5790-89e2-9e584b5133a0"
+ },
+ {
+  "id": "c150e98d-d97a-5d4a-bf4b-1930f94bf912",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "In which battle of 1941 did General I. V. Panfilov's 316th Rifle Division, formed in Almaty, win fame?",
+  "options": [
+   "The Battle of Moscow",
+   "The Berlin operation",
+   "The Battle of Kursk",
+   "The Battle of Stalingrad"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "In autumn 1941 it defended the Volokolamsk approach to Moscow and became the 8th Guards Division.",
+  "points": 1,
+  "translation_group": "7c6512ef-c2ce-5790-89e2-9e584b5133a0"
+ },
+ {
+  "id": "8f4fb4fb-51a2-5e68-8858-41194f931dc4",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Қазақстан Біріккен Ұлттар Ұйымына қашан мүше болды?",
+  "options": [
+   "1995 жылы 30 тамызда",
+   "1992 жылы 2 наурызда",
+   "2015 жылы 30 қарашада",
+   "1991 жылы 16 желтоқсанда"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Қазақстан 1992 жылы 2 наурызда БҰҰ-ға қабылданды.",
+  "points": 1,
+  "translation_group": "6a013c7f-9e10-599c-8526-3042e33e8698"
+ },
+ {
+  "id": "d51acb3c-1dd7-5309-9121-471983e09357",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Когда Казахстан стал членом Организации Объединённых Наций?",
+  "options": [
+   "30 августа 1995 года",
+   "2 марта 1992 года",
+   "30 ноября 2015 года",
+   "16 декабря 1991 года"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Казахстан принят в ООН 2 марта 1992 года.",
+  "points": 1,
+  "translation_group": "6a013c7f-9e10-599c-8526-3042e33e8698"
+ },
+ {
+  "id": "8ab561d6-7857-5b1a-baa6-15e24c5328ec",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "When did Kazakhstan join the United Nations?",
+  "options": [
+   "30 August 1995",
+   "2 March 1992",
+   "30 November 2015",
+   "16 December 1991"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Kazakhstan was admitted to the UN on 2 March 1992.",
+  "points": 1,
+  "translation_group": "6a013c7f-9e10-599c-8526-3042e33e8698"
  }
 ]

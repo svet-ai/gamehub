@@ -757,5 +757,215 @@
   "explanation": "“However” signals a contrast with the expectation: riders would have walked, so few car trips were replaced.",
   "points": 1,
   "translation_group": "33006575-8f14-566c-b568-a0fa8d358675"
+ },
+ {
+  "id": "77f5fd81-1637-5835-b665-d0b533114461",
+  "subject_id": "english",
+  "topic_id": "eng_grammar",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Look at those clouds! It ___ rain.",
+  "options": [
+   "will to",
+   "is going",
+   "is going to",
+   "goes to"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "“Be going to” is used for a prediction based on present evidence, here the clouds.",
+  "points": 1,
+  "translation_group": "013ab30f-2f4d-513c-80e1-82f3237cd2f7"
+ },
+ {
+  "id": "41b9f48b-6bfb-5b75-b5be-26a9382801fe",
+  "subject_id": "english",
+  "topic_id": "eng_grammar",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "We ___ in this flat for ten years, and we still love it.",
+  "options": [
+   "live",
+   "are living",
+   "have lived",
+   "lived"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "The action began in the past and still continues, with “for” + a period: present perfect.",
+  "points": 1,
+  "translation_group": "fccf593b-92dc-536f-ab85-d6e936b68eb5"
+ },
+ {
+  "id": "612be1d2-22b1-5ee3-ab28-e66c041d6cfe",
+  "subject_id": "english",
+  "topic_id": "eng_grammar",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "The book is ___ interesting that I read it in one night.",
+  "options": [
+   "too",
+   "enough",
+   "so",
+   "such"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "“So” + adjective + “that”. “Such” needs a noun: such an interesting book that…",
+  "points": 1,
+  "translation_group": "e8381356-02b3-552e-ab21-af95717a3c7d"
+ },
+ {
+  "id": "d9e34ad0-09e9-53f0-8676-d1bbf940b564",
+  "subject_id": "english",
+  "topic_id": "eng_grammar",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "I regret ___ you that your application has been unsuccessful.",
+  "options": [
+   "inform",
+   "informing",
+   "having informed",
+   "to inform"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "“Regret to inform” introduces bad news being given now. “Regret informing” would mean being sorry about having told someone.",
+  "points": 1,
+  "translation_group": "a5d38682-92de-5b2f-9f17-24723072bf3b"
+ },
+ {
+  "id": "30472600-6bc4-5496-9e59-b23822029f11",
+  "subject_id": "english",
+  "topic_id": "eng_grammar",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "He asked me where ___.",
+  "options": [
+   "I did live",
+   "did I live",
+   "I lived",
+   "do I live"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "In an indirect question the word order is subject + verb, without the auxiliary “did”.",
+  "points": 1,
+  "translation_group": "b9465ccc-f9c8-5501-bec1-815a5207732a"
+ },
+ {
+  "id": "2757f9cb-ffc0-5371-92b8-6dd9b74eea7a",
+  "subject_id": "english",
+  "topic_id": "eng_vocabulary",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "He ___ a lot of money by cycling to work instead of driving.",
+  "options": [
+   "wins",
+   "earns",
+   "gains",
+   "saves"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "You save money by not spending it. You earn money for work and win it in a competition.",
+  "points": 1,
+  "translation_group": "ec4aee55-de00-5592-95be-a1745aa1ce04"
+ },
+ {
+  "id": "0ab1a867-22b1-52ab-a2f4-934213916bc1",
+  "subject_id": "english",
+  "topic_id": "eng_vocabulary",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "“To beat around the bush” means:",
+  "options": [
+   "to search carefully",
+   "to work in the garden",
+   "to avoid saying something directly",
+   "to win easily"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "The idiom describes someone who talks without getting to the main point.",
+  "points": 1,
+  "translation_group": "fe68473d-96f2-5c74-a77d-c7398515bb83"
+ },
+ {
+  "id": "92f0041f-e411-5fc1-bd60-cf8f97342215",
+  "subject_id": "english",
+  "topic_id": "eng_vocabulary",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Which word is the odd one out?",
+  "options": [
+   "apple",
+   "pear",
+   "cherry",
+   "carrot"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "A carrot is a vegetable; apples, pears and cherries are fruit.",
+  "points": 1,
+  "translation_group": "8b384b38-1dd4-5579-b7c2-980ab3f67f89"
+ },
+ {
+  "id": "18015e86-d910-52f6-b011-aea0b1124bc3",
+  "subject_id": "english",
+  "topic_id": "eng_reading",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Read: “Although the hotel was close to the beach and the staff were kind, thin walls meant we heard every conversation next door.” What was the guests' main complaint?",
+  "options": [
+   "Rude staff",
+   "Distance from the beach",
+   "High prices",
+   "Noise from the next room"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "“Although” concedes the good points; the problem is thin walls and hearing the neighbours.",
+  "points": 1,
+  "translation_group": "0c744dc6-abe8-5f29-a332-445619d54b58"
+ },
+ {
+  "id": "a3a83095-922a-5577-bcff-cf0dfae602f8",
+  "subject_id": "english",
+  "topic_id": "eng_reading",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Read: “Critics called the first bicycles a passing fashion. Within twenty years, factories could barely keep up with demand.” What does the writer imply about the critics?",
+  "options": [
+   "They changed fashion",
+   "They invented the bicycle",
+   "They were wrong",
+   "They owned factories"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Demand that factories could barely meet shows that bicycles were no passing fashion, so the prediction was wrong.",
+  "points": 1,
+  "translation_group": "82749c88-41ae-5652-85ae-70a1cde55d26"
  }
 ]

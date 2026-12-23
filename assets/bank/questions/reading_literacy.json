@@ -1510,5 +1510,446 @@
   "explanation": "Rain is never mentioned, but the umbrella, the rubber boots and the puddles all point to it.",
   "points": 1,
   "translation_group": "110bf305-a74e-5957-babe-d01f38249c8f"
+ },
+ {
+  "id": "59520936-c583-585a-8fbc-534392ee78d7",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_details",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Мәтін: «Марғұлан таңертең кітапханаға барды, түсте дүкенге кірді, кешке футбол ойнады. Үйге келген соң ғана хат жазуға отырды». Марғұлан хатты қашан жазды?",
+  "options": [
+   "Кітапханаға дейін",
+   "Футболдан кейін",
+   "Дүкеннен кейін, футболға дейін",
+   "Түсте"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Мәтінде хат жазу – соңғы әрекет: «үйге келген соң ғана», яғни футболдан кейін.",
+  "points": 1,
+  "translation_group": "91305926-7ac7-5b02-a100-7f872b05df0d"
+ },
+ {
+  "id": "e662eac9-e035-5f7d-b8bc-eccbd72ed9b7",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_details",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Текст: «Утром Маргулан пошёл в библиотеку, днём зашёл в магазин, вечером играл в футбол. И только вернувшись домой, сел писать письмо». Когда Маргулан писал письмо?",
+  "options": [
+   "До библиотеки",
+   "После футбола",
+   "После магазина, до футбола",
+   "Днём"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Письмо — последнее действие: «только вернувшись домой», то есть после футбола.",
+  "points": 1,
+  "translation_group": "91305926-7ac7-5b02-a100-7f872b05df0d"
+ },
+ {
+  "id": "76653177-226c-5f6d-8f44-2f215fdb7cc0",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_details",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Text: “In the morning Margulan went to the library, at midday to the shop, and in the evening played football. Only after getting home did Margulan sit down to write a letter.” When was the letter written?",
+  "options": [
+   "Before the library",
+   "After football",
+   "After the shop, before football",
+   "At midday"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Writing is the last action: “only after getting home”, that is, after football.",
+  "points": 1,
+  "translation_group": "91305926-7ac7-5b02-a100-7f872b05df0d"
+ },
+ {
+  "id": "9cffdb54-61f5-578a-bc51-f2e00184bcec",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_main_idea",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Мәтін: «Бірінші күні Самал бір бет қана оқыды. Екінші күні – екі бет. Айдың соңында ол күніне жиырма бет оқитын болды. Үлкен әдет кішкентай қадамнан басталады». Мәтінге қай мақал сәйкес келеді?",
+  "options": [
+   "Екі кеменің құйрығын ұстаған суға кетер",
+   "Әр елдің салты басқа",
+   "Тама-тама көл болар",
+   "Асыққан шайтанның ісі"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Мәтін біртіндеп жинақталған аз еңбектің үлкен нәтиже беретінін айтады: «Тама-тама көл болар».",
+  "points": 1,
+  "translation_group": "c36e63f2-310a-5e1f-acac-badc62454380"
+ },
+ {
+  "id": "8437f8e5-39de-5ea5-b583-cab85543ee87",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_main_idea",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Текст: «В первый день Самал прочла одну страницу. На второй — две. К концу месяца она читала по двадцать страниц в день. Большая привычка начинается с малого шага». Какая пословица подходит к тексту?",
+  "options": [
+   "За двумя зайцами погонишься — ни одного не поймаешь",
+   "В чужой монастырь со своим уставом не ходят",
+   "Капля по капле и камень долбит",
+   "Поспешишь — людей насмешишь"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Текст о том, что малые усилия постепенно дают большой результат: «Капля по капле — и камень долбит».",
+  "points": 1,
+  "translation_group": "c36e63f2-310a-5e1f-acac-badc62454380"
+ },
+ {
+  "id": "b22084f6-a672-50f5-af53-42df5259f452",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_main_idea",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Text: “On the first day Samal read one page. On the second, two. By the end of the month it was twenty pages a day. A big habit begins with a small step.” Which proverb fits the text?",
+  "options": [
+   "If you chase two hares, you catch neither",
+   "When in Rome, do as the Romans do",
+   "Little by little, a little becomes a lot",
+   "Haste makes waste"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "The text says small efforts add up to a large result: “Little by little, a little becomes a lot.”",
+  "points": 1,
+  "translation_group": "c36e63f2-310a-5e1f-acac-badc62454380"
+ },
+ {
+  "id": "7afa7b28-a8a1-5780-85ca-ff9e49f182ea",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_inference",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Мәтін: «Зерттеуге қатысқан 40 адамның бәрі – спорт залының тұрақты келушілері. Олардың 90%-ы таңертең жаттығу көңіл күйді жақсартатынын айтты. Авторлар: “Қала тұрғындарының көбі осылай ойлайды” деп қорытты». Қорытындының әлсіз тұсы қайсы?",
+  "options": [
+   "Көңіл күй – маңызды емес тақырып",
+   "Пайыз дұрыс есептелмеген",
+   "Іріктеме барлық тұрғындарды білдірмейді",
+   "Сауалнама таңертең жүргізілген"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Іріктеме тек спортпен шұғылданатын адамдардан тұрады, сондықтан ол бүкіл қала тұрғындарын білдірмейді.",
+  "points": 1,
+  "translation_group": "27dc0490-57dd-56af-bc49-bc627c96cc67"
+ },
+ {
+  "id": "88c5290a-5268-578a-b640-adc682b2c12d",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_inference",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Текст: «Все 40 участников опроса — постоянные посетители спортзала. 90% из них сказали, что утренняя тренировка улучшает настроение. Авторы заключили: “Так думает большинство жителей города”». В чём слабое место вывода?",
+  "options": [
+   "Настроение — неважная тема",
+   "Процент подсчитан неверно",
+   "Выборка не представляет всех жителей",
+   "Опрос проводили утром"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Выборка состоит только из занимающихся спортом, поэтому не представляет всех жителей города.",
+  "points": 1,
+  "translation_group": "27dc0490-57dd-56af-bc49-bc627c96cc67"
+ },
+ {
+  "id": "c7d3c379-95da-5b95-a8b7-7d65cd8f3547",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_inference",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Text: “All 40 people surveyed were regular gym-goers. Of them, 90% said morning exercise improves their mood. The authors concluded: ‘Most city residents think so.’” What is the weak point of the conclusion?",
+  "options": [
+   "Mood is not an important topic",
+   "The percentage is miscalculated",
+   "The sample does not represent all residents",
+   "The survey was done in the morning"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "The sample contains only people who exercise, so it does not represent all residents.",
+  "points": 1,
+  "translation_group": "27dc0490-57dd-56af-bc49-bc627c96cc67"
+ },
+ {
+  "id": "97f5df55-8aed-5221-88a8-6b67f1cfe41f",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_details",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Кесте: Астана – Алматы бағытындағы пойыздар: №1 – 18:30-да шығып, 07:30-да жетеді; №2 – 20:00-де шығып, 10:00-де жетеді; №3 – 21:15-те шығып, 12:15-те жетеді. Жолға ең аз уақыт жұмсайтын пойыз қайсы?",
+  "options": [
+   "№3",
+   "Бәрі бірдей",
+   "№2",
+   "№1"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "№1 – 13 сағат, №2 – 14 сағат, №3 – 15 сағат. Ең жылдамы – №1.",
+  "points": 1,
+  "translation_group": "a90a3b42-9c41-51cf-80aa-7573a5607e01"
+ },
+ {
+  "id": "8fe571e6-a94a-5a6d-80bf-1213327984b0",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_details",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Расписание поездов Астана — Алматы: №1 — отправление 18:30, прибытие 07:30; №2 — 20:00 и 10:00; №3 — 21:15 и 12:15. Какой поезд тратит на дорогу меньше всего времени?",
+  "options": [
+   "№3",
+   "Все одинаково",
+   "№2",
+   "№1"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "№1 — 13 часов, №2 — 14 часов, №3 — 15 часов. Самый быстрый — №1.",
+  "points": 1,
+  "translation_group": "a90a3b42-9c41-51cf-80aa-7573a5607e01"
+ },
+ {
+  "id": "7ee2f2fd-899a-5d58-8d71-d04501a80693",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_details",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Astana–Almaty timetable: No. 1 leaves 18:30, arrives 07:30; No. 2 leaves 20:00, arrives 10:00; No. 3 leaves 21:15, arrives 12:15. Which train takes the least time?",
+  "options": [
+   "No. 3",
+   "All the same",
+   "No. 2",
+   "No. 1"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "No. 1 takes 13 hours, No. 2 takes 14 and No. 3 takes 15, so No. 1 is the fastest.",
+  "points": 1,
+  "translation_group": "a90a3b42-9c41-51cf-80aa-7573a5607e01"
+ },
+ {
+  "id": "c763ba15-31a5-5343-a74c-0aca07b19296",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_inference",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Мәтін: «Қария есік алдына шығып, батысқа қарады. Көкжиек қып-қызыл болып жанып, қой-ешкі қораға беттеп келе жатты». Оқиға тәуліктің қай мезгілінде өтіп жатыр?",
+  "options": [
+   "Тал түс",
+   "Түн ортасы",
+   "Кеш",
+   "Таң"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Күн батыста батады, мал кешке қораға қайтады, сондықтан бұл – кешкі мезгіл.",
+  "points": 1,
+  "translation_group": "1af1c1ea-1627-5402-b28f-7b1352738e2c"
+ },
+ {
+  "id": "caadc7f3-0f20-511a-a620-7375595144a1",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_inference",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Текст: «Старик вышел во двор и посмотрел на запад. Горизонт пылал красным, овцы и козы возвращались в загон». В какое время суток происходит действие?",
+  "options": [
+   "Полдень",
+   "Полночь",
+   "Вечер",
+   "Раннее утро"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Солнце садится на западе, скот возвращается в загон вечером, значит это вечер.",
+  "points": 1,
+  "translation_group": "1af1c1ea-1627-5402-b28f-7b1352738e2c"
+ },
+ {
+  "id": "b1852127-29ed-52a0-a206-c2010c956c6f",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_inference",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Text: “The old man stepped into the yard and looked west. The horizon glowed red, and the sheep and goats were heading back to the pen.” What time of day is it?",
+  "options": [
+   "Noon",
+   "Midnight",
+   "Evening",
+   "Early morning"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "The sun sets in the west and animals return to the pen in the evening, so it is evening.",
+  "points": 1,
+  "translation_group": "1af1c1ea-1627-5402-b28f-7b1352738e2c"
+ },
+ {
+  "id": "36a41278-0179-5bba-b7fb-7202398008aa",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_main_idea",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Мәтін: «Кейбіреулер жасанды интеллект мұғалімді алмастырады дейді. Бағдарлама жаттығуды тез тексере алады, бірақ оқушының неге мұңайғанын байқамайды. Технология – көмекші, ал тәрбие – адамның ісі». Автордың ұстанымы қандай?",
+  "options": [
+   "Жаттығуларды тексерудің қажеті жоқ",
+   "Технология мұғалімге көмектеседі, бірақ оны алмастырмайды",
+   "Жасанды интеллект мұғалімнен артық",
+   "Мектепте технологияға тыйым салу керек"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Автор бағдарламаның пайдасын мойындайды, бірақ мұғалімнің орнын баса алмайтынын айтады.",
+  "points": 1,
+  "translation_group": "07a28e02-ff97-5aeb-82c1-9a3f813bd089"
+ },
+ {
+  "id": "3861414f-81e6-5534-bc0c-c715e2464a44",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_main_idea",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Текст: «Некоторые говорят, что искусственный интеллект заменит учителя. Программа быстро проверит упражнение, но не заметит, почему ученик грустит. Технология — помощник, а воспитание — дело человека». Какова позиция автора?",
+  "options": [
+   "Проверять упражнения не нужно",
+   "Технология помогает учителю, но не заменяет его",
+   "Искусственный интеллект лучше учителя",
+   "Технологии в школе нужно запретить"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Автор признаёт пользу программы, но считает, что учителя она не заменит.",
+  "points": 1,
+  "translation_group": "07a28e02-ff97-5aeb-82c1-9a3f813bd089"
+ },
+ {
+  "id": "7d677ec1-1212-5116-884c-0031a6e1c328",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_main_idea",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Text: “Some say artificial intelligence will replace teachers. A program can check an exercise quickly, but it will not notice why a pupil is sad. Technology is a helper; upbringing is a human task.” What is the author's position?",
+  "options": [
+   "Exercises need not be checked",
+   "Technology helps teachers but does not replace them",
+   "Artificial intelligence is better than teachers",
+   "Technology should be banned in schools"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "The author accepts that the program is useful but says it cannot replace a teacher.",
+  "points": 1,
+  "translation_group": "07a28e02-ff97-5aeb-82c1-9a3f813bd089"
+ },
+ {
+  "id": "17efd491-5811-53ab-982d-1dfe70227133",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_details",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Ереже: «Кітап 14 күнге беріледі. Мерзімді бір рет 7 күнге ұзартуға болады. Кешіктірілген әр күн үшін 50 теңге төленеді». Оқырман мерзімді ұзартып, кітапты алғаннан кейін 25-күні қайтарды. Ол қанша төлейді?",
+  "options": [
+   "550 теңге",
+   "350 теңге",
+   "200 теңге",
+   "1250 теңге"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Рұқсат етілген мерзім 14 + 7 = 21 күн. Кешіктіру 25 − 21 = 4 күн, төлем 4 · 50 = 200 теңге.",
+  "points": 1,
+  "translation_group": "b590bc25-ad3b-5ea3-be80-e825220d3fad"
+ },
+ {
+  "id": "3525eef9-c3f2-574f-8bec-ca71eaeee6a1",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_details",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Правила: «Книга выдаётся на 14 дней. Срок можно один раз продлить на 7 дней. За каждый день просрочки — 50 тенге». Читатель продлил срок и вернул книгу на 25-й день. Сколько он заплатит?",
+  "options": [
+   "550 тенге",
+   "350 тенге",
+   "200 тенге",
+   "1250 тенге"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Разрешённый срок 14 + 7 = 21 день. Просрочка 25 − 21 = 4 дня, плата 4 · 50 = 200 тенге.",
+  "points": 1,
+  "translation_group": "b590bc25-ad3b-5ea3-be80-e825220d3fad"
+ },
+ {
+  "id": "3b342377-8fdc-5f35-a30e-1c847ec4fc94",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_details",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Rules: “A book is lent for 14 days. The loan can be extended once by 7 days. Each day late costs 50 tenge.” A reader extended the loan and returned the book on day 25. How much is the charge?",
+  "options": [
+   "550 tenge",
+   "350 tenge",
+   "200 tenge",
+   "1250 tenge"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "The allowed time is 14 + 7 = 21 days. The book is 25 − 21 = 4 days late, so the charge is 4 · 50 = 200 tenge.",
+  "points": 1,
+  "translation_group": "b590bc25-ad3b-5ea3-be80-e825220d3fad"
  }
 ]

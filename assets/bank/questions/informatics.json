@@ -1897,5 +1897,635 @@
   "explanation": "The key 'c' is missing, so get returns the default 5, and 1 + 5 = 6.",
   "points": 1,
   "translation_group": "06b51b0a-14c8-586b-8294-5b0a7e3ed569"
+ },
+ {
+  "id": "c6447dc8-5145-5f42-9cce-3c387e888dda",
+  "subject_id": "informatics",
+  "topic_id": "inf_data",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "3A₁₆ он алтылық санын екілік жүйеге аударыңыз.",
+  "options": [
+   "110101₂",
+   "111010₂",
+   "101010₂",
+   "111100₂"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Әр он алтылық цифр 4 битпен жазылады: 3 = 0011, A = 1010. 00111010₂ = 111010₂.",
+  "points": 1,
+  "translation_group": "126ef5ff-567f-5567-9f5f-9c59769fcc68"
+ },
+ {
+  "id": "81d79a61-aa5c-5a1b-94be-3218f8833401",
+  "subject_id": "informatics",
+  "topic_id": "inf_data",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Переведите шестнадцатеричное число 3A₁₆ в двоичную систему.",
+  "options": [
+   "110101₂",
+   "111010₂",
+   "101010₂",
+   "111100₂"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Каждая шестнадцатеричная цифра — 4 бита: 3 = 0011, A = 1010. 00111010₂ = 111010₂.",
+  "points": 1,
+  "translation_group": "126ef5ff-567f-5567-9f5f-9c59769fcc68"
+ },
+ {
+  "id": "cffe02a5-67fa-5054-bd8c-c00f01178818",
+  "subject_id": "informatics",
+  "topic_id": "inf_data",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Convert the hexadecimal number 3A₁₆ to binary.",
+  "options": [
+   "110101₂",
+   "111010₂",
+   "101010₂",
+   "111100₂"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Each hex digit is 4 bits: 3 = 0011, A = 1010, so 00111010₂ = 111010₂.",
+  "points": 1,
+  "translation_group": "126ef5ff-567f-5567-9f5f-9c59769fcc68"
+ },
+ {
+  "id": "6ce71fe2-df15-5ae3-8300-196f0ad1e0f5",
+  "subject_id": "informatics",
+  "topic_id": "inf_data",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "RGB моделінде әр арнаға 8 бит бөлінсе, неше түсті кодтауға болады?",
+  "options": [
+   "65536",
+   "16777216",
+   "256",
+   "768"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Үш арна – 24 бит. 2²⁴ = 16 777 216 түс.",
+  "points": 1,
+  "translation_group": "f4383d5a-12cc-5dd1-ad76-735087fb56be"
+ },
+ {
+  "id": "2e19d0a7-5c25-5554-ab6d-7f31f7f88e4f",
+  "subject_id": "informatics",
+  "topic_id": "inf_data",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Сколько цветов можно закодировать в модели RGB, если на каждый канал отведено 8 бит?",
+  "options": [
+   "65536",
+   "16777216",
+   "256",
+   "768"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Три канала — 24 бита. 2²⁴ = 16 777 216 цветов.",
+  "points": 1,
+  "translation_group": "f4383d5a-12cc-5dd1-ad76-735087fb56be"
+ },
+ {
+  "id": "a4149d97-faba-5db9-8a30-72c3eab05fc4",
+  "subject_id": "informatics",
+  "topic_id": "inf_data",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "How many colours can the RGB model encode with 8 bits per channel?",
+  "options": [
+   "65536",
+   "16777216",
+   "256",
+   "768"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Three channels make 24 bits, and 2²⁴ = 16,777,216 colours.",
+  "points": 1,
+  "translation_group": "f4383d5a-12cc-5dd1-ad76-735087fb56be"
+ },
+ {
+  "id": "fd106867-a470-5f0d-b735-9d74838ec50b",
+  "subject_id": "informatics",
+  "topic_id": "inf_algorithms",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Python: print('algorithm'[2:5]) нені шығарады?",
+  "options": [
+   "gori",
+   "ori",
+   "lgo",
+   "gor"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Индекстер 0-ден басталады, соңғы индекс кірмейді: 2 – g, 3 – o, 4 – r.",
+  "points": 1,
+  "translation_group": "8db8bee9-f7c5-50d5-a0f5-cf2a12cd9ca1"
+ },
+ {
+  "id": "a262ea6b-2c17-5f6c-bb7d-ef352fa3ba51",
+  "subject_id": "informatics",
+  "topic_id": "inf_algorithms",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Python: что выведет print('algorithm'[2:5])?",
+  "options": [
+   "gori",
+   "ori",
+   "lgo",
+   "gor"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Индексы начинаются с 0, правая граница не входит: 2 — g, 3 — o, 4 — r.",
+  "points": 1,
+  "translation_group": "8db8bee9-f7c5-50d5-a0f5-cf2a12cd9ca1"
+ },
+ {
+  "id": "62441dd9-cd27-5b32-b339-e4147b59d0ce",
+  "subject_id": "informatics",
+  "topic_id": "inf_algorithms",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Python: what does print('algorithm'[2:5]) output?",
+  "options": [
+   "gori",
+   "ori",
+   "lgo",
+   "gor"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Indexes start at 0 and the end index is excluded: 2 is g, 3 is o, 4 is r.",
+  "points": 1,
+  "translation_group": "8db8bee9-f7c5-50d5-a0f5-cf2a12cd9ca1"
+ },
+ {
+  "id": "d808fd14-7fcd-5c55-8b4d-d9185384c91d",
+  "subject_id": "informatics",
+  "topic_id": "inf_data",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Төрт логикалық айнымалысы бар өрнектің ақиқат кестесінде неше жол болады?",
+  "options": [
+   "4",
+   "32",
+   "16",
+   "8"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Әр айнымалы 2 мән қабылдайды: 2⁴ = 16 жол.",
+  "points": 1,
+  "translation_group": "696659db-0a72-57db-9728-28365096c3cf"
+ },
+ {
+  "id": "1e53e7ef-b9d4-59ac-a42c-e49fb8281d69",
+  "subject_id": "informatics",
+  "topic_id": "inf_data",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Сколько строк в таблице истинности выражения с четырьмя логическими переменными?",
+  "options": [
+   "4",
+   "32",
+   "16",
+   "8"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Каждая переменная принимает 2 значения: 2⁴ = 16 строк.",
+  "points": 1,
+  "translation_group": "696659db-0a72-57db-9728-28365096c3cf"
+ },
+ {
+  "id": "f842e93c-673c-529b-ac0a-e7688bad0911",
+  "subject_id": "informatics",
+  "topic_id": "inf_data",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "How many rows does the truth table of an expression with four logical variables have?",
+  "options": [
+   "4",
+   "32",
+   "16",
+   "8"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Each variable takes 2 values, so there are 2⁴ = 16 rows.",
+  "points": 1,
+  "translation_group": "696659db-0a72-57db-9728-28365096c3cf"
+ },
+ {
+  "id": "dce98899-b6b8-536a-9075-73652b4cd947",
+  "subject_id": "informatics",
+  "topic_id": "inf_systems",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "HTML-да гиперсілтеме жасайтын тегті таңдаңыз.",
+  "options": [
+   "<img>",
+   "<a>",
+   "<p>",
+   "<table>"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Сілтеме <a href=\"…\">мәтін</a> түрінде жазылады. <img> – сурет, <p> – абзац, <table> – кесте.",
+  "points": 1,
+  "translation_group": "f6d81f82-13ef-5986-94e7-f8df65c39648"
+ },
+ {
+  "id": "89b53335-740a-577b-92c3-be19f1f7323b",
+  "subject_id": "informatics",
+  "topic_id": "inf_systems",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Выберите тег HTML, создающий гиперссылку.",
+  "options": [
+   "<img>",
+   "<a>",
+   "<p>",
+   "<table>"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Ссылка записывается как <a href=\"…\">текст</a>. <img> — изображение, <p> — абзац, <table> — таблица.",
+  "points": 1,
+  "translation_group": "f6d81f82-13ef-5986-94e7-f8df65c39648"
+ },
+ {
+  "id": "a59ec884-6632-5c91-b2a2-1880fcd707b9",
+  "subject_id": "informatics",
+  "topic_id": "inf_systems",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Which HTML tag creates a hyperlink?",
+  "options": [
+   "<img>",
+   "<a>",
+   "<p>",
+   "<table>"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "A link is written <a href=\"…\">text</a>. <img> is an image, <p> a paragraph and <table> a table.",
+  "points": 1,
+  "translation_group": "f6d81f82-13ef-5986-94e7-f8df65c39648"
+ },
+ {
+  "id": "328b94cc-81f2-5cd8-8f76-4651eb322914",
+  "subject_id": "informatics",
+  "topic_id": "inf_algorithms",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Бос стекке ретімен 1, 2, 3 салынды, бір элемент алынды, 4 салынды, содан кейін екі элемент алынды. Соңғы алынған элемент қайсы?",
+  "options": [
+   "3",
+   "4",
+   "1",
+   "2"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Стек LIFO қағидасымен жұмыс істейді: алдымен 3 алынады, стекте 1, 2, 4 қалады; сосын 4, соңында 2 алынады.",
+  "points": 1,
+  "translation_group": "09659754-ce7c-56d5-8cc4-163a60f51589"
+ },
+ {
+  "id": "b22ddf0a-5e9c-5581-9264-4534f785caa5",
+  "subject_id": "informatics",
+  "topic_id": "inf_algorithms",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "В пустой стек последовательно положили 1, 2, 3, извлекли один элемент, положили 4, затем извлекли два элемента. Какой элемент извлечён последним?",
+  "options": [
+   "3",
+   "4",
+   "1",
+   "2"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Стек работает по принципу LIFO: сначала извлекается 3, остаются 1, 2, 4; затем извлекаются 4 и последним 2.",
+  "points": 1,
+  "translation_group": "09659754-ce7c-56d5-8cc4-163a60f51589"
+ },
+ {
+  "id": "e14e3a7a-c718-5202-9495-bf8d6b3afad9",
+  "subject_id": "informatics",
+  "topic_id": "inf_algorithms",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "1, 2 and 3 are pushed onto an empty stack, one item is popped, 4 is pushed, then two items are popped. Which item is popped last?",
+  "options": [
+   "3",
+   "4",
+   "1",
+   "2"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "A stack is LIFO: 3 is popped first, leaving 1, 2, 4; then 4 is popped and finally 2.",
+  "points": 1,
+  "translation_group": "09659754-ce7c-56d5-8cc4-163a60f51589"
+ },
+ {
+  "id": "b5518621-5e22-5218-ae6f-2fd73f33e6fa",
+  "subject_id": "informatics",
+  "topic_id": "inf_algorithms",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Python: c = 0; for i in range(4): for j in range(i): c += 1. Орындалғаннан кейін c неге тең (ішкі цикл сыртқысының ішінде)?",
+  "options": [
+   "6",
+   "16",
+   "4",
+   "10"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Ішкі цикл 0, 1, 2, 3 рет орындалады: 0 + 1 + 2 + 3 = 6.",
+  "points": 1,
+  "translation_group": "1e762a55-9374-524c-8b6f-bef845baaba1"
+ },
+ {
+  "id": "b5ebbdcc-ea9e-5225-beda-f5cb066d6169",
+  "subject_id": "informatics",
+  "topic_id": "inf_algorithms",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Python: c = 0; for i in range(4): for j in range(i): c += 1. Чему равно c после выполнения (второй цикл вложен в первый)?",
+  "options": [
+   "6",
+   "16",
+   "4",
+   "10"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Внутренний цикл выполняется 0, 1, 2 и 3 раза: 0 + 1 + 2 + 3 = 6.",
+  "points": 1,
+  "translation_group": "1e762a55-9374-524c-8b6f-bef845baaba1"
+ },
+ {
+  "id": "aff69e40-23ad-5069-bdb6-a622244339f2",
+  "subject_id": "informatics",
+  "topic_id": "inf_algorithms",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Python: c = 0; for i in range(4): for j in range(i): c += 1. What is c afterwards (the second loop is nested in the first)?",
+  "options": [
+   "6",
+   "16",
+   "4",
+   "10"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "The inner loop runs 0, 1, 2 and 3 times: 0 + 1 + 2 + 3 = 6.",
+  "points": 1,
+  "translation_group": "1e762a55-9374-524c-8b6f-bef845baaba1"
+ },
+ {
+  "id": "c0fdbf08-69d8-5e96-8aa6-50066ebe88d6",
+  "subject_id": "informatics",
+  "topic_id": "inf_systems",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "DNS қызметі не істейді?",
+  "options": [
+   "Электрондық поштаны вирусқа тексереді",
+   "Домендік атты IP-адреске түрлендіреді",
+   "Сымсыз желі сигналын күшейтеді",
+   "Файлдарды қысады"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "DNS домендік атты (мысалы, example.com) сервердің IP-адресіне түрлендіреді.",
+  "points": 1,
+  "translation_group": "063eda84-aaa3-5130-9e2a-f4d0889ab0da"
+ },
+ {
+  "id": "f688a2b3-3d3f-5f78-ab4c-fb59b46a2c76",
+  "subject_id": "informatics",
+  "topic_id": "inf_systems",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Что делает служба DNS?",
+  "options": [
+   "Проверяет почту на вирусы",
+   "Преобразует доменное имя в IP-адрес",
+   "Усиливает сигнал беспроводной сети",
+   "Сжимает файлы"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "DNS преобразует доменное имя (например, example.com) в IP-адрес сервера.",
+  "points": 1,
+  "translation_group": "063eda84-aaa3-5130-9e2a-f4d0889ab0da"
+ },
+ {
+  "id": "807b4e93-c5b1-52d6-9b7b-22b026ffb2a3",
+  "subject_id": "informatics",
+  "topic_id": "inf_systems",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "What does the DNS service do?",
+  "options": [
+   "Scans e-mail for viruses",
+   "Translates a domain name into an IP address",
+   "Boosts the wireless signal",
+   "Compresses files"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "DNS translates a domain name such as example.com into the server's IP address.",
+  "points": 1,
+  "translation_group": "063eda84-aaa3-5130-9e2a-f4d0889ab0da"
+ },
+ {
+  "id": "8a54fbc0-5a35-595e-bb5c-f7aa78b96cb8",
+  "subject_id": "informatics",
+  "topic_id": "inf_systems",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Банк атынан жалған хат жіберіп, пайдаланушының құпиясөзін білуге тырысу қалай аталады?",
+  "options": [
+   "Фишинг",
+   "Дефрагментация",
+   "Архивтеу",
+   "Шифрлау"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Фишинг – сенімді ұйым болып көрініп, жеке деректерді алдап алу. Спам – сұралмаған жаппай хат.",
+  "points": 1,
+  "translation_group": "195e7a70-85e7-5810-9a54-fa9d6aba95bd"
+ },
+ {
+  "id": "60459175-df7a-5dd0-9b44-7af071bcfbd5",
+  "subject_id": "informatics",
+  "topic_id": "inf_systems",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Как называется рассылка поддельных писем от имени банка с целью узнать пароль пользователя?",
+  "options": [
+   "Фишинг",
+   "Дефрагментация",
+   "Архивация",
+   "Шифрование"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Фишинг — выманивание личных данных под видом надёжной организации. Спам — массовая нежелательная рассылка.",
+  "points": 1,
+  "translation_group": "195e7a70-85e7-5810-9a54-fa9d6aba95bd"
+ },
+ {
+  "id": "aa85fd1e-9f7c-5547-99f0-dc989a3febb6",
+  "subject_id": "informatics",
+  "topic_id": "inf_systems",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "What is it called when fake e-mails in a bank's name try to obtain a user's password?",
+  "options": [
+   "Phishing",
+   "Defragmentation",
+   "Archiving",
+   "Encryption"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Phishing tricks people into giving personal data by posing as a trusted organisation. Spam is unwanted bulk mail.",
+  "points": 1,
+  "translation_group": "195e7a70-85e7-5810-9a54-fa9d6aba95bd"
+ },
+ {
+  "id": "7bf55b8c-cdb2-522a-bab2-a1d73450bc37",
+  "subject_id": "informatics",
+  "topic_id": "inf_algorithms",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Python: [x for x in range(10) if x % 3 == 0] өрнегінің нәтижесі қандай?",
+  "options": [
+   "[0, 3, 6, 9]",
+   "[1, 2, 4, 5, 7, 8]",
+   "[3, 6, 9]",
+   "[0, 1, 2, 3]"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "range(10) 0-ден 9-ға дейін. 3-ке қалдықсыз бөлінетіндері: 0, 3, 6, 9.",
+  "points": 1,
+  "translation_group": "058106a6-3099-5fec-9add-9d27b6ffd017"
+ },
+ {
+  "id": "b30d1458-7a3f-5c34-918c-8e72a63c586d",
+  "subject_id": "informatics",
+  "topic_id": "inf_algorithms",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Python: каков результат выражения [x for x in range(10) if x % 3 == 0]?",
+  "options": [
+   "[0, 3, 6, 9]",
+   "[1, 2, 4, 5, 7, 8]",
+   "[3, 6, 9]",
+   "[0, 1, 2, 3]"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "range(10) даёт числа от 0 до 9. На 3 без остатка делятся 0, 3, 6, 9.",
+  "points": 1,
+  "translation_group": "058106a6-3099-5fec-9add-9d27b6ffd017"
+ },
+ {
+  "id": "6b1b2306-13cd-5354-8734-bc6c3529541b",
+  "subject_id": "informatics",
+  "topic_id": "inf_algorithms",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Python: what is the result of [x for x in range(10) if x % 3 == 0]?",
+  "options": [
+   "[0, 3, 6, 9]",
+   "[1, 2, 4, 5, 7, 8]",
+   "[3, 6, 9]",
+   "[0, 1, 2, 3]"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "range(10) gives 0 to 9. The numbers divisible by 3 are 0, 3, 6 and 9.",
+  "points": 1,
+  "translation_group": "058106a6-3099-5fec-9add-9d27b6ffd017"
  }
 ]

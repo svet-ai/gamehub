@@ -1900,5 +1900,635 @@
   "explanation": "A receptor detects the stimulus, a sensory neuron carries the signal to the CNS, and a motor neuron passes it to the effector.",
   "points": 1,
   "translation_group": "85614ec0-c810-5caf-b49d-c15b9a5fb5eb"
+ },
+ {
+  "id": "59bb2c38-d3cd-588f-be06-2dfb2ac2a366",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Рибосоманың жасушадағы қызметі қандай?",
+  "options": [
+   "Ақуыз синтездеу",
+   "ДНҚ сақтау",
+   "Жасуша ішінде ас қорыту",
+   "Май жинақтау"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Рибосомада аРНҚ бойынша аминқышқылдарынан ақуыз синтезделеді (трансляция).",
+  "points": 1,
+  "translation_group": "b6f7afe8-6f49-51c8-9e04-4eb21697a5a7"
+ },
+ {
+  "id": "322d902c-4066-5ba7-b5ab-67ec0c75d510",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Какова функция рибосом в клетке?",
+  "options": [
+   "Синтез белка",
+   "Хранение ДНК",
+   "Внутриклеточное переваривание",
+   "Накопление жиров"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "На рибосомах по матрице иРНК из аминокислот синтезируется белок (трансляция).",
+  "points": 1,
+  "translation_group": "b6f7afe8-6f49-51c8-9e04-4eb21697a5a7"
+ },
+ {
+  "id": "cf28db86-330c-5958-b3b3-3400122e3cb5",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "What is the function of ribosomes in a cell?",
+  "options": [
+   "Protein synthesis",
+   "Storing DNA",
+   "Digestion inside the cell",
+   "Storing fats"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Ribosomes build proteins from amino acids using mRNA as a template (translation).",
+  "points": 1,
+  "translation_group": "b6f7afe8-6f49-51c8-9e04-4eb21697a5a7"
+ },
+ {
+  "id": "29cbc164-3eae-5243-81ef-20cede23fe48",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Саңырауқұлақтардың жасуша қабырғасы негізінен қандай полисахаридтен тұрады?",
+  "options": [
+   "Хитин",
+   "Целлюлоза",
+   "Крахмал",
+   "Гликоген"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Саңырауқұлақтарда – хитин, өсімдіктерде – целлюлоза, бактерияларда – муреин. Гликоген – қор заты.",
+  "points": 1,
+  "translation_group": "fc5cffbe-315d-5f4b-bc90-3158471c56a8"
+ },
+ {
+  "id": "4c566ceb-16f1-5215-8562-debae4592349",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Из какого полисахарида в основном состоит клеточная стенка грибов?",
+  "options": [
+   "Хитин",
+   "Целлюлоза",
+   "Крахмал",
+   "Гликоген"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "У грибов — хитин, у растений — целлюлоза, у бактерий — муреин. Гликоген — запасное вещество.",
+  "points": 1,
+  "translation_group": "fc5cffbe-315d-5f4b-bc90-3158471c56a8"
+ },
+ {
+  "id": "82918678-a559-594c-bbd9-f4ad3db91562",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Which polysaccharide mainly makes up the cell wall of fungi?",
+  "options": [
+   "Chitin",
+   "Cellulose",
+   "Starch",
+   "Glycogen"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Fungi have chitin, plants cellulose and bacteria murein. Glycogen is a storage substance.",
+  "points": 1,
+  "translation_group": "fc5cffbe-315d-5f4b-bc90-3158471c56a8"
+ },
+ {
+  "id": "23237b69-f4cd-502f-8ee8-b7c09803e6d6",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Фотосинтез кезінде бөлінетін оттек қай заттан түзіледі?",
+  "options": [
+   "Көмірқышқыл газы",
+   "Глюкоза",
+   "Хлорофилл",
+   "Су"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Жарық сатысында су фотолизге ұшырап, оттек бөлінеді. Көмірқышқыл газы қараңғы сатыда глюкоза түзуге жұмсалады.",
+  "points": 1,
+  "translation_group": "63abd2aa-2e4a-5554-9539-f761032b3f0d"
+ },
+ {
+  "id": "ef3a619c-59e0-5d79-9a19-f5cf7b144fd9",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Из какого вещества образуется кислород, выделяемый при фотосинтезе?",
+  "options": [
+   "Углекислый газ",
+   "Глюкоза",
+   "Хлорофилл",
+   "Вода"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "В световой фазе происходит фотолиз воды с выделением кислорода. Углекислый газ расходуется в темновой фазе на синтез глюкозы.",
+  "points": 1,
+  "translation_group": "63abd2aa-2e4a-5554-9539-f761032b3f0d"
+ },
+ {
+  "id": "4f2f387e-2b04-5f0e-80e6-d80d1e939e52",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Which substance is the source of the oxygen released in photosynthesis?",
+  "options": [
+   "Carbon dioxide",
+   "Glucose",
+   "Chlorophyll",
+   "Water"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Water is split by light (photolysis) in the light stage, releasing oxygen. Carbon dioxide is used in the dark stage to make glucose.",
+  "points": 1,
+  "translation_group": "63abd2aa-2e4a-5554-9539-f761032b3f0d"
+ },
+ {
+  "id": "d8395147-baa6-5efb-8c2e-951f88a27077",
+  "subject_id": "biology",
+  "topic_id": "bio_human",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Қалқанша без гормонын түзуге қажет, жетіспесе жемсау (зоб) дамитын элемент қайсы?",
+  "options": [
+   "Фтор",
+   "Кальций",
+   "Йод",
+   "Темір"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Тироксин құрамында йод бар. Йод жетіспегенде қалқанша без ұлғаяды, сондықтан тұзды йодтайды.",
+  "points": 1,
+  "translation_group": "04a9417c-3adb-5c41-9f8a-fab794885a8b"
+ },
+ {
+  "id": "dd44e161-4e1f-55ba-b278-41c9c92a1fd6",
+  "subject_id": "biology",
+  "topic_id": "bio_human",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Какой элемент нужен для образования гормона щитовидной железы и при недостатке приводит к зобу?",
+  "options": [
+   "Фтор",
+   "Кальций",
+   "Йод",
+   "Железо"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Йод входит в состав тироксина. При его нехватке щитовидная железа разрастается, поэтому соль йодируют.",
+  "points": 1,
+  "translation_group": "04a9417c-3adb-5c41-9f8a-fab794885a8b"
+ },
+ {
+  "id": "45f11159-8940-54b5-9a30-7a10ea043498",
+  "subject_id": "biology",
+  "topic_id": "bio_human",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Which element is needed to make thyroid hormone, so that a lack of it causes goitre?",
+  "options": [
+   "Fluorine",
+   "Calcium",
+   "Iodine",
+   "Iron"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Thyroxine contains iodine. Without enough of it the thyroid enlarges, which is why salt is iodised.",
+  "points": 1,
+  "translation_group": "04a9417c-3adb-5c41-9f8a-fab794885a8b"
+ },
+ {
+  "id": "bf67f5e0-5332-5188-82ae-7da539303ab1",
+  "subject_id": "biology",
+  "topic_id": "bio_human",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Адамның мойын омыртқаларының саны нешеу?",
+  "options": [
+   "12",
+   "5",
+   "9",
+   "7"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Адам омыртқа жотасында 7 мойын, 12 кеуде, 5 бел, 5 сегізкөз омыртқасы бар.",
+  "points": 1,
+  "translation_group": "96f09873-0ff1-5248-a3a3-4282e014022a"
+ },
+ {
+  "id": "32733c27-ebf8-5f27-932a-cecec9c528cb",
+  "subject_id": "biology",
+  "topic_id": "bio_human",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Сколько шейных позвонков у человека?",
+  "options": [
+   "12",
+   "5",
+   "9",
+   "7"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "В позвоночнике человека 7 шейных, 12 грудных, 5 поясничных и 5 крестцовых позвонков.",
+  "points": 1,
+  "translation_group": "96f09873-0ff1-5248-a3a3-4282e014022a"
+ },
+ {
+  "id": "7df1a7fa-c9a4-520f-85b1-d6860a713f1e",
+  "subject_id": "biology",
+  "topic_id": "bio_human",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "How many cervical (neck) vertebrae does a human have?",
+  "options": [
+   "12",
+   "5",
+   "9",
+   "7"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "The human spine has 7 cervical, 12 thoracic, 5 lumbar and 5 sacral vertebrae.",
+  "points": 1,
+  "translation_group": "96f09873-0ff1-5248-a3a3-4282e014022a"
+ },
+ {
+  "id": "9c3425d1-9ca6-53c2-85af-d921ac67777b",
+  "subject_id": "biology",
+  "topic_id": "bio_human",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Мидың қай бөлімі қимыл үйлесімі мен тепе-теңдікті реттейді?",
+  "options": [
+   "Гипофиз",
+   "Гипоталамус",
+   "Сопақша ми",
+   "Мишық"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Мишық қимылдарды үйлестіреді және тепе-теңдікті сақтайды. Сопақша ми тыныс алу мен жүрек соғуын реттейді.",
+  "points": 1,
+  "translation_group": "6a73f3d5-2a3a-5540-ada8-6d977c25a3ce"
+ },
+ {
+  "id": "17df91c3-60f2-50d1-b141-f0dbd9f4f20e",
+  "subject_id": "biology",
+  "topic_id": "bio_human",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Какой отдел мозга отвечает за координацию движений и равновесие?",
+  "options": [
+   "Гипофиз",
+   "Гипоталамус",
+   "Продолговатый мозг",
+   "Мозжечок"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Мозжечок согласует движения и поддерживает равновесие. Продолговатый мозг регулирует дыхание и сердцебиение.",
+  "points": 1,
+  "translation_group": "6a73f3d5-2a3a-5540-ada8-6d977c25a3ce"
+ },
+ {
+  "id": "66df0b81-3ade-5c6d-a5fa-c394b62cf292",
+  "subject_id": "biology",
+  "topic_id": "bio_human",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Which part of the brain controls coordination and balance?",
+  "options": [
+   "Pituitary gland",
+   "Hypothalamus",
+   "Medulla oblongata",
+   "Cerebellum"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "The cerebellum coordinates movement and keeps balance. The medulla oblongata regulates breathing and heartbeat.",
+  "points": 1,
+  "translation_group": "6a73f3d5-2a3a-5540-ada8-6d977c25a3ce"
+ },
+ {
+  "id": "b585102c-1bd7-5818-9304-7a586560483c",
+  "subject_id": "biology",
+  "topic_id": "bio_ecology",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Қына қандай ағзалардың селбесуінен тұрады?",
+  "options": [
+   "Екі түрлі балдыр",
+   "Саңырауқұлақ пен мүк",
+   "Мүк пен бактерия",
+   "Саңырауқұлақ пен балдыр"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Қынада саңырауқұлақ су мен минералды заттар береді, ал балдыр (немесе цианобактерия) фотосинтез жүргізеді.",
+  "points": 1,
+  "translation_group": "c78d7760-29ca-5bca-bf6b-5c48a9d358e8"
+ },
+ {
+  "id": "f14381ab-8c9f-56f8-9f43-177287610094",
+  "subject_id": "biology",
+  "topic_id": "bio_ecology",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Симбиоз каких организмов представляет собой лишайник?",
+  "options": [
+   "Двух видов водорослей",
+   "Гриба и мха",
+   "Мха и бактерии",
+   "Гриба и водоросли"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Гриб даёт воду и минеральные вещества, а водоросль (или цианобактерия) осуществляет фотосинтез.",
+  "points": 1,
+  "translation_group": "c78d7760-29ca-5bca-bf6b-5c48a9d358e8"
+ },
+ {
+  "id": "788d6719-4380-5aa2-9e10-6878dcc14627",
+  "subject_id": "biology",
+  "topic_id": "bio_ecology",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "A lichen is a symbiosis of which organisms?",
+  "options": [
+   "Two kinds of algae",
+   "A fungus and a moss",
+   "A moss and a bacterium",
+   "A fungus and an alga"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "The fungus supplies water and minerals, while the alga (or cyanobacterium) photosynthesises.",
+  "points": 1,
+  "translation_group": "c78d7760-29ca-5bca-bf6b-5c48a9d358e8"
+ },
+ {
+  "id": "b4575f83-3d42-5bc4-b881-ee7ea2aa665c",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Ақуыз 120 аминқышқылынан тұрады. Оны кодтайтын аРНҚ бөлігінде (стоп-кодонсыз) неше нуклеотид бар?",
+  "options": [
+   "360",
+   "120",
+   "40",
+   "720"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Бір аминқышқылын үш нуклеотид (триплет) кодтайды: 120 · 3 = 360.",
+  "points": 1,
+  "translation_group": "2585819e-8519-5229-81cf-03fc50f46fc7"
+ },
+ {
+  "id": "a1eb4999-017d-5558-9bc1-50be23f2ec14",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Белок состоит из 120 аминокислот. Сколько нуклеотидов в кодирующем его участке иРНК (без стоп-кодона)?",
+  "options": [
+   "360",
+   "120",
+   "40",
+   "720"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Одну аминокислоту кодируют три нуклеотида (триплет): 120 · 3 = 360.",
+  "points": 1,
+  "translation_group": "2585819e-8519-5229-81cf-03fc50f46fc7"
+ },
+ {
+  "id": "8478fb72-cc69-533c-bf24-8b2e3cfcad3c",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "A protein has 120 amino acids. How many nucleotides are in the mRNA section coding for it (without the stop codon)?",
+  "options": [
+   "360",
+   "120",
+   "40",
+   "720"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Three nucleotides (a codon) code for one amino acid: 120 · 3 = 360.",
+  "points": 1,
+  "translation_group": "2585819e-8519-5229-81cf-03fc50f46fc7"
+ },
+ {
+  "id": "6052daa3-8461-56d6-99d7-c85713bf4912",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Даун синдромының цитологиялық себебі қандай?",
+  "options": [
+   "X хромосоманың болмауы",
+   "Гемоглобин геніндегі нүктелік мутация",
+   "21-хромосоманың артық көшірмесі",
+   "5-хромосома бөлігінің жойылуы"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Даун синдромында 21-хромосома үшеу болады, жалпы хромосома саны – 47. Бұл – геномдық мутация (трисомия).",
+  "points": 1,
+  "translation_group": "6bbd93b3-bff2-5a5f-938a-f7f1da220261"
+ },
+ {
+  "id": "6e89f1eb-2be6-5875-a29c-31b07565a937",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Какова цитологическая причина синдрома Дауна?",
+  "options": [
+   "Отсутствие X-хромосомы",
+   "Точечная мутация гена гемоглобина",
+   "Лишняя копия 21-й хромосомы",
+   "Потеря участка 5-й хромосомы"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "При синдроме Дауна 21-я хромосома представлена тремя копиями, всего хромосом 47. Это геномная мутация (трисомия).",
+  "points": 1,
+  "translation_group": "6bbd93b3-bff2-5a5f-938a-f7f1da220261"
+ },
+ {
+  "id": "4d370ed7-5e75-5ea7-87a0-215261e39d84",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "What is the chromosomal cause of Down syndrome?",
+  "options": [
+   "A missing X chromosome",
+   "A point mutation in the haemoglobin gene",
+   "An extra copy of chromosome 21",
+   "Loss of part of chromosome 5"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "There are three copies of chromosome 21, 47 chromosomes in all. This is a trisomy, a genomic mutation.",
+  "points": 1,
+  "translation_group": "6bbd93b3-bff2-5a5f-938a-f7f1da220261"
+ },
+ {
+  "id": "f449ace5-cee8-55de-bc0a-f276c4a2d3f2",
+  "subject_id": "biology",
+  "topic_id": "bio_ecology",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Жабық тұқымды өсімдіктердің қосарынан ұрықтануында екінші спермий орталық жасушамен қосылып не түзеді?",
+  "options": [
+   "Диплоидті ұрық",
+   "Гаплоидті тозаң",
+   "Триплоидті эндосперм",
+   "Тұқым қабығы"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Бірінші спермий жұмыртқа жасушаны ұрықтандырып, ұрық түзеді. Екіншісі диплоидті орталық жасушамен қосылып, триплоидті (3n) эндосперм береді.",
+  "points": 1,
+  "translation_group": "af128f54-2076-54f8-9f0d-6be7793169f3"
+ },
+ {
+  "id": "ebdd7774-0ea2-5448-a164-40954d7c9cc7",
+  "subject_id": "biology",
+  "topic_id": "bio_ecology",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Что образуется при двойном оплодотворении у покрытосеменных из слияния второго спермия с центральной клеткой?",
+  "options": [
+   "Диплоидный зародыш",
+   "Гаплоидная пыльца",
+   "Триплоидный эндосперм",
+   "Семенная кожура"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Первый спермий оплодотворяет яйцеклетку, образуется зародыш. Второй сливается с диплоидной центральной клеткой и даёт триплоидный (3n) эндосперм.",
+  "points": 1,
+  "translation_group": "af128f54-2076-54f8-9f0d-6be7793169f3"
+ },
+ {
+  "id": "dea62d58-bde0-5086-a90d-48b79dc3d06e",
+  "subject_id": "biology",
+  "topic_id": "bio_ecology",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "In the double fertilisation of flowering plants, what forms when the second sperm fuses with the central cell?",
+  "options": [
+   "Diploid embryo",
+   "Haploid pollen",
+   "Triploid endosperm",
+   "Seed coat"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "The first sperm fertilises the egg and forms the embryo. The second fuses with the diploid central cell and gives triploid (3n) endosperm.",
+  "points": 1,
+  "translation_group": "af128f54-2076-54f8-9f0d-6be7793169f3"
  }
 ]

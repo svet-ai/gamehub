@@ -1636,5 +1636,635 @@
   "explanation": "At least one language: 30 − 4 = 26 pupils. Both: 18 + 15 − 26 = 7.",
   "points": 1,
   "translation_group": "e1290764-513e-5075-9182-142d693d6525"
+ },
+ {
+  "id": "d33356bc-2c47-535e-af2b-ae68958455dd",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Дәурен 4,5 км жолды 54 минутта жаяу жүріп өтті. Оның орташа жылдамдығы неше км/сағ?",
+  "options": [
+   "5 км/сағ",
+   "4,5 км/сағ",
+   "8,3 км/сағ",
+   "6 км/сағ"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "54 мин = 0,9 сағ. 4,5 : 0,9 = 5 км/сағ.",
+  "points": 1,
+  "translation_group": "4bed23fe-10c3-5ec5-bc92-61097db4a1c1"
+ },
+ {
+  "id": "b24b1830-1cf0-5235-83e6-cfeac7837e91",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Даурен прошёл 4,5 км за 54 минуты. Какова его средняя скорость в км/ч?",
+  "options": [
+   "5 км/ч",
+   "4,5 км/ч",
+   "8,3 км/ч",
+   "6 км/ч"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "54 мин = 0,9 ч. 4,5 : 0,9 = 5 км/ч.",
+  "points": 1,
+  "translation_group": "4bed23fe-10c3-5ec5-bc92-61097db4a1c1"
+ },
+ {
+  "id": "c887069b-96a3-57ab-9e8c-671c2a87c889",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Dauren walked 4.5 km in 54 minutes. What was the average speed in km/h?",
+  "options": [
+   "5 km/h",
+   "4.5 km/h",
+   "8.3 km/h",
+   "6 km/h"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "54 min = 0.9 h, and 4.5 ÷ 0.9 = 5 km/h.",
+  "points": 1,
+  "translation_group": "4bed23fe-10c3-5ec5-bc92-61097db4a1c1"
+ },
+ {
+  "id": "7c7fd88b-79d9-50b1-ba48-46ef8ef651f1",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Ұзындығы 12 м, биіктігі 3 м қабырғада ауданы 4 м² есік бар. Қабырға екі қабат боялады, 1 л бояу 8 м²-ге жетеді. Неше литр бояу керек?",
+  "options": [
+   "4 л",
+   "4,5 л",
+   "9 л",
+   "8 л"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Боялатын аудан 12·3 − 4 = 32 м², екі қабат – 64 м². 64 : 8 = 8 л.",
+  "points": 1,
+  "translation_group": "3ecb03e7-0cb4-59f6-920c-43bf92eaae52"
+ },
+ {
+  "id": "d6e82186-d3bb-5d69-af8f-c436c5579c5e",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "В стене длиной 12 м и высотой 3 м есть дверь площадью 4 м². Стену красят в два слоя, 1 л краски хватает на 8 м². Сколько литров нужно?",
+  "options": [
+   "4 л",
+   "4,5 л",
+   "9 л",
+   "8 л"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Площадь окраски 12·3 − 4 = 32 м², два слоя — 64 м². 64 : 8 = 8 л.",
+  "points": 1,
+  "translation_group": "3ecb03e7-0cb4-59f6-920c-43bf92eaae52"
+ },
+ {
+  "id": "0a5c9116-d916-557e-a975-1f2d24f27b2c",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "A wall 12 m long and 3 m high contains a 4 m² door. It gets two coats, and 1 L of paint covers 8 m². How many litres are needed?",
+  "options": [
+   "4 L",
+   "4.5 L",
+   "9 L",
+   "8 L"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "The painted area is 12·3 − 4 = 32 m², or 64 m² for two coats. 64 ÷ 8 = 8 L.",
+  "points": 1,
+  "translation_group": "3ecb03e7-0cb4-59f6-920c-43bf92eaae52"
+ },
+ {
+  "id": "19d157d2-abb8-589e-9656-7e23cf764b26",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_percent",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Тауардың 16% ҚҚС қосылған бағасы 58 000 теңге. Салықсыз бағасы қанша?",
+  "options": [
+   "42000 теңге",
+   "50000 теңге",
+   "49000 теңге",
+   "48720 теңге"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "ҚҚС қосылған баға салықсыз бағаның 116%-ы: 58 000 : 1,16 = 50 000 теңге. 58 000-ның 16%-ын шегеру – қате тәсіл.",
+  "points": 1,
+  "translation_group": "a12bd2a5-1667-50a5-a07d-d073c2046e3c"
+ },
+ {
+  "id": "2de099fb-1a71-503b-aa67-1495f38f1e53",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_percent",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Цена товара с НДС 16% равна 58 000 тенге. Какова цена без налога?",
+  "options": [
+   "42000 тенге",
+   "50000 тенге",
+   "49000 тенге",
+   "48720 тенге"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Цена с НДС составляет 116% цены без налога: 58 000 : 1,16 = 50 000 тенге. Вычесть 16% от 58 000 — неверный способ.",
+  "points": 1,
+  "translation_group": "a12bd2a5-1667-50a5-a07d-d073c2046e3c"
+ },
+ {
+  "id": "927a9124-5bb1-51a9-8e94-82080bc685ea",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_percent",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "A price including 16% VAT is 58,000 tenge. What is the price without the tax?",
+  "options": [
+   "42000 tenge",
+   "50000 tenge",
+   "49000 tenge",
+   "48720 tenge"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "The price with VAT is 116% of the net price: 58,000 ÷ 1.16 = 50,000 tenge. Subtracting 16% of 58,000 is a mistake.",
+  "points": 1,
+  "translation_group": "a12bd2a5-1667-50a5-a07d-d073c2046e3c"
+ },
+ {
+  "id": "33c6a79e-8291-5cc1-a0a9-dfeae71da149",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_data",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Бес күндік ауа температурасы: 12, 15, 11, 20, 17 °C. Деректердің өзгеру ауқымын табыңыз.",
+  "options": [
+   "15 °C",
+   "9 °C",
+   "5 °C",
+   "20 °C"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Ауқым – ең үлкен және ең кіші мәндердің айырмасы: 20 − 11 = 9.",
+  "points": 1,
+  "translation_group": "c605d515-678f-589f-9947-7efc2868edea"
+ },
+ {
+  "id": "038fa899-7230-5bc2-8810-275e6f0dadf3",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_data",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Температура за пять дней: 12, 15, 11, 20, 17 °C. Найдите размах данных.",
+  "options": [
+   "15 °C",
+   "9 °C",
+   "5 °C",
+   "20 °C"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Размах — разность наибольшего и наименьшего значений: 20 − 11 = 9.",
+  "points": 1,
+  "translation_group": "c605d515-678f-589f-9947-7efc2868edea"
+ },
+ {
+  "id": "ffba9604-af6a-512d-91b0-ec75a5325747",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_data",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Temperatures over five days were 12, 15, 11, 20 and 17 °C. Find the range of the data.",
+  "options": [
+   "15 °C",
+   "9 °C",
+   "5 °C",
+   "20 °C"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "The range is the largest value minus the smallest: 20 − 11 = 9.",
+  "points": 1,
+  "translation_group": "c605d515-678f-589f-9947-7efc2868edea"
+ },
+ {
+  "id": "938e5f0f-3751-5fe9-ac88-4b4955355621",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Заңдылықты тауып, келесі санды анықтаңыз: 3, 7, 15, 31, …",
+  "options": [
+   "63",
+   "47",
+   "62",
+   "55"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Әр сан алдыңғысын екі еселеп, 1 қосқанға тең: 31 · 2 + 1 = 63.",
+  "points": 1,
+  "translation_group": "a94ee0f4-829c-5a07-860d-8b2c4285ae6c"
+ },
+ {
+  "id": "42a7c18a-faca-5922-b25b-f5f9bf826f9e",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Найдите закономерность и следующее число: 3, 7, 15, 31, …",
+  "options": [
+   "63",
+   "47",
+   "62",
+   "55"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Каждое число равно удвоенному предыдущему плюс 1: 31 · 2 + 1 = 63.",
+  "points": 1,
+  "translation_group": "a94ee0f4-829c-5a07-860d-8b2c4285ae6c"
+ },
+ {
+  "id": "47c1d68e-31fa-56b6-8574-493693c6864b",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Find the pattern and the next number: 3, 7, 15, 31, …",
+  "options": [
+   "63",
+   "47",
+   "62",
+   "55"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Each number is twice the previous one plus 1: 31 · 2 + 1 = 63.",
+  "points": 1,
+  "translation_group": "a94ee0f4-829c-5a07-860d-8b2c4285ae6c"
+ },
+ {
+  "id": "ca1cea2a-7532-5dba-b2a2-358cec5c380d",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Аквариумның өлшемдері 40 см × 30 см × 20 см. Оған толтыра құйғанда неше литр су сыяды?",
+  "options": [
+   "2,4 л",
+   "90 л",
+   "24 л",
+   "240 л"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "40 · 30 · 20 = 24 000 см³. 1 л = 1000 см³, сондықтан 24 л.",
+  "points": 1,
+  "translation_group": "263b7774-5c0d-5128-bae6-da1f018b71e9"
+ },
+ {
+  "id": "1b60039c-4aa9-5cac-810f-67036736d225",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Размеры аквариума 40 см × 30 см × 20 см. Сколько литров воды он вмещает?",
+  "options": [
+   "2,4 л",
+   "90 л",
+   "24 л",
+   "240 л"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "40 · 30 · 20 = 24 000 см³. 1 л = 1000 см³, значит 24 л.",
+  "points": 1,
+  "translation_group": "263b7774-5c0d-5128-bae6-da1f018b71e9"
+ },
+ {
+  "id": "74008b54-db45-515b-8b5f-37d6459afd98",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "An aquarium measures 40 cm × 30 cm × 20 cm. How many litres of water does it hold?",
+  "options": [
+   "2.4 L",
+   "90 L",
+   "24 L",
+   "240 L"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "40 · 30 · 20 = 24,000 cm³. Since 1 L = 1000 cm³, that is 24 L.",
+  "points": 1,
+  "translation_group": "263b7774-5c0d-5128-bae6-da1f018b71e9"
+ },
+ {
+  "id": "49e005d9-d50b-5483-bd01-be1b51149700",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_data",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Екі ойын сүйегі лақтырылды. Ұпайлар қосындысы 10 болу ықтималдығын табыңыз.",
+  "options": [
+   "1/6",
+   "1/18",
+   "1/12",
+   "5/36"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Барлығы 36 нәтиже. Қолайлылары: (4; 6), (5; 5), (6; 4) – 3. Ықтималдық 3/36 = 1/12.",
+  "points": 1,
+  "translation_group": "a64a7389-694f-558a-9002-8c8ef672e6a0"
+ },
+ {
+  "id": "85dc3180-7bc4-5ed7-be27-7fecbb6ddf4c",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_data",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Бросают две игральные кости. Какова вероятность, что сумма очков равна 10?",
+  "options": [
+   "1/6",
+   "1/18",
+   "1/12",
+   "5/36"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Всего 36 исходов. Подходят (4; 6), (5; 5), (6; 4) — 3. Вероятность 3/36 = 1/12.",
+  "points": 1,
+  "translation_group": "a64a7389-694f-558a-9002-8c8ef672e6a0"
+ },
+ {
+  "id": "a4c7c1b3-81e8-5053-a586-cd08726d8d8d",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_data",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Two dice are rolled. What is the probability that the total is 10?",
+  "options": [
+   "1/6",
+   "1/18",
+   "1/12",
+   "5/36"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "There are 36 outcomes, and (4; 6), (5; 5), (6; 4) fit: 3/36 = 1/12.",
+  "points": 1,
+  "translation_group": "a64a7389-694f-558a-9002-8c8ef672e6a0"
+ },
+ {
+  "id": "3b2ecdb3-11e2-5a7f-939d-52eda24b1a70",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Бір жылы 1 наурыз дүйсенбіге сәйкес келді. Сол жылы 1 сәуір аптаның қай күні болады?",
+  "options": [
+   "Жұма",
+   "Бейсенбі",
+   "Сәрсенбі",
+   "Дүйсенбі"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Наурызда 31 күн бар: 31 = 4 · 7 + 3. Дүйсенбіден кейінгі үшінші күн – бейсенбі.",
+  "points": 1,
+  "translation_group": "95189b05-ed06-5050-a4c7-1cf5a4019d54"
+ },
+ {
+  "id": "96d4a746-e2fb-546c-a0a5-ea6b83ef655d",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "В некотором году 1 марта — понедельник. Каким днём недели будет 1 апреля того же года?",
+  "options": [
+   "Пятница",
+   "Четверг",
+   "Среда",
+   "Понедельник"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "В марте 31 день: 31 = 4 · 7 + 3. Третий день после понедельника — четверг.",
+  "points": 1,
+  "translation_group": "95189b05-ed06-5050-a4c7-1cf5a4019d54"
+ },
+ {
+  "id": "4e5b5ba7-e1c4-537c-ae43-c94802ccc572",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "In a certain year 1 March is a Monday. What day of the week is 1 April that year?",
+  "options": [
+   "Friday",
+   "Thursday",
+   "Wednesday",
+   "Monday"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "March has 31 days, and 31 = 4 · 7 + 3. Three days after Monday is Thursday.",
+  "points": 1,
+  "translation_group": "95189b05-ed06-5050-a4c7-1cf5a4019d54"
+ },
+ {
+  "id": "085c3d9a-b315-5484-9491-139cd23d60e1",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Әкесі ұлынан 4 есе үлкен. 20 жылдан кейін ол ұлынан 2 есе үлкен болады. Ұлы қазір неше жаста?",
+  "options": [
+   "20",
+   "10",
+   "8",
+   "12"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Ұлы x, әкесі 4x жаста. 4x + 20 = 2(x + 20), 2x = 20, x = 10.",
+  "points": 1,
+  "translation_group": "c67807cc-81ea-5a3f-bd99-986d3d7ca164"
+ },
+ {
+  "id": "c8d21cdc-d7d8-5547-b3e3-46d5d164ce1e",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Отец в 4 раза старше сына. Через 20 лет он будет старше сына в 2 раза. Сколько лет сыну сейчас?",
+  "options": [
+   "20",
+   "10",
+   "8",
+   "12"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Сыну x лет, отцу 4x. 4x + 20 = 2(x + 20), 2x = 20, x = 10.",
+  "points": 1,
+  "translation_group": "c67807cc-81ea-5a3f-bd99-986d3d7ca164"
+ },
+ {
+  "id": "4ccf3e1c-5c7b-57ca-be04-defba5467caf",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "A father is 4 times as old as his son. In 20 years he will be twice as old. How old is the son now?",
+  "options": [
+   "20",
+   "10",
+   "8",
+   "12"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Let the son be x and the father 4x. Then 4x + 20 = 2(x + 20), so 2x = 20 and x = 10.",
+  "points": 1,
+  "translation_group": "c67807cc-81ea-5a3f-bd99-986d3d7ca164"
+ },
+ {
+  "id": "7e442851-776e-5943-b466-06d16510a34b",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_percent",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Банк мөлшерлемесі 20%-дан 25%-ға көтерілді. Қай тұжырым дұрыс?",
+  "options": [
+   "5%-ға өсті",
+   "5 пайыздық тармаққа, яғни 25%-ға өсті",
+   "20 пайыздық тармаққа өсті",
+   "5 пайыздық тармаққа, яғни 20%-ға өсті"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Айырма 25 − 20 = 5 пайыздық тармақ. Салыстырмалы өсім 5/20 = 25%.",
+  "points": 1,
+  "translation_group": "5785b27c-9cc9-5fc8-a170-523c1b9aa411"
+ },
+ {
+  "id": "9015477e-4185-5b79-9270-f4a04e8e3f66",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_percent",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Банковская ставка выросла с 20% до 25%. Какое утверждение верно?",
+  "options": [
+   "Выросла на 5%",
+   "Выросла на 5 процентных пунктов, то есть на 25%",
+   "Выросла на 20 процентных пунктов",
+   "Выросла на 5 процентных пунктов, то есть на 20%"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Разность 25 − 20 = 5 процентных пунктов. Относительный рост 5/20 = 25%.",
+  "points": 1,
+  "translation_group": "5785b27c-9cc9-5fc8-a170-523c1b9aa411"
+ },
+ {
+  "id": "239f9934-bdda-5494-84bf-80b5aba47b8d",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_percent",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "A bank rate rose from 20% to 25%. Which statement is correct?",
+  "options": [
+   "It rose by 5%",
+   "It rose by 5 percentage points, that is by 25%",
+   "It rose by 20 percentage points",
+   "It rose by 5 percentage points, that is by 20%"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "The difference is 25 − 20 = 5 percentage points. The relative increase is 5/20 = 25%.",
+  "points": 1,
+  "translation_group": "5785b27c-9cc9-5fc8-a170-523c1b9aa411"
  }
 ]

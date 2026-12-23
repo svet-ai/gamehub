@@ -1774,5 +1774,635 @@
   "explanation": "A limited liability partnership exists to make a profit, so it is commercial. A public foundation, a religious association and a consumer cooperative are non-commercial.",
   "points": 1,
   "translation_group": "ca6100c4-833a-58f8-ab9d-c59425928278"
+ },
+ {
+  "id": "faa849df-e946-5198-bd71-31b93750a152",
+  "subject_id": "law",
+  "topic_id": "law_civil_family",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Азаматтық құқық бойынша жеке тұлғаның құқық қабілеттілігі қашан пайда болады?",
+  "options": [
+   "16 жаста",
+   "Жеке куәлік алғанда",
+   "14 жаста",
+   "Туған сәтте"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Құқық қабілеттілігі туған сәттен басталып, қайтыс болғанда тоқтайды. Толық әрекет қабілеттілігі – жалпы ереже бойынша 18 жастан.",
+  "points": 1,
+  "translation_group": "adea0259-fea7-5db5-b235-8e5db8da1fb1"
+ },
+ {
+  "id": "f616308f-b384-5cd3-90f1-0f7725a7a8f8",
+  "subject_id": "law",
+  "topic_id": "law_civil_family",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Когда по гражданскому праву возникает правоспособность физического лица?",
+  "options": [
+   "В 16 лет",
+   "При получении удостоверения личности",
+   "В 14 лет",
+   "В момент рождения"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Правоспособность возникает в момент рождения и прекращается со смертью. Полная дееспособность — по общему правилу с 18 лет.",
+  "points": 1,
+  "translation_group": "adea0259-fea7-5db5-b235-8e5db8da1fb1"
+ },
+ {
+  "id": "83cdc9e7-984d-5e0e-b367-b2ce631b6855",
+  "subject_id": "law",
+  "topic_id": "law_civil_family",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "When does a natural person's legal capacity (the capacity to hold rights) arise in civil law?",
+  "options": [
+   "At 16",
+   "On receiving an identity card",
+   "At 14",
+   "At birth"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "It arises at birth and ends at death. Full capacity to act generally comes at 18.",
+  "points": 1,
+  "translation_group": "adea0259-fea7-5db5-b235-8e5db8da1fb1"
+ },
+ {
+  "id": "69294a31-e162-51e6-be81-26d83c45fedc",
+  "subject_id": "law",
+  "topic_id": "law_civil_family",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Сыйға тарту шартының сатып алу-сату шартынан басты айырмашылығы неде?",
+  "options": [
+   "Меншік құқығы ауыспайды",
+   "Тек ақшаға қатысты жасалады",
+   "Мүлік өтеусіз беріледі",
+   "Тек туыстар арасында жасалады"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Сыйға тарту – өтеусіз шарт: сыйлаушы ештеңе алмайды. Сатып алу-сатуда сатып алушы бағасын төлейді.",
+  "points": 1,
+  "translation_group": "a571be9c-2807-511d-8822-19ec864f7594"
+ },
+ {
+  "id": "d629ceaf-a7e2-5046-b264-710013a47cfb",
+  "subject_id": "law",
+  "topic_id": "law_civil_family",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Чем договор дарения главным образом отличается от договора купли-продажи?",
+  "options": [
+   "Право собственности не переходит",
+   "Касается только денег",
+   "Имущество передаётся безвозмездно",
+   "Заключается только между родственниками"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Дарение — безвозмездный договор: даритель ничего не получает взамен. При купле-продаже покупатель платит цену.",
+  "points": 1,
+  "translation_group": "a571be9c-2807-511d-8822-19ec864f7594"
+ },
+ {
+  "id": "05902709-f3ae-59b0-a60a-3aa2ac490498",
+  "subject_id": "law",
+  "topic_id": "law_civil_family",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "What is the main difference between a gift contract and a sale contract?",
+  "options": [
+   "Ownership does not pass",
+   "It concerns only money",
+   "Property passes without payment",
+   "It is made only between relatives"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "A gift is made without payment: the donor receives nothing in return. In a sale the buyer pays a price.",
+  "points": 1,
+  "translation_group": "a571be9c-2807-511d-8822-19ec864f7594"
+ },
+ {
+  "id": "be6139e8-6874-5a8a-97a2-81ce24f5f076",
+  "subject_id": "law",
+  "topic_id": "law_labor_criminal",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "ҚР Еңбек кодексінде тәртіптік жаза ретінде көзделМЕГЕН шараны таңдаңыз.",
+  "options": [
+   "Сөгіс",
+   "Қатаң сөгіс",
+   "Айыппұл",
+   "Ескерту"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Еңбек кодексі ескерту, сөгіс, қатаң сөгіс және белгілі жағдайларда шартты бұзуды көздейді. Айыппұл салуға жұмыс берушінің құқығы жоқ.",
+  "points": 1,
+  "translation_group": "a40bc356-118c-54a6-b25b-1ea2da36416d"
+ },
+ {
+  "id": "509f6d61-4574-5bb1-8718-84981b822e56",
+  "subject_id": "law",
+  "topic_id": "law_labor_criminal",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Какая мера НЕ предусмотрена Трудовым кодексом РК как дисциплинарное взыскание?",
+  "options": [
+   "Выговор",
+   "Строгий выговор",
+   "Штраф",
+   "Замечание"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Кодекс предусматривает замечание, выговор, строгий выговор и в определённых случаях расторжение договора. Штрафовать работника работодатель не вправе.",
+  "points": 1,
+  "translation_group": "a40bc356-118c-54a6-b25b-1ea2da36416d"
+ },
+ {
+  "id": "854ae751-9b27-50ed-a80e-f6175fb06ce0",
+  "subject_id": "law",
+  "topic_id": "law_labor_criminal",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Which measure is NOT a disciplinary penalty under Kazakhstan's Labour Code?",
+  "options": [
+   "A reprimand",
+   "A strict reprimand",
+   "A fine",
+   "A remark"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "The Code provides for a remark, a reprimand, a strict reprimand and, in certain cases, termination. An employer may not fine an employee.",
+  "points": 1,
+  "translation_group": "a40bc356-118c-54a6-b25b-1ea2da36416d"
+ },
+ {
+  "id": "6200a72e-2d8e-5b2b-87dd-289cba791310",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Төмендегілердің қайсысы заңды факт ретінде әрекетке емес, оқиғаға жатады?",
+  "options": [
+   "Шарт жасасу",
+   "Некеге тұру",
+   "Жер сілкінісі",
+   "Өсиет жазу"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Оқиға адамның еркінен тыс болады, мысалы, жер сілкінісі (сақтандыру төлеміне негіз). Қалғандары – адамның ерікті әрекеттері.",
+  "points": 1,
+  "translation_group": "bf5af9a0-c037-5d2f-9120-183220f5815f"
+ },
+ {
+  "id": "a4547394-9ab7-5eef-9511-317645e22441",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Что из перечисленного является юридическим фактом-событием, а не действием?",
+  "options": [
+   "Заключение договора",
+   "Вступление в брак",
+   "Землетрясение",
+   "Составление завещания"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Событие происходит помимо воли человека, например землетрясение (основание для страховой выплаты). Остальное — волевые действия.",
+  "points": 1,
+  "translation_group": "bf5af9a0-c037-5d2f-9120-183220f5815f"
+ },
+ {
+  "id": "e1192c79-2cf8-5416-9a61-8482dad9117b",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Which of these is a legal fact of the “event” kind rather than an act?",
+  "options": [
+   "Signing a contract",
+   "Getting married",
+   "An earthquake",
+   "Making a will"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "An event happens regardless of human will, such as an earthquake that triggers an insurance payment. The others are deliberate acts.",
+  "points": 1,
+  "translation_group": "bf5af9a0-c037-5d2f-9120-183220f5815f"
+ },
+ {
+  "id": "af8e0156-dd21-5fdd-b9c4-5dae33bd30c0",
+  "subject_id": "law",
+  "topic_id": "law_civil_family",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "ҚР Азаматтық кодексі бойынша заң бойынша бірінші кезектегі мұрагерлер кімдер?",
+  "options": [
+   "Тек үлкен ұлы",
+   "Немере ағалары мен көршілері",
+   "Балалары, жұбайы және ата-анасы",
+   "Аға-інілері мен апа-сіңлілері"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Бірінші кезекте мұра қалдырушының балалары, жұбайы және ата-анасы тең үлеспен мұрагер болады.",
+  "points": 1,
+  "translation_group": "093d88b6-faa4-5f14-80e5-74a4b1b21c64"
+ },
+ {
+  "id": "b9edd36b-ec0c-5643-bd9a-0b9fcda3bccc",
+  "subject_id": "law",
+  "topic_id": "law_civil_family",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Кто по Гражданскому кодексу РК относится к наследникам первой очереди по закону?",
+  "options": [
+   "Только старший сын",
+   "Двоюродные братья и соседи",
+   "Дети, супруг и родители",
+   "Братья и сёстры"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "В первую очередь в равных долях наследуют дети, супруг и родители наследодателя.",
+  "points": 1,
+  "translation_group": "093d88b6-faa4-5f14-80e5-74a4b1b21c64"
+ },
+ {
+  "id": "fa51ccec-77b2-51cd-b078-f950f658371e",
+  "subject_id": "law",
+  "topic_id": "law_civil_family",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Who are the first-order heirs at law under Kazakhstan's Civil Code?",
+  "options": [
+   "Only the eldest son",
+   "Cousins and neighbours",
+   "Children, spouse and parents",
+   "Brothers and sisters"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "The children, the spouse and the parents of the deceased inherit first, in equal shares.",
+  "points": 1,
+  "translation_group": "093d88b6-faa4-5f14-80e5-74a4b1b21c64"
+ },
+ {
+  "id": "f621a336-cad6-55c0-85ff-775f49a00a2d",
+  "subject_id": "law",
+  "topic_id": "law_labor_criminal",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "ҚР Еңбек кодексі бойынша жыл сайынғы негізгі ақылы демалыс кемінде қанша күнтізбелік күн?",
+  "options": [
+   "36 күн",
+   "14 күн",
+   "24 күн",
+   "18 күн"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Жалпы ереже бойынша негізгі еңбек демалысы – кемінде 24 күнтізбелік күн; шартпен немесе заңмен ұзағырақ белгіленуі мүмкін.",
+  "points": 1,
+  "translation_group": "06933368-c115-5aa2-a9fe-d56545f8a7a1"
+ },
+ {
+  "id": "eadcc151-a162-588e-885f-9edb6bc87833",
+  "subject_id": "law",
+  "topic_id": "law_labor_criminal",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Сколько календарных дней составляет не менее чем основной ежегодный оплачиваемый отпуск по Трудовому кодексу РК?",
+  "options": [
+   "36 дн.",
+   "14 дн.",
+   "24 дн.",
+   "18 дн."
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "По общему правилу — не менее 24 календарных дней; договором или законом может быть установлен больший срок.",
+  "points": 1,
+  "translation_group": "06933368-c115-5aa2-a9fe-d56545f8a7a1"
+ },
+ {
+  "id": "fd4d8563-191f-5d38-9397-653265e12655",
+  "subject_id": "law",
+  "topic_id": "law_labor_criminal",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "What is the minimum basic annual paid leave under Kazakhstan's Labour Code?",
+  "options": [
+   "36 days",
+   "14 days",
+   "24 days",
+   "18 days"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "The general minimum is 24 calendar days; a contract or law may set more.",
+  "points": 1,
+  "translation_group": "06933368-c115-5aa2-a9fe-d56545f8a7a1"
+ },
+ {
+  "id": "71190fa1-90c6-5f68-a494-c4b2f138443c",
+  "subject_id": "law",
+  "topic_id": "law_labor_criminal",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Қауіпті қолсұғушылықтан қорғану кезінде қажетті қорғаныс шегінен шықпай келтірілген зиян қалай бағаланады?",
+  "options": [
+   "Тек кәмелетке толмағандар үшін қылмыс емес",
+   "Әрқашан айыппұлмен жазаланады",
+   "Ауырлататын мән-жай болып саналады",
+   "Қылмыс болып саналмайды"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Қажетті қорғаныс – әрекеттің қылмыстылығын жоққа шығаратын мән-жай. Жауаптылық оның шегінен анық асып кеткенде туындайды.",
+  "points": 1,
+  "translation_group": "60f64b5a-654b-51fb-9f85-a00c66bdefa9"
+ },
+ {
+  "id": "3db7687e-d48e-5a12-9a48-52c91cfb87bf",
+  "subject_id": "law",
+  "topic_id": "law_labor_criminal",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Как оценивается вред, причинённый нападающему при необходимой обороне без превышения её пределов?",
+  "options": [
+   "Не является преступлением только для несовершеннолетних",
+   "Всегда наказывается штрафом",
+   "Считается отягчающим обстоятельством",
+   "Не является преступлением"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Необходимая оборона — обстоятельство, исключающее преступность деяния. Ответственность возможна при явном превышении её пределов.",
+  "points": 1,
+  "translation_group": "60f64b5a-654b-51fb-9f85-a00c66bdefa9"
+ },
+ {
+  "id": "1f1ef831-531d-5391-989d-1350b7ff1b0d",
+  "subject_id": "law",
+  "topic_id": "law_labor_criminal",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "How does the law treat harm done to an attacker in necessary defence, within its limits?",
+  "options": [
+   "It is not a crime only for minors",
+   "It is always punished with a fine",
+   "It is an aggravating circumstance",
+   "It is not a crime"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Necessary defence excludes criminality. Liability can arise only when its limits are clearly exceeded.",
+  "points": 1,
+  "translation_group": "60f64b5a-654b-51fb-9f85-a00c66bdefa9"
+ },
+ {
+  "id": "6b3b549f-e7ca-5c7d-a537-ba4b31a3b057",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "2026 жылғы Конституция бойынша Президент өкілеттігі мерзімінен бұрын тоқтатылса, оның өкілеттігі бірінші кезекте кімге өтеді?",
+  "options": [
+   "Жоғарғы Сот Төрағасына",
+   "Вице-Президентке",
+   "Премьер-Министрге",
+   "Құрылтай Төрағасына"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Өкілеттік Вице-Президентке, ол мүмкін болмаса Құрылтай Төрағасына, одан кейін Премьер-Министрге өтеді. Кезектен тыс сайлау екі ай ішінде өткізіледі.",
+  "points": 1,
+  "translation_group": "8fccb4e5-de7f-5b13-b013-02c04fa73b90"
+ },
+ {
+  "id": "22930c60-3924-5a9b-8001-ce6e8b6230cf",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "К кому по Конституции 2026 года в первую очередь переходят полномочия Президента при их досрочном прекращении?",
+  "options": [
+   "К Председателю Верховного Суда",
+   "К Вице-Президенту",
+   "К Премьер-Министру",
+   "К Председателю Курултая"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Полномочия переходят к Вице-Президенту, при невозможности — к Председателю Курултая, затем к Премьер-Министру. Выборы проводятся в течение двух месяцев.",
+  "points": 1,
+  "translation_group": "8fccb4e5-de7f-5b13-b013-02c04fa73b90"
+ },
+ {
+  "id": "164102a1-09b1-5a7b-bc82-397361f1f218",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Under the 2026 Constitution, who is first in line if the President leaves office early?",
+  "options": [
+   "The Chair of the Supreme Court",
+   "The Vice-President",
+   "The Prime Minister",
+   "The Chair of the Kurultai"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Powers pass to the Vice-President, failing that to the Chair of the Kurultai, then to the Prime Minister. Elections are held within two months.",
+  "points": 1,
+  "translation_group": "8fccb4e5-de7f-5b13-b013-02c04fa73b90"
+ },
+ {
+  "id": "4696e28f-affd-5dd7-9fb4-d45bde9e7877",
+  "subject_id": "law",
+  "topic_id": "law_civil_family",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Неке шарты ерлі-зайыптылардың қандай қатынастарын реттей алады?",
+  "options": [
+   "Діни көзқарастарды",
+   "Баланың кіммен тұратынын",
+   "Мүліктік қатынастарды",
+   "Бір-бірімен сөйлесу тәртібін"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Неке шарты тек мүліктік құқықтар мен міндеттерді айқындайды. Ол жеке мүліктік емес қатынастарды және балаларға қатысты құқықтарды реттей алмайды.",
+  "points": 1,
+  "translation_group": "4b3e0165-37b8-5e4c-b4ad-b4bddf986817"
+ },
+ {
+  "id": "04a4daf1-35ac-53db-b64b-8f66ea18fc8c",
+  "subject_id": "law",
+  "topic_id": "law_civil_family",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Какие отношения супругов может регулировать брачный договор?",
+  "options": [
+   "Религиозные взгляды",
+   "С кем будет жить ребёнок",
+   "Имущественные отношения",
+   "Порядок общения друг с другом"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Брачный договор определяет только имущественные права и обязанности. Личные неимущественные отношения и права в отношении детей он регулировать не может.",
+  "points": 1,
+  "translation_group": "4b3e0165-37b8-5e4c-b4ad-b4bddf986817"
+ },
+ {
+  "id": "0058c8ce-faed-5560-bdde-06505372c840",
+  "subject_id": "law",
+  "topic_id": "law_civil_family",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Which relations between spouses can a marriage contract regulate?",
+  "options": [
+   "Religious views",
+   "Whom the child will live with",
+   "Property relations",
+   "How they speak to each other"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "It sets out property rights and duties only. It cannot regulate personal relations or rights concerning the children.",
+  "points": 1,
+  "translation_group": "4b3e0165-37b8-5e4c-b4ad-b4bddf986817"
+ },
+ {
+  "id": "2eb3867e-c104-5e21-89a9-74e7fbaebafc",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Қазақстанда дін мен мемлекеттің арақатынасы Конституцияда қалай белгіленген?",
+  "options": [
+   "Ислам – мемлекеттік дін",
+   "Дін мемлекеттен бөлінген",
+   "Дінге тыйым салынған",
+   "Мемлекет діни бірлестіктерді басқарады"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Конституцияның 7-бабы: дін мемлекеттен бөлінген. Бұл мемлекеттің зайырлы сипатынан туындайды.",
+  "points": 1,
+  "translation_group": "66500237-94d9-562f-be66-281ad841f311"
+ },
+ {
+  "id": "733cc9d8-dcb3-5652-b528-4075a7da6be3",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Как Конституция Казахстана определяет отношения религии и государства?",
+  "options": [
+   "Ислам — государственная религия",
+   "Религия отделена от государства",
+   "Религия запрещена",
+   "Государство управляет религиозными объединениями"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Статья 7 Конституции: религия отделена от государства. Это следует из светского характера государства.",
+  "points": 1,
+  "translation_group": "66500237-94d9-562f-be66-281ad841f311"
+ },
+ {
+  "id": "e576b657-31de-505a-ba5e-f0fa9060f6c0",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "How does the Constitution of Kazakhstan define the relation between religion and the state?",
+  "options": [
+   "Islam is the state religion",
+   "Religion is separate from the state",
+   "Religion is banned",
+   "The state runs religious associations"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Article 7: religion is separate from the state. This follows from the state's secular nature.",
+  "points": 1,
+  "translation_group": "66500237-94d9-562f-be66-281ad841f311"
  }
 ]
