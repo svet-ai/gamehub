@@ -43,7 +43,7 @@ languages counts once. It counts only when it passes every automatic check and e
 | biology | 3 | 0 | 37 |
 | geography | 2 | 0 | 38 |
 | world_history | 0 | 0 | 40 |
-| law | 0 | 13 | 25 |
+| law | 0 | 15 | 23 |
 | informatics | 13 | 0 | 27 |
 | english | 0 | 0 | 46 |
 | kazakh_language | 0 | 0 | 46 |
