@@ -29,6 +29,10 @@ $pdo->exec('SET FOREIGN_KEY_CHECKS = 1');
 $site = sys_get_temp_dir() . '/elan_app_site_' . $port;
 exec('rm -rf ' . escapeshellarg($site));
 exec(escapeshellarg("$root/server/build.sh") . ' ' . escapeshellarg($site) . ' >/dev/null');
+if (getenv('WEB_DIR')) {
+    // Also serve the website build (flutter build web) from the site root, like on the hosting.
+    exec('cp -r ' . escapeshellarg(rtrim(getenv('WEB_DIR'), '/')) . '/. ' . escapeshellarg($site));
+}
 $config = [
     'db_host' => $db['host'], 'db_port' => 3306, 'db_name' => $db['name'], 'db_user' => $db['user'], 'db_password' => $db['password'],
     'install_token' => 'app-test-install-token-0123456789', 'admin_username' => 'Head_Admin', 'admin_initial_password' => 'first1',

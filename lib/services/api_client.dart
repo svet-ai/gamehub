@@ -41,7 +41,7 @@ class ApiConfig {
 /// `err_network`, so callers can keep working offline and retry later.
 class ApiClient {
   ApiClient(this.base, {http.Client? client, this.timeout = const Duration(seconds: 30)})
-      : _http = client ?? http.Client() {
+    : _http = client ?? http.Client() {
     final insecure = base.scheme != 'https' && !_isLocal(base.host);
     if (insecure) throw ArgumentError('The API must use https');
   }
@@ -99,7 +99,8 @@ class ApiClient {
 
   /// True when the server says this session is no longer valid.
   static bool isSignedOut(Object e) =>
-      e is AppError && const {'err_UNAUTHENTICATED', 'err_session_expired', 'err_no_profile', 'err_blocked'}.contains(e.code);
+      e is AppError &&
+      const {'err_UNAUTHENTICATED', 'err_session_expired', 'err_no_profile', 'err_blocked'}.contains(e.code);
 
   void close() => _http.close();
 

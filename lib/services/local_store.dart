@@ -2,7 +2,8 @@ import 'dart:async';
 
 import 'local_store_stub.dart'
     if (dart.library.io) 'local_store_io.dart'
-    if (dart.library.js_interop) 'local_store_web.dart' as platform;
+    if (dart.library.js_interop) 'local_store_web.dart'
+    as platform;
 
 /// Small JSON document store for the app's data (question cache, attempts, bookmarks, profile).
 /// On Android and iOS the documents are files in the app's private storage; on the website they

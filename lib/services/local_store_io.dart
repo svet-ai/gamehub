@@ -60,7 +60,7 @@ class FileStore extends LocalStore {
 
   @override
   Future<void> deleteRaw(String name) => _serial(name, () async {
-        final f = _file(name);
-        if (f.existsSync()) await f.delete();
-      });
+    final f = _file(name);
+    if (f.existsSync()) await f.delete();
+  });
 }

@@ -86,14 +86,32 @@ jobs:
           ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
           ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
           ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
-        run: flutter build apk --release
+          SITE_URL: ${{ vars.SITE_URL || secrets.SITE_URL }}
+        run: |
+          DEFINES=""
+          if [ -n "$SITE_URL" ]; then
+            SITE="${SITE_URL%/}"
+            DEFINES="--dart-define=API_BASE_URL=$SITE/api --dart-define=SITE_URL=$SITE --dart-define=UPDATE_MANIFEST_URL=$SITE/download/version.json"
+          else
+            echo "::warning::SITE_URL is not set: this build works on the device only, without the shared online database."
+          fi
+          flutter build apk --release $DEFINES
 
       - name: Build release App Bundle (AAB)
         env:
           ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
           ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
           ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
-        run: flutter build appbundle --release
+          SITE_URL: ${{ vars.SITE_URL || secrets.SITE_URL }}
+        run: |
+          DEFINES=""
+          if [ -n "$SITE_URL" ]; then
+            SITE="${SITE_URL%/}"
+            DEFINES="--dart-define=API_BASE_URL=$SITE/api --dart-define=SITE_URL=$SITE --dart-define=UPDATE_MANIFEST_URL=$SITE/download/version.json"
+          else
+            echo "::warning::SITE_URL is not set: this build works on the device only, without the shared online database."
+          fi
+          flutter build appbundle --release $DEFINES
 
       - name: Remove keystore
         if: always()
@@ -220,11 +238,20 @@ jobs:
           ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
           ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
           ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+          SITE_URL: ${{ vars.SITE_URL || secrets.SITE_URL }}
         run: |
           flutter pub get
+          DEFINES=""
+          if [ -n "$SITE_URL" ]; then
+            SITE="${SITE_URL%/}"
+            DEFINES="--dart-define=API_BASE_URL=$SITE/api --dart-define=SITE_URL=$SITE --dart-define=UPDATE_MANIFEST_URL=$SITE/download/version.json"
+          else
+            echo "::warning::SITE_URL is not set: this build works on the device only, without the shared online database."
+          fi
+          # Without a website the updater reads version.json from the GitHub Release.
+          [ -n "$DEFINES" ] || DEFINES="--dart-define=UPDATE_MANIFEST_URL=https://github.com/${{ github.repository }}/releases/latest/download/version.json"
           # No --build-name/--build-number: the version comes from pubspec.yaml only.
-          flutter build apk --release \
-            --dart-define=UPDATE_MANIFEST_URL=https://github.com/${{ github.repository }}/releases/latest/download/version.json
+          flutter build apk --release $DEFINES
 
       - name: Remove keystore from disk
         if: always()
@@ -255,3 +282,138 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ github.event.release.tag_name }}
         run: gh release upload "$TAG" dist/*.apk dist/*.sha256 dist/version.json --clobber --repo "$GITHUB_REPOSITORY"
+
+      - name: Keep the signed APK for the website deployment
+        uses: actions/upload-artifact@v5
+        with:
+          name: elanplair-up-release-apk
+          path: dist/*.apk
+          if-no-files-found: error
+
+  # PHP API and MySQL: the server test suite, then the app's online integration test (two copies
+  # of the app, "Android" and "website", against the real API).
+  server:
+    name: API and database tests (PHP + MySQL)
+    runs-on: ubuntu-latest
+    services:
+      mysql:
+        image: mysql:8.0
+        env:
+          MYSQL_ROOT_PASSWORD: root-ci-only
+          MYSQL_DATABASE: elan_test
+          MYSQL_USER: elan
+          MYSQL_PASSWORD: ci-test-only
+        ports: ["3306:3306"]
+        options: --health-cmd="mysqladmin ping -h 127.0.0.1" --health-interval=5s --health-timeout=5s --health-retries=20
+    env:
+      TEST_DB_HOST: 127.0.0.1
+      TEST_DB_NAME: elan_test
+      TEST_DB_USER: elan
+      TEST_DB_PASSWORD: ci-test-only
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.2"
+          extensions: pdo_mysql, mbstring, sodium, pcntl
+          coverage: none
+
+      - name: PHP syntax
+        run: for f in server/lib/*.php server/api/index.php server/tests/*.php; do php -l "$f"; done
+
+      - name: API tests
+        run: php server/tests/api_test.php
+
+      - name: Install Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+          cache: true
+
+      - name: App against the real API (Android + website, same account)
+        run: |
+          flutter pub get
+          flutter test test/online_sync_test.dart
+
+  web:
+    name: Build the website (Flutter web)
+    needs: [bank-check]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Install Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+          cache: true
+
+      - name: Build
+        run: |
+          flutter pub get
+          # Self-contained (no CDN), talks to the API on the same site.
+          flutter build web --release --no-web-resources-cdn --no-wasm-dry-run --dart-define=API_BASE_URL=/api
+
+      - uses: actions/upload-artifact@v5
+        with:
+          name: elanplair-up-web
+          path: build/web
+          if-no-files-found: error
+
+  # Publishes the website, the API (with the database update) and the APK to the hosting.
+  # Runs for a published Release, or by hand (Actions > Build APK > Run workflow).
+  deploy:
+    name: Deploy website, API and APK
+    needs: [android, web, server, release-apk]
+    if: ${{ !failure() && !cancelled() && (github.event_name == 'release' || github.event_name == 'workflow_dispatch') }}
+    runs-on: ubuntu-latest
+    concurrency:
+      group: deploy-production
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Website build
+        uses: actions/download-artifact@v5
+        with:
+          name: elanplair-up-web
+          path: build/web
+
+      - name: Signed APK of this release
+        if: github.event_name == 'release'
+        uses: actions/download-artifact@v5
+        with:
+          name: elanplair-up-release-apk
+          path: dist
+
+      - name: APK of this build
+        if: github.event_name != 'release'
+        uses: actions/download-artifact@v5
+        with:
+          name: elanplair-up-apk
+          path: dist
+
+      - name: Install lftp
+        run: sudo apt-get update -q && sudo apt-get install -y -q lftp
+
+      - name: Deploy
+        env:
+          FTP_HOST: ${{ secrets.FTP_HOST }}
+          FTP_PORT: ${{ secrets.FTP_PORT }}
+          FTP_USER: ${{ secrets.FTP_USER }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+          FTP_TLS_FINGERPRINT: ${{ secrets.FTP_TLS_FINGERPRINT }}
+          FTP_SSH_HOSTKEY: ${{ secrets.FTP_SSH_HOSTKEY }}
+          DEPLOY_DIR: ${{ vars.DEPLOY_DIR || secrets.DEPLOY_DIR }}
+          SITE_URL: ${{ vars.SITE_URL || secrets.SITE_URL }}
+          DB_HOST: ${{ secrets.DB_HOST }}
+          DB_PORT: ${{ secrets.DB_PORT }}
+          DB_NAME: ${{ secrets.DB_NAME }}
+          DB_USER: ${{ secrets.DB_USER }}
+          DB_PASSWORD: ${{ secrets.DB_PASSWORD }}
+          ADMIN_USERNAME: ${{ secrets.ADMIN_USERNAME }}
+          ADMIN_INITIAL_PASSWORD: ${{ secrets.ADMIN_INITIAL_PASSWORD }}
+        run: tools/deploy/deploy.sh

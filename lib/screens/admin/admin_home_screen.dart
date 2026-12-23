@@ -27,7 +27,10 @@ class _AdminHomeScreenState extends State<AdminHomeScreen> {
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
-    _future ??= AppScope.read(context).admin?.overview();
+    _future ??= AppScope.read(context).admin?.overview().then((v) {
+      if (mounted) setState(() {}); // online: the request badge uses the freshly downloaded data
+      return v;
+    });
   }
 
   Future<void> _open(Widget page) async {

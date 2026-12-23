@@ -5,6 +5,24 @@ must match the `version:` line of `pubspec.yaml` (checked by `tools/version.py c
 Notes may be written per language with `[kk]`, `[ru]` and `[en]` lines; the in-app updater shows
 the section in the user's language.
 
+## [1.3.0] (build 4) - 2026-12-23
+
+[kk]
+- Онлайн нұсқа: сайт пен Android қосымшасы бір аккаунтпен және бір MySQL базасымен жұмыс істейді. Нәтижелер, прогресс, бетбелгілер, қателер дәптері, жазбалар мен хабарландырулар барлық құрылғыда бірдей.
+- Интернет жоқта қосымша ашыла береді, өзгерістер кейін автоматты түрде жіберіледі.
+- Әкімші панелі ортақ базамен жұмыс істейді; офлайн нұсқадағы аккаунттар мен нәтижелерді жүктеу батырмасы.
+- Сұрақ банкінің мақсаты: әр пәнге 2000 сұрақ.
+[ru]
+- Онлайн-версия: сайт и приложение для Android работают с одним аккаунтом и одной базой MySQL. Результаты, прогресс, закладки, тетрадь ошибок, заметки и уведомления одинаковы на всех устройствах.
+- Без интернета приложение открывается, изменения отправляются автоматически позже.
+- Панель администратора работает с общей базой; кнопка загрузки аккаунтов и результатов из офлайн-версии.
+- Цель банка вопросов: 2000 вопросов на предмет.
+[en]
+- Online version: the website and the Android app share one account and one MySQL database. Results, progress, bookmarks, the mistakes notebook, notes and notifications are the same on every device.
+- Without internet the app still opens; changes are uploaded automatically later.
+- The admin panel works on the shared database; a button uploads accounts and results from the offline version.
+- Question bank target: 2,000 questions per subject.
+
 ## [1.2.0] (build 3) - 2026-12-23
 
 [kk]

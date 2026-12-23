@@ -14,7 +14,13 @@ import 'local_store.dart';
 /// nothing is lost. Without a connection the upload waits and is retried with growing pauses;
 /// repeating an upload is harmless (results are keyed by their id).
 class SyncService {
-  SyncService({required this.api, required this.store, required this.content, required this.userId, this.onRemoteChange});
+  SyncService({
+    required this.api,
+    required this.store,
+    required this.content,
+    required this.userId,
+    this.onRemoteChange,
+  });
 
   final ApiClient api;
   final LocalStore store;
@@ -53,6 +59,29 @@ class SyncService {
   static const _questionRevisionKey = 'question_revision';
 
   Future<void> start() async {
+    final ready = Completer<void>();
+    _ready = ready.future;
+    // Listen before anything else, so a change saved while the state loads is not missed.
+    _sub = store.writes.listen((key) {
+      final kind = _kindOf(key);
+      if (kind == null) return;
+      _dirty.add(kind);
+      if (_ready == null) unawaited(_saveState()); // after loading; before, _load saves
+      _schedule(const Duration(seconds: 2));
+    });
+    try {
+      await _load();
+    } finally {
+      _ready = null;
+      ready.complete();
+    }
+    await _saveState();
+    await syncNow();
+  }
+
+  Future<void>? _ready;
+
+  Future<void> _load() async {
     final st = await store.read(_stateKey);
     if (st is Map) {
       _revisions = (st['revisions'] as Map? ?? const {}).map((k, v) => MapEntry(k.toString(), (v as num).toInt()));
@@ -65,18 +94,9 @@ class SyncService {
       }
       await _saveState();
     }
-    _sub = store.writes.listen((key) {
-      final kind = _kindOf(key);
-      if (kind == null) return;
-      _dirty.add(kind);
-      unawaited(_saveState());
-      _schedule(const Duration(seconds: 2));
-    });
-    await syncNow();
   }
 
-  Future<void> _saveState() =>
-      store.writeRaw(_stateKey, {'revisions': _revisions, 'dirty': _dirty.toList()});
+  Future<void> _saveState() => store.writeRaw(_stateKey, {'revisions': _revisions, 'dirty': _dirty.toList()});
 
   void _schedule(Duration after) {
     if (_disposed) return;
@@ -86,6 +106,8 @@ class SyncService {
 
   /// Uploads pending changes, then downloads what changed elsewhere. Safe to call at any time.
   Future<void> syncNow() async {
+    final ready = _ready;
+    if (ready != null) await ready; // the saved sync state must be loaded first
     if (_disposed) return;
     if (_running) {
       _again = true;
@@ -183,8 +205,8 @@ class SyncService {
   static String _canon(Object? v) => v is Map
       ? '{${(v.keys.map((k) => k.toString()).toList()..sort()).map((k) => '$k:${_canon(v[k])}').join(',')}}'
       : v is List
-          ? '[${v.map(_canon).join(',')}]'
-          : '$v';
+      ? '[${v.map(_canon).join(',')}]'
+      : '$v';
 
   void dispose() {
     _disposed = true;

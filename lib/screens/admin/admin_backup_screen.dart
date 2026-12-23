@@ -45,6 +45,31 @@ class _AdminBackupScreenState extends State<AdminBackupScreen> {
     }
   }
 
+  /// Online version: uploads the accounts and results that this device has from the offline
+  /// version (password hashes only), so those students can sign in everywhere.
+  Future<void> _uploadOffline() async {
+    final t = context.tr;
+    final state = AppScope.read(context);
+    if (!await confirm(context, t('offline_upload_confirm', {'n': state.offlineAccountsToUpload}))) return;
+    setState(() => _busy = true);
+    try {
+      final r = await state.uploadOfflineData();
+      if (mounted) {
+        setState(
+          () => _report = t('backup_import_report', {
+            'added': r['added'],
+            'merged': r['merged'],
+            'skipped': (r['skipped'] as List).length,
+          }),
+        );
+      }
+    } catch (e) {
+      if (mounted) showSnack(context, t.error(e), error: true);
+    } finally {
+      if (mounted) setState(() => _busy = false);
+    }
+  }
+
   Future<void> _import() async {
     final t = context.tr;
     final admin = AppScope.read(context).admin!;
@@ -77,18 +102,43 @@ class _AdminBackupScreenState extends State<AdminBackupScreen> {
   @override
   Widget build(BuildContext context) {
     final t = context.tr;
+    final state = AppScope.of(context);
+    final toUpload = state.offlineAccountsToUpload;
     return AppPage(
       title: t('admin_backup'),
       body: ListView(
         padding: const EdgeInsets.fromLTRB(16, 0, 16, 24),
         children: [
+          if (toUpload > 0) ...[
+            GlassCard(
+              borderColor: AppColors.cyan.withValues(alpha: 0.7),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  Text(t('offline_upload_title'), style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 16)),
+                  const SizedBox(height: 6),
+                  Text(t('offline_upload_hint', {'n': toUpload}), style: const TextStyle(color: AppColors.textDim)),
+                  const SizedBox(height: 12),
+                  GradientButton(
+                    key: const ValueKey('offline_upload'),
+                    label: t('offline_upload_button'),
+                    icon: Icons.cloud_upload_outlined,
+                    loading: _busy,
+                    onPressed: _uploadOffline,
+                  ),
+                ],
+              ),
+            ),
+            const SizedBox(height: 14),
+          ],
           GlassCard(
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
                 Text(t('backup_export_title'), style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 16)),
                 const SizedBox(height: 6),
-                Text(t('backup_export_hint'), style: const TextStyle(color: AppColors.textDim)),
+                Text(t(state.online ? 'backup_export_hint_online' : 'backup_export_hint'),
+                    style: const TextStyle(color: AppColors.textDim)),
                 SwitchListTile(
                   contentPadding: EdgeInsets.zero,
                   value: _learning,

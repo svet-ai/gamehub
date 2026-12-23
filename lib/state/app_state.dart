@@ -214,13 +214,20 @@ class AppState extends ChangeNotifier with WidgetsBindingObserver {
     study = StudyRepository(store: store, userId: p.id);
     await study!.load();
     _updateAdmin();
-    if (online) {
-      sync?.dispose();
-      sync = SyncService(api: api!, store: store, content: content, userId: p.id, onRemoteChange: _reloadLearning);
-      unawaited(sync!.start().then((_) => notifyListeners()));
-    }
+    _startSync();
     await loadNotifications();
     notifyListeners();
+  }
+
+  /// Online: starts syncing the learning data (not before a temporary password is changed,
+  /// because the server allows nothing else until then).
+  void _startSync() {
+    final p = profile;
+    if (!online || p == null || p.mustChangePassword) return;
+    if (sync != null && sync!.userId == p.id) return;
+    sync?.dispose();
+    sync = SyncService(api: api!, store: store, content: content, userId: p.id, onRemoteChange: _reloadLearning);
+    unawaited(sync!.start().then((_) => notifyListeners()));
   }
 
   /// Data from the server was written to the device: reload what the screens show.
@@ -246,6 +253,7 @@ class AppState extends ChangeNotifier with WidgetsBindingObserver {
   Future<void> changePassword(String current, String next) async {
     await auth.changePassword(current, next);
     _updateAdmin();
+    _startSync();
     notifyListeners();
   }
 
