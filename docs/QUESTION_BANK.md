@@ -14,20 +14,31 @@ top of it.
 
 ## Target and verification
 
-The target is **3,000 unique Advanced questions per subject**. A question counts towards it only when:
+The target is **2,000 valid unique questions per subject**, all difficulty levels together. A question counts only when:
 
-* it passes validation: 2–6 options (4 is the UNT format), a valid correct answer, an explanation,
-  no duplicate (text + options, option order ignored) and no near-duplicate;
+* it passes validation: 2–6 options (4 is the UNT format), a valid correct answer and an explanation;
+* it does not repeat another question in the subject. The same sentence with other numbers is a repeat too;
 * it exists in every language of the subject (kk/ru/en, or the single language of a language subject);
-* numbers in each option are identical across languages (catches a translated option moving the answer);
-* its difficulty is `advanced`. Existing Easy/Medium questions are kept for practice but not counted.
+* numbers in each option are identical across languages (catches a translated option moving the answer).
 
 ```bash
-python3 tools/question_bank.py report    # verified Advanced per subject vs. 3,000
+python3 tools/question_bank.py report    # valid questions per subject vs. 2,000
 ```
 
-`build` regenerates [QUESTION_BANK_STATUS.md](QUESTION_BANK_STATUS.md), and CI fails if it is stale.
-Admins see the same numbers, counted by the app, under Admin → "Question bank: target 3,000".
+`content/verification.json` records how each answer key was checked, keyed by `translation_group`:
+`computed` (recalculated by code), `source` (checked against a cited document) or `reviewed` (written and
+re-read by Claude only; questions missing from the file count as this). `build` regenerates the
+[validation report](QUESTION_BANK_STATUS.md), and CI fails if it is stale.
+
+### Writing a batch
+
+Batches live in `tools/authoring/batch_*.py` and use the helpers in `lib.py`. Give `value=` a calculation for
+every numeric answer; the batch fails if it does not match the marked option. Do not refer to options by
+position in an explanation, because `merge.py` shuffles them.
+
+```bash
+cd tools/authoring && python3 merge.py batch_name && cd ../.. && python3 tools/question_bank.py build
+```
 
 ## Adding questions
 

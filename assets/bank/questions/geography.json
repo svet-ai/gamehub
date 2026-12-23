@@ -1393,5 +1393,509 @@
   "explanation": "The Nile, about 6,650 km long, is usually listed as the longest river. The Amazon carries the most water and is about 6,400 km long.",
   "points": 1,
   "translation_group": "44c52bc3-745e-519c-9d6f-dd6d220d4238"
+ },
+ {
+  "id": "88057f70-3567-50b3-8aa2-0aae6e8bf300",
+  "subject_id": "geography",
+  "topic_id": "geo_physical",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Озон қабаты атмосфераның қай қабатында орналасқан?",
+  "options": [
+   "Тропосфера",
+   "Стратосфера",
+   "Мезосфера",
+   "Термосфера"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Озонның негізгі бөлігі стратосферада, шамамен 20–25 км биіктікте шоғырланған. Ол ультракүлгін сәулені сіңіреді.",
+  "points": 1,
+  "translation_group": "f9de1a4f-0565-595f-95ed-569a515cf799"
+ },
+ {
+  "id": "3defca4d-e6bf-5fea-8265-fc848e675699",
+  "subject_id": "geography",
+  "topic_id": "geo_physical",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "В каком слое атмосферы находится озоновый слой?",
+  "options": [
+   "Тропосфера",
+   "Стратосфера",
+   "Мезосфера",
+   "Термосфера"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Основная часть озона сосредоточена в стратосфере, на высоте примерно 20–25 км. Он поглощает ультрафиолетовое излучение.",
+  "points": 1,
+  "translation_group": "f9de1a4f-0565-595f-95ed-569a515cf799"
+ },
+ {
+  "id": "0547c066-3309-592b-836f-413718574782",
+  "subject_id": "geography",
+  "topic_id": "geo_physical",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "In which layer of the atmosphere is the ozone layer?",
+  "options": [
+   "Troposphere",
+   "Stratosphere",
+   "Mesosphere",
+   "Thermosphere"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Most ozone lies in the stratosphere at about 20–25 km. It absorbs ultraviolet radiation.",
+  "points": 1,
+  "translation_group": "f9de1a4f-0565-595f-95ed-569a515cf799"
+ },
+ {
+  "id": "e4aa8a34-de8d-502d-b581-c07d75cc921e",
+  "subject_id": "geography",
+  "topic_id": "geo_physical",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "22 маусымда түсте Күн қай ендікте зенитте (дәл төбеде) болады?",
+  "options": [
+   "23,5° о. е.",
+   "0°",
+   "66,5° с. е.",
+   "23,5° с. е."
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Жазғы күн тоқырауы күні Күн Солтүстік тропикте, шамамен 23,5° с. е. зенитте тұрады. Экваторда бұл күн мен түн теңелгенде болады.",
+  "points": 1,
+  "translation_group": "11516a46-f805-5e20-bf7e-f0d3ddab5e07"
+ },
+ {
+  "id": "e7fdcf05-4daf-510a-92ad-6184acc991b9",
+  "subject_id": "geography",
+  "topic_id": "geo_physical",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "На какой широте Солнце в полдень 22 июня стоит в зените?",
+  "options": [
+   "23,5° ю. ш.",
+   "0°",
+   "66,5° с. ш.",
+   "23,5° с. ш."
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "В день летнего солнцестояния Солнце в зените над Северным тропиком, около 23,5° с. ш. Над экватором это бывает в дни равноденствий.",
+  "points": 1,
+  "translation_group": "11516a46-f805-5e20-bf7e-f0d3ddab5e07"
+ },
+ {
+  "id": "5c30eb40-004a-55d4-938a-212788df4807",
+  "subject_id": "geography",
+  "topic_id": "geo_physical",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "At which latitude is the noon Sun directly overhead on 22 June?",
+  "options": [
+   "23.5° S",
+   "0°",
+   "66.5° N",
+   "23.5° N"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "At the June solstice the Sun is overhead at the Tropic of Cancer, about 23.5° N. It is overhead at the equator at the equinoxes.",
+  "points": 1,
+  "translation_group": "11516a46-f805-5e20-bf7e-f0d3ddab5e07"
+ },
+ {
+  "id": "998f2d22-724b-55a6-b5b2-bc0617fe0a55",
+  "subject_id": "geography",
+  "topic_id": "geo_kazakhstan",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Қазақстандағы құрлықтың ең төменгі нүктесі қай ойыста?",
+  "options": [
+   "Каспий маңы ойпаты",
+   "Қарақия",
+   "Алакөл",
+   "Қауынды"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Маңғыстаудағы Қарақия ойысының түбі теңіз деңгейінен 132 м төмен жатыр.",
+  "points": 1,
+  "translation_group": "6040bd0d-4c33-51f9-9fc8-9ba612e84c2e"
+ },
+ {
+  "id": "c5d80d62-2798-57e0-aed3-c6dc57188bdb",
+  "subject_id": "geography",
+  "topic_id": "geo_kazakhstan",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "В какой впадине находится самая низкая точка суши Казахстана?",
+  "options": [
+   "Прикаспийская низменность",
+   "Карагие",
+   "Алаколь",
+   "Каунды"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Дно впадины Карагие на Мангистау лежит на 132 м ниже уровня моря.",
+  "points": 1,
+  "translation_group": "6040bd0d-4c33-51f9-9fc8-9ba612e84c2e"
+ },
+ {
+  "id": "3a2f0ed9-c2b7-5228-9bec-053acbf14522",
+  "subject_id": "geography",
+  "topic_id": "geo_kazakhstan",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "In which depression is the lowest dry-land point of Kazakhstan?",
+  "options": [
+   "Caspian Lowland",
+   "Karagiye",
+   "Alakol",
+   "Kaundy"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "The floor of the Karagiye depression in Mangystau lies 132 m below sea level.",
+  "points": 1,
+  "translation_group": "6040bd0d-4c33-51f9-9fc8-9ba612e84c2e"
+ },
+ {
+  "id": "cb4e4fcd-f278-5f6a-a2c8-26c7de0292fa",
+  "subject_id": "geography",
+  "topic_id": "geo_physical",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Еуразия мен Солтүстік Американы қай бұғаз бөліп тұр?",
+  "options": [
+   "Дрейк бұғазы",
+   "Беринг бұғазы",
+   "Гибралтар бұғазы",
+   "Малакка бұғазы"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Беринг бұғазы Чукотка мен Аляска арасында жатыр, Тынық және Солтүстік Мұзды мұхиттарды қосады.",
+  "points": 1,
+  "translation_group": "cecb577f-75f0-5ca4-b75d-6162e6980b48"
+ },
+ {
+  "id": "bcc40522-b1b9-5bdd-b3ef-35ca591a4bcd",
+  "subject_id": "geography",
+  "topic_id": "geo_physical",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Какой пролив разделяет Евразию и Северную Америку?",
+  "options": [
+   "Пролив Дрейка",
+   "Берингов пролив",
+   "Гибралтарский пролив",
+   "Малаккский пролив"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Берингов пролив лежит между Чукоткой и Аляской и соединяет Тихий и Северный Ледовитый океаны.",
+  "points": 1,
+  "translation_group": "cecb577f-75f0-5ca4-b75d-6162e6980b48"
+ },
+ {
+  "id": "5bd12b6e-77ec-5590-81fc-0b97867e1ed8",
+  "subject_id": "geography",
+  "topic_id": "geo_physical",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Which strait separates Eurasia from North America?",
+  "options": [
+   "Drake Passage",
+   "Bering Strait",
+   "Strait of Gibraltar",
+   "Strait of Malacca"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "The Bering Strait lies between Chukotka and Alaska and links the Pacific and Arctic oceans.",
+  "points": 1,
+  "translation_group": "cecb577f-75f0-5ca4-b75d-6162e6980b48"
+ },
+ {
+  "id": "65ec3281-59c0-5f88-9531-7dcd8346cf1b",
+  "subject_id": "geography",
+  "topic_id": "geo_kazakhstan",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Екібастұз қаласы қандай пайдалы қазбаны өндірумен танымал?",
+  "options": [
+   "Мыс кені",
+   "Мұнай",
+   "Хромит",
+   "Тас көмір"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Екібастұз бассейнінде тас көмір ашық әдіспен өндіріледі, ол жергілікті ірі ГРЭС-тердің отыны болып табылады.",
+  "points": 1,
+  "translation_group": "696a4ec5-e5e8-53bd-99ec-98e70deaff6b"
+ },
+ {
+  "id": "e3f25349-2c95-5cf0-ba4b-3a747ac1477b",
+  "subject_id": "geography",
+  "topic_id": "geo_kazakhstan",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Добычей какого полезного ископаемого известен город Экибастуз?",
+  "options": [
+   "Медная руда",
+   "Нефть",
+   "Хромит",
+   "Каменный уголь"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "В Экибастузском бассейне открытым способом добывают каменный уголь, он служит топливом для крупных местных ГРЭС.",
+  "points": 1,
+  "translation_group": "696a4ec5-e5e8-53bd-99ec-98e70deaff6b"
+ },
+ {
+  "id": "7d551ba4-b3cc-5f3a-a1a3-dcec9e534b85",
+  "subject_id": "geography",
+  "topic_id": "geo_kazakhstan",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Which mineral resource is the city of Ekibastuz known for?",
+  "options": [
+   "Copper ore",
+   "Oil",
+   "Chromite",
+   "Hard coal"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Hard coal is mined in open pits in the Ekibastuz basin and fuels the large local power stations.",
+  "points": 1,
+  "translation_group": "696a4ec5-e5e8-53bd-99ec-98e70deaff6b"
+ },
+ {
+  "id": "2df83037-8f29-51fa-b4b7-3de99f34028b",
+  "subject_id": "geography",
+  "topic_id": "geo_world",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Елде туу коэффициенті 22‰, өлім коэффициенті 8‰. Халықтың табиғи өсімін табыңыз.",
+  "options": [
+   "15‰",
+   "14‰",
+   "30‰",
+   "2,75‰"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Табиғи өсім = туу − өлім = 22 − 8 = 14‰, яғни 1000 адамға 14 адам.",
+  "points": 1,
+  "translation_group": "93200f7e-b6dc-55bc-91d5-410387db9f30"
+ },
+ {
+  "id": "ddb1ea86-eef0-537e-b7c1-b2d922669f66",
+  "subject_id": "geography",
+  "topic_id": "geo_world",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "В стране рождаемость 22‰, смертность 8‰. Найдите естественный прирост населения.",
+  "options": [
+   "15‰",
+   "14‰",
+   "30‰",
+   "2,75‰"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Естественный прирост = рождаемость − смертность = 22 − 8 = 14‰, то есть 14 человек на 1000 жителей.",
+  "points": 1,
+  "translation_group": "93200f7e-b6dc-55bc-91d5-410387db9f30"
+ },
+ {
+  "id": "55a1bfdc-7e13-5f29-87ab-4472cb6e62e1",
+  "subject_id": "geography",
+  "topic_id": "geo_world",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "A country has a birth rate of 22‰ and a death rate of 8‰. Find the natural increase.",
+  "options": [
+   "15‰",
+   "14‰",
+   "30‰",
+   "2.75‰"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Natural increase = births − deaths = 22 − 8 = 14‰, or 14 people per 1000.",
+  "points": 1,
+  "translation_group": "93200f7e-b6dc-55bc-91d5-410387db9f30"
+ },
+ {
+  "id": "ccfbdcbf-e9e7-55aa-9381-cfb9e95d3f2d",
+  "subject_id": "geography",
+  "topic_id": "geo_physical",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Гималай таулары қалай пайда болды?",
+  "options": [
+   "Үнді және Еуразия тақталарының соқтығысуынан",
+   "Мұхит ортасындағы тақталардың ажырауынан",
+   "Мұздықтардың шөгінділерінен",
+   "Жеке жанартаулардың атқылауынан"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Үнді литосфералық тақтасы Еуразия тақтасымен соқтығысып, жер қыртысы қатпарланып көтерілді. Бұл үдеріс қазір де жалғасуда.",
+  "points": 1,
+  "translation_group": "6731c5d6-f910-53e5-aaff-0d1ef3f3ddb3"
+ },
+ {
+  "id": "48412dde-0da4-5d5f-826a-0081e04dde60",
+  "subject_id": "geography",
+  "topic_id": "geo_physical",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Как образовались Гималаи?",
+  "options": [
+   "При столкновении Индийской и Евразийской плит",
+   "При расхождении плит посреди океана",
+   "Из отложений ледников",
+   "Из-за извержений отдельных вулканов"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Индийская литосферная плита столкнулась с Евразийской, земная кора смялась в складки и поднялась. Процесс продолжается и сейчас.",
+  "points": 1,
+  "translation_group": "6731c5d6-f910-53e5-aaff-0d1ef3f3ddb3"
+ },
+ {
+  "id": "de7a52bd-c18d-5f75-afc2-1e6f37312ab4",
+  "subject_id": "geography",
+  "topic_id": "geo_physical",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "How were the Himalayas formed?",
+  "options": [
+   "By the collision of the Indian and Eurasian plates",
+   "By plates moving apart in mid-ocean",
+   "From glacial deposits",
+   "By eruptions of single volcanoes"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "The Indian plate collided with the Eurasian plate, folding and lifting the crust. The process is still going on.",
+  "points": 1,
+  "translation_group": "6731c5d6-f910-53e5-aaff-0d1ef3f3ddb3"
+ },
+ {
+  "id": "c95caea1-f0e8-558a-be46-8c07477dc11f",
+  "subject_id": "geography",
+  "topic_id": "geo_physical",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Төмендегілердің қайсысы суық мұхит ағысы?",
+  "options": [
+   "Гольфстрим",
+   "Куросио",
+   "Перу",
+   "Бразилия"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Перу (Гумбольдт) ағысы Оңтүстік Американың батыс жағалауымен суық су әкеледі, бұл Атакама шөлінің құрғақтығына әсер етеді. Қалғандары – жылы ағыстар.",
+  "points": 1,
+  "translation_group": "df752898-f038-5f38-a2cc-5c9cac845f54"
+ },
+ {
+  "id": "fab9f26d-b122-5bb5-99f3-978c6cbe263a",
+  "subject_id": "geography",
+  "topic_id": "geo_physical",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Какое из перечисленных океанических течений холодное?",
+  "options": [
+   "Гольфстрим",
+   "Куросио",
+   "Перуанское",
+   "Бразильское"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Перуанское течение (Гумбольдта) несёт холодную воду вдоль западного берега Южной Америки, что усиливает сухость пустыни Атакама. Остальные течения тёплые.",
+  "points": 1,
+  "translation_group": "df752898-f038-5f38-a2cc-5c9cac845f54"
+ },
+ {
+  "id": "6c994ca0-1126-56b2-bf4c-fe3426f9368b",
+  "subject_id": "geography",
+  "topic_id": "geo_physical",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Which of these ocean currents is cold?",
+  "options": [
+   "Gulf Stream",
+   "Kuroshio",
+   "Peru",
+   "Brazil"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "The Peru (Humboldt) Current carries cold water along western South America, adding to the dryness of the Atacama. The others are warm.",
+  "points": 1,
+  "translation_group": "df752898-f038-5f38-a2cc-5c9cac845f54"
  }
 ]

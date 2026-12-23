@@ -452,7 +452,7 @@
   "kind": "single",
   "text": "Үндестік заңына сәйкес жалғау дұрыс жалғанған сөзді таңдаңыз.",
   "options": [
-   "мектепкӗн",
+   "мектепге",
    "мектепқа",
    "мектепға",
    "мектепке"
@@ -463,5 +463,299 @@
   "explanation": "«Мектеп» жуан емес, жіңішке сөз және қатаң «п» дыбысына аяқталады, сондықтан барыс септігінің жіңішке, қатаң нұсқасы -ке жалғанады: мектепке.",
   "points": 1,
   "translation_group": "09ce787d-bdad-5f89-aaa2-9a49c2b4cc7d"
+ },
+ {
+  "id": "6375ab59-4e49-53c0-94ac-ef1ef68b9179",
+  "subject_id": "kazakh_language",
+  "topic_id": "kzl_phonetics",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "«Қазан» сөзіндегі дауыссыз дыбыстарды жіктегенде қайсысы қатаң дыбыс?",
+  "options": [
+   "қ",
+   "н",
+   "з және н",
+   "з"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Қ – қатаң дауыссыз, з – ұяң, н – үнді дауыссыз дыбыс.",
+  "points": 1,
+  "translation_group": "44707d4c-b8e2-5793-bf61-e791594381d3"
+ },
+ {
+  "id": "29e49a33-432e-527d-ac0e-a711b0aa1ac2",
+  "subject_id": "kazakh_language",
+  "topic_id": "kzl_phonetics",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Қай қатарда тек үнді дауыссыз дыбыстар берілген?",
+  "options": [
+   "б, в, г, д, ж",
+   "м, н, ң, л, р",
+   "п, к, қ, т, с",
+   "м, б, н, з, л"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Қазақ тіліндегі үнділер: р, л, й, у, м, н, ң. Б, в, г, д, ж, з – ұяң, п, к, қ, т, с – қатаң дыбыстар.",
+  "points": 1,
+  "translation_group": "0ebed06b-ee6e-5bbf-9e98-13ab382dad21"
+ },
+ {
+  "id": "6712f326-dbf7-519a-b772-b1aba26050ec",
+  "subject_id": "kazakh_language",
+  "topic_id": "kzl_phonetics",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "«Сабырлы» сөзінде неше буын бар?",
+  "options": [
+   "4",
+   "2",
+   "5",
+   "3"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Са-быр-лы: сөзде үш дауысты дыбыс бар, сондықтан үш буын.",
+  "points": 1,
+  "translation_group": "d9742b9a-73f4-536d-a17a-5eebcfa33ea1"
+ },
+ {
+  "id": "24a7338c-4e3a-5403-828d-e6aa7031a190",
+  "subject_id": "kazakh_language",
+  "topic_id": "kzl_phonetics",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "«Қас пен көздің арасында» тұрақты тіркесінің мағынасы қандай?",
+  "options": [
+   "Анық көрініп",
+   "Өте алыс",
+   "Бетпе-бет",
+   "Өте тез, лезде"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Бұл фразеологизм істің лезде, көз ілеспей болғанын білдіреді.",
+  "points": 1,
+  "translation_group": "79d7ea08-f66c-5166-89a4-cd8d394747c9"
+ },
+ {
+  "id": "27104ce6-12b7-5c10-9545-e7f2191ce4b1",
+  "subject_id": "kazakh_language",
+  "topic_id": "kzl_phonetics",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Көп мағыналы сөз бен омонимнің басты айырмашылығы неде?",
+  "options": [
+   "Омонимдер әртүрлі жазылады",
+   "Омонимдердің мағынасы қарама-қарсы болады",
+   "Көп мағыналы сөздің мағыналары өзара байланысты, омонимдердікі байланыссыз",
+   "Көп мағыналы сөз тек зат есім болады"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Омонимдер бірдей айтылып, жазылғанымен, мағыналары байланыссыз (жаз – мезгіл, жаз – бұйрық). Көп мағыналы сөздің мағыналары бір негізден тарайды (адамның басы, бұлақтың басы).",
+  "points": 1,
+  "translation_group": "715e5c11-052c-5228-be6a-04a467d8013b"
+ },
+ {
+  "id": "ff5979f2-622d-5c0c-b603-c3e6b02c2de3",
+  "subject_id": "kazakh_language",
+  "topic_id": "kzl_morphology",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "«Біздің кітабымыз» тіркесіндегі «кітабымыз» сөзінде қандай жалғау бар?",
+  "options": [
+   "Тәуелдік жалғау",
+   "Септік жалғау",
+   "Көптік жалғау",
+   "Жіктік жалғау"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "-ымыз – І жақ көпше түрдегі тәуелдік жалғау, заттың кімге тән екенін білдіреді.",
+  "points": 1,
+  "translation_group": "649135a4-3bf3-5757-aa56-72d6cf67ae71"
+ },
+ {
+  "id": "873337aa-5682-520f-a3d5-2a30a6337ae3",
+  "subject_id": "kazakh_language",
+  "topic_id": "kzl_morphology",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "«Он шақты бала келді» сөйлеміндегі «он шақты» сан есімнің қай түріне жатады?",
+  "options": [
+   "Есептік сан есім",
+   "Болжалдық сан есім",
+   "Жинақтық сан есім",
+   "Реттік сан есім"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Болжалдық сан есім заттың санын шамамен білдіреді. Реттік – оныншы, жинақтық – үшеу, есептік – он.",
+  "points": 1,
+  "translation_group": "322ee202-6226-5a21-8e3b-a52233a5eddf"
+ },
+ {
+  "id": "5f9ba277-c61d-571c-9c94-715baa4c8583",
+  "subject_id": "kazakh_language",
+  "topic_id": "kzl_morphology",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Өздік есімдікті көрсетіңіз.",
+  "options": [
+   "бұл",
+   "өз",
+   "ешкім",
+   "мен"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "«Өз» – өздік есімдік. «Мен» – жіктеу, «бұл» – сілтеу, «ешкім» – болымсыздық есімдігі.",
+  "points": 1,
+  "translation_group": "8c05419c-1746-57e8-92e0-e9041cb1c789"
+ },
+ {
+  "id": "119dcd5f-f9a3-533a-811e-4ba730ec200b",
+  "subject_id": "kazakh_language",
+  "topic_id": "kzl_morphology",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "«Келген» («келген қонақ») етістіктің қай түрі?",
+  "options": [
+   "Көсемше",
+   "Тұйық етістік",
+   "Шартты рай",
+   "Есімше"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "-ған/-ген/-қан/-кен – есімше жұрнағы. Есімше зат есімнің алдында анықтауыш бола алады. Көсемше: келіп, тұйық етістік: келу, шартты рай: келсе.",
+  "points": 1,
+  "translation_group": "556884aa-9799-5528-9a43-93aee3657be5"
+ },
+ {
+  "id": "929f5287-0fb1-511e-b5e1-e655981d4976",
+  "subject_id": "kazakh_language",
+  "topic_id": "kzl_morphology",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "«Барсам екен» тұлғасы етістіктің қай райында тұр?",
+  "options": [
+   "Қалау рай",
+   "Бұйрық рай",
+   "Шартты рай",
+   "Ашық рай"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "-са/-се + екен (игі еді) тіркесі адамның тілегін білдіріп, қалау рай жасайды. «Барса» – шартты рай.",
+  "points": 1,
+  "translation_group": "ad529e83-49d2-5ca8-aff5-96dbce43f748"
+ },
+ {
+  "id": "9d570d14-2367-539a-af79-beac78aaec92",
+  "subject_id": "kazakh_language",
+  "topic_id": "kzl_syntax",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "«Абайдың өлеңі» тіркесі байланысудың қай түріне жатады?",
+  "options": [
+   "Қабысу",
+   "Меңгеру",
+   "Қиысу",
+   "Матасу"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Ілік септігі мен тәуелдік жалғауы арқылы байланысу – матасу.",
+  "points": 1,
+  "translation_group": "8b9e6869-0818-5803-a044-3873255e0721"
+ },
+ {
+  "id": "cd84e7b5-33b7-5b1a-8f0f-0bebf13cf7f4",
+  "subject_id": "kazakh_language",
+  "topic_id": "kzl_syntax",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "«Биік тау» тіркесінде сөздер қалай байланысқан?",
+  "options": [
+   "Меңгеру",
+   "Қиысу",
+   "Матасу",
+   "Қабысу"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Сөздер ешқандай жалғаусыз, орын тәртібі арқылы қатар тұрып байланысса, қабысу болады.",
+  "points": 1,
+  "translation_group": "9a2ac930-460c-5464-804e-657e9b828851"
+ },
+ {
+  "id": "a3cce16c-78a4-5235-82b2-dedb7ce6e758",
+  "subject_id": "kazakh_language",
+  "topic_id": "kzl_syntax",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "«Күн жылынса, қар ериді» сөйлемі сабақтас құрмаластың қай түрі?",
+  "options": [
+   "Шартты бағыныңқы",
+   "Мақсат бағыныңқы",
+   "Себеп бағыныңқы",
+   "Мезгіл бағыныңқы"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Бағыныңқының баяндауышы шартты рай (-са/-се) тұлғасында тұр: қардың еруі күннің жылынуына байланысты.",
+  "points": 1,
+  "translation_group": "74a27aa3-fc0e-5d4a-937d-11bea721a1db"
+ },
+ {
+  "id": "d997647c-6b37-554b-b3db-4e1358a27725",
+  "subject_id": "kazakh_language",
+  "topic_id": "kzl_syntax",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "«Балалар, сабаққа дайындалыңдар!» сөйлеміндегі «балалар» сөзі не қызмет атқарады?",
+  "options": [
+   "Бастауыш",
+   "Одағай сөз",
+   "Қаратпа сөз",
+   "Қыстырма сөз"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Қаратпа сөз тыңдаушыны атап, назарын аударады, сөйлем мүшесі болмайды және үтірмен бөлінеді.",
+  "points": 1,
+  "translation_group": "8010ea4e-5f5f-5570-a981-b14c99e7ff71"
  }
 ]

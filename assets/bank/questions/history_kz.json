@@ -252,69 +252,6 @@
   "translation_group": "74696cef-8544-5cc5-b680-af02408286d7"
  },
  {
-  "id": "807692ae-a9a9-520f-b79d-e2f0cca32794",
-  "subject_id": "history_kz",
-  "topic_id": "hkz_khanate",
-  "lang": "kk",
-  "difficulty": "medium",
-  "kind": "single",
-  "text": "Қазақ жасақтары жоңғарларды ойсырата жеңген Аңырақай шайқасы қай жылы болды?",
-  "options": [
-   "1730 жылы",
-   "1723 жылы",
-   "1710 жылы",
-   "1756 жылы"
-  ],
-  "correct": [
-   0
-  ],
-  "explanation": "Аңырақай шайқасы 1730 жылы Балқаш көлінің оңтүстігінде өтіп, қазақтардың жоңғарлармен күресіндегі шешуші жеңістердің бірі болды.",
-  "points": 1,
-  "translation_group": "e1e1959d-a674-51a6-a150-6fc46a92754c"
- },
- {
-  "id": "ab9ebff9-f1c0-5d91-abd6-d150cd6ad05c",
-  "subject_id": "history_kz",
-  "topic_id": "hkz_khanate",
-  "lang": "ru",
-  "difficulty": "medium",
-  "kind": "single",
-  "text": "В каком году произошла Анракайская битва, в которой казахские войска разгромили джунгар?",
-  "options": [
-   "В 1730 году",
-   "В 1723 году",
-   "В 1710 году",
-   "В 1756 году"
-  ],
-  "correct": [
-   0
-  ],
-  "explanation": "Анракайская битва произошла в 1730 году к югу от озера Балхаш и стала одной из решающих побед казахов над джунгарами.",
-  "points": 1,
-  "translation_group": "e1e1959d-a674-51a6-a150-6fc46a92754c"
- },
- {
-  "id": "c4d1ed4e-78d9-59f8-a5be-1d0d20ef9bc7",
-  "subject_id": "history_kz",
-  "topic_id": "hkz_khanate",
-  "lang": "en",
-  "difficulty": "medium",
-  "kind": "single",
-  "text": "In which year did the Battle of Anyrakay, a major Kazakh victory over the Dzungars, take place?",
-  "options": [
-   "1730",
-   "1723",
-   "1710",
-   "1756"
-  ],
-  "correct": [
-   0
-  ],
-  "explanation": "The Battle of Anyrakay took place in 1730 south of Lake Balkhash and was one of the decisive Kazakh victories over the Dzungars.",
-  "points": 1,
-  "translation_group": "e1e1959d-a674-51a6-a150-6fc46a92754c"
- },
- {
   "id": "d9e67140-329d-5321-8fb3-a165845c3033",
   "subject_id": "history_kz",
   "topic_id": "hkz_khanate",
@@ -441,67 +378,67 @@
   "translation_group": "c2396fe6-dec6-5c12-89f3-f1741b83db49"
  },
  {
-  "id": "8fe0e7ef-ed7c-5bcc-9584-7251fbd23088",
+  "id": "c8a8d822-7205-5c45-9661-3e62524d1499",
   "subject_id": "history_kz",
   "topic_id": "hkz_modern",
   "lang": "kk",
   "difficulty": "easy",
   "kind": "single",
-  "text": "Қазақстан Республикасының қазіргі Конституциясы қашан қабылданды?",
+  "text": "Қазақстан Республикасының қазіргі қолданыстағы Конституциясы қай референдумда қабылданды?",
   "options": [
-   "1993 жылы 28 қаңтарда",
-   "1991 жылы 16 желтоқсанда",
-   "1995 жылы 30 тамызда",
-   "1998 жылы 7 қазанда"
+   "1995 жылғы 30 тамыздағы",
+   "2022 жылғы 5 маусымдағы",
+   "2026 жылғы 15 наурыздағы",
+   "2024 жылғы 6 қазандағы"
   ],
   "correct": [
    2
   ],
-  "explanation": "Қазіргі Конституция 1995 жылы 30 тамызда жалпыхалықтық референдумда қабылданды. 1993 жылғы Конституция тәуелсіз Қазақстанның алғашқы Конституциясы болды.",
+  "explanation": "Жаңа Конституция 2026 жылы 15 наурызда қабылданып, 1 шілдеде күшіне енді. 1995 жылғы Конституция соған дейін қолданылды; 2022 жылы оған түзетулер енгізілді, 2024 жылғы референдум АЭС құрылысы туралы болды.",
   "points": 1,
-  "translation_group": "ab20e18b-4334-5352-a5e3-104685a7efeb"
+  "translation_group": "20985242-325b-5aba-a06a-0cf14f5f8090"
  },
  {
-  "id": "55501f78-7f71-5550-a3f5-b84ba8589d52",
+  "id": "134c0c5d-3d41-5721-90ef-753fe4b3a4a2",
   "subject_id": "history_kz",
   "topic_id": "hkz_modern",
   "lang": "ru",
   "difficulty": "easy",
   "kind": "single",
-  "text": "Когда была принята действующая Конституция Республики Казахстан?",
+  "text": "На каком референдуме была принята действующая Конституция Республики Казахстан?",
   "options": [
-   "28 января 1993 года",
-   "16 декабря 1991 года",
    "30 августа 1995 года",
-   "7 октября 1998 года"
+   "5 июня 2022 года",
+   "15 марта 2026 года",
+   "6 октября 2024 года"
   ],
   "correct": [
    2
   ],
-  "explanation": "Действующая Конституция принята на республиканском референдуме 30 августа 1995 года. Конституция 1993 года была первой конституцией независимого Казахстана.",
+  "explanation": "Новая Конституция принята 15 марта 2026 года и вступила в силу 1 июля. До этого действовала Конституция 1995 года; в 2022 году в неё внесли поправки, а референдум 2024 года был о строительстве АЭС.",
   "points": 1,
-  "translation_group": "ab20e18b-4334-5352-a5e3-104685a7efeb"
+  "translation_group": "20985242-325b-5aba-a06a-0cf14f5f8090"
  },
  {
-  "id": "92e479d4-6c85-5271-9b81-d1f4434a0e9e",
+  "id": "147eefc1-3585-535e-8201-1deb8dda57da",
   "subject_id": "history_kz",
   "topic_id": "hkz_modern",
   "lang": "en",
   "difficulty": "easy",
   "kind": "single",
-  "text": "When was the current Constitution of the Republic of Kazakhstan adopted?",
+  "text": "At which referendum was the current Constitution of Kazakhstan adopted?",
   "options": [
-   "28 January 1993",
-   "16 December 1991",
    "30 August 1995",
-   "7 October 1998"
+   "5 June 2022",
+   "15 March 2026",
+   "6 October 2024"
   ],
   "correct": [
    2
   ],
-  "explanation": "The current Constitution was adopted by national referendum on 30 August 1995. The 1993 Constitution was the first constitution of independent Kazakhstan.",
+  "explanation": "The new Constitution was adopted on 15 March 2026 and took effect on 1 July. The 1995 Constitution applied until then; it was amended in 2022, and the 2024 referendum was about a nuclear power plant.",
   "points": 1,
-  "translation_group": "ab20e18b-4334-5352-a5e3-104685a7efeb"
+  "translation_group": "20985242-325b-5aba-a06a-0cf14f5f8090"
  },
  {
   "id": "a9740f0b-f6af-5dd3-8838-7793966acc60",
@@ -1324,5 +1261,509 @@
   "explanation": "The Battle of Anyrakay took place in 1730 south of Lake Balkhash, where Kazakh forces defeated the Dzungars. 1723 marks the start of the Great Disaster (Aqtaban Shubyryndy).",
   "points": 1,
   "translation_group": "0e718861-8e5d-513d-aa6b-692c8cb52b7d"
+ },
+ {
+  "id": "d441c968-1d9f-58c4-beb9-3ee62dcdfbd5",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_ancient",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Солтүстік Қазақстандағы Ботай қонысы ғылымға немен танымал?",
+  "options": [
+   "Ортағасырлық моншасымен",
+   "«Алтын адам» табылуымен",
+   "Жылқыны қолға үйретудің ерте айғақтарымен",
+   "Ең көне руникалық жазуымен"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Ботай – энеолит дәуірінің қонысы. Мұнда жылқыны қолға үйретудің ең ерте айғақтарының бірі табылған.",
+  "points": 1,
+  "translation_group": "f2ab2edc-86b7-5a0b-8559-410936451483"
+ },
+ {
+  "id": "dba0590e-03dc-542a-9a42-c6fa5ce393c2",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_ancient",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Чем известно науке поселение Ботай в Северном Казахстане?",
+  "options": [
+   "Средневековой баней",
+   "Находкой «Золотого человека»",
+   "Ранними следами одомашнивания лошади",
+   "Древнейшей рунической надписью"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Ботай — поселение эпохи энеолита. Здесь найдены одни из самых ранних свидетельств одомашнивания лошади.",
+  "points": 1,
+  "translation_group": "f2ab2edc-86b7-5a0b-8559-410936451483"
+ },
+ {
+  "id": "6629d6bc-1562-5934-b2b3-6763cd0f90f8",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_ancient",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "What is the Botai settlement in northern Kazakhstan known for?",
+  "options": [
+   "A medieval bathhouse",
+   "The find of the “Golden Man”",
+   "Early evidence of horse domestication",
+   "The oldest runic inscription"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Botai is an Eneolithic settlement with some of the earliest evidence of horse domestication.",
+  "points": 1,
+  "translation_group": "f2ab2edc-86b7-5a0b-8559-410936451483"
+ },
+ {
+  "id": "b4329ecb-d43f-5011-8945-4ce5e1cd4530",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_ancient",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Қазақстан аумағындағы Андронов мәдениеті қай дәуірге жатады?",
+  "options": [
+   "Қола дәуірі",
+   "Орта ғасырлар",
+   "Палеолит",
+   "Мезолит"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Андронов мәдениеті – қола дәуірінің мәдениеті (б.з.д. II мыңжылдық). Тұрғындары мал және егін шаруашылығымен, кен өндірумен айналысқан.",
+  "points": 1,
+  "translation_group": "4a1bc33a-ec1c-5a63-9e72-b8927064ad59"
+ },
+ {
+  "id": "8c90e858-96e0-5d95-a726-21f176ef4392",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_ancient",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "К какой эпохе относится андроновская культура на территории Казахстана?",
+  "options": [
+   "Бронзовый век",
+   "Средневековье",
+   "Палеолит",
+   "Мезолит"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Андроновская культура — культура бронзового века (II тыс. до н. э.). Её носители занимались скотоводством, земледелием и добычей руд.",
+  "points": 1,
+  "translation_group": "4a1bc33a-ec1c-5a63-9e72-b8927064ad59"
+ },
+ {
+  "id": "eec5aa91-5046-50f1-b487-56add4af1d32",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_ancient",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "To which age does the Andronovo culture in Kazakhstan belong?",
+  "options": [
+   "The Bronze Age",
+   "The Middle Ages",
+   "The Palaeolithic",
+   "The Mesolithic"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "The Andronovo culture belongs to the Bronze Age (2nd millennium BC). Its people herded animals, farmed and mined ore.",
+  "points": 1,
+  "translation_group": "4a1bc33a-ec1c-5a63-9e72-b8927064ad59"
+ },
+ {
+  "id": "3b11e300-67ac-5cd2-8439-b5baa132abaf",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_khanate",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Отандық тарихнамада Қазақ хандығының құрылуы қай жылмен белгіленеді?",
+  "options": [
+   "1428",
+   "1465",
+   "1511",
+   "1580"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Мұхаммед Хайдар Дулатидің «Тарих-и Рашиди» еңбегіне сүйеніп, хандықтың құрылуы 1465 жылмен белгіленеді; 2015 жылы 550 жылдығы аталып өтті.",
+  "points": 1,
+  "translation_group": "ab4968ea-fe5e-5a44-83c1-084928189e03"
+ },
+ {
+  "id": "b9d9d06d-4e00-5162-8864-07369fc13ba6",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_khanate",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Каким годом в отечественной историографии датируется образование Казахского ханства?",
+  "options": [
+   "1428",
+   "1465",
+   "1511",
+   "1580"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Опираясь на «Тарих-и Рашиди» Мухаммеда Хайдара Дулати, образование ханства датируют 1465 годом; в 2015 году отметили его 550-летие.",
+  "points": 1,
+  "translation_group": "ab4968ea-fe5e-5a44-83c1-084928189e03"
+ },
+ {
+  "id": "cabc50e3-ebd9-58e1-aa22-874a17deb8a6",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_khanate",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Which year does Kazakh historiography give for the founding of the Kazakh Khanate?",
+  "options": [
+   "1428",
+   "1465",
+   "1511",
+   "1580"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Based on Muhammad Haidar Dulati's “Tarikh-i Rashidi”, it is dated to 1465; the 550th anniversary was marked in 2015.",
+  "points": 1,
+  "translation_group": "ab4968ea-fe5e-5a44-83c1-084928189e03"
+ },
+ {
+  "id": "85d651e8-6ed7-58ba-9861-94b3fc5f2712",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Қазақстанда тың және тыңайған жерлерді жаппай игеру қай жылы басталды?",
+  "options": [
+   "1954",
+   "1964",
+   "1928",
+   "1945"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Тың игеру КОКП Орталық Комитетінің 1954 жылғы ақпан-наурыз пленумының шешімінен кейін басталды.",
+  "points": 1,
+  "translation_group": "a15dad68-36c0-5c8c-8fbb-85c5ffdab730"
+ },
+ {
+  "id": "af57c95b-f436-5afd-8d63-6c0aa33ead8a",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "В каком году в Казахстане началось массовое освоение целинных и залежных земель?",
+  "options": [
+   "1954",
+   "1964",
+   "1928",
+   "1945"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Освоение целины началось в 1954 году после решения февральско-мартовского пленума ЦК КПСС.",
+  "points": 1,
+  "translation_group": "a15dad68-36c0-5c8c-8fbb-85c5ffdab730"
+ },
+ {
+  "id": "2b8edd8f-4925-517a-83ea-8ed4183a0c9a",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "In which year did the mass Virgin Lands campaign begin in Kazakhstan?",
+  "options": [
+   "1954",
+   "1964",
+   "1928",
+   "1945"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "The campaign began in 1954 after a decision of the February–March plenum of the CPSU Central Committee.",
+  "points": 1,
+  "translation_group": "a15dad68-36c0-5c8c-8fbb-85c5ffdab730"
+ },
+ {
+  "id": "65502c09-54af-5d7d-a343-2e8409f15eb1",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Семей ядролық полигонында алғашқы кеңестік атом бомбасы қашан сыналды?",
+  "options": [
+   "1961 жылы 30 қазанда",
+   "1945 жылы 16 шілдеде",
+   "1949 жылы 29 тамызда",
+   "1953 жылы 12 тамызда"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Алғашқы сынақ 1949 жылы 29 тамызда өтті. Полигон 1991 жылы дәл осы күні жабылды, 29 тамыз – Ядролық сынақтарға қарсы халықаралық күн.",
+  "points": 1,
+  "translation_group": "bdf8f319-d9a9-5203-826f-200550ef042f"
+ },
+ {
+  "id": "11445cf7-cd98-5a60-9a05-7b1fa3f64475",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Когда на Семипалатинском полигоне испытали первую советскую атомную бомбу?",
+  "options": [
+   "30 октября 1961 года",
+   "16 июля 1945 года",
+   "29 августа 1949 года",
+   "12 августа 1953 года"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Первое испытание прошло 29 августа 1949 года. В этот же день в 1991 году полигон закрыли, а 29 августа стало Международным днём действий против ядерных испытаний.",
+  "points": 1,
+  "translation_group": "bdf8f319-d9a9-5203-826f-200550ef042f"
+ },
+ {
+  "id": "a8b98a3d-b506-5980-b19c-0cb011fee0ac",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "When was the first Soviet atomic bomb tested at the Semipalatinsk site?",
+  "options": [
+   "30 October 1961",
+   "16 July 1945",
+   "29 August 1949",
+   "12 August 1953"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "The first test took place on 29 August 1949. The site was closed on the same date in 1991, and 29 August is now the International Day against Nuclear Tests.",
+  "points": 1,
+  "translation_group": "bdf8f319-d9a9-5203-826f-200550ef042f"
+ },
+ {
+  "id": "b3150bbf-cefe-5785-9b04-ed69ef69c1f4",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "1916 жылғы ұлт-азаттық көтерілістің Торғайдағы сарбаздарын кім басқарды?",
+  "options": [
+   "Амангелді Иманов",
+   "Бекболат Әшекеев",
+   "Жанқожа Нұрмұхамедұлы",
+   "Сырым Датұлы"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Торғай көтерілісінің қолбасшысы Амангелді Иманов болды, хан болып Әбдіғапар Жанбосынов сайланды. Жетісуда көтерілісті Бекболат Әшекеев, т.б. бастады.",
+  "points": 1,
+  "translation_group": "f37bea1c-579f-5f9f-b942-e3145d5549f1"
+ },
+ {
+  "id": "ff892b96-f326-5a2b-ad77-0baa13e7aae6",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Кто командовал повстанцами в Тургае во время национально-освободительного восстания 1916 года?",
+  "options": [
+   "Амангельды Иманов",
+   "Бекболат Ашекеев",
+   "Жанкожа Нурмухамедов",
+   "Сырым Датов"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Войском тургайских повстанцев командовал Амангельды Иманов, ханом был избран Абдигапар Жанбосынов. В Семиречье одним из вождей был Бекболат Ашекеев.",
+  "points": 1,
+  "translation_group": "f37bea1c-579f-5f9f-b942-e3145d5549f1"
+ },
+ {
+  "id": "5c769e83-01fa-5010-8567-3a73118c99d9",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Who commanded the rebels in Torgai during the 1916 national liberation uprising?",
+  "options": [
+   "Amangeldy Imanov",
+   "Bekbolat Ashekeev",
+   "Zhankozha Nurmukhamedov",
+   "Syrym Datuly"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Amangeldy Imanov commanded the Torgai rebels, and Abdigapar Zhanbosynov was elected khan. In Zhetysu one of the leaders was Bekbolat Ashekeev.",
+  "points": 1,
+  "translation_group": "f37bea1c-579f-5f9f-b942-e3145d5549f1"
+ },
+ {
+  "id": "9a6ad1a9-420b-51fb-9423-e1126e27bccf",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "1913 жылдан Орынборда шыққан «Қазақ» газетінің бас редакторы кім болды?",
+  "options": [
+   "Мұхаметжан Сералин",
+   "Сәкен Сейфуллин",
+   "Ахмет Байтұрсынұлы",
+   "Мұстафа Шоқай"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "«Қазақ» газеті 1913–1918 жылдары шықты, редакторы – Ахмет Байтұрсынұлы. Әлихан Бөкейхан мен Міржақып Дулатұлы белсенді авторлары болды.",
+  "points": 1,
+  "translation_group": "6f1468d1-283c-5c59-a757-0ae9c80da049"
+ },
+ {
+  "id": "5b3b2c81-ae79-55b6-829f-e6da8eac0089",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Кто был главным редактором газеты «Қазақ», выходившей в Оренбурге с 1913 года?",
+  "options": [
+   "Мухаметжан Сералин",
+   "Сакен Сейфуллин",
+   "Ахмет Байтурсынов",
+   "Мустафа Шокай"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Газета «Қазақ» выходила в 1913–1918 годах, её редактором был Ахмет Байтурсынов. Активно печатались Алихан Букейханов и Миржакып Дулатов.",
+  "points": 1,
+  "translation_group": "6f1468d1-283c-5c59-a757-0ae9c80da049"
+ },
+ {
+  "id": "1e4b1a18-d2fc-5e5d-9acb-3fb2b374dbd3",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Who was the chief editor of the newspaper “Qazaq”, published in Orenburg from 1913?",
+  "options": [
+   "Mukhametzhan Seralin",
+   "Saken Seifullin",
+   "Akhmet Baitursynuly",
+   "Mustafa Shoqai"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "“Qazaq” appeared in 1913–1918 under the editorship of Akhmet Baitursynuly. Alikhan Bokeikhan and Mirzhaqyp Dulatuly wrote for it regularly.",
+  "points": 1,
+  "translation_group": "6f1468d1-283c-5c59-a757-0ae9c80da049"
+ },
+ {
+  "id": "7d1a3f7d-6501-5d06-bc60-4048094f6bf7",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Ғарышқа ұшқан тұңғыш қазақ кім және ол қашан ұшты?",
+  "options": [
+   "Талғат Мұсабаев, 1994 жылы",
+   "Тоқтар Әубәкіров, 1991 жылы",
+   "Тоқтар Әубәкіров, 1986 жылы",
+   "Айдын Айымбетов, 2015 жылы"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Тоқтар Әубәкіров 1991 жылы 2 қазанда Байқоңырдан ұшты. Талғат Мұсабаев ғарышқа алғаш рет 1994 жылы шықты.",
+  "points": 1,
+  "translation_group": "bba4db15-aa36-5f26-9e2a-9479e1db99e9"
+ },
+ {
+  "id": "0d376093-2e56-568e-aa4b-f21226f3c27f",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Кто стал первым казахом, полетевшим в космос, и когда это произошло?",
+  "options": [
+   "Талгат Мусабаев, в 1994 году",
+   "Токтар Аубакиров, в 1991 году",
+   "Токтар Аубакиров, в 1986 году",
+   "Айдын Аимбетов, в 2015 году"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Токтар Аубакиров стартовал с Байконура 2 октября 1991 года. Талгат Мусабаев впервые полетел в космос в 1994 году.",
+  "points": 1,
+  "translation_group": "bba4db15-aa36-5f26-9e2a-9479e1db99e9"
+ },
+ {
+  "id": "d1e7da76-1909-550a-ac49-327e2bf507a9",
+  "subject_id": "history_kz",
+  "topic_id": "hkz_modern",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Who was the first Kazakh in space, and when did he fly?",
+  "options": [
+   "Talgat Musabayev, in 1994",
+   "Toktar Aubakirov, in 1991",
+   "Toktar Aubakirov, in 1986",
+   "Aidyn Aimbetov, in 2015"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Toktar Aubakirov lifted off from Baikonur on 2 October 1991. Talgat Musabayev first flew in 1994.",
+  "points": 1,
+  "translation_group": "bba4db15-aa36-5f26-9e2a-9479e1db99e9"
  }
 ]

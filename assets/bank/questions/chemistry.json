@@ -1459,5 +1459,509 @@
   "explanation": "Ethene (C₂H₄) and ethyne (C₂H₂) have double and triple bonds and add bromine, decolourising bromine water. Methane is saturated, and benzene does not react with bromine water under normal conditions.",
   "points": 2,
   "translation_group": "a197f4eb-0cc5-57b4-a25c-0d32a6f4fb52"
+ },
+ {
+  "id": "710f186b-dbd0-501e-b3fb-906c947bc208",
+  "subject_id": "chemistry",
+  "topic_id": "chem_general",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Электрондары қабаттар бойынша 2, 8, 5 болып орналасқан элементті атаңыз.",
+  "options": [
+   "Кремний",
+   "Азот",
+   "Фосфор",
+   "Күкірт"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Электрон саны 2 + 8 + 5 = 15, бұл – реттік нөмірі 15 фосфор (3-период, VA тобы).",
+  "points": 1,
+  "translation_group": "6f939412-68ef-58c1-857b-080324c9fa12"
+ },
+ {
+  "id": "d3250ec0-6899-50ff-972d-5c6020cca9fd",
+  "subject_id": "chemistry",
+  "topic_id": "chem_general",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Назовите элемент, у которого электроны распределены по слоям как 2, 8, 5.",
+  "options": [
+   "Кремний",
+   "Азот",
+   "Фосфор",
+   "Сера"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Число электронов 2 + 8 + 5 = 15 — это фосфор, порядковый номер 15 (3-й период, VA группа).",
+  "points": 1,
+  "translation_group": "6f939412-68ef-58c1-857b-080324c9fa12"
+ },
+ {
+  "id": "7c9dd63f-c4a6-556d-ae1f-a21dda6dbb2a",
+  "subject_id": "chemistry",
+  "topic_id": "chem_general",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Which element has the electron arrangement 2, 8, 5?",
+  "options": [
+   "Silicon",
+   "Nitrogen",
+   "Phosphorus",
+   "Sulfur"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "It has 2 + 8 + 5 = 15 electrons, so it is phosphorus, atomic number 15 (period 3, group 15).",
+  "points": 1,
+  "translation_group": "6f939412-68ef-58c1-857b-080324c9fa12"
+ },
+ {
+  "id": "40749ec9-f9ae-56bc-8866-7f4e41d4393d",
+  "subject_id": "chemistry",
+  "topic_id": "chem_general",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Қай затта иондық байланыс бар?",
+  "options": [
+   "CH₄",
+   "KBr",
+   "HCl",
+   "N₂"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "KBr – типтік металл мен бейметалдан түзілген иондық қосылыс. HCl мен CH₄-те полюсті, N₂-де полюссіз ковалентті байланыс.",
+  "points": 1,
+  "translation_group": "383f730d-fafa-5333-846e-6c659aac8667"
+ },
+ {
+  "id": "e2e9b1a3-1494-5810-835a-3f0cc85a7c5c",
+  "subject_id": "chemistry",
+  "topic_id": "chem_general",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "В каком веществе связь ионная?",
+  "options": [
+   "CH₄",
+   "KBr",
+   "HCl",
+   "N₂"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "KBr образован типичным металлом и неметаллом, связь ионная. В HCl и CH₄ связь ковалентная полярная, в N₂ — ковалентная неполярная.",
+  "points": 1,
+  "translation_group": "383f730d-fafa-5333-846e-6c659aac8667"
+ },
+ {
+  "id": "155f72e8-19d9-5e77-9b45-82f7e78f6bdd",
+  "subject_id": "chemistry",
+  "topic_id": "chem_general",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Which substance has ionic bonding?",
+  "options": [
+   "CH₄",
+   "KBr",
+   "HCl",
+   "N₂"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "KBr is formed by a typical metal and a non-metal, so it is ionic. HCl and CH₄ have polar covalent bonds and N₂ a non-polar one.",
+  "points": 1,
+  "translation_group": "383f730d-fafa-5333-846e-6c659aac8667"
+ },
+ {
+  "id": "f8aa1836-1a84-5cee-9cfc-2bf4854b6faa",
+  "subject_id": "chemistry",
+  "topic_id": "chem_general",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "N₂ + 3H₂ ⇌ 2NH₃ + Q тепе-теңдігін аммиак түзілу жағына не ығыстырады?",
+  "options": [
+   "Азот концентрациясын азайту",
+   "Температураны арттыру",
+   "Қысымды арттыру",
+   "Катализатор қосу"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Оң жақта газ молі аз (4-тен 2), сондықтан қысымды арттыру тепе-теңдікті оңға ығыстырады. Реакция экзотермиялық: қыздыру солға ығыстырады, катализатор тепе-теңдікті ығыстырмайды.",
+  "points": 1,
+  "translation_group": "bdfc3f19-f219-57c0-85b2-f65824c3f9f3"
+ },
+ {
+  "id": "7b4d1c24-a4b0-5399-9b06-fa64a7beccd9",
+  "subject_id": "chemistry",
+  "topic_id": "chem_general",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Что сместит равновесие N₂ + 3H₂ ⇌ 2NH₃ + Q в сторону образования аммиака?",
+  "options": [
+   "Уменьшение концентрации азота",
+   "Повышение температуры",
+   "Повышение давления",
+   "Добавление катализатора"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Справа меньше молей газа (2 вместо 4), поэтому повышение давления смещает равновесие вправо. Реакция экзотермическая: нагревание смещает влево, катализатор равновесие не смещает.",
+  "points": 1,
+  "translation_group": "bdfc3f19-f219-57c0-85b2-f65824c3f9f3"
+ },
+ {
+  "id": "d7457c8c-0a2f-5a6f-bee5-fdcfd735a7ed",
+  "subject_id": "chemistry",
+  "topic_id": "chem_general",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "What shifts the equilibrium N₂ + 3H₂ ⇌ 2NH₃ + Q towards ammonia?",
+  "options": [
+   "Lowering the nitrogen concentration",
+   "Raising the temperature",
+   "Raising the pressure",
+   "Adding a catalyst"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "There are fewer moles of gas on the right (2 against 4), so higher pressure shifts it right. The reaction is exothermic, so heating shifts it left; a catalyst does not shift equilibrium.",
+  "points": 1,
+  "translation_group": "bdfc3f19-f219-57c0-85b2-f65824c3f9f3"
+ },
+ {
+  "id": "a01b9707-30b7-565f-9b16-e594983d99b4",
+  "subject_id": "chemistry",
+  "topic_id": "chem_inorganic",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "KMnO₄ қосылысындағы марганецтің тотығу дәрежесін анықтаңыз.",
+  "options": [
+   "+7",
+   "+2",
+   "+4",
+   "+6"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Калий +1, оттек −2: +1 + x + 4·(−2) = 0, x = +7.",
+  "points": 1,
+  "translation_group": "09666575-5514-5839-906a-421296a08518"
+ },
+ {
+  "id": "79a7827a-78d7-5188-9316-e35dda0019ca",
+  "subject_id": "chemistry",
+  "topic_id": "chem_inorganic",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Определите степень окисления марганца в KMnO₄.",
+  "options": [
+   "+7",
+   "+2",
+   "+4",
+   "+6"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Калий +1, кислород −2: +1 + x + 4·(−2) = 0, x = +7.",
+  "points": 1,
+  "translation_group": "09666575-5514-5839-906a-421296a08518"
+ },
+ {
+  "id": "85dd90dc-b56c-5408-b48e-731c71c47145",
+  "subject_id": "chemistry",
+  "topic_id": "chem_inorganic",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Find the oxidation state of manganese in KMnO₄.",
+  "options": [
+   "+7",
+   "+2",
+   "+4",
+   "+6"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Potassium is +1 and oxygen −2: +1 + x + 4·(−2) = 0, so x = +7.",
+  "points": 1,
+  "translation_group": "09666575-5514-5839-906a-421296a08518"
+ },
+ {
+  "id": "bc0ad4ac-2a73-58b2-b94f-0ca6ef6a220e",
+  "subject_id": "chemistry",
+  "topic_id": "chem_organic",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Пропанның толық жану реакциясы теңдеуіндегі барлық коэффициенттердің қосындысын табыңыз.",
+  "options": [
+   "7",
+   "12",
+   "11",
+   "13"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "C₃H₈ + 5O₂ = 3CO₂ + 4H₂O. Қосындысы: 1 + 5 + 3 + 4 = 13.",
+  "points": 1,
+  "translation_group": "55b5c30d-2f11-53f2-bd7f-c1cfbd6600e5"
+ },
+ {
+  "id": "6f50d946-f348-512a-92ee-31537772e917",
+  "subject_id": "chemistry",
+  "topic_id": "chem_organic",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Найдите сумму всех коэффициентов в уравнении полного сгорания пропана.",
+  "options": [
+   "7",
+   "12",
+   "11",
+   "13"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "C₃H₈ + 5O₂ = 3CO₂ + 4H₂O. Сумма: 1 + 5 + 3 + 4 = 13.",
+  "points": 1,
+  "translation_group": "55b5c30d-2f11-53f2-bd7f-c1cfbd6600e5"
+ },
+ {
+  "id": "f6fa1cc5-2179-5f0b-8031-b7537125968d",
+  "subject_id": "chemistry",
+  "topic_id": "chem_organic",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Find the sum of all coefficients in the equation for the complete combustion of propane.",
+  "options": [
+   "7",
+   "12",
+   "11",
+   "13"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "C₃H₈ + 5O₂ = 3CO₂ + 4H₂O. The sum is 1 + 5 + 3 + 4 = 13.",
+  "points": 1,
+  "translation_group": "55b5c30d-2f11-53f2-bd7f-c1cfbd6600e5"
+ },
+ {
+  "id": "fe3cd677-8be6-5b33-8355-0bf9abfcca92",
+  "subject_id": "chemistry",
+  "topic_id": "chem_inorganic",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Сульфат-ионды (SO₄²⁻) қай ионның ерітіндісімен анықтайды?",
+  "options": [
+   "K⁺",
+   "Na⁺",
+   "NH₄⁺",
+   "Ba²⁺"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Ba²⁺ + SO₄²⁻ → BaSO₄↓ – қышқылдарда ерімейтін ақ тұнба түзіледі. Ag⁺ хлорид-ионды анықтауға қолданылады.",
+  "points": 1,
+  "translation_group": "6a111206-f37b-5485-affb-d53d804d0b05"
+ },
+ {
+  "id": "469f27ae-279b-5f0a-93d1-d07c413dbed6",
+  "subject_id": "chemistry",
+  "topic_id": "chem_inorganic",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Раствором какого иона обнаруживают сульфат-ион (SO₄²⁻)?",
+  "options": [
+   "K⁺",
+   "Na⁺",
+   "NH₄⁺",
+   "Ba²⁺"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Ba²⁺ + SO₄²⁻ → BaSO₄↓ — белый осадок, нерастворимый в кислотах. Ag⁺ служит для обнаружения хлорид-иона.",
+  "points": 1,
+  "translation_group": "6a111206-f37b-5485-affb-d53d804d0b05"
+ },
+ {
+  "id": "d78129b6-e9a6-5b0f-b991-8fdcdce9755e",
+  "subject_id": "chemistry",
+  "topic_id": "chem_inorganic",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Which ion in solution is used to test for sulfate (SO₄²⁻)?",
+  "options": [
+   "K⁺",
+   "Na⁺",
+   "NH₄⁺",
+   "Ba²⁺"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Ba²⁺ + SO₄²⁻ → BaSO₄↓, a white precipitate insoluble in acids. Ag⁺ is used to test for chloride.",
+  "points": 1,
+  "translation_group": "6a111206-f37b-5485-affb-d53d804d0b05"
+ },
+ {
+  "id": "c83f0f27-fe38-5032-86d2-ba2fb2af8086",
+  "subject_id": "chemistry",
+  "topic_id": "chem_organic",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Этанол мен сірке қышқылы концентрлі күкірт қышқылы қатысында әрекеттескенде қандай органикалық зат түзіледі?",
+  "options": [
+   "Диэтил эфирі",
+   "Ацетальдегид",
+   "Этилацетат",
+   "Метилформиат"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Этерификация: CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O. Күрделі эфир – этилацетат түзіледі.",
+  "points": 1,
+  "translation_group": "377e6674-4fab-583e-952f-27ea596e8c6b"
+ },
+ {
+  "id": "4ded64a7-bff9-56f1-9701-92adba96c9c2",
+  "subject_id": "chemistry",
+  "topic_id": "chem_organic",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Какое органическое вещество образуется при реакции этанола с уксусной кислотой в присутствии концентрированной серной кислоты?",
+  "options": [
+   "Диэтиловый эфир",
+   "Ацетальдегид",
+   "Этилацетат",
+   "Метилформиат"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Этерификация: CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O. Образуется сложный эфир — этилацетат.",
+  "points": 1,
+  "translation_group": "377e6674-4fab-583e-952f-27ea596e8c6b"
+ },
+ {
+  "id": "bc47c01c-3617-5dbb-b61b-b65a7a5953e0",
+  "subject_id": "chemistry",
+  "topic_id": "chem_organic",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Which organic product forms when ethanol reacts with acetic acid in the presence of concentrated sulfuric acid?",
+  "options": [
+   "Diethyl ether",
+   "Acetaldehyde",
+   "Ethyl acetate",
+   "Methyl formate"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Esterification: CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O. The ester ethyl acetate is formed.",
+  "points": 1,
+  "translation_group": "377e6674-4fab-583e-952f-27ea596e8c6b"
+ },
+ {
+  "id": "49a93340-f5dc-534f-afaf-b40242a6d267",
+  "subject_id": "chemistry",
+  "topic_id": "chem_general",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Концентрациясы 0,2 моль/л 500 мл ерітінді дайындауға неше грамм NaOH керек? (M = 40 г/моль)",
+  "options": [
+   "40 г",
+   "16 г",
+   "8 г",
+   "4 г"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "n = c·V = 0,2 · 0,5 = 0,1 моль; m = n·M = 0,1 · 40 = 4 г.",
+  "points": 1,
+  "translation_group": "e3977da7-0f20-5116-9c57-b9f2104a5310"
+ },
+ {
+  "id": "f87237b7-a1d6-574c-b30a-0cfb429396d4",
+  "subject_id": "chemistry",
+  "topic_id": "chem_general",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Сколько граммов NaOH нужно для приготовления 500 мл раствора с концентрацией 0,2 моль/л? (M = 40 г/моль)",
+  "options": [
+   "40 г",
+   "16 г",
+   "8 г",
+   "4 г"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "n = c·V = 0,2 · 0,5 = 0,1 моль; m = n·M = 0,1 · 40 = 4 г.",
+  "points": 1,
+  "translation_group": "e3977da7-0f20-5116-9c57-b9f2104a5310"
+ },
+ {
+  "id": "9990a519-7d61-5d6a-8d6d-cc08943e92c7",
+  "subject_id": "chemistry",
+  "topic_id": "chem_general",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "How many grams of NaOH are needed for 500 mL of a 0.2 mol/L solution? (M = 40 g/mol)",
+  "options": [
+   "40 g",
+   "16 g",
+   "8 g",
+   "4 g"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "n = c·V = 0.2 · 0.5 = 0.1 mol; m = n·M = 0.1 · 40 = 4 g.",
+  "points": 1,
+  "translation_group": "e3977da7-0f20-5116-9c57-b9f2104a5310"
  }
 ]

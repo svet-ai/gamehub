@@ -16,7 +16,7 @@
   "correct": [
    1
   ],
-  "explanation": "Конституцияның 4-бабына сәйкес Конституция ең жоғары заңды күшке ие және республиканың бүкіл аумағында тікелей қолданылады.",
+  "explanation": "Конституцияның 5-бабына сәйкес Конституция ең жоғары заңды күшке ие және республиканың бүкіл аумағында тікелей қолданылады.",
   "points": 1,
   "translation_group": "723c8543-ced2-5274-a461-a14185e4ba9d"
  },
@@ -37,7 +37,7 @@
   "correct": [
    1
   ],
-  "explanation": "Согласно статье 4 Конституции, Конституция имеет высшую юридическую силу и прямое действие на всей территории республики.",
+  "explanation": "Согласно статье 5 Конституции, Конституция имеет высшую юридическую силу и прямое действие на всей территории республики.",
   "points": 1,
   "translation_group": "723c8543-ced2-5274-a461-a14185e4ba9d"
  },
@@ -58,7 +58,7 @@
   "correct": [
    1
   ],
-  "explanation": "Under Article 4, the Constitution has the highest legal force and direct effect throughout the republic.",
+  "explanation": "Under Article 5, the Constitution has the highest legal force and direct effect throughout the republic.",
   "points": 1,
   "translation_group": "723c8543-ced2-5274-a461-a14185e4ba9d"
  },
@@ -73,13 +73,13 @@
   "options": [
    "Президент",
    "Премьер-Министр",
-   "Сенат Төрағасы",
-   "Мәжіліс Төрағасы"
+   "Құрылтай Төрағасы",
+   "Жоғарғы Сот Төрағасы"
   ],
   "correct": [
    0
   ],
-  "explanation": "Конституцияның 40-бабы бойынша Президент – мемлекет басшысы, ішкі және сыртқы саясаттың негізгі бағыттарын айқындайтын ең жоғары лауазымды тұлға.",
+  "explanation": "Конституция бойынша Президент – мемлекет басшысы, ішкі және сыртқы саясаттың негізгі бағыттарын айқындайтын ең жоғары лауазымды тұлға.",
   "points": 1,
   "translation_group": "877ef9e4-3a2c-5325-a6ae-ee78650b1663"
  },
@@ -94,13 +94,13 @@
   "options": [
    "Президент",
    "Премьер-Министр",
-   "Председатель Сената",
-   "Председатель Мажилиса"
+   "Председатель Курултая",
+   "Председатель Верховного Суда"
   ],
   "correct": [
    0
   ],
-  "explanation": "Согласно статье 40 Конституции, Президент — глава государства, высшее должностное лицо, определяющее основные направления внутренней и внешней политики.",
+  "explanation": "Согласно Конституции, Президент — глава государства, высшее должностное лицо, определяющее основные направления внутренней и внешней политики.",
   "points": 1,
   "translation_group": "877ef9e4-3a2c-5325-a6ae-ee78650b1663"
  },
@@ -115,141 +115,78 @@
   "options": [
    "The President",
    "The Prime Minister",
-   "The Chair of the Senate",
-   "The Chair of the Mazhilis"
+   "The Chair of the Kurultai",
+   "The Chair of the Supreme Court"
   ],
   "correct": [
    0
   ],
-  "explanation": "Under Article 40, the President is the head of state and the highest official, who sets the main directions of domestic and foreign policy.",
+  "explanation": "Under the Constitution, the President is the head of state and the highest official, who sets the main directions of domestic and foreign policy.",
   "points": 1,
   "translation_group": "877ef9e4-3a2c-5325-a6ae-ee78650b1663"
  },
  {
-  "id": "aee75b5f-c338-5e85-8955-fc415bbfb867",
-  "subject_id": "law",
-  "topic_id": "law_constitution",
-  "lang": "kk",
-  "difficulty": "medium",
-  "kind": "single",
-  "text": "2022 жылғы конституциялық өзгерістерден кейін ҚР Президенті қандай мерзімге сайланады?",
-  "options": [
-   "5 жылға, екі мерзімге дейін",
-   "7 жылға, екі мерзімге дейін",
-   "7 жылға, қайта сайлану құқығынсыз бір мерзімге",
-   "6 жылға, бір мерзімге"
-  ],
-  "correct": [
-   2
-  ],
-  "explanation": "2022 жылғы референдумнан кейін Президент 7 жылға сайланады және бір адам қайтадан сайлана алмайды.",
-  "points": 1,
-  "translation_group": "84dc9339-5040-5600-96f1-fd2eebeba9bb"
- },
- {
-  "id": "a79df67e-a8aa-58a3-b8a8-c5d9bd3a93da",
-  "subject_id": "law",
-  "topic_id": "law_constitution",
-  "lang": "ru",
-  "difficulty": "medium",
-  "kind": "single",
-  "text": "На какой срок избирается Президент РК после конституционных изменений 2022 года?",
-  "options": [
-   "На 5 лет, не более двух сроков",
-   "На 7 лет, не более двух сроков",
-   "На 7 лет, на один срок без права переизбрания",
-   "На 6 лет, на один срок"
-  ],
-  "correct": [
-   2
-  ],
-  "explanation": "После референдума 2022 года Президент избирается на 7 лет, и одно и то же лицо не может быть избрано повторно.",
-  "points": 1,
-  "translation_group": "84dc9339-5040-5600-96f1-fd2eebeba9bb"
- },
- {
-  "id": "ef733c3c-2488-57ce-8bd8-621397c1c701",
-  "subject_id": "law",
-  "topic_id": "law_constitution",
-  "lang": "en",
-  "difficulty": "medium",
-  "kind": "single",
-  "text": "After the 2022 constitutional amendments, for what term is the President of Kazakhstan elected?",
-  "options": [
-   "5 years, up to two terms",
-   "7 years, up to two terms",
-   "7 years, a single term with no re-election",
-   "6 years, a single term"
-  ],
-  "correct": [
-   2
-  ],
-  "explanation": "Since the 2022 referendum the President is elected for 7 years, and the same person cannot be re-elected.",
-  "points": 1,
-  "translation_group": "84dc9339-5040-5600-96f1-fd2eebeba9bb"
- },
- {
-  "id": "29dbe642-020d-5679-a13b-42c7512fb3c1",
+  "id": "e4fa674a-5f9e-511c-b7a3-9d9d18af2a38",
   "subject_id": "law",
   "topic_id": "law_constitution",
   "lang": "kk",
   "difficulty": "easy",
   "kind": "single",
-  "text": "ҚР Парламенті қандай палаталардан тұрады?",
+  "text": "2026 жылғы Конституция бойынша Қазақстанның жоғары өкілді органы – Құрылтай неше палатадан тұрады?",
   "options": [
-   "Үкімет пен Сенаттан",
-   "Мәжіліс пен Жоғарғы Соттан",
-   "Конституциялық Сот пен Сенаттан",
-   "Сенат пен Мәжілістен"
+   "Екі палатадан: Сенат пен Мәжілістен",
+   "Үш палатадан",
+   "Екі палатадан: Құрылтай мен Халық Кеңесінен",
+   "Ол бір палаталы"
   ],
   "correct": [
    3
   ],
-  "explanation": "Парламент – заң шығарушы билікті жүзеге асыратын ең жоғары өкілді орган; ол екі палатадан – Сенат пен Мәжілістен тұрады.",
+  "explanation": "2026 жылғы 1 шілдеден бастап екі палаталы Парламенттің (Сенат пен Мәжіліс) орнына бір палаталы Құрылтай жұмыс істейді. Халық Кеңесі – палата емес, консультативтік орган.",
   "points": 1,
-  "translation_group": "dd9c8359-f22e-5543-b47b-48908bf0d92d"
+  "translation_group": "5a62c8fc-1fd9-52a0-b458-e59e6628c085"
  },
  {
-  "id": "31254954-8702-5c2d-be82-3a30b47176d5",
+  "id": "c185f2ce-ab31-5008-add4-a03a47619898",
   "subject_id": "law",
   "topic_id": "law_constitution",
   "lang": "ru",
   "difficulty": "easy",
   "kind": "single",
-  "text": "Из каких палат состоит Парламент РК?",
+  "text": "Сколько палат имеет Курултай — высший представительный орган Казахстана по Конституции 2026 года?",
   "options": [
-   "Из Правительства и Сената",
-   "Из Мажилиса и Верховного Суда",
-   "Из Конституционного Суда и Сената",
-   "Из Сената и Мажилиса"
+   "Две: Сенат и Мажилис",
+   "Три палаты",
+   "Две: Курултай и Халық Кеңесі",
+   "Он однопалатный"
   ],
   "correct": [
    3
   ],
-  "explanation": "Парламент — высший представительный орган, осуществляющий законодательную власть; он состоит из двух палат: Сената и Мажилиса.",
+  "explanation": "С 1 июля 2026 года вместо двухпалатного Парламента (Сенат и Мажилис) действует однопалатный Курултай. Халық Кеңесі — не палата, а консультативный орган.",
   "points": 1,
-  "translation_group": "dd9c8359-f22e-5543-b47b-48908bf0d92d"
+  "translation_group": "5a62c8fc-1fd9-52a0-b458-e59e6628c085"
  },
  {
-  "id": "c33bbb4a-8344-5a3d-9b93-b66b2c7153fa",
+  "id": "e2001129-a225-5c3c-bc86-7edd6a57f892",
   "subject_id": "law",
   "topic_id": "law_constitution",
   "lang": "en",
   "difficulty": "easy",
   "kind": "single",
-  "text": "Which chambers make up the Parliament of Kazakhstan?",
+  "text": "How many chambers does the Kurultai, Kazakhstan's highest representative body under the 2026 Constitution, have?",
   "options": [
-   "The Government and the Senate",
-   "The Mazhilis and the Supreme Court",
-   "The Constitutional Court and the Senate",
-   "The Senate and the Mazhilis"
+   "Two: the Senate and the Mazhilis",
+   "Three",
+   "Two: the Kurultai and the Halyk Kenesi",
+   "It has a single chamber"
   ],
   "correct": [
    3
   ],
-  "explanation": "Parliament is the highest representative body exercising legislative power; it has two chambers, the Senate and the Mazhilis.",
+  "explanation": "Since 1 July 2026 a one-chamber Kurultai has replaced the two-chamber Parliament (Senate and Mazhilis). The Halyk Kenesi is a consultative body, not a chamber.",
   "points": 1,
-  "translation_group": "dd9c8359-f22e-5543-b47b-48908bf0d92d"
+  "translation_group": "5a62c8fc-1fd9-52a0-b458-e59e6628c085"
  },
  {
   "id": "794cf0fe-c2d4-5bfd-b9e7-d3cffdb3b6e4",
@@ -583,7 +520,7 @@
   "correct": [
    0
   ],
-  "explanation": "Конституцияның 7-бабы: мемлекеттік тіл – қазақ тілі. Мемлекеттік ұйымдарда орыс тілі қазақ тілімен тең ресми қолданылады.",
+  "explanation": "Конституцияның 9-бабы: мемлекеттік тіл – қазақ тілі. Мемлекеттік ұйымдарда орыс тілі қазақ тілімен қатар ресми қолданылады.",
   "points": 1,
   "translation_group": "19ecc097-3420-5a0f-a85c-1916795804da"
  },
@@ -604,7 +541,7 @@
   "correct": [
    0
   ],
-  "explanation": "Статья 7 Конституции: государственный язык — казахский. В государственных организациях наравне с казахским официально употребляется русский язык.",
+  "explanation": "Статья 9 Конституции: государственный язык — казахский. В государственных организациях наряду с казахским официально употребляется русский язык.",
   "points": 1,
   "translation_group": "19ecc097-3420-5a0f-a85c-1916795804da"
  },
@@ -625,7 +562,7 @@
   "correct": [
    0
   ],
-  "explanation": "Article 7: the state language is Kazakh. Russian is officially used on an equal basis with Kazakh in state organisations.",
+  "explanation": "Article 9: the state language is Kazakh. Russian is officially used alongside Kazakh in state organisations.",
   "points": 1,
   "translation_group": "19ecc097-3420-5a0f-a85c-1916795804da"
  },
@@ -646,7 +583,7 @@
   "correct": [
    2
   ],
-  "explanation": "Конституцияның 33-бабына сәйкес 18 жасқа толған азаматтар сайлауға және сайлануға қатысуға құқылы (лауазымға байланысты қосымша талаптар болуы мүмкін).",
+  "explanation": "Конституция мен сайлау туралы заңға сәйкес 18 жасқа толған азаматтар сайлауға және сайлануға қатысуға құқылы (лауазымға байланысты қосымша талаптар болуы мүмкін).",
   "points": 1,
   "translation_group": "3e50f40a-d983-51f6-a48a-3b8ac0378287"
  },
@@ -667,7 +604,7 @@
   "correct": [
    2
   ],
-  "explanation": "Согласно статье 33 Конституции, граждане, достигшие 18 лет, вправе избирать (для отдельных выборных должностей действуют дополнительные требования).",
+  "explanation": "Согласно Конституции и закону о выборах, граждане, достигшие 18 лет, вправе избирать (для отдельных выборных должностей действуют дополнительные требования).",
   "points": 1,
   "translation_group": "3e50f40a-d983-51f6-a48a-3b8ac0378287"
  },
@@ -688,18 +625,18 @@
   "correct": [
    2
   ],
-  "explanation": "Under Article 33, citizens aged 18 have the right to vote (some elected offices have extra requirements).",
+  "explanation": "Under the Constitution and the election law, citizens aged 18 have the right to vote (some elected offices have extra requirements).",
   "points": 1,
   "translation_group": "3e50f40a-d983-51f6-a48a-3b8ac0378287"
  },
  {
-  "id": "c415b8cb-8941-5165-9e3b-a3d3cf4f251e",
+  "id": "106565ee-24b4-5ed2-9a5e-7513ef67eb61",
   "subject_id": "law",
   "topic_id": "law_constitution",
   "lang": "kk",
   "difficulty": "medium",
   "kind": "single",
-  "text": "ҚР Парламенті Мәжілісі депутаттарының өкілеттік мерзімі қанша?",
+  "text": "Құрылтай депутаттарының өкілеттік мерзімі қанша?",
   "options": [
    "4 жыл",
    "6 жыл",
@@ -709,18 +646,18 @@
   "correct": [
    3
   ],
-  "explanation": "Мәжіліс депутаттарының өкілеттік мерзімі – 5 жыл, Сенат депутаттарынікі – 6 жыл.",
+  "explanation": "Конституцияның 53-бабы: Құрылтай депутаттарының өкілеттік мерзімі – бес жыл. Жеті жыл – Президенттің өкілеттік мерзімі.",
   "points": 1,
-  "translation_group": "8968367b-a07f-5a6b-8c9c-4060ef59264e"
+  "translation_group": "b9e1c0f2-2adb-5c99-9bc4-bf0e83234c12"
  },
  {
-  "id": "bf0efcec-7160-5e74-8c6d-eeea43c5e366",
+  "id": "10088a08-7e99-5943-ae15-9ec8be2115bc",
   "subject_id": "law",
   "topic_id": "law_constitution",
   "lang": "ru",
   "difficulty": "medium",
   "kind": "single",
-  "text": "Каков срок полномочий депутатов Мажилиса Парламента РК?",
+  "text": "Каков срок полномочий депутатов Курултая?",
   "options": [
    "4 года",
    "6 лет",
@@ -730,18 +667,18 @@
   "correct": [
    3
   ],
-  "explanation": "Срок полномочий депутатов Мажилиса — 5 лет, депутатов Сената — 6 лет.",
+  "explanation": "Статья 53 Конституции: срок полномочий депутатов Курултая — пять лет. Семь лет — срок полномочий Президента.",
   "points": 1,
-  "translation_group": "8968367b-a07f-5a6b-8c9c-4060ef59264e"
+  "translation_group": "b9e1c0f2-2adb-5c99-9bc4-bf0e83234c12"
  },
  {
-  "id": "cc5dacb2-c379-57cf-94a7-b67a56170e25",
+  "id": "a95cb279-c11a-5c81-abf2-49798dbefe61",
   "subject_id": "law",
   "topic_id": "law_constitution",
   "lang": "en",
   "difficulty": "medium",
   "kind": "single",
-  "text": "What is the term of office of deputies of the Mazhilis?",
+  "text": "What is the term of office of deputies of the Kurultai?",
   "options": [
    "4 years",
    "6 years",
@@ -751,9 +688,9 @@
   "correct": [
    3
   ],
-  "explanation": "Mazhilis deputies serve 5 years; Senate deputies serve 6 years.",
+  "explanation": "Article 53 of the Constitution: Kurultai deputies serve five years. Seven years is the President's term.",
   "points": 1,
-  "translation_group": "8968367b-a07f-5a6b-8c9c-4060ef59264e"
+  "translation_group": "b9e1c0f2-2adb-5c99-9bc4-bf0e83234c12"
  },
  {
   "id": "d933f7b9-ba60-51ec-94b8-125e7e45fd43",
@@ -774,7 +711,7 @@
    1,
    2
   ],
-  "explanation": "Конституцияның 3-бабы бойынша мемлекеттік билік заң шығарушы, атқарушы және сот тармақтарына бөлінеді. БАҚ билік тармағы емес.",
+  "explanation": "Конституция бойынша мемлекеттік билік заң шығарушы, атқарушы және сот тармақтарына бөлінеді. БАҚ билік тармағы емес.",
   "points": 2,
   "translation_group": "18747c82-bd09-59be-9aa3-292ea4955aa9"
  },
@@ -797,7 +734,7 @@
    1,
    2
   ],
-  "explanation": "По статье 3 Конституции государственная власть разделяется на законодательную, исполнительную и судебную ветви. СМИ ветвью власти не являются.",
+  "explanation": "По Конституции государственная власть разделяется на законодательную, исполнительную и судебную ветви. СМИ ветвью власти не являются.",
   "points": 2,
   "translation_group": "18747c82-bd09-59be-9aa3-292ea4955aa9"
  },
@@ -820,18 +757,18 @@
    1,
    2
   ],
-  "explanation": "Under Article 3, state power is divided into legislative, executive and judicial branches. The media are not a branch of power.",
+  "explanation": "Under the Constitution, state power is divided into legislative, executive and judicial branches. The media are not a branch of power.",
   "points": 2,
   "translation_group": "18747c82-bd09-59be-9aa3-292ea4955aa9"
  },
  {
-  "id": "0972a02d-158f-5a4d-8566-b8ee3d0a9f0e",
+  "id": "8d99948f-b805-5a02-a814-3729613e6a26",
   "subject_id": "law",
   "topic_id": "law_constitution",
   "lang": "kk",
   "difficulty": "easy",
   "kind": "multiple",
-  "text": "ҚР Парламентінің құрамына кіретін органдарды таңдаңыз (бірнеше дұрыс жауап).",
+  "text": "2026 жылғы конституциялық реформамен таратылған органдарды таңдаңыз (бірнеше дұрыс жауап).",
   "options": [
    "Сенат",
    "Мәжіліс",
@@ -842,18 +779,18 @@
    0,
    1
   ],
-  "explanation": "Парламент Сенат пен Мәжілістен тұрады. Үкімет – атқарушы билік органы, Конституциялық Сот – Парламентке кірмейтін дербес орган.",
+  "explanation": "Екі палаталы Парламенттің орнына бір палаталы Құрылтай келді, сондықтан Сенат пен Мәжіліс жойылды. Үкімет пен Конституциялық Сот сақталды.",
   "points": 2,
-  "translation_group": "d56c6e21-cce5-579a-801b-b815d2d75116"
+  "translation_group": "efde4acf-2686-5677-ab9f-72cd2129523c"
  },
  {
-  "id": "cec372ac-c6eb-5a12-b00e-8918649b474e",
+  "id": "5c9ac93a-cabf-51b5-aee5-d0223b8aa217",
   "subject_id": "law",
   "topic_id": "law_constitution",
   "lang": "ru",
   "difficulty": "easy",
   "kind": "multiple",
-  "text": "Выберите органы, входящие в состав Парламента РК (несколько правильных ответов).",
+  "text": "Выберите органы, упразднённые конституционной реформой 2026 года (несколько правильных ответов).",
   "options": [
    "Сенат",
    "Мажилис",
@@ -864,18 +801,18 @@
    0,
    1
   ],
-  "explanation": "Парламент состоит из Сената и Мажилиса. Правительство — орган исполнительной власти, Конституционный Суд — самостоятельный орган вне Парламента.",
+  "explanation": "Двухпалатный Парламент заменён однопалатным Курултаем, поэтому Сенат и Мажилис упразднены. Правительство и Конституционный Суд сохранились.",
   "points": 2,
-  "translation_group": "d56c6e21-cce5-579a-801b-b815d2d75116"
+  "translation_group": "efde4acf-2686-5677-ab9f-72cd2129523c"
  },
  {
-  "id": "e9020bcc-12a4-5089-9978-1eca14c67ee2",
+  "id": "942922df-0852-5788-bba5-caddf775bec9",
   "subject_id": "law",
   "topic_id": "law_constitution",
   "lang": "en",
   "difficulty": "easy",
   "kind": "multiple",
-  "text": "Select the bodies that form the Parliament of Kazakhstan (more than one answer is correct).",
+  "text": "Select the bodies abolished by the 2026 constitutional reform (more than one answer is correct).",
   "options": [
    "Senate",
    "Mazhilis",
@@ -886,9 +823,9 @@
    0,
    1
   ],
-  "explanation": "Parliament consists of the Senate and the Mazhilis. The Government is the executive and the Constitutional Court is an independent body outside Parliament.",
+  "explanation": "A one-chamber Kurultai replaced the two-chamber Parliament, so the Senate and the Mazhilis were abolished. The Government and the Constitutional Court remain.",
   "points": 2,
-  "translation_group": "d56c6e21-cce5-579a-801b-b815d2d75116"
+  "translation_group": "efde4acf-2686-5677-ab9f-72cd2129523c"
  },
  {
   "id": "54a4ae0b-cce8-5778-8bef-86e74780b5a8",
@@ -954,13 +891,13 @@
   "translation_group": "bc573c5e-fe6d-5b9f-a1f9-c73006e44a46"
  },
  {
-  "id": "d8b2b7d7-c608-5fd4-8ba4-f76a3fefbb58",
+  "id": "b64378d1-d6ce-5373-8a0d-515f0d327657",
   "subject_id": "law",
   "topic_id": "law_constitution",
   "lang": "kk",
   "difficulty": "advanced",
   "kind": "single",
-  "text": "ҚР Конституциясы бойынша Мәжіліс депутаты болу үшін азамат кемінде неше жасқа толуы тиіс?",
+  "text": "Конституция бойынша Құрылтай депутаты болу үшін азамат кемінде неше жасқа толуы тиіс?",
   "options": [
    "25 жас",
    "30 жас",
@@ -970,18 +907,18 @@
   "correct": [
    0
   ],
-  "explanation": "Конституцияның 51-бабы: Мәжіліс депутаты – жиырма бес жасқа толған ҚР азаматы. Сенат депутатына қойылатын жас талабы жоғары (отыз жас).",
+  "explanation": "54-бап: Құрылтай депутаты – жиырма бес жасқа толған, Қазақстанда соңғы он жыл тұрақты тұратын ҚР азаматы. Сайлау құқығы 18 жастан басталады.",
   "points": 1,
-  "translation_group": "763ccc4b-ccfe-5564-9d20-ea0ccefc466d"
+  "translation_group": "d2419477-cc6e-522a-b027-bd6b13d7e4ee"
  },
  {
-  "id": "3ccf5590-1f4c-5007-a942-ea34ea9f2df8",
+  "id": "4d3ec533-0dc5-530b-8df8-ee569f7e3a7c",
   "subject_id": "law",
   "topic_id": "law_constitution",
   "lang": "ru",
   "difficulty": "advanced",
   "kind": "single",
-  "text": "Какого минимального возраста должен достичь гражданин, чтобы стать депутатом Мажилиса по Конституции РК?",
+  "text": "Какого минимального возраста должен достичь гражданин, чтобы стать депутатом Курултая?",
   "options": [
    "25 лет",
    "30 лет",
@@ -991,18 +928,18 @@
   "correct": [
    0
   ],
-  "explanation": "Статья 51 Конституции: депутатом Мажилиса может быть гражданин РК, достигший двадцати пяти лет. Для депутата Сената требование выше — тридцать лет.",
+  "explanation": "Статья 54: депутатом Курултая может быть гражданин РК, достигший двадцати пяти лет и постоянно проживающий в стране последние десять лет. Право избирать наступает с 18 лет.",
   "points": 1,
-  "translation_group": "763ccc4b-ccfe-5564-9d20-ea0ccefc466d"
+  "translation_group": "d2419477-cc6e-522a-b027-bd6b13d7e4ee"
  },
  {
-  "id": "924fa7aa-b0a0-51cc-af11-3580a866c0af",
+  "id": "315e95c0-ff3e-540e-a0b9-b8f65997e692",
   "subject_id": "law",
   "topic_id": "law_constitution",
   "lang": "en",
   "difficulty": "advanced",
   "kind": "single",
-  "text": "Under the Constitution of Kazakhstan, what is the minimum age to become a deputy of the Mazhilis?",
+  "text": "What is the minimum age to become a deputy of the Kurultai?",
   "options": [
    "25",
    "30",
@@ -1012,9 +949,9 @@
   "correct": [
    0
   ],
-  "explanation": "Article 51: a Mazhilis deputy must be a citizen who has reached 25. The age requirement for a Senate deputy is higher (30).",
+  "explanation": "Article 54: a deputy must be a citizen who has reached 25 and has lived permanently in Kazakhstan for the last ten years. The right to vote starts at 18.",
   "points": 1,
-  "translation_group": "763ccc4b-ccfe-5564-9d20-ea0ccefc466d"
+  "translation_group": "d2419477-cc6e-522a-b027-bd6b13d7e4ee"
  },
  {
   "id": "ec31e5d3-bae8-5290-952c-997c659213ba",
@@ -1272,129 +1209,570 @@
   "translation_group": "437f9b7b-d7b0-5646-a453-11cb762e1199"
  },
  {
-  "id": "77801650-c203-5ed4-8b54-1bc9fe66d6b6",
+  "id": "d7ece6eb-e62f-512d-a096-a12d7f98af3f",
   "subject_id": "law",
   "topic_id": "law_constitution",
   "lang": "kk",
   "difficulty": "advanced",
   "kind": "single",
-  "text": "Қазақстан Республикасы Конституциясы бойынша Президент қанша жылға сайланады (2022 жылғы өзгерістерден кейін)?",
+  "text": "Қазақстан Республикасының Президенті қандай мерзімге сайланады?",
   "options": [
    "5 жылға, екі реттен артық емес",
-   "4 жылға",
+   "4 жылға, шектеусіз",
    "7 жылға, екі реттен артық емес",
-   "Бір рет 7 жылға"
+   "7 жылға, тек бір рет"
   ],
   "correct": [
    3
   ],
-  "explanation": "2022 жылғы конституциялық реформадан кейін Президент бір рет қана 7 жыл мерзімге сайланады, қайта сайлануға болмайды.",
+  "explanation": "Конституцияның 43-бабы: Президент жеті жыл мерзімге сайланады, бір адам бір реттен артық сайлана алмайды.",
   "points": 1,
-  "translation_group": "f0026341-d876-599f-8cde-64972bd1224b"
+  "translation_group": "35cf442b-8441-5bf4-9b21-ab21ee7bb029"
  },
  {
-  "id": "c97e6164-a681-5365-a242-8e55e616e1fe",
+  "id": "ebf4a921-7cf6-5150-a186-9b0c4be0ab10",
   "subject_id": "law",
   "topic_id": "law_constitution",
   "lang": "ru",
   "difficulty": "advanced",
   "kind": "single",
-  "text": "На какой срок избирается Президент Республики Казахстан по Конституции (после изменений 2022 года)?",
+  "text": "На какой срок избирается Президент Республики Казахстан?",
   "options": [
    "На 5 лет, не более двух раз",
-   "На 4 года",
+   "На 4 года, без ограничений",
    "На 7 лет, не более двух раз",
-   "Один раз на 7 лет"
+   "На 7 лет, только один раз"
   ],
   "correct": [
    3
   ],
-  "explanation": "После конституционной реформы 2022 года Президент избирается на один семилетний срок без права переизбрания.",
+  "explanation": "Статья 43 Конституции: Президент избирается сроком на семь лет, одно и то же лицо не может быть избрано более одного раза.",
   "points": 1,
-  "translation_group": "f0026341-d876-599f-8cde-64972bd1224b"
+  "translation_group": "35cf442b-8441-5bf4-9b21-ab21ee7bb029"
  },
  {
-  "id": "e0e1d66f-ecb0-5c5d-81a0-f0d1a35f4a8e",
+  "id": "d80b999f-18ae-5f32-9bd8-3a6d40d8ead6",
   "subject_id": "law",
   "topic_id": "law_constitution",
   "lang": "en",
   "difficulty": "advanced",
   "kind": "single",
-  "text": "Under the Constitution of Kazakhstan (as amended in 2022), for how long is the President elected?",
+  "text": "For how long is the President of Kazakhstan elected?",
   "options": [
-   "For 5 years, at most twice",
-   "For 4 years",
-   "For 7 years, at most twice",
-   "Once, for 7 years"
+   "5 years, at most twice",
+   "4 years, without limits",
+   "7 years, at most twice",
+   "7 years, once only"
   ],
   "correct": [
    3
   ],
-  "explanation": "Since the 2022 constitutional reform the President is elected for a single seven-year term with no re-election.",
+  "explanation": "Article 43 of the Constitution: the President is elected for seven years, and the same person cannot be elected more than once.",
   "points": 1,
-  "translation_group": "f0026341-d876-599f-8cde-64972bd1224b"
+  "translation_group": "35cf442b-8441-5bf4-9b21-ab21ee7bb029"
  },
  {
-  "id": "3604ebf8-18a2-5f61-87c9-845eede93fa8",
+  "id": "4a705d59-b76f-5b51-837e-0acfb2823c52",
   "subject_id": "law",
-  "topic_id": "law_civil_family",
+  "topic_id": "law_constitution",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "2026 жылғы Конституция бойынша Қазақстан Республикасының Құрылтайы неше депутаттан тұрады?",
+  "options": [
+   "98",
+   "145",
+   "50",
+   "107"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Конституцияның 53-бабы: Құрылтай 145 депутаттан тұрады, олардың өкілеттік мерзімі – бес жыл.",
+  "points": 1,
+  "translation_group": "3390799c-86b8-53ee-83d3-e9a223e852f2"
+ },
+ {
+  "id": "ac1b3d10-2d5d-5450-872e-52384b76ec5c",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Из скольких депутатов состоит Курултай Республики Казахстан по Конституции 2026 года?",
+  "options": [
+   "98",
+   "145",
+   "50",
+   "107"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Статья 53 Конституции: Курултай состоит из 145 депутатов, срок их полномочий — пять лет.",
+  "points": 1,
+  "translation_group": "3390799c-86b8-53ee-83d3-e9a223e852f2"
+ },
+ {
+  "id": "e99b4e8e-fb52-57cd-bd15-445566663729",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "How many deputies does the Kurultai of Kazakhstan have under the 2026 Constitution?",
+  "options": [
+   "98",
+   "145",
+   "50",
+   "107"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Article 53: the Kurultai has 145 deputies, who serve five-year terms.",
+  "points": 1,
+  "translation_group": "3390799c-86b8-53ee-83d3-e9a223e852f2"
+ },
+ {
+  "id": "9233abec-e2ce-55a7-a50e-108ba1dde6ea",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
   "lang": "kk",
   "difficulty": "advanced",
   "kind": "single",
-  "text": "ҚР Неке (ерлі-зайыптылық) және отбасы туралы кодексі бойынша некеге тұрудың жалпы жасы қанша?",
+  "text": "2026 жылғы Конституция бойынша Конституциялық Соттың құрамы қандай?",
   "options": [
-   "17 жас",
-   "16 жас",
-   "21 жас",
-   "18 жас"
+   "Төраға және он судья",
+   "Төраға және алты судья",
+   "Төраға және он төрт судья",
+   "Тек жеті судья"
   ],
   "correct": [
-   3
+   0
   ],
-  "explanation": "Неке жасы – 18. Дәлелді себептер болғанда (мысалы, жүктілік) тіркеу органы оны екі жылдан аспайтын мерзімге төмендетуі мүмкін.",
+  "explanation": "72-бап: Конституциялық Сот Төраға мен он судьядан тұрады, өкілеттік мерзімі – сегіз жыл.",
   "points": 1,
-  "translation_group": "7ee50498-ff43-521c-bf9d-fe1c74b66ef1"
+  "translation_group": "e13e14bf-7846-5e40-b75a-564f9cb09a72"
  },
  {
-  "id": "09272cfb-fdae-565d-b15a-45a79eec2bf9",
+  "id": "d1be4bf7-5afb-51af-b2fd-14d399e5d584",
   "subject_id": "law",
-  "topic_id": "law_civil_family",
+  "topic_id": "law_constitution",
   "lang": "ru",
   "difficulty": "advanced",
   "kind": "single",
-  "text": "Каков общий брачный возраст по Кодексу РК «О браке (супружестве) и семье»?",
+  "text": "Каков состав Конституционного Суда по Конституции 2026 года?",
   "options": [
-   "17 лет",
-   "16 лет",
-   "21 год",
-   "18 лет"
+   "Председатель и десять судей",
+   "Председатель и шесть судей",
+   "Председатель и четырнадцать судей",
+   "Только семь судей"
   ],
   "correct": [
-   3
+   0
   ],
-  "explanation": "Брачный возраст — 18 лет. При уважительных причинах (например, беременность) регистрирующий орган может снизить его не более чем на два года.",
+  "explanation": "Статья 72: Конституционный Суд состоит из Председателя и десяти судей, срок их полномочий — восемь лет.",
   "points": 1,
-  "translation_group": "7ee50498-ff43-521c-bf9d-fe1c74b66ef1"
+  "translation_group": "e13e14bf-7846-5e40-b75a-564f9cb09a72"
  },
  {
-  "id": "012fbebc-8278-51b5-9929-fe0b14b49ebf",
+  "id": "35b95b1c-e24f-56c7-a84e-53b5bb1e2a46",
   "subject_id": "law",
-  "topic_id": "law_civil_family",
+  "topic_id": "law_constitution",
   "lang": "en",
   "difficulty": "advanced",
   "kind": "single",
-  "text": "Under Kazakhstan's Code on Marriage and Family, what is the general marriage age?",
+  "text": "What is the composition of the Constitutional Court under the 2026 Constitution?",
   "options": [
-   "17",
-   "16",
-   "21",
-   "18"
+   "A Chair and ten judges",
+   "A Chair and six judges",
+   "A Chair and fourteen judges",
+   "Seven judges only"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Article 72: the Court consists of a Chair and ten judges, who serve eight-year terms.",
+  "points": 1,
+  "translation_group": "e13e14bf-7846-5e40-b75a-564f9cb09a72"
+ },
+ {
+  "id": "9d101b9b-fc42-5ea9-97a7-4609d12b504a",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Қазақстан Республикасының Вице-Президенті қызметке қалай тағайындалады?",
+  "options": [
+   "Премьер-Министр тағайындайды",
+   "Құрылтайдың келісімімен Президент тағайындайды",
+   "Халық тікелей сайлайды",
+   "Конституциялық Сот сайлайды"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "49-бап: Вице-Президентті Президент Құрылтайдың келісімімен тағайындайды. Ол халықтық сайлауда сайланбайды.",
+  "points": 1,
+  "translation_group": "8ee10b5e-d003-551b-9c73-0a44587f2367"
+ },
+ {
+  "id": "45a075f3-3ef1-540f-88d4-730c28e95fe1",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Как назначается на должность Вице-Президент Республики Казахстан?",
+  "options": [
+   "Премьер-Министром",
+   "Президентом с согласия Курултая",
+   "Прямым голосованием граждан",
+   "Избирается Конституционным Судом"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Статья 49: Вице-Президента назначает Президент с согласия Курултая. На всенародных выборах его не избирают.",
+  "points": 1,
+  "translation_group": "8ee10b5e-d003-551b-9c73-0a44587f2367"
+ },
+ {
+  "id": "d6e4db18-aa5c-58c6-8e40-4b4bbad3104a",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "How is the Vice-President of Kazakhstan appointed?",
+  "options": [
+   "By the Prime Minister",
+   "By the President with the consent of the Kurultai",
+   "By direct popular vote",
+   "By election in the Constitutional Court"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Article 49: the President appoints the Vice-President with the consent of the Kurultai. The post is not filled by popular vote.",
+  "points": 1,
+  "translation_group": "8ee10b5e-d003-551b-9c73-0a44587f2367"
+ },
+ {
+  "id": "b0bab384-db0d-52d2-a5ed-d7140979c6cb",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Конституция бойынша Президенттікке кандидат кемінде неше жаста болуы және Қазақстанда соңғы неше жыл тұруы керек?",
+  "options": [
+   "45 жас, 15 жыл",
+   "35 жас, 10 жыл",
+   "40 жас, 10 жыл",
+   "40 жас, 15 жыл"
   ],
   "correct": [
    3
   ],
-  "explanation": "The marriage age is 18. For good reasons, such as pregnancy, the registry office may lower it by no more than two years.",
+  "explanation": "43-бап: кемінде қырық жас және Қазақстанда соңғы он бес жыл тұру. Сондай-ақ туғаннан азаматтық, мемлекеттік тілді еркін меңгеру, жоғары білім талап етіледі.",
   "points": 1,
-  "translation_group": "7ee50498-ff43-521c-bf9d-fe1c74b66ef1"
+  "translation_group": "24719f38-f82a-5f95-a47c-b0eee2257b2c"
+ },
+ {
+  "id": "465c41b7-3cda-5f53-b059-02b7328c8521",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Каковы по Конституции минимальный возраст кандидата в Президенты и срок его проживания в Казахстане?",
+  "options": [
+   "45 лет, 15 лет",
+   "35 лет, 10 лет",
+   "40 лет, 10 лет",
+   "40 лет, 15 лет"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Статья 43: не моложе сорока лет и проживание в Казахстане последние пятнадцать лет. Также нужны гражданство по рождению, свободное владение государственным языком и высшее образование.",
+  "points": 1,
+  "translation_group": "24719f38-f82a-5f95-a47c-b0eee2257b2c"
+ },
+ {
+  "id": "4c3e983e-24d7-5353-82f7-571a3f4d5f81",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Under the Constitution, how old must a presidential candidate be, and how long must they have lived in Kazakhstan?",
+  "options": [
+   "Aged 45, resident 15 years",
+   "Aged 35, resident 10 years",
+   "Aged 40, resident 10 years",
+   "Aged 40, resident 15 years"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Article 43: at least forty years old and resident for the last fifteen years. Citizenship by birth, fluent Kazakh and higher education are also required.",
+  "points": 1,
+  "translation_group": "24719f38-f82a-5f95-a47c-b0eee2257b2c"
+ },
+ {
+  "id": "c8f2f543-f9c4-596f-a2f0-75daeb096724",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Қазақстан Халық Кеңесінің конституциялық мәртебесі қандай?",
+  "options": [
+   "Заң шығарушы органның жоғарғы палатасы",
+   "Орталық атқарушы орган",
+   "Жоғары консультативтік орган",
+   "Жоғары сот органы"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "70-бап: Қазақстан Халық Кеңесі – Қазақстан халқының мүддесін білдіретін жоғары консультативтік орган.",
+  "points": 1,
+  "translation_group": "cae07eb4-1357-53d5-94b5-adb026a1a04e"
+ },
+ {
+  "id": "e777ac0e-b4f2-519c-bde2-444a43b3332a",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Каков конституционный статус Халық Кеңесі (Народного совета) Казахстана?",
+  "options": [
+   "Верхняя палата законодательного органа",
+   "Центральный исполнительный орган",
+   "Высший консультативный орган",
+   "Высший судебный орган"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Статья 70: Қазақстан Халық Кеңесі — высший консультативный орган, представляющий интересы народа Казахстана.",
+  "points": 1,
+  "translation_group": "cae07eb4-1357-53d5-94b5-adb026a1a04e"
+ },
+ {
+  "id": "7f8aa99b-99f9-5a00-b2f8-6646eabb57bf",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "What is the constitutional status of Kazakhstan's Halyk Kenesi (People's Council)?",
+  "options": [
+   "The upper house of the legislature",
+   "A central executive body",
+   "The highest consultative body",
+   "The highest court"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Article 70: it is the highest consultative body, representing the interests of the people of Kazakhstan.",
+  "points": 1,
+  "translation_group": "cae07eb4-1357-53d5-94b5-adb026a1a04e"
+ },
+ {
+  "id": "9c1999b3-4e00-53b7-8ec2-44ba5bd0b6f3",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Конституция бойынша Қазақстанның мемлекеттік құрылымы мен басқару нысаны қандай?",
+  "options": [
+   "Конфедерация, парламенттік монархия",
+   "Унитарлы мемлекет, президенттік республика",
+   "Федерация, президенттік республика",
+   "Унитарлы мемлекет, парламенттік республика"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "2-бап: Қазақстан Республикасы – унитарлы мемлекет, басқару нысаны – президенттік республика.",
+  "points": 1,
+  "translation_group": "518615a3-3eb7-539c-b312-d88b52d4d706"
+ },
+ {
+  "id": "81bdd8e4-9e6f-51b1-b101-e4496551e1a3",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Каковы по Конституции государственное устройство и форма правления Казахстана?",
+  "options": [
+   "Конфедерация, парламентская монархия",
+   "Унитарное государство, президентская республика",
+   "Федерация, президентская республика",
+   "Унитарное государство, парламентская республика"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Статья 2: Республика Казахстан — унитарное государство, форма правления — президентская республика.",
+  "points": 1,
+  "translation_group": "518615a3-3eb7-539c-b312-d88b52d4d706"
+ },
+ {
+  "id": "7273df5d-de93-5e4b-a2eb-8412a0fbb6d3",
+  "subject_id": "law",
+  "topic_id": "law_constitution",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "What are Kazakhstan's state structure and form of government under the Constitution?",
+  "options": [
+   "A confederation and parliamentary monarchy",
+   "A unitary state and presidential republic",
+   "A federation and presidential republic",
+   "A unitary state and parliamentary republic"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Article 2: Kazakhstan is a unitary state with a presidential form of government.",
+  "points": 1,
+  "translation_group": "518615a3-3eb7-539c-b312-d88b52d4d706"
+ },
+ {
+  "id": "18963547-a9a9-5860-9fdb-1431ff7e4eb2",
+  "subject_id": "law",
+  "topic_id": "law_labor_criminal",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Кінәсіздік презумпциясы нені білдіреді?",
+  "options": [
+   "Айыпталушы өз кінәсіздігін өзі дәлелдеуі тиіс",
+   "Заңды білмеу жауапкершіліктен босатады",
+   "Алғаш рет қылмыс жасаған адам жазаланбайды",
+   "Сот үкімі күшіне енгенше адам кінәсіз саналады"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Адамның кінәсі заңды күшіне енген сот үкімімен анықталғанша, ол кінәсіз деп саналады. Ол өз кінәсіздігін дәлелдеуге міндетті емес.",
+  "points": 1,
+  "translation_group": "cb23f369-99e7-5f94-944c-909cc5a0940f"
+ },
+ {
+  "id": "7b872e9c-ef7c-50b0-a096-a26264f2eb8f",
+  "subject_id": "law",
+  "topic_id": "law_labor_criminal",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Что означает презумпция невиновности?",
+  "options": [
+   "Обвиняемый сам должен доказать свою невиновность",
+   "Незнание закона освобождает от ответственности",
+   "Впервые совершивший преступление не наказывается",
+   "Лицо считается невиновным до вступления в силу приговора суда"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Лицо считается невиновным, пока его вина не установлена вступившим в силу приговором суда. Доказывать свою невиновность оно не обязано.",
+  "points": 1,
+  "translation_group": "cb23f369-99e7-5f94-944c-909cc5a0940f"
+ },
+ {
+  "id": "fdfedd73-d0e0-50dc-851e-7648c0c346b1",
+  "subject_id": "law",
+  "topic_id": "law_labor_criminal",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "What does the presumption of innocence mean?",
+  "options": [
+   "The accused must prove their own innocence",
+   "Not knowing the law removes liability",
+   "A first-time offender is not punished",
+   "A person is innocent until a court verdict takes effect"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "A person is considered innocent until a court verdict that has taken effect establishes guilt. They do not have to prove their innocence.",
+  "points": 1,
+  "translation_group": "cb23f369-99e7-5f94-944c-909cc5a0940f"
+ },
+ {
+  "id": "178dc9e8-0c7b-5e25-885a-d932669ded0f",
+  "subject_id": "law",
+  "topic_id": "law_civil_family",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Төмендегілердің қайсысы коммерциялық заңды тұлға?",
+  "options": [
+   "Жауапкершілігі шектеулі серіктестік",
+   "Қоғамдық қор",
+   "Діни бірлестік",
+   "Тұтыну кооперативі"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "ЖШС-тің негізгі мақсаты – пайда табу, сондықтан ол коммерциялық ұйым. Қоғамдық қор, діни бірлестік және тұтыну кооперативі – коммерциялық емес ұйымдар.",
+  "points": 1,
+  "translation_group": "ca6100c4-833a-58f8-ab9d-c59425928278"
+ },
+ {
+  "id": "a531f0e0-d7e3-54dc-986e-4a9623d3c59c",
+  "subject_id": "law",
+  "topic_id": "law_civil_family",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Какая из организаций является коммерческим юридическим лицом?",
+  "options": [
+   "Товарищество с ограниченной ответственностью",
+   "Общественный фонд",
+   "Религиозное объединение",
+   "Потребительский кооператив"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Основная цель ТОО — извлечение прибыли, поэтому это коммерческая организация. Общественный фонд, религиозное объединение и потребительский кооператив — некоммерческие.",
+  "points": 1,
+  "translation_group": "ca6100c4-833a-58f8-ab9d-c59425928278"
+ },
+ {
+  "id": "ba0485e1-8e37-5131-993a-4cff2695ed08",
+  "subject_id": "law",
+  "topic_id": "law_civil_family",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Which of these is a commercial legal entity?",
+  "options": [
+   "Limited liability partnership",
+   "Public foundation",
+   "Religious association",
+   "Consumer cooperative"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "A limited liability partnership exists to make a profit, so it is commercial. A public foundation, a religious association and a consumer cooperative are non-commercial.",
+  "points": 1,
+  "translation_group": "ca6100c4-833a-58f8-ab9d-c59425928278"
  }
 ]

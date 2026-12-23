@@ -1077,69 +1077,6 @@
   "translation_group": "af67b723-9d6f-559f-a4aa-702ede38af5b"
  },
  {
-  "id": "802f979b-5892-5806-ae7f-809eaa3716a4",
-  "subject_id": "biology",
-  "topic_id": "bio_cell",
-  "lang": "kk",
-  "difficulty": "advanced",
-  "kind": "single",
-  "text": "Қос тізбекті ДНҚ молекуласында аденин нуклеотидтері 20% құрайды. Цитозин нуклеотидтерінің үлесі қандай?",
-  "options": [
-   "60%",
-   "20%",
-   "30%",
-   "40%"
-  ],
-  "correct": [
-   2
-  ],
-  "explanation": "Чаргафф ережесі: A = T = 20%, онда G + C = 60%, ал G = C = 30%.",
-  "points": 1,
-  "translation_group": "8b04ed91-af81-5bdb-9503-2d46c28b2c23"
- },
- {
-  "id": "183cf8ec-4b63-5938-bdea-54f2da5038b9",
-  "subject_id": "biology",
-  "topic_id": "bio_cell",
-  "lang": "ru",
-  "difficulty": "advanced",
-  "kind": "single",
-  "text": "В двуцепочечной молекуле ДНК на долю адениловых нуклеотидов приходится 20%. Какова доля цитидиловых нуклеотидов?",
-  "options": [
-   "60%",
-   "20%",
-   "30%",
-   "40%"
-  ],
-  "correct": [
-   2
-  ],
-  "explanation": "Правило Чаргаффа: A = T = 20%, тогда G + C = 60%, а G = C = 30%.",
-  "points": 1,
-  "translation_group": "8b04ed91-af81-5bdb-9503-2d46c28b2c23"
- },
- {
-  "id": "453a8396-5da4-50b4-90d3-18be3f81edbb",
-  "subject_id": "biology",
-  "topic_id": "bio_cell",
-  "lang": "en",
-  "difficulty": "advanced",
-  "kind": "single",
-  "text": "In a double-stranded DNA molecule, adenine makes up 20% of the nucleotides. What percentage is cytosine?",
-  "options": [
-   "60%",
-   "20%",
-   "30%",
-   "40%"
-  ],
-  "correct": [
-   2
-  ],
-  "explanation": "Chargaff's rule: A = T = 20%, so G + C = 60% and G = C = 30%.",
-  "points": 1,
-  "translation_group": "8b04ed91-af81-5bdb-9503-2d46c28b2c23"
- },
- {
   "id": "2bc4c33c-fba0-5fd9-b698-5799f392f930",
   "subject_id": "biology",
   "topic_id": "bio_cell",
@@ -1459,5 +1396,509 @@
   "explanation": "Red blood cells carry oxygen bound to haemoglobin, and platelets help blood clot. Mature human red blood cells have no nucleus, and white blood cells defend the body.",
   "points": 2,
   "translation_group": "a2f99a44-fd43-5cf1-a41e-873baa8cc19e"
+ },
+ {
+  "id": "0a9c0bf7-2e42-5c4c-bb9c-5855c69cba5f",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "ДНҚ матрицалық тізбегінің бөлігі – А–Т–Г–Ц–Ц–А. Осы бөлікте синтезделетін аРНҚ нуклеотидтерінің ретін табыңыз.",
+  "options": [
+   "Т–А–Ц–Г–Г–Т",
+   "У–А–Ц–Г–Г–У",
+   "А–У–Г–Ц–Ц–А",
+   "У–А–Г–Ц–Ц–У"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Комплементарлық: А–У, Т–А, Г–Ц, Ц–Г. Сондықтан аРНҚ: У–А–Ц–Г–Г–У. РНҚ-да тиминнің орнында урацил болады.",
+  "points": 1,
+  "translation_group": "242206a4-685e-5799-9cc5-8317501df01d"
+ },
+ {
+  "id": "2e4e5f8c-00dd-56e0-8282-d0f4099f1ca3",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Участок матричной цепи ДНК: А–Т–Г–Ц–Ц–А. Какова последовательность иРНК, синтезируемой на нём?",
+  "options": [
+   "Т–А–Ц–Г–Г–Т",
+   "У–А–Ц–Г–Г–У",
+   "А–У–Г–Ц–Ц–А",
+   "У–А–Г–Ц–Ц–У"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "По комплементарности: А–У, Т–А, Г–Ц, Ц–Г. иРНК: У–А–Ц–Г–Г–У. В РНК вместо тимина урацил.",
+  "points": 1,
+  "translation_group": "242206a4-685e-5799-9cc5-8317501df01d"
+ },
+ {
+  "id": "585e048d-8b92-5585-9b0c-c73afde913ff",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Part of a DNA template strand reads A–T–G–C–C–A. What is the sequence of the mRNA made on it?",
+  "options": [
+   "T–A–C–G–G–T",
+   "U–A–C–G–G–U",
+   "A–U–G–C–C–A",
+   "U–A–G–C–C–U"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Pairing: A–U, T–A, G–C, C–G, which gives U–A–C–G–G–U. RNA contains uracil instead of thymine.",
+  "points": 1,
+  "translation_group": "242206a4-685e-5799-9cc5-8317501df01d"
+ },
+ {
+  "id": "3330c1ee-cf74-5a5e-ac0b-bfd532417c84",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Анасының қан тобы I (0), әкесінікі IV (AB). Балаларының қан тобы қандай болуы мүмкін?",
+  "options": [
+   "II немесе III",
+   "I немесе IV",
+   "Тек I",
+   "Тек IV"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Анасы ii, әкесі IᴬIᴮ. Балалары Iᴬi (II топ) немесе Iᴮi (III топ) болады; I және IV топ мүмкін емес.",
+  "points": 1,
+  "translation_group": "afc5143d-cc35-576c-85f9-7a13eb8d2782"
+ },
+ {
+  "id": "69dd54e9-d453-50f5-84f9-96e36de384b3",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "У матери I (0) группа крови, у отца IV (AB). Какие группы крови возможны у их детей?",
+  "options": [
+   "II или III",
+   "I или IV",
+   "Только I",
+   "Только IV"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Мать ii, отец IᴬIᴮ. Дети Iᴬi (II группа) или Iᴮi (III группа); I и IV группы невозможны.",
+  "points": 1,
+  "translation_group": "afc5143d-cc35-576c-85f9-7a13eb8d2782"
+ },
+ {
+  "id": "572bcf33-1949-5e9b-8f9a-91a10173b121",
+  "subject_id": "biology",
+  "topic_id": "bio_cell",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "A mother has blood group O and the father AB. Which blood groups can their children have?",
+  "options": [
+   "A or B",
+   "O or AB",
+   "Only O",
+   "Only AB"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "The mother is ii and the father IᴬIᴮ, so the children are Iᴬi (group A) or Iᴮi (group B); O and AB are impossible.",
+  "points": 1,
+  "translation_group": "afc5143d-cc35-576c-85f9-7a13eb8d2782"
+ },
+ {
+  "id": "491545e6-302d-562d-9277-0ea4f81f6a81",
+  "subject_id": "biology",
+  "topic_id": "bio_human",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Оттекке қаныққан қан өкпеден сол жақ жүрекшеге қай тамырлар арқылы келеді?",
+  "options": [
+   "Өкпе веналары",
+   "Қуыс веналар",
+   "Өкпе артериялары",
+   "Қолқа"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Кіші қан айналым шеңбері сол жақ жүрекшеге құятын өкпе веналарымен аяқталады. Бұл веналарда артериялық қан ағады.",
+  "points": 1,
+  "translation_group": "2626f85a-6dd8-5f9e-a145-a2ee78a3dd79"
+ },
+ {
+  "id": "adb1383d-0a17-54c6-a895-b21fbc695c17",
+  "subject_id": "biology",
+  "topic_id": "bio_human",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "По каким сосудам насыщенная кислородом кровь поступает из лёгких в левое предсердие?",
+  "options": [
+   "Лёгочные вены",
+   "Полые вены",
+   "Лёгочные артерии",
+   "Аорта"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Малый круг кровообращения заканчивается лёгочными венами, впадающими в левое предсердие. По этим венам течёт артериальная кровь.",
+  "points": 1,
+  "translation_group": "2626f85a-6dd8-5f9e-a145-a2ee78a3dd79"
+ },
+ {
+  "id": "b70dd7d4-3846-5811-83de-470c40c7f338",
+  "subject_id": "biology",
+  "topic_id": "bio_human",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Which vessels bring oxygen-rich blood from the lungs to the left atrium?",
+  "options": [
+   "Pulmonary veins",
+   "Venae cavae",
+   "Pulmonary arteries",
+   "Aorta"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "The pulmonary circulation ends in the pulmonary veins, which open into the left atrium. These veins carry oxygenated blood.",
+  "points": 1,
+  "translation_group": "2626f85a-6dd8-5f9e-a145-a2ee78a3dd79"
+ },
+ {
+  "id": "b0d5672e-a085-55db-9066-05c42e42e1aa",
+  "subject_id": "biology",
+  "topic_id": "bio_human",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Қызылиек қанап, тіс босайтын құрқұлақ (цинга) ауруы қай дәрумен жетіспегенде пайда болады?",
+  "options": [
+   "С дәрумені",
+   "B₁ дәрумені",
+   "D дәрумені",
+   "K дәрумені"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "С дәрумені коллаген түзілуіне қажет, ол жетіспесе құрқұлақ дамиды. D жетіспесе – мешел, B₁ жетіспесе – бери-бери.",
+  "points": 1,
+  "translation_group": "55e78484-92a7-57fa-8328-170083202640"
+ },
+ {
+  "id": "77c9efc2-3fa8-54ce-9a3a-439d459eb8d0",
+  "subject_id": "biology",
+  "topic_id": "bio_human",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Недостаток какого витамина вызывает цингу, при которой кровоточат дёсны и расшатываются зубы?",
+  "options": [
+   "Витамин C",
+   "Витамин B₁",
+   "Витамин D",
+   "Витамин K"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Витамин C нужен для образования коллагена, при его нехватке развивается цинга. Нехватка D ведёт к рахиту, B₁ — к бери-бери.",
+  "points": 1,
+  "translation_group": "55e78484-92a7-57fa-8328-170083202640"
+ },
+ {
+  "id": "b7eaf2b5-75f6-50a7-8b0a-510308142d23",
+  "subject_id": "biology",
+  "topic_id": "bio_human",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Lack of which vitamin causes scurvy, with bleeding gums and loose teeth?",
+  "options": [
+   "Vitamin C",
+   "Vitamin B₁",
+   "Vitamin D",
+   "Vitamin K"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Vitamin C is needed to make collagen; without it scurvy develops. Lack of D causes rickets, and lack of B₁ causes beriberi.",
+  "points": 1,
+  "translation_group": "55e78484-92a7-57fa-8328-170083202640"
+ },
+ {
+  "id": "b6c17b54-8703-5cd8-aa4d-bc302090ba8c",
+  "subject_id": "biology",
+  "topic_id": "bio_human",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Нефронның қай бөлігінде қан сүзіліп, алғашқы несеп түзіледі?",
+  "options": [
+   "Жинағыш түтікте",
+   "Генле ілмегінде",
+   "Несепағарда",
+   "Шумақ пен капсулада"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Қан қылтамыр шумағынан Боумен–Шумлянский капсуласына сүзіледі, осылай алғашқы несеп пайда болады. Түтікшелерде кері сіңіру жүреді.",
+  "points": 1,
+  "translation_group": "098f6f50-9052-57af-b712-6333b25b4133"
+ },
+ {
+  "id": "bba0dd98-5dff-5bb0-a861-ae42e4f60fcc",
+  "subject_id": "biology",
+  "topic_id": "bio_human",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "В какой части нефрона фильтруется кровь и образуется первичная моча?",
+  "options": [
+   "В собирательной трубке",
+   "В петле Генле",
+   "В мочеточнике",
+   "В клубочке и капсуле"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Кровь фильтруется из капиллярного клубочка в капсулу Боумена — Шумлянского, так образуется первичная моча. В канальцах идёт обратное всасывание.",
+  "points": 1,
+  "translation_group": "098f6f50-9052-57af-b712-6333b25b4133"
+ },
+ {
+  "id": "94534f40-6d09-5193-a5b4-1ef06c4abd9e",
+  "subject_id": "biology",
+  "topic_id": "bio_human",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "In which part of the nephron is blood filtered to form primary urine?",
+  "options": [
+   "In the collecting duct",
+   "In the loop of Henle",
+   "In the ureter",
+   "In the glomerulus and capsule"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Blood is filtered from the glomerulus into Bowman's capsule, forming primary urine. Reabsorption takes place in the tubules.",
+  "points": 1,
+  "translation_group": "098f6f50-9052-57af-b712-6333b25b4133"
+ },
+ {
+  "id": "63a7c476-b0d1-554a-91f8-d59ff7d444af",
+  "subject_id": "biology",
+  "topic_id": "bio_ecology",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Продуценттерде 20 000 кДж энергия жинақталған. 10% ережесі бойынша екінші реттік консументтерге қанша энергия жетеді?",
+  "options": [
+   "20 кДж",
+   "4000 кДж",
+   "200 кДж",
+   "2000 кДж"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Бірінші реттік консументтерге 2000 кДж, екінші реттік консументтерге оның 10%-ы – 200 кДж өтеді.",
+  "points": 1,
+  "translation_group": "c8404a91-aceb-54ab-8098-345e50698e05"
+ },
+ {
+  "id": "faeab84d-9b94-5f96-83e9-7fe7ddd6b677",
+  "subject_id": "biology",
+  "topic_id": "bio_ecology",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Продуценты накопили 20 000 кДж энергии. Сколько энергии по правилу 10% получат консументы второго порядка?",
+  "options": [
+   "20 кДж",
+   "4000 кДж",
+   "200 кДж",
+   "2000 кДж"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Консументам первого порядка достаётся 2000 кДж, второго порядка — 10% от них, то есть 200 кДж.",
+  "points": 1,
+  "translation_group": "c8404a91-aceb-54ab-8098-345e50698e05"
+ },
+ {
+  "id": "f4a52110-c707-5568-8be6-7dfb321676bf",
+  "subject_id": "biology",
+  "topic_id": "bio_ecology",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Producers store 20,000 kJ of energy. By the 10% rule, how much reaches the secondary consumers?",
+  "options": [
+   "20 kJ",
+   "4000 kJ",
+   "200 kJ",
+   "2000 kJ"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Primary consumers receive 2000 kJ, and secondary consumers 10% of that: 200 kJ.",
+  "points": 1,
+  "translation_group": "c8404a91-aceb-54ab-8098-345e50698e05"
+ },
+ {
+  "id": "68fda8d8-9227-543e-bd48-653bf9c06772",
+  "subject_id": "biology",
+  "topic_id": "bio_ecology",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Гомологиялық мүшелерге мысал болатын жұпты таңдаңыз.",
+  "options": [
+   "Балық желбезегі мен шаян желбезегі",
+   "Адам қолы мен кит жүзбеқанаты",
+   "Құс қанаты мен көбелек қанаты",
+   "Кактус тікені мен раушан тікенегі"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Адам қолы мен кит жүзбеқанатының шығу тегі мен сүйек құрылысының жоспары ортақ. Құс пен көбелек қанаттары – аналогиялық мүшелер.",
+  "points": 1,
+  "translation_group": "56ff3528-5b56-57f9-94c8-994a030cde1f"
+ },
+ {
+  "id": "4c37bf1f-ae3e-5a8a-a5d7-118518628673",
+  "subject_id": "biology",
+  "topic_id": "bio_ecology",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Выберите пару, которая служит примером гомологичных органов.",
+  "options": [
+   "Жабры рыбы и жабры рака",
+   "Рука человека и ласт кита",
+   "Крыло птицы и крыло бабочки",
+   "Колючка кактуса и шип розы"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Рука человека и ласт кита имеют общее происхождение и план строения скелета. Крыло птицы и крыло бабочки — аналогичные органы.",
+  "points": 1,
+  "translation_group": "56ff3528-5b56-57f9-94c8-994a030cde1f"
+ },
+ {
+  "id": "4cb25e49-0ebe-511a-90c8-82bf09e1f3dd",
+  "subject_id": "biology",
+  "topic_id": "bio_ecology",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Which pair is an example of homologous organs?",
+  "options": [
+   "A fish's gills and a crayfish's gills",
+   "A human arm and a whale flipper",
+   "A bird's wing and a butterfly's wing",
+   "A cactus spine and a rose prickle"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "A human arm and a whale flipper share their origin and bone plan. A bird's wing and a butterfly's wing are analogous.",
+  "points": 1,
+  "translation_group": "56ff3528-5b56-57f9-94c8-994a030cde1f"
+ },
+ {
+  "id": "6683b8ee-2b8e-5d4b-a7c3-451d7f4a896b",
+  "subject_id": "biology",
+  "topic_id": "bio_human",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Рефлекс доғасы бөліктерінің дұрыс ретін көрсетіңіз.",
+  "options": [
+   "Рецептор → сезгіш нейрон → ОЖЖ → қозғалтқыш нейрон → жұмысшы мүше",
+   "Рецептор → қозғалтқыш нейрон → ОЖЖ → сезгіш нейрон → жұмысшы мүше",
+   "Жұмысшы мүше → сезгіш нейрон → ОЖЖ → қозғалтқыш нейрон → рецептор",
+   "ОЖЖ → рецептор → сезгіш нейрон → жұмысшы мүше → қозғалтқыш нейрон"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Қозуды рецептор қабылдап, сезгіш нейрон орталық жүйке жүйесіне жеткізеді, қозғалтқыш нейрон жұмысшы мүшеге береді.",
+  "points": 1,
+  "translation_group": "85614ec0-c810-5caf-b49d-c15b9a5fb5eb"
+ },
+ {
+  "id": "5226903b-4435-57b1-ba15-5885e676d461",
+  "subject_id": "biology",
+  "topic_id": "bio_human",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Укажите правильный порядок звеньев рефлекторной дуги.",
+  "options": [
+   "Рецептор → чувствительный нейрон → ЦНС → двигательный нейрон → рабочий орган",
+   "Рецептор → двигательный нейрон → ЦНС → чувствительный нейрон → рабочий орган",
+   "Рабочий орган → чувствительный нейрон → ЦНС → двигательный нейрон → рецептор",
+   "ЦНС → рецептор → чувствительный нейрон → рабочий орган → двигательный нейрон"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Рецептор воспринимает раздражение, чувствительный нейрон передаёт его в ЦНС, двигательный нейрон — к рабочему органу.",
+  "points": 1,
+  "translation_group": "85614ec0-c810-5caf-b49d-c15b9a5fb5eb"
+ },
+ {
+  "id": "cdbeb110-d0c0-55af-ac04-23251e19310c",
+  "subject_id": "biology",
+  "topic_id": "bio_human",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Choose the correct order of the parts of a reflex arc.",
+  "options": [
+   "Receptor → sensory neuron → CNS → motor neuron → effector",
+   "Receptor → motor neuron → CNS → sensory neuron → effector",
+   "Effector → sensory neuron → CNS → motor neuron → receptor",
+   "CNS → receptor → sensory neuron → effector → motor neuron"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "A receptor detects the stimulus, a sensory neuron carries the signal to the CNS, and a motor neuron passes it to the effector.",
+  "points": 1,
+  "translation_group": "85614ec0-c810-5caf-b49d-c15b9a5fb5eb"
  }
 ]

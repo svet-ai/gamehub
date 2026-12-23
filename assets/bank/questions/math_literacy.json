@@ -1008,69 +1008,6 @@
   "translation_group": "fab86450-84bf-5e3a-ac9d-8c1f782cd630"
  },
  {
-  "id": "3da074a6-fabd-5903-8173-5e26cc14f04f",
-  "subject_id": "math_literacy",
-  "topic_id": "ml_percent",
-  "lang": "kk",
-  "difficulty": "advanced",
-  "kind": "single",
-  "text": "Банкке 50 000 теңге жылдық 20% күрделі пайызбен 2 жылға салынды. 2 жылдан кейін шотта қанша болады?",
-  "options": [
-   "72 000 теңге",
-   "74 000 теңге",
-   "60 000 теңге",
-   "70 000 теңге"
-  ],
-  "correct": [
-   0
-  ],
-  "explanation": "Күрделі пайыз: 50 000 · 1,2² = 50 000 · 1,44 = 72 000 теңге. 70 000 – жай пайызбен есептегендегі қате жауап.",
-  "points": 1,
-  "translation_group": "8044029f-04c1-5006-8949-df89b018d330"
- },
- {
-  "id": "2e36c382-d7a3-5b40-9a2b-d80940bf5483",
-  "subject_id": "math_literacy",
-  "topic_id": "ml_percent",
-  "lang": "ru",
-  "difficulty": "advanced",
-  "kind": "single",
-  "text": "В банк положили 50 000 тенге под 20% годовых (сложные проценты) на 2 года. Сколько будет на счёте через 2 года?",
-  "options": [
-   "72 000 тенге",
-   "74 000 тенге",
-   "60 000 тенге",
-   "70 000 тенге"
-  ],
-  "correct": [
-   0
-  ],
-  "explanation": "Сложные проценты: 50 000 · 1,2² = 50 000 · 1,44 = 72 000 тенге. 70 000 — ошибка расчёта по простым процентам.",
-  "points": 1,
-  "translation_group": "8044029f-04c1-5006-8949-df89b018d330"
- },
- {
-  "id": "251163b5-c3a9-5280-b8dd-30024b63ad9d",
-  "subject_id": "math_literacy",
-  "topic_id": "ml_percent",
-  "lang": "en",
-  "difficulty": "advanced",
-  "kind": "single",
-  "text": "50,000 tenge is deposited for 2 years at 20% per year compound interest. How much is in the account after 2 years?",
-  "options": [
-   "72,000 tenge",
-   "74,000 tenge",
-   "60,000 tenge",
-   "70,000 tenge"
-  ],
-  "correct": [
-   0
-  ],
-  "explanation": "Compound interest: 50,000 · 1.2² = 50,000 · 1.44 = 72,000 tenge. 70,000 is the simple-interest mistake.",
-  "points": 1,
-  "translation_group": "8044029f-04c1-5006-8949-df89b018d330"
- },
- {
   "id": "7dedaca3-a0be-5e2e-b06d-1234cd3e07b8",
   "subject_id": "math_literacy",
   "topic_id": "ml_practical",
@@ -1134,69 +1071,6 @@
   "translation_group": "65d87412-23f2-52e2-81fd-bb9fecb0c159"
  },
  {
-  "id": "969d6e2e-1b20-5311-9f6e-2539c45dce08",
-  "subject_id": "math_literacy",
-  "topic_id": "ml_percent",
-  "lang": "kk",
-  "difficulty": "advanced",
-  "kind": "single",
-  "text": "Тауардың бағасы алдымен 20%-ға өсіп, кейін 20%-ға төмендеді. Соңғы баға бастапқымен салыстырғанда қалай өзгерді?",
-  "options": [
-   "2%-ға төмендеді",
-   "Өзгерген жоқ",
-   "4%-ға өсті",
-   "4%-ға төмендеді"
-  ],
-  "correct": [
-   3
-  ],
-  "explanation": "Бағаны 100 деп алайық. 20%-ға өскенде 120 болады. 120-ның 20%-ы 24, сондықтан 120 − 24 = 96. Бұл бастапқыдан 4%-ға аз.",
-  "points": 1,
-  "translation_group": "aa3ede38-0458-54f9-a404-4237586423ec"
- },
- {
-  "id": "8c64521e-456c-5c28-9753-557c6f9aa718",
-  "subject_id": "math_literacy",
-  "topic_id": "ml_percent",
-  "lang": "ru",
-  "difficulty": "advanced",
-  "kind": "single",
-  "text": "Цену товара сначала повысили на 20%, потом снизили на 20%. Как изменилась цена по сравнению с исходной?",
-  "options": [
-   "Снизилась на 2%",
-   "Не изменилась",
-   "Выросла на 4%",
-   "Снизилась на 4%"
-  ],
-  "correct": [
-   3
-  ],
-  "explanation": "Пусть цена 100. После повышения на 20% она равна 120. 20% от 120 — это 24, значит 120 − 24 = 96. Это на 4% меньше исходной.",
-  "points": 1,
-  "translation_group": "aa3ede38-0458-54f9-a404-4237586423ec"
- },
- {
-  "id": "4cb21ffc-a49a-50f0-be7c-202ff66c4459",
-  "subject_id": "math_literacy",
-  "topic_id": "ml_percent",
-  "lang": "en",
-  "difficulty": "advanced",
-  "kind": "single",
-  "text": "A price rises by 20% and then falls by 20%. How has it changed compared with the original price?",
-  "options": [
-   "Fell by 2%",
-   "Did not change",
-   "Rose by 4%",
-   "Fell by 4%"
-  ],
-  "correct": [
-   3
-  ],
-  "explanation": "Take the price as 100. After a 20% rise it is 120. 20% of 120 is 24, so 120 − 24 = 96. That is 4% below the original.",
-  "points": 1,
-  "translation_group": "aa3ede38-0458-54f9-a404-4237586423ec"
- },
- {
   "id": "ab56f8c8-be50-5236-84ca-bf0cd7c9c0de",
   "subject_id": "math_literacy",
   "topic_id": "ml_data",
@@ -1258,5 +1132,509 @@
   "explanation": "The middle value of the ordered list is 4, the median. The mean is (3 + 4 + 4 + 5 + 9) / 5 = 25 / 5 = 5. The large value 9 pulls the mean above the median.",
   "points": 1,
   "translation_group": "e773be2a-6851-57fd-8e22-8870ca0fc0bd"
+ },
+ {
+  "id": "9b35b3ed-bf14-5b12-b89f-36b20382e238",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "4 жұмысшы дуалды 6 күнде бояйды. Өнімділігі дәл сондай 3 жұмысшы оны неше күнде бояйды?",
+  "options": [
+   "9 күн",
+   "8 күн",
+   "7 күн",
+   "4,5 күн"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Жұмыс көлемі 4·6 = 24 адам-күн. 24 : 3 = 8 күн. Жұмысшы азайса, уақыт артады (кері пропорционалдық).",
+  "points": 1,
+  "translation_group": "8558d212-07a8-571b-8a10-df29df809b65"
+ },
+ {
+  "id": "057b8f69-ad52-5ad8-a0f5-4e55afc3601d",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "4 рабочих красят забор за 6 дней. За сколько дней его покрасят 3 рабочих с такой же производительностью?",
+  "options": [
+   "9 дн.",
+   "8 дн.",
+   "7 дн.",
+   "4,5 дн."
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Объём работы 4·6 = 24 человеко-дня. 24 : 3 = 8 дней. Чем меньше рабочих, тем больше времени (обратная пропорциональность).",
+  "points": 1,
+  "translation_group": "8558d212-07a8-571b-8a10-df29df809b65"
+ },
+ {
+  "id": "131cae0f-7036-5937-95ae-b550ecde65e3",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Four workers paint a fence in 6 days. How many days would 3 equally productive workers need?",
+  "options": [
+   "9 days",
+   "8 days",
+   "7 days",
+   "4.5 days"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "The job takes 4·6 = 24 worker-days, and 24 ÷ 3 = 8 days. Fewer workers need more time (inverse proportion).",
+  "points": 1,
+  "translation_group": "8558d212-07a8-571b-8a10-df29df809b65"
+ },
+ {
+  "id": "01a4e03a-e98e-56f0-8072-347f207f5f0e",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Көлік 100 км-ге 7,5 л жанармай жұмсайды. 1 л жанармай 240 теңге тұрса, 360 км жолға қанша теңгенің жанармайы кетеді?",
+  "options": [
+   "8640 теңге",
+   "1800 теңге",
+   "5400 теңге",
+   "6480 теңге"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Жанармай: 7,5 · 3,6 = 27 л. Құны: 27 · 240 = 6480 теңге.",
+  "points": 1,
+  "translation_group": "970aceaf-ce8d-52c9-9fd4-35a22834741e"
+ },
+ {
+  "id": "8092f77c-512b-51d5-aeeb-bddd36ab4c37",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Машина расходует 7,5 л топлива на 100 км. Литр стоит 240 тенге. Сколько стоит топливо на поездку в 360 км?",
+  "options": [
+   "8640 тенге",
+   "1800 тенге",
+   "5400 тенге",
+   "6480 тенге"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Расход: 7,5 · 3,6 = 27 л. Стоимость: 27 · 240 = 6480 тенге.",
+  "points": 1,
+  "translation_group": "970aceaf-ce8d-52c9-9fd4-35a22834741e"
+ },
+ {
+  "id": "6208b47a-58a8-566c-b3db-feaa09ca8c55",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "A car uses 7.5 L of fuel per 100 km. Fuel costs 240 tenge per litre. How much does the fuel for a 360 km trip cost?",
+  "options": [
+   "8640 tenge",
+   "1800 tenge",
+   "5400 tenge",
+   "6480 tenge"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Fuel used: 7.5 · 3.6 = 27 L. Cost: 27 · 240 = 6480 tenge.",
+  "points": 1,
+  "translation_group": "970aceaf-ce8d-52c9-9fd4-35a22834741e"
+ },
+ {
+  "id": "948a101c-ddf0-556e-b078-3967b3920f0d",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_percent",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Интернет-дүкендегі заттың бағасы 45 доллар. Банк 1 долларды 480 теңгеден есептеп, үстіне сома бойынша 2% комиссия алады. Сатып алушы қанша теңге төлейді?",
+  "options": [
+   "21168 теңге",
+   "22032 теңге",
+   "22560 теңге",
+   "21600 теңге"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "45 · 480 = 21 600 теңге. Комиссия 21 600 · 0,02 = 432 теңге. Барлығы 22 032 теңге.",
+  "points": 1,
+  "translation_group": "2b44bace-38cc-586b-9a70-065230f144fb"
+ },
+ {
+  "id": "d9e3d9c3-b2b2-5499-b86c-746b9c21f2b8",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_percent",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Товар в интернет-магазине стоит 45 долларов. Банк считает по курсу 480 тенге за доллар и берёт комиссию 2% от суммы. Сколько тенге заплатит покупатель?",
+  "options": [
+   "21168 тенге",
+   "22032 тенге",
+   "22560 тенге",
+   "21600 тенге"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "45 · 480 = 21 600 тенге. Комиссия 21 600 · 0,02 = 432 тенге. Итого 22 032 тенге.",
+  "points": 1,
+  "translation_group": "2b44bace-38cc-586b-9a70-065230f144fb"
+ },
+ {
+  "id": "38bf8953-b639-507e-a9bf-3a3928dde41f",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_percent",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "An online item costs 45 dollars. The bank converts at 480 tenge per dollar and adds a 2% fee. How many tenge does the buyer pay?",
+  "options": [
+   "21168 tenge",
+   "22032 tenge",
+   "22560 tenge",
+   "21600 tenge"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "45 · 480 = 21,600 tenge. The fee is 21,600 · 0.02 = 432 tenge. The total is 22,032 tenge.",
+  "points": 1,
+  "translation_group": "2b44bace-38cc-586b-9a70-065230f144fb"
+ },
+ {
+  "id": "9809309f-90e2-526c-9ae2-3fd33ac3e5e0",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Пойыз 22:40-та шығып, жолда 9 сағат 35 минут болады. Ол баратын жеріне сағат нешеде жетеді (уақыт белдеуі бірдей)?",
+  "options": [
+   "09:15",
+   "08:15",
+   "07:15",
+   "08:05"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "22:40-тан түн ортасына дейін 1 сағ 20 мин. 9 сағ 35 мин − 1 сағ 20 мин = 8 сағ 15 мин, яғни келесі күні 08:15.",
+  "points": 1,
+  "translation_group": "6b3d45ad-b1b9-5ef0-807f-190dccdb4297"
+ },
+ {
+  "id": "1fe873fc-eacc-5173-a7c1-0c55ef7068e3",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Поезд отправляется в 22:40 и находится в пути 9 часов 35 минут. Во сколько он прибудет (часовой пояс один и тот же)?",
+  "options": [
+   "09:15",
+   "08:15",
+   "07:15",
+   "08:05"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "От 22:40 до полуночи 1 ч 20 мин. 9 ч 35 мин − 1 ч 20 мин = 8 ч 15 мин, то есть прибытие в 08:15 следующего дня.",
+  "points": 1,
+  "translation_group": "6b3d45ad-b1b9-5ef0-807f-190dccdb4297"
+ },
+ {
+  "id": "8e9e309e-9f00-549b-bf78-5512107ec160",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_practical",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "A train leaves at 22:40 and travels for 9 hours 35 minutes. When does it arrive (same time zone)?",
+  "options": [
+   "09:15",
+   "08:15",
+   "07:15",
+   "08:05"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Midnight is 1 h 20 min after departure. 9 h 35 min − 1 h 20 min = 8 h 15 min, so it arrives at 08:15 the next day.",
+  "points": 1,
+  "translation_group": "6b3d45ad-b1b9-5ef0-807f-190dccdb4297"
+ },
+ {
+  "id": "41452c4c-133b-5d54-bbe1-8666e208cdf4",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_data",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Төрт санның арифметикалық ортасы 15. Бесінші сан қосылғанда орта мән 16 болды. Бесінші санды табыңыз.",
+  "options": [
+   "31",
+   "16",
+   "20",
+   "17"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Төрт санның қосындысы 4·15 = 60, бес санның қосындысы 5·16 = 80. Бесінші сан 80 − 60 = 20.",
+  "points": 1,
+  "translation_group": "0147d77d-1808-5b96-8c55-be27969411b8"
+ },
+ {
+  "id": "d167d503-197a-50b1-8d34-ae149d3d6c99",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_data",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Среднее арифметическое четырёх чисел равно 15. После добавления пятого числа среднее стало 16. Найдите пятое число.",
+  "options": [
+   "31",
+   "16",
+   "20",
+   "17"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Сумма четырёх чисел 4·15 = 60, пяти чисел — 5·16 = 80. Пятое число 80 − 60 = 20.",
+  "points": 1,
+  "translation_group": "0147d77d-1808-5b96-8c55-be27969411b8"
+ },
+ {
+  "id": "5c534dda-60af-5c07-8caa-77e84621c5ed",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_data",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "The mean of four numbers is 15. After a fifth number is added the mean becomes 16. Find the fifth number.",
+  "options": [
+   "31",
+   "16",
+   "20",
+   "17"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "The four numbers sum to 4·15 = 60 and the five to 5·16 = 80, so the fifth is 80 − 60 = 20.",
+  "points": 1,
+  "translation_group": "0147d77d-1808-5b96-8c55-be27969411b8"
+ },
+ {
+  "id": "bc3c883d-e014-5531-bc0c-e91c1ac01b78",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_data",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "10 лотерея билетінің 3-і ұтысты. Кездейсоқ 2 билет алынды. Кемінде біреуі ұтысты болу ықтималдығын табыңыз.",
+  "options": [
+   "8/15",
+   "7/15",
+   "1/15",
+   "3/5"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Екеуі де ұтыссыз болу ықтималдығы 7/10 · 6/9 = 7/15. Кемінде біреуі ұтысты: 1 − 7/15 = 8/15.",
+  "points": 1,
+  "translation_group": "4d88c39f-f729-53e5-9304-8c967e0f8b39"
+ },
+ {
+  "id": "3b720858-cab3-54be-8f1e-e55407cd4b5d",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_data",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Из 10 лотерейных билетов 3 выигрышных. Наугад взяли 2 билета. Какова вероятность, что хотя бы один из них выигрышный?",
+  "options": [
+   "8/15",
+   "7/15",
+   "1/15",
+   "3/5"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Вероятность, что оба без выигрыша: 7/10 · 6/9 = 7/15. Хотя бы один выигрышный: 1 − 7/15 = 8/15.",
+  "points": 1,
+  "translation_group": "4d88c39f-f729-53e5-9304-8c967e0f8b39"
+ },
+ {
+  "id": "ceee309c-3157-5669-b5f6-19468ab563e3",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_data",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Three of 10 lottery tickets win. Two tickets are taken at random. What is the probability that at least one wins?",
+  "options": [
+   "8/15",
+   "7/15",
+   "1/15",
+   "3/5"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "The chance that neither wins is 7/10 · 6/9 = 7/15, so at least one wins with probability 1 − 7/15 = 8/15.",
+  "points": 1,
+  "translation_group": "4d88c39f-f729-53e5-9304-8c967e0f8b39"
+ },
+ {
+  "id": "db05f599-bd86-5a1c-ad9c-b70c0952afc4",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_percent",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Үш серіктес 45 000 теңге пайданы 3 : 5 : 7 қатынасында бөлді. Ең үлкен үлес қанша?",
+  "options": [
+   "21000 теңге",
+   "9000 теңге",
+   "15000 теңге",
+   "22500 теңге"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Барлығы 3 + 5 + 7 = 15 бөлік, бір бөлік 45 000 : 15 = 3000 теңге. Ең үлкен үлес 7 · 3000 = 21 000 теңге.",
+  "points": 1,
+  "translation_group": "a0ac7716-3ba6-5282-ae7f-435421f4a6d1"
+ },
+ {
+  "id": "4d516a7d-7c2d-56ce-9d25-3050c7697bb1",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_percent",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Три партнёра разделили прибыль 45 000 тенге в отношении 3 : 5 : 7. Чему равна наибольшая доля?",
+  "options": [
+   "21000 тенге",
+   "9000 тенге",
+   "15000 тенге",
+   "22500 тенге"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Всего 3 + 5 + 7 = 15 частей, одна часть 45 000 : 15 = 3000 тенге. Наибольшая доля 7 · 3000 = 21 000 тенге.",
+  "points": 1,
+  "translation_group": "a0ac7716-3ba6-5282-ae7f-435421f4a6d1"
+ },
+ {
+  "id": "7e38ca6c-6fbd-563b-bb06-728a611cab49",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_percent",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Three partners share a profit of 45,000 tenge in the ratio 3 : 5 : 7. How much is the largest share?",
+  "options": [
+   "21000 tenge",
+   "9000 tenge",
+   "15000 tenge",
+   "22500 tenge"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "There are 3 + 5 + 7 = 15 parts of 45,000 ÷ 15 = 3000 tenge each. The largest share is 7 · 3000 = 21,000 tenge.",
+  "points": 1,
+  "translation_group": "a0ac7716-3ba6-5282-ae7f-435421f4a6d1"
+ },
+ {
+  "id": "ecffb764-660f-5c3f-b00d-8c1cd5be9029",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_data",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "30 оқушының 18-і ағылшын, 15-і неміс тілін оқиды, ал 4-еуі бұл тілдердің ешқайсысын оқымайды. Екі тілді де оқитындар нешеу?",
+  "options": [
+   "11",
+   "7",
+   "3",
+   "5"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Кемінде бір тіл оқитындар 30 − 4 = 26. Екі тілді де оқитындар 18 + 15 − 26 = 7.",
+  "points": 1,
+  "translation_group": "e1290764-513e-5075-9182-142d693d6525"
+ },
+ {
+  "id": "222f2251-aea8-5289-9fd3-8528ebc344db",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_data",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Из 30 учеников 18 изучают английский, 15 — немецкий, а 4 не изучают ни один из этих языков. Сколько учеников изучают оба языка?",
+  "options": [
+   "11",
+   "7",
+   "3",
+   "5"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Хотя бы один язык изучают 30 − 4 = 26 человек. Оба языка: 18 + 15 − 26 = 7.",
+  "points": 1,
+  "translation_group": "e1290764-513e-5075-9182-142d693d6525"
+ },
+ {
+  "id": "2a1b56af-9576-59c5-8622-feda84010258",
+  "subject_id": "math_literacy",
+  "topic_id": "ml_data",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Of 30 pupils, 18 study English, 15 study German and 4 study neither. How many study both?",
+  "options": [
+   "11",
+   "7",
+   "3",
+   "5"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "At least one language: 30 − 4 = 26 pupils. Both: 18 + 15 − 26 = 7.",
+  "points": 1,
+  "translation_group": "e1290764-513e-5075-9182-142d693d6525"
  }
 ]

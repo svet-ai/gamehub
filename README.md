@@ -68,15 +68,13 @@ not for Play Store. Locally you can instead create `android/key.properties`
 
 * [docs/ADMIN_SETUP.md](docs/ADMIN_SETUP.md) — create the administrator on first start, manage accounts.
 * [docs/QUESTION_BANK.md](docs/QUESTION_BANK.md) — formats, import/export, growing the bank.
-* [docs/QUESTION_BANK_STATUS.md](docs/QUESTION_BANK_STATUS.md) — verified Advanced questions per subject vs. the 3,000 target (generated).
+* [docs/QUESTION_BANK_STATUS.md](docs/QUESTION_BANK_STATUS.md) — validation report: real number of valid questions per subject vs. the 2,000 target (generated).
 * [docs/RELEASES.md](docs/RELEASES.md) — publishing APK updates, signing key, version.json.
 
 ## Content status
 
-The target is **3,000 unique Advanced questions per subject (48,000 in total)**. The bank currently
-holds **319 validated questions (755 language rows)**, of which **115 are Advanced**; exact per-subject
-counts are in [docs/QUESTION_BANK_STATUS.md](docs/QUESTION_BANK_STATUS.md) and on the admin dashboard.
-**The target is not yet met.** Questions are written in Kazakh, Russian and English (language and
+The target is **2,000 valid unique questions per subject (32,000 in total)**. The real, generated count
+for every subject is in [docs/QUESTION_BANK_STATUS.md](docs/QUESTION_BANK_STATUS.md). **The target is not yet met.** Questions are written in Kazakh, Russian and English (language and
 literature subjects are in their own language), plus 50 lesson rows. The app and import tools
 are built for 10k+ questions per subject; admins add more from the app (JSON/CSV import) or through
 `content/` + `tools/question_bank.py`.

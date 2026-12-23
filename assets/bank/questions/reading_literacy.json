@@ -1132,5 +1132,383 @@
   "explanation": "Growth is 1,500 − 1,200 = 300 books. 300 / 1,200 = 0.25, i.e. 25%. 20% comes from wrongly dividing 300 by 1,500.",
   "points": 1,
   "translation_group": "d60bda53-c42b-568e-adb5-96169dc8bf4d"
+ },
+ {
+  "id": "19003ed4-05dd-5c28-838e-82e3f703320a",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_inference",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Мәтін: «Аралар бал шырынын тапқан соң ұяға оралып, “би” билейді. Бидің бағыты гүл алаңының Күнге қатысты орнын, ал ұзақтығы оған дейінгі қашықтықты көрсетеді». Мәтіннен қандай қорытынды шығады?",
+  "options": [
+   "Аралар түнде ғана ұшады",
+   "Аралар қозғалыс арқылы ақпарат береді",
+   "Аралар гүлді тек иісінен табады",
+   "Би аралардың шаршағанын білдіреді"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Бидің бағыты мен ұзақтығы азық орнын хабарлайды, яғни аралар қозғалыс арқылы ақпарат алмасады.",
+  "points": 1,
+  "translation_group": "05fa39f0-4e09-5d39-8b39-c1664c1e5988"
+ },
+ {
+  "id": "d7e91e7a-8062-5b4c-a165-8ee748755f37",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_inference",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Текст: «Найдя нектар, пчёлы возвращаются в улей и исполняют “танец”. Его направление показывает положение цветов относительно Солнца, а длительность — расстояние до них». Какой вывод следует из текста?",
+  "options": [
+   "Пчёлы летают только ночью",
+   "Пчёлы передают информацию движением",
+   "Пчёлы находят цветы только по запаху",
+   "Танец означает, что пчёлы устали"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Направление и длительность танца сообщают, где находится пища, значит пчёлы обмениваются информацией движением.",
+  "points": 1,
+  "translation_group": "05fa39f0-4e09-5d39-8b39-c1664c1e5988"
+ },
+ {
+  "id": "9cd30bdc-3066-5c17-a477-05fe3a6e3b6a",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_inference",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Text: “After finding nectar, bees return to the hive and perform a ‘dance’. Its direction shows where the flowers are relative to the Sun, and its length shows how far away they are.” What follows from the text?",
+  "options": [
+   "Bees fly only at night",
+   "Bees pass on information through movement",
+   "Bees find flowers only by smell",
+   "The dance shows that bees are tired"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "The direction and length of the dance tell others where the food is, so bees share information through movement.",
+  "points": 1,
+  "translation_group": "05fa39f0-4e09-5d39-8b39-c1664c1e5988"
+ },
+ {
+  "id": "104351c8-12da-5094-8097-ec70c58898d6",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_details",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Хабарландыру: «Жүзу секциясына 8–12 жастағы балалар қабылданады. Сабақ дүйсенбі және бейсенбі, 16:00-де. Дәрігер анықтамасы міндетті. Алғашқы сабақ тегін». Қай бала шарттарға толық сай келеді?",
+  "options": [
+   "12 жаста, анықтамасы бар, тек сейсенбі бос",
+   "11 жаста, анықтамасы жоқ, дүйсенбі мен бейсенбі бос",
+   "10 жаста, анықтамасы бар, дүйсенбі мен бейсенбі бос",
+   "7 жаста, анықтамасы бар, күн сайын бос"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Жасы 8–12 аралығында, анықтамасы бар және дүйсенбі-бейсенбі бос бала сай келеді. Қалғандарында бір шарт орындалмайды.",
+  "points": 1,
+  "translation_group": "fe93ab3c-ea99-579c-8771-4c352337c32b"
+ },
+ {
+  "id": "7e3e7fe5-8702-571f-8cfe-feb68cca6718",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_details",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Объявление: «В секцию плавания принимают детей 8–12 лет. Занятия по понедельникам и четвергам в 16:00. Справка от врача обязательна. Первое занятие бесплатно». Какой ребёнок полностью соответствует условиям?",
+  "options": [
+   "12 лет, есть справка, свободен только во вторник",
+   "11 лет, нет справки, свободен в понедельник и четверг",
+   "10 лет, есть справка, свободен в понедельник и четверг",
+   "7 лет, есть справка, свободен каждый день"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Подходит ребёнок 8–12 лет со справкой, свободный в понедельник и четверг. У остальных нарушено одно из условий.",
+  "points": 1,
+  "translation_group": "fe93ab3c-ea99-579c-8771-4c352337c32b"
+ },
+ {
+  "id": "843d5117-bbcf-5ed6-a8cf-b7968e8968a9",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_details",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Notice: “The swimming club takes children aged 8–12. Classes are on Mondays and Thursdays at 16:00. A doctor's note is required. The first class is free.” Which child meets all the conditions?",
+  "options": [
+   "Aged 12, has a note, free only on Tuesday",
+   "Aged 11, no note, free on Monday and Thursday",
+   "Aged 10, has a note, free on Monday and Thursday",
+   "Aged 7, has a note, free every day"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "The child must be 8–12, have a note and be free on Monday and Thursday. Each of the others fails one condition.",
+  "points": 1,
+  "translation_group": "fe93ab3c-ea99-579c-8771-4c352337c32b"
+ },
+ {
+  "id": "87300093-0811-5424-b5bc-ad8c4e7c0d4a",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_main_idea",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Мәтін: «Қала орталығында ағаш көлеңкесіндегі көше жазда ашық көшеден бірнеше градусқа салқын болады. Ағаштар шаңды ұстап, шуды азайтады. Сондықтан жаңа аудан жобасында ағаш отырғызу жол салумен қатар жоспарлануы тиіс». Автордың негізгі ойы қандай?",
+  "options": [
+   "Жаңа жолдар салуды тоқтату керек",
+   "Көгалдандыру аудан жобасының міндетті бөлігі болуы керек",
+   "Ағаштар тек сәндік үшін керек",
+   "Қала орталығында өмір сүру қауіпті"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Автор ағаштың пайдасын дәлел етіп, көгалдандыруды жобаның міндетті бөлігі ету керек деген қорытынды жасайды.",
+  "points": 1,
+  "translation_group": "58709229-2b7d-593b-8dda-0a565dbd3f1b"
+ },
+ {
+  "id": "de00975c-ddd3-5471-b209-ec5cc8d06b5c",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_main_idea",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Текст: «Летом улица в тени деревьев на несколько градусов прохладнее открытой. Деревья задерживают пыль и снижают шум. Поэтому в проекте нового района озеленение нужно планировать одновременно с дорогами». Какова главная мысль автора?",
+  "options": [
+   "Строительство новых дорог нужно прекратить",
+   "Озеленение должно быть обязательной частью проекта района",
+   "Деревья нужны только для красоты",
+   "Жить в центре города опасно"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Польза деревьев служит доводом, а вывод автора — озеленение должно быть обязательной частью проекта.",
+  "points": 1,
+  "translation_group": "58709229-2b7d-593b-8dda-0a565dbd3f1b"
+ },
+ {
+  "id": "4bab360d-b500-5d6c-bd2e-3fa3530a3821",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_main_idea",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Text: “In summer a tree-shaded street is several degrees cooler than an open one. Trees trap dust and reduce noise. So in a new district planting should be planned together with the roads.” What is the author's main idea?",
+  "options": [
+   "Building new roads should stop",
+   "Planting must be a required part of a district plan",
+   "Trees are only decorative",
+   "Living in the city centre is dangerous"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "The benefits of trees are the argument; the conclusion is that planting must be part of the plan from the start.",
+  "points": 1,
+  "translation_group": "58709229-2b7d-593b-8dda-0a565dbd3f1b"
+ },
+ {
+  "id": "10050bc3-0942-5456-b9d0-ee8e53223326",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_details",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Мәтін: «Дәрі қаптамасында: ересектерге күніне 3 рет 1 таблеткадан, тамақтан кейін. 12 жасқа дейінгі балаларға – жартысынан. Емдеу 5 күннен аспауы тиіс». Ересек адамға толық емдеу курсына ең көбі неше таблетка керек?",
+  "options": [
+   "15",
+   "7,5",
+   "5",
+   "8"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Күніне 3 · 1 = 3 таблетка, ең көбі 5 күн: 3 · 5 = 15.",
+  "points": 1,
+  "translation_group": "a02da957-469c-5921-a7a6-0a0c36293afd"
+ },
+ {
+  "id": "c2640d0e-e709-53e8-9b7f-cb947840ef0d",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_details",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Текст: «На упаковке лекарства: взрослым по 1 таблетке 3 раза в день после еды. Детям до 12 лет — по половине. Курс не более 5 дней». Сколько таблеток самое большее нужно взрослому на полный курс?",
+  "options": [
+   "15",
+   "7,5",
+   "5",
+   "8"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "В день 3 · 1 = 3 таблетки, не более 5 дней: 3 · 5 = 15.",
+  "points": 1,
+  "translation_group": "a02da957-469c-5921-a7a6-0a0c36293afd"
+ },
+ {
+  "id": "6bc6fa2a-964d-5533-b833-20f672b08983",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_details",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Text: “On the package: adults, 1 tablet 3 times a day after meals. Children under 12, half a tablet. Do not use for more than 5 days.” What is the most tablets an adult needs for a full course?",
+  "options": [
+   "15",
+   "7.5",
+   "5",
+   "8"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "That is 3 · 1 = 3 tablets a day for at most 5 days: 3 · 5 = 15.",
+  "points": 1,
+  "translation_group": "a02da957-469c-5921-a7a6-0a0c36293afd"
+ },
+ {
+  "id": "724763cb-09af-53fe-bb76-e71829216c39",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_inference",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Мәтін: «Дәмхана иесі: “Мәзірге салат қосқаннан кейін бір айда келушілер көбейді, демек адамдар салат үшін келеді”, – деді. Дәл сол айда дәмхананың жанынан жаңа университет ғимараты ашылған еді». Иесінің пайымындағы қате неде?",
+  "options": [
+   "Уақыт жағынан сәйкестікті себеп деп қабылдаған",
+   "Келушілер санын дұрыс санамаған",
+   "Университет туралы өтірік айтқан",
+   "Салаттың бағасын көрсетпеген"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Екі оқиғаның қатар болуы біреуі екіншісінің себебі дегенді білдірмейді. Келушілерді жаңа университет те көбейтуі мүмкін.",
+  "points": 1,
+  "translation_group": "e5013a81-0b2f-55f1-8423-4ba0547c5f67"
+ },
+ {
+  "id": "dd4245c2-4b30-57ff-bf06-3b5d0589a380",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_inference",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Текст: «Хозяин кафе сказал: “Через месяц после того, как в меню появились салаты, посетителей стало больше, значит, люди приходят за салатами”. В том же месяце рядом открылся новый корпус университета». В чём ошибка его рассуждения?",
+  "options": [
+   "Совпадение по времени принято за причину",
+   "Число посетителей подсчитано неверно",
+   "Он солгал об университете",
+   "Не указана цена салата"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Совпадение событий по времени не доказывает причинную связь. Рост мог вызвать новый корпус университета.",
+  "points": 1,
+  "translation_group": "e5013a81-0b2f-55f1-8423-4ba0547c5f67"
+ },
+ {
+  "id": "aaa63e74-b024-58f7-90b3-86a4d0d1283e",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_inference",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Text: “A café owner said, ‘A month after we added salads to the menu we had more customers, so people come for the salads.’ That same month a new university building opened next door.” What is wrong with this reasoning?",
+  "options": [
+   "He took a coincidence in time for a cause",
+   "He counted the customers wrongly",
+   "He lied about the university",
+   "He did not give the price of the salads"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Two things happening together does not prove that one caused the other. The new university building could explain the rise.",
+  "points": 1,
+  "translation_group": "e5013a81-0b2f-55f1-8423-4ba0547c5f67"
+ },
+ {
+  "id": "5b92a050-05c0-5101-ae96-88417fd12027",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_inference",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Мәтін: «Ержан терезеге қарап, қолшатырын алды да, резеңке етігін киді. Аулада балалар шалшықтан секіріп ойнап жүр екен». Далада ауа райы қандай екенін қай деректер көрсетеді?",
+  "options": [
+   "Ержанның есімі мен жасы",
+   "Қолшатыр, резеңке етік, шалшық",
+   "Терезе, аула, балалар",
+   "Балалардың күлкісі мен әні"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Жаңбыр туралы тікелей айтылмаған, бірақ қолшатыр, резеңке етік және шалшық соны білдіреді.",
+  "points": 1,
+  "translation_group": "110bf305-a74e-5957-babe-d01f38249c8f"
+ },
+ {
+  "id": "bda970bb-7022-5720-b288-d685b4d38171",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_inference",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Текст: «Ержан посмотрел в окно, взял зонт и надел резиновые сапоги. Во дворе дети прыгали через лужи». Какие детали указывают на погоду?",
+  "options": [
+   "Имя и возраст Ержана",
+   "Зонт, резиновые сапоги, лужи",
+   "Окно, двор, дети",
+   "Смех и песни детей"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "О дожде прямо не сказано, но на него указывают зонт, резиновые сапоги и лужи.",
+  "points": 1,
+  "translation_group": "110bf305-a74e-5957-babe-d01f38249c8f"
+ },
+ {
+  "id": "d2aef30d-bc60-504e-84c9-07d0b7cb03b5",
+  "subject_id": "reading_literacy",
+  "topic_id": "rl_inference",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Text: “Yerzhan looked out of the window, took an umbrella and put on rubber boots. In the yard children were jumping over puddles.” Which details point to the weather?",
+  "options": [
+   "Yerzhan's name and age",
+   "The umbrella, rubber boots and puddles",
+   "The window, the yard and the children",
+   "The children's laughter and songs"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Rain is never mentioned, but the umbrella, the rubber boots and the puddles all point to it.",
+  "points": 1,
+  "translation_group": "110bf305-a74e-5957-babe-d01f38249c8f"
  }
 ]

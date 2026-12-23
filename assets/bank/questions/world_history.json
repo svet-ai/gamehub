@@ -1396,5 +1396,509 @@
   "explanation": "In 27 BC Octavian received the title Augustus and became the first Roman emperor. Julius Caesar was dictator but never emperor.",
   "points": 1,
   "translation_group": "86e0a327-5168-5729-9957-fbdb3de779d4"
+ },
+ {
+  "id": "9705cdd5-873d-5ae6-8f13-a6ac0612e494",
+  "subject_id": "world_history",
+  "topic_id": "wh_medieval_modern",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "1453 жылы Константинопольді қай мемлекеттің әскері алды?",
+  "options": [
+   "Мәмлүк сұлтандығы",
+   "Алтын Орда",
+   "Осман империясы",
+   "Селжүк мемлекеті"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Қаланы сұлтан Мехмед II бастаған Осман әскері алды. Бұл Византия империясының соңы болды.",
+  "points": 1,
+  "translation_group": "ff4e8451-7d8f-503a-b174-40b0f7a8ac0c"
+ },
+ {
+  "id": "681da88a-dbcb-596e-bbae-a8935ebcc525",
+  "subject_id": "world_history",
+  "topic_id": "wh_medieval_modern",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Войска какого государства взяли Константинополь в 1453 году?",
+  "options": [
+   "Мамлюкский султанат",
+   "Золотая Орда",
+   "Османская империя",
+   "Государство Сельджуков"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Город взяла османская армия султана Мехмеда II. Это стало концом Византийской империи.",
+  "points": 1,
+  "translation_group": "ff4e8451-7d8f-503a-b174-40b0f7a8ac0c"
+ },
+ {
+  "id": "66de215a-a737-5ee6-91e8-444e71971dee",
+  "subject_id": "world_history",
+  "topic_id": "wh_medieval_modern",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Which state's army took Constantinople in 1453?",
+  "options": [
+   "The Mamluk Sultanate",
+   "The Golden Horde",
+   "The Ottoman Empire",
+   "The Seljuk state"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "The city fell to the Ottoman army of Sultan Mehmed II, which ended the Byzantine Empire.",
+  "points": 1,
+  "translation_group": "ff4e8451-7d8f-503a-b174-40b0f7a8ac0c"
+ },
+ {
+  "id": "e408f0aa-1355-5283-9077-45ed536895cf",
+  "subject_id": "world_history",
+  "topic_id": "wh_ancient",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Б.з.д. 490 жылғы Марафон шайқасында афиналықтар кімді жеңді?",
+  "options": [
+   "Парсыларды",
+   "Македондықтарды",
+   "Спарталықтарды",
+   "Римдіктерді"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Афиналықтар мен платейліктер Дарий I патша жіберген парсы әскерін жеңді. Фермопил мен Саламин шайқастары б.з.д. 480 жылы өтті.",
+  "points": 1,
+  "translation_group": "3ce139c6-9fc3-5a6b-bc64-1b53f53dc818"
+ },
+ {
+  "id": "4a9436d8-6e1e-5ffc-9f83-2bf27bb7aa19",
+  "subject_id": "world_history",
+  "topic_id": "wh_ancient",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Кого победили афиняне в Марафонской битве 490 г. до н. э.?",
+  "options": [
+   "Персов",
+   "Македонян",
+   "Спартанцев",
+   "Римлян"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Афиняне и платейцы разбили персидское войско, посланное царём Дарием I. Битвы при Фермопилах и Саламине были в 480 г. до н. э.",
+  "points": 1,
+  "translation_group": "3ce139c6-9fc3-5a6b-bc64-1b53f53dc818"
+ },
+ {
+  "id": "5d8b2da1-b2a3-5836-9e6f-472825cb3975",
+  "subject_id": "world_history",
+  "topic_id": "wh_ancient",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Whom did the Athenians defeat at the Battle of Marathon in 490 BC?",
+  "options": [
+   "The Persians",
+   "The Macedonians",
+   "The Spartans",
+   "The Romans"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "The Athenians and Plataeans beat the Persian army sent by Darius I. Thermopylae and Salamis followed in 480 BC.",
+  "points": 1,
+  "translation_group": "3ce139c6-9fc3-5a6b-bc64-1b53f53dc818"
+ },
+ {
+  "id": "0aa9869a-3e5a-5399-9d5b-249d86721591",
+  "subject_id": "world_history",
+  "topic_id": "wh_medieval_modern",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "1868 жылы Жапонияда басталған Мэйдзи реставрациясының мәні неде болды?",
+  "options": [
+   "Ел шетелдіктерге толық жабылды",
+   "Жапония республика болып жарияланды",
+   "Сёгунат құлап, билік императорға оралды, жаңғырту басталды",
+   "Билік самурай сёгундарына берілді"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Токугава сёгунатының билігі құлап, билік императорға қайтарылды. Содан кейін өнеркәсіпті, армияны, білім беруді жаңғырту реформалары жүрді.",
+  "points": 1,
+  "translation_group": "7adfee86-329d-5e00-a937-adb36ecce9e8"
+ },
+ {
+  "id": "556e1e6a-cad0-59f0-b9d6-acb2c4dfbf8e",
+  "subject_id": "world_history",
+  "topic_id": "wh_medieval_modern",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "В чём суть Реставрации Мэйдзи, начавшейся в Японии в 1868 году?",
+  "options": [
+   "Страна полностью закрылась для иностранцев",
+   "Япония была провозглашена республикой",
+   "Сёгунат пал, власть вернулась к императору, началась модернизация",
+   "Власть перешла к сёгунам"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Сёгунат Токугава пал, власть вернулась к императору. Затем последовали реформы промышленности, армии и образования.",
+  "points": 1,
+  "translation_group": "7adfee86-329d-5e00-a937-adb36ecce9e8"
+ },
+ {
+  "id": "4b8a5a3a-a9f3-5851-aff3-63692b40efee",
+  "subject_id": "world_history",
+  "topic_id": "wh_medieval_modern",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "What was the essence of the Meiji Restoration that began in Japan in 1868?",
+  "options": [
+   "The country closed itself to foreigners completely",
+   "Japan was declared a republic",
+   "The shogunate fell, the emperor regained power and modernisation began",
+   "Power passed to the shoguns"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "The Tokugawa shogunate fell and power returned to the emperor. Reforms of industry, the army and education followed.",
+  "points": 1,
+  "translation_group": "7adfee86-329d-5e00-a937-adb36ecce9e8"
+ },
+ {
+  "id": "430567f6-32a3-5aa0-a6d2-fe6bbb118330",
+  "subject_id": "world_history",
+  "topic_id": "wh_medieval_modern",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "1861–1865 жылдардағы АҚШ Азамат соғысы кезінде солтүстікті (Одақты) қай президент басқарды?",
+  "options": [
+   "Авраам Линкольн",
+   "Джефферсон Дэвис",
+   "Теодор Рузвельт",
+   "Джордж Вашингтон"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Авраам Линкольн 1861 жылдан президент болды; 1863 жылы көтерілісші штаттардағы құлдарды азат ету туралы Жарлық күшіне енді. Джефферсон Дэвис Конфедерацияны басқарды.",
+  "points": 1,
+  "translation_group": "1dc5f6b0-e4c1-5bd4-ab91-4b54418d97c4"
+ },
+ {
+  "id": "a27704dd-3c32-5909-a002-f883917d8711",
+  "subject_id": "world_history",
+  "topic_id": "wh_medieval_modern",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Какой президент возглавлял Север (Союз) во время Гражданской войны в США 1861–1865 годов?",
+  "options": [
+   "Авраам Линкольн",
+   "Джефферсон Дэвис",
+   "Теодор Рузвельт",
+   "Джордж Вашингтон"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Авраам Линкольн был президентом с 1861 года; в 1863 году вступила в силу Прокламация об освобождении рабов в мятежных штатах. Джефферсон Дэвис возглавлял Конфедерацию.",
+  "points": 1,
+  "translation_group": "1dc5f6b0-e4c1-5bd4-ab91-4b54418d97c4"
+ },
+ {
+  "id": "33d47500-708e-5c5f-8cb9-8cc6f699bbb2",
+  "subject_id": "world_history",
+  "topic_id": "wh_medieval_modern",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Which president led the North (the Union) in the American Civil War of 1861–1865?",
+  "options": [
+   "Abraham Lincoln",
+   "Jefferson Davis",
+   "Theodore Roosevelt",
+   "George Washington"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Abraham Lincoln was president from 1861; his Emancipation Proclamation took effect in 1863. Jefferson Davis led the Confederacy.",
+  "points": 1,
+  "translation_group": "1dc5f6b0-e4c1-5bd4-ab91-4b54418d97c4"
+ },
+ {
+  "id": "ae1bad9d-ee36-51fa-be37-6339454d3c98",
+  "subject_id": "world_history",
+  "topic_id": "wh_medieval_modern",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Бірінші апиын соғысын аяқтаған 1842 жылғы Нанкин шарты бойынша Ұлыбритания Қытайдан қай аумақты алды?",
+  "options": [
+   "Гонконг",
+   "Тайвань",
+   "Макао",
+   "Шанхай"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Нанкин шарты Гонконг аралын Ұлыбританияға берді және бес портты саудаға ашты. Гонконг Қытайға 1997 жылы қайтарылды.",
+  "points": 1,
+  "translation_group": "b6fe6f76-a71a-5df2-961c-acdbc14badd1"
+ },
+ {
+  "id": "79abc6f2-f1f8-578f-ab92-8327ffaea1a4",
+  "subject_id": "world_history",
+  "topic_id": "wh_medieval_modern",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Какую территорию Великобритания получила от Китая по Нанкинскому договору 1842 года, завершившему первую Опиумную войну?",
+  "options": [
+   "Гонконг",
+   "Тайвань",
+   "Макао",
+   "Шанхай"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "По Нанкинскому договору к Великобритании отошёл остров Гонконг, для торговли открыли пять портов. Китаю Гонконг вернули в 1997 году.",
+  "points": 1,
+  "translation_group": "b6fe6f76-a71a-5df2-961c-acdbc14badd1"
+ },
+ {
+  "id": "e90135e9-09da-5744-847f-03a6263079c0",
+  "subject_id": "world_history",
+  "topic_id": "wh_medieval_modern",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Which territory did Britain gain from China under the 1842 Treaty of Nanjing, which ended the First Opium War?",
+  "options": [
+   "Hong Kong",
+   "Taiwan",
+   "Macau",
+   "Shanghai"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "The treaty ceded Hong Kong Island to Britain and opened five ports to trade. Hong Kong was returned to China in 1997.",
+  "points": 1,
+  "translation_group": "b6fe6f76-a71a-5df2-961c-acdbc14badd1"
+ },
+ {
+  "id": "094d6910-7444-5b74-ab89-e37d051b6e88",
+  "subject_id": "world_history",
+  "topic_id": "wh_contemporary",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Кеңестік Ресейде жаңа экономикалық саясатқа (НЭП) көшу нені білдірді?",
+  "options": [
+   "Шаруаларды жаппай ұжымдастыру",
+   "Салғыртты салықпен алмастыру және жеке саудаға рұқсат беру",
+   "Ірі зауыттарды шетелдіктерге сату",
+   "Ақшаны толық жою"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "1921 жылы азық-түлік салғырты азық-түлік салығымен алмастырылып, жеке сауда мен ұсақ кәсіпорындарға рұқсат берілді. Ірі өнеркәсіп мемлекет қолында қалды.",
+  "points": 1,
+  "translation_group": "15b8df9f-71c8-58a5-996b-79f326269d69"
+ },
+ {
+  "id": "b91eb3fb-26e3-573e-bf74-173754dfbdd0",
+  "subject_id": "world_history",
+  "topic_id": "wh_contemporary",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Что означал переход к новой экономической политике (НЭП) в Советской России?",
+  "options": [
+   "Сплошную коллективизацию крестьян",
+   "Замену продразвёрстки налогом и разрешение частной торговли",
+   "Продажу крупных заводов иностранцам",
+   "Полную отмену денег"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "В 1921 году продразвёрстку заменили продналогом, разрешили частную торговлю и мелкие предприятия. Крупная промышленность осталась у государства.",
+  "points": 1,
+  "translation_group": "15b8df9f-71c8-58a5-996b-79f326269d69"
+ },
+ {
+  "id": "1b020f44-875f-51de-acb0-a50ec076db83",
+  "subject_id": "world_history",
+  "topic_id": "wh_contemporary",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "What did the switch to the New Economic Policy (NEP) mean in Soviet Russia?",
+  "options": [
+   "Full collectivisation of the peasants",
+   "Replacing requisitioning with a tax and allowing private trade",
+   "The sale of large factories to foreigners",
+   "The complete abolition of money"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "In 1921 grain requisitioning was replaced by a tax in kind, and private trade and small businesses were allowed. Large industry stayed in state hands.",
+  "points": 1,
+  "translation_group": "15b8df9f-71c8-58a5-996b-79f326269d69"
+ },
+ {
+  "id": "86ead338-0590-593f-be28-f6261e6ac821",
+  "subject_id": "world_history",
+  "topic_id": "wh_contemporary",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "1948 жылы басталған Маршалл жоспарының мақсаты қандай болды?",
+  "options": [
+   "Германияны төрт аймаққа бөлу",
+   "Біріккен Ұлттар Ұйымын құру",
+   "Африка елдеріне тәуелсіздік беру",
+   "Батыс Еуропа экономикасын қалпына келтіру"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "АҚШ-тың бұл бағдарламасы соғыстан қираған Батыс Еуропа экономикасын қалпына келтіруге көмектесіп, коммунизм ықпалын тежеуді көздеді.",
+  "points": 1,
+  "translation_group": "3d1c5881-5765-552e-bd1b-514242842d34"
+ },
+ {
+  "id": "741dbac4-0528-5b32-8a6b-b0e8f35f3289",
+  "subject_id": "world_history",
+  "topic_id": "wh_contemporary",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Какова была цель плана Маршалла, начатого в 1948 году?",
+  "options": [
+   "Разделение Германии на четыре зоны",
+   "Создание Организации Объединённых Наций",
+   "Предоставление независимости странам Африки",
+   "Восстановление экономики Западной Европы"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Эта программа США помогала восстановить разрушенную войной экономику Западной Европы и должна была сдержать влияние коммунизма.",
+  "points": 1,
+  "translation_group": "3d1c5881-5765-552e-bd1b-514242842d34"
+ },
+ {
+  "id": "6a73ba71-46d1-5f1d-bcef-234dc62e3b1c",
+  "subject_id": "world_history",
+  "topic_id": "wh_contemporary",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "What was the aim of the Marshall Plan, launched in 1948?",
+  "options": [
+   "Dividing Germany into four zones",
+   "Founding the United Nations",
+   "Granting independence to African countries",
+   "Rebuilding the economies of Western Europe"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "This US programme helped rebuild the war-damaged economies of Western Europe and was meant to limit communist influence.",
+  "points": 1,
+  "translation_group": "3d1c5881-5765-552e-bd1b-514242842d34"
+ },
+ {
+  "id": "70ac8ac3-22a6-5ee4-b7fc-799996a41fd3",
+  "subject_id": "world_history",
+  "topic_id": "wh_contemporary",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Неліктен 1960 жыл «Африка жылы» деп аталады?",
+  "options": [
+   "Африка одағы құрылды",
+   "ОАР-да апартеид жойылды",
+   "17 Африка елі тәуелсіздік алды",
+   "Суэц каналы ашылды"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "1960 жылы Африканың 17 елі тәуелсіздік алды, олардың көпшілігі Францияның бұрынғы отарлары еді.",
+  "points": 1,
+  "translation_group": "73f2493c-92a3-5c0a-a883-998f665aca02"
+ },
+ {
+  "id": "f0500fc7-993b-5335-81df-82e2f7a62ca6",
+  "subject_id": "world_history",
+  "topic_id": "wh_contemporary",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Почему 1960 год называют «Годом Африки»?",
+  "options": [
+   "Был создан Африканский союз",
+   "В ЮАР отменили апартеид",
+   "17 стран Африки получили независимость",
+   "Открылся Суэцкий канал"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "В 1960 году независимость получили 17 африканских стран, большинство из них — бывшие колонии Франции.",
+  "points": 1,
+  "translation_group": "73f2493c-92a3-5c0a-a883-998f665aca02"
+ },
+ {
+  "id": "c124c36c-c315-5e5a-827c-30d72842cd50",
+  "subject_id": "world_history",
+  "topic_id": "wh_contemporary",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Why is 1960 called the “Year of Africa”?",
+  "options": [
+   "The African Union was founded",
+   "Apartheid was abolished in South Africa",
+   "17 African countries became independent",
+   "The Suez Canal was opened"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Seventeen African countries became independent in 1960, most of them former French colonies.",
+  "points": 1,
+  "translation_group": "73f2493c-92a3-5c0a-a883-998f665aca02"
  }
 ]

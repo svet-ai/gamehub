@@ -63,69 +63,6 @@
   "translation_group": "e7736c54-efb6-588e-b1cc-5b37cb78355c"
  },
  {
-  "id": "eb134b62-89c9-57e7-b4cc-52aee74b4160",
-  "subject_id": "informatics",
-  "topic_id": "inf_data",
-  "lang": "kk",
-  "difficulty": "easy",
-  "kind": "single",
-  "text": "1011₂ екілік санын ондық санау жүйесіне аударыңыз.",
-  "options": [
-   "11",
-   "13",
-   "9",
-   "1011"
-  ],
-  "correct": [
-   0
-  ],
-  "explanation": "1·2³ + 0·2² + 1·2¹ + 1·2⁰ = 8 + 0 + 2 + 1 = 11.",
-  "points": 1,
-  "translation_group": "bcf6178e-a8ab-5d52-b8af-b81d4355a092"
- },
- {
-  "id": "1ea84d2e-9eef-5272-b9a0-e2a0d14b36b7",
-  "subject_id": "informatics",
-  "topic_id": "inf_data",
-  "lang": "ru",
-  "difficulty": "easy",
-  "kind": "single",
-  "text": "Переведите двоичное число 1011₂ в десятичную систему.",
-  "options": [
-   "11",
-   "13",
-   "9",
-   "1011"
-  ],
-  "correct": [
-   0
-  ],
-  "explanation": "1·2³ + 0·2² + 1·2¹ + 1·2⁰ = 8 + 0 + 2 + 1 = 11.",
-  "points": 1,
-  "translation_group": "bcf6178e-a8ab-5d52-b8af-b81d4355a092"
- },
- {
-  "id": "f6d6e630-e1c0-5706-b99f-3b8b460aebf6",
-  "subject_id": "informatics",
-  "topic_id": "inf_data",
-  "lang": "en",
-  "difficulty": "easy",
-  "kind": "single",
-  "text": "Convert the binary number 1011₂ to decimal.",
-  "options": [
-   "11",
-   "13",
-   "9",
-   "1011"
-  ],
-  "correct": [
-   0
-  ],
-  "explanation": "1·2³ + 0·2² + 1·2¹ + 1·2⁰ = 8 + 0 + 2 + 1 = 11.",
-  "points": 1,
-  "translation_group": "bcf6178e-a8ab-5d52-b8af-b81d4355a092"
- },
- {
   "id": "e327eed0-2b9e-539e-9600-4a621e90a432",
   "subject_id": "informatics",
   "topic_id": "inf_data",
@@ -1456,5 +1393,509 @@
   "explanation": "range(1, 6) gives 1 to 5. 1 + 4 + 9 + 16 + 25 = 55. 91 would come from wrongly including 6.",
   "points": 1,
   "translation_group": "d80e210c-85a7-5d08-9cc0-32b4cb1bb746"
+ },
+ {
+  "id": "655836ea-5cd2-5345-9da8-0978b7e41bd6",
+  "subject_id": "informatics",
+  "topic_id": "inf_data",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "57₈ сегіздік санын ондық санау жүйесіне аударыңыз.",
+  "options": [
+   "57",
+   "47",
+   "75",
+   "40"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "57₈ = 5·8 + 7 = 47.",
+  "points": 1,
+  "translation_group": "53e0befb-0788-51a2-84fd-616a0a5bd266"
+ },
+ {
+  "id": "16b7e4d0-1e3f-5d7f-b9cc-d0a2f496bc3d",
+  "subject_id": "informatics",
+  "topic_id": "inf_data",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Переведите восьмеричное число 57₈ в десятичную систему.",
+  "options": [
+   "57",
+   "47",
+   "75",
+   "40"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "57₈ = 5·8 + 7 = 47.",
+  "points": 1,
+  "translation_group": "53e0befb-0788-51a2-84fd-616a0a5bd266"
+ },
+ {
+  "id": "4199a3ff-0e31-5a3a-b8dc-771dd73d670f",
+  "subject_id": "informatics",
+  "topic_id": "inf_data",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Convert the octal number 57₈ to decimal.",
+  "options": [
+   "57",
+   "47",
+   "75",
+   "40"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "57₈ = 5·8 + 7 = 47.",
+  "points": 1,
+  "translation_group": "53e0befb-0788-51a2-84fd-616a0a5bd266"
+ },
+ {
+  "id": "357981b9-dc32-5d3a-a0ba-cdc25b88ccab",
+  "subject_id": "informatics",
+  "topic_id": "inf_algorithms",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Python: a, b = 48, 18; while b: a, b = b, a % b. Цикл аяқталғаннан кейін a неге тең?",
+  "options": [
+   "0",
+   "18",
+   "12",
+   "6"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Бұл – Евклид алгоритмі: (48, 18) → (18, 12) → (12, 6) → (6, 0). a = 6, яғни ЕҮОБ(48, 18).",
+  "points": 1,
+  "translation_group": "d0ac6ad7-8c65-5c64-98e4-7973c693a862"
+ },
+ {
+  "id": "31ec5218-c1a0-5967-bbfa-6e6a5832d708",
+  "subject_id": "informatics",
+  "topic_id": "inf_algorithms",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Python: a, b = 48, 18; while b: a, b = b, a % b. Чему равно a после цикла?",
+  "options": [
+   "0",
+   "18",
+   "12",
+   "6"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Это алгоритм Евклида: (48, 18) → (18, 12) → (12, 6) → (6, 0). a = 6, то есть НОД(48, 18).",
+  "points": 1,
+  "translation_group": "d0ac6ad7-8c65-5c64-98e4-7973c693a862"
+ },
+ {
+  "id": "bae3764a-4b71-54b0-b751-e7dd7b20f99d",
+  "subject_id": "informatics",
+  "topic_id": "inf_algorithms",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Python: a, b = 48, 18; while b: a, b = b, a % b. What is a after the loop?",
+  "options": [
+   "0",
+   "18",
+   "12",
+   "6"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "This is Euclid's algorithm: (48, 18) → (18, 12) → (12, 6) → (6, 0), so a = 6, the GCD of 48 and 18.",
+  "points": 1,
+  "translation_group": "d0ac6ad7-8c65-5c64-98e4-7973c693a862"
+ },
+ {
+  "id": "f6df650d-cf0b-5176-a8c8-9bf4b6811467",
+  "subject_id": "informatics",
+  "topic_id": "inf_data",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Хабарлама 32 таңбалы әліпбидің 40 таңбасынан тұрады. Барлық таңба бірдей ықтимал болса, хабарламаның ақпараттық көлемі неше байт?",
+  "options": [
+   "40 байт",
+   "25 байт",
+   "160 байт",
+   "200 байт"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "32 = 2⁵, яғни бір таңба 5 бит. 40 · 5 = 200 бит = 25 байт.",
+  "points": 1,
+  "translation_group": "ad4aba31-7ca4-5b07-bf79-3aa0fb32f947"
+ },
+ {
+  "id": "62399c17-b55b-54f7-bdb9-584c66fe9ada",
+  "subject_id": "informatics",
+  "topic_id": "inf_data",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Сообщение состоит из 40 символов алфавита мощностью 32 символа. Каков его информационный объём в байтах, если символы равновероятны?",
+  "options": [
+   "40 байт",
+   "25 байт",
+   "160 байт",
+   "200 байт"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "32 = 2⁵, значит символ несёт 5 бит. 40 · 5 = 200 бит = 25 байт.",
+  "points": 1,
+  "translation_group": "ad4aba31-7ca4-5b07-bf79-3aa0fb32f947"
+ },
+ {
+  "id": "a42b4fd8-ce52-53e0-b79b-0a74c909770b",
+  "subject_id": "informatics",
+  "topic_id": "inf_data",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "A message has 40 symbols from a 32-symbol alphabet, all equally likely. What is its information size in bytes?",
+  "options": [
+   "40 bytes",
+   "25 bytes",
+   "160 bytes",
+   "200 bytes"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "32 = 2⁵, so each symbol carries 5 bits. 40 · 5 = 200 bits = 25 bytes.",
+  "points": 1,
+  "translation_group": "ad4aba31-7ca4-5b07-bf79-3aa0fb32f947"
+ },
+ {
+  "id": "fd77afdd-5f96-5b2d-bdf4-03abdd8254fc",
+  "subject_id": "informatics",
+  "topic_id": "inf_data",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "A → B импликациясы қай жағдайда жалған болады?",
+  "options": [
+   "A = 0, B = 1",
+   "A = 1, B = 0",
+   "A = 1, B = 1",
+   "A = 0, B = 0"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Импликация тек шарты ақиқат, салдары жалған болғанда (1 → 0) жалған.",
+  "points": 1,
+  "translation_group": "7ef97067-b3ba-5513-ad14-5fb05e65a5bf"
+ },
+ {
+  "id": "678ad145-78d8-535e-b95e-c706e33e4544",
+  "subject_id": "informatics",
+  "topic_id": "inf_data",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "В каком случае импликация A → B ложна?",
+  "options": [
+   "A = 0, B = 1",
+   "A = 1, B = 0",
+   "A = 1, B = 1",
+   "A = 0, B = 0"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Импликация ложна только тогда, когда посылка истинна, а следствие ложно (1 → 0).",
+  "points": 1,
+  "translation_group": "7ef97067-b3ba-5513-ad14-5fb05e65a5bf"
+ },
+ {
+  "id": "690d8750-7976-5f66-aca7-d6057caa41ce",
+  "subject_id": "informatics",
+  "topic_id": "inf_data",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "When is the implication A → B false?",
+  "options": [
+   "A = 0, B = 1",
+   "A = 1, B = 0",
+   "A = 1, B = 1",
+   "A = 0, B = 0"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "An implication is false only when the premise is true and the conclusion is false (1 → 0).",
+  "points": 1,
+  "translation_group": "7ef97067-b3ba-5513-ad14-5fb05e65a5bf"
+ },
+ {
+  "id": "c47e9678-2a44-59a6-a8d3-93831ea57cb2",
+  "subject_id": "informatics",
+  "topic_id": "inf_systems",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Электрондық кестенің C1 ұяшығында =A1+$B$1 формуласы тұр. Оны C3 ұяшығына көшірсе, қандай формула шығады?",
+  "options": [
+   "=C3+$B$1",
+   "=A1+$B$1",
+   "=A3+$B$3",
+   "=A3+$B$1"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Салыстырмалы сілтеме A1 екі жолға ығысып, A3 болады, ал абсолютті сілтеме $B$1 өзгермейді.",
+  "points": 1,
+  "translation_group": "4d3f0397-0561-5199-bdb7-8f01a35c684a"
+ },
+ {
+  "id": "bd7960b4-f8dc-5522-8559-2e1068afae0b",
+  "subject_id": "informatics",
+  "topic_id": "inf_systems",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "В ячейке C1 электронной таблицы записана формула =A1+$B$1. Какая формула получится при копировании в ячейку C3?",
+  "options": [
+   "=C3+$B$1",
+   "=A1+$B$1",
+   "=A3+$B$3",
+   "=A3+$B$1"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Относительная ссылка A1 сдвигается на две строки и становится A3, абсолютная $B$1 не меняется.",
+  "points": 1,
+  "translation_group": "4d3f0397-0561-5199-bdb7-8f01a35c684a"
+ },
+ {
+  "id": "f751ea38-cfc5-5e5c-bf08-7a951cf730c4",
+  "subject_id": "informatics",
+  "topic_id": "inf_systems",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Cell C1 of a spreadsheet holds =A1+$B$1. Which formula appears when it is copied to C3?",
+  "options": [
+   "=C3+$B$1",
+   "=A1+$B$1",
+   "=A3+$B$3",
+   "=A3+$B$1"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "The relative reference A1 moves down two rows to A3, while the absolute reference $B$1 stays the same.",
+  "points": 1,
+  "translation_group": "4d3f0397-0561-5199-bdb7-8f01a35c684a"
+ },
+ {
+  "id": "f43a9786-7853-5398-93d9-56d8821a5765",
+  "subject_id": "informatics",
+  "topic_id": "inf_systems",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Ішкі желі маскасы 255.255.255.0 болса, желідегі құрылғыларға ең көп дегенде неше IP-адрес беруге болады?",
+  "options": [
+   "254",
+   "255",
+   "256",
+   "128"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "Хост бөлігіне 8 бит қалады: 2⁸ = 256 адрес. Желі адресі мен кең таратылым адресін шегерсек, 254.",
+  "points": 1,
+  "translation_group": "e048ecd1-0d33-5fe3-b541-d177e996498d"
+ },
+ {
+  "id": "e69470f7-f515-5fc3-ae4d-0e45e99190a5",
+  "subject_id": "informatics",
+  "topic_id": "inf_systems",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Маска подсети 255.255.255.0. Какое наибольшее число IP-адресов можно назначить устройствам этой сети?",
+  "options": [
+   "254",
+   "255",
+   "256",
+   "128"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "На адрес узла остаётся 8 бит: 2⁸ = 256 адресов. Без адреса сети и широковещательного остаётся 254.",
+  "points": 1,
+  "translation_group": "e048ecd1-0d33-5fe3-b541-d177e996498d"
+ },
+ {
+  "id": "584719f7-713e-5b43-8392-a428cb7416f8",
+  "subject_id": "informatics",
+  "topic_id": "inf_systems",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "A subnet mask is 255.255.255.0. What is the largest number of IP addresses that can be given to devices in this network?",
+  "options": [
+   "254",
+   "255",
+   "256",
+   "128"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "The host part has 8 bits: 2⁸ = 256 addresses. Excluding the network and broadcast addresses leaves 254.",
+  "points": 1,
+  "translation_group": "e048ecd1-0d33-5fe3-b541-d177e996498d"
+ },
+ {
+  "id": "c0cbd730-050b-5d3f-8565-19fed8b72da2",
+  "subject_id": "informatics",
+  "topic_id": "inf_systems",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Реляциялық дерекқор кестесіндегі бастапқы кілттің (primary key) қызметі қандай?",
+  "options": [
+   "Жазбаларды шифрлау",
+   "Кестенің сақтық көшірмесін жасау",
+   "Әр жазбаны бірмәнді анықтау",
+   "Кестені құпиясөзбен қорғау"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Бастапқы кілттің мәні қайталанбайды және бос болмайды, сондықтан ол әр жазбаны бірмәнді анықтайды.",
+  "points": 1,
+  "translation_group": "c588fc76-1582-54f6-86b1-15a04159997a"
+ },
+ {
+  "id": "226bb6b1-40e4-59ac-bdf5-6bab48a33131",
+  "subject_id": "informatics",
+  "topic_id": "inf_systems",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Каково назначение первичного ключа (primary key) в таблице реляционной базы данных?",
+  "options": [
+   "Шифровать записи",
+   "Создавать резервную копию таблицы",
+   "Однозначно определять каждую запись",
+   "Защищать таблицу паролем"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Значения первичного ключа не повторяются и не бывают пустыми, поэтому он однозначно определяет каждую запись.",
+  "points": 1,
+  "translation_group": "c588fc76-1582-54f6-86b1-15a04159997a"
+ },
+ {
+  "id": "2e712a91-7e66-54b5-852e-7030b423005f",
+  "subject_id": "informatics",
+  "topic_id": "inf_systems",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "What is the purpose of a primary key in a relational database table?",
+  "options": [
+   "To encrypt the records",
+   "To back up the table",
+   "To identify each record uniquely",
+   "To protect the table with a password"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Primary key values are unique and never empty, so the key identifies each record unambiguously.",
+  "points": 1,
+  "translation_group": "c588fc76-1582-54f6-86b1-15a04159997a"
+ },
+ {
+  "id": "b6e9e0b8-7045-5901-96c0-ec4ab0741017",
+  "subject_id": "informatics",
+  "topic_id": "inf_algorithms",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Python: d = {'a': 1, 'b': 2}; d['a'] += d.get('c', 5); print(d['a']). Экранға не шығады?",
+  "options": [
+   "KeyError қатесі",
+   "1",
+   "6",
+   "3"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "'c' кілті жоқ, сондықтан get әдепкі 5 мәнін қайтарады. 1 + 5 = 6.",
+  "points": 1,
+  "translation_group": "06b51b0a-14c8-586b-8294-5b0a7e3ed569"
+ },
+ {
+  "id": "fdf2c7c9-ca82-5aa2-9cba-16736d78e078",
+  "subject_id": "informatics",
+  "topic_id": "inf_algorithms",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Python: d = {'a': 1, 'b': 2}; d['a'] += d.get('c', 5); print(d['a']). Что будет выведено?",
+  "options": [
+   "Ошибка KeyError",
+   "1",
+   "6",
+   "3"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "Ключа 'c' нет, поэтому get возвращает значение по умолчанию 5. 1 + 5 = 6.",
+  "points": 1,
+  "translation_group": "06b51b0a-14c8-586b-8294-5b0a7e3ed569"
+ },
+ {
+  "id": "fc69e0d2-fb51-5cfe-ace9-a90acf3c5298",
+  "subject_id": "informatics",
+  "topic_id": "inf_algorithms",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Python: d = {'a': 1, 'b': 2}; d['a'] += d.get('c', 5); print(d['a']). What is printed?",
+  "options": [
+   "KeyError",
+   "1",
+   "6",
+   "3"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "The key 'c' is missing, so get returns the default 5, and 1 + 5 = 6.",
+  "points": 1,
+  "translation_group": "06b51b0a-14c8-586b-8294-5b0a7e3ed569"
  }
 ]

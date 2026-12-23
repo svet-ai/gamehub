@@ -1462,5 +1462,572 @@
   "explanation": "The domain is x > 1. log₂((x − 1)(x + 1)) = 3 gives x² − 1 = 8, x² = 9, x = ±3. x = −3 is outside the domain, so it is extraneous. The only root is x = 3.",
   "points": 2,
   "translation_group": "3851ece4-f3b8-5a33-a200-3434751ebaee"
+ },
+ {
+  "id": "4b17ef63-b895-5853-b6d7-f13e05301728",
+  "subject_id": "mathematics",
+  "topic_id": "math_algebra",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "x₁ және x₂ – x² − 7x + 4 = 0 теңдеуінің түбірлері. x₁² + x₂² өрнегінің мәнін табыңыз.",
+  "options": [
+   "57",
+   "41",
+   "33",
+   "49"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Виет теоремасы: x₁ + x₂ = 7, x₁x₂ = 4. x₁² + x₂² = (x₁ + x₂)² − 2x₁x₂ = 49 − 8 = 41.",
+  "points": 1,
+  "translation_group": "97f3d0ad-3424-5bc7-8aaf-b153f1dd07d1"
+ },
+ {
+  "id": "555fcc3c-b745-5341-b9f9-c713b01c0049",
+  "subject_id": "mathematics",
+  "topic_id": "math_algebra",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "x₁ и x₂ — корни уравнения x² − 7x + 4 = 0. Найдите значение x₁² + x₂².",
+  "options": [
+   "57",
+   "41",
+   "33",
+   "49"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "По теореме Виета x₁ + x₂ = 7, x₁x₂ = 4. x₁² + x₂² = (x₁ + x₂)² − 2x₁x₂ = 49 − 8 = 41.",
+  "points": 1,
+  "translation_group": "97f3d0ad-3424-5bc7-8aaf-b153f1dd07d1"
+ },
+ {
+  "id": "2c045c52-f441-5c2f-be2c-b8aae17bf958",
+  "subject_id": "mathematics",
+  "topic_id": "math_algebra",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "x₁ and x₂ are the roots of x² − 7x + 4 = 0. Find x₁² + x₂².",
+  "options": [
+   "57",
+   "41",
+   "33",
+   "49"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "By Vieta's formulas x₁ + x₂ = 7 and x₁x₂ = 4, so x₁² + x₂² = (x₁ + x₂)² − 2x₁x₂ = 49 − 8 = 41.",
+  "points": 1,
+  "translation_group": "97f3d0ad-3424-5bc7-8aaf-b153f1dd07d1"
+ },
+ {
+  "id": "e2f3132f-68a9-573b-8dc6-81a89ef685ff",
+  "subject_id": "mathematics",
+  "topic_id": "math_algebra",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "|2x − 3| ≤ 5 теңсіздігінің неше бүтін шешімі бар?",
+  "options": [
+   "4",
+   "6",
+   "7",
+   "5"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "−5 ≤ 2x − 3 ≤ 5, яғни −1 ≤ x ≤ 4. Бүтін шешімдер: −1, 0, 1, 2, 3, 4 – барлығы 6.",
+  "points": 1,
+  "translation_group": "e2ac5e19-364f-5b25-b558-d964fd2e91ab"
+ },
+ {
+  "id": "00fbbd8e-24d4-54e7-81c7-e6b33ad33691",
+  "subject_id": "mathematics",
+  "topic_id": "math_algebra",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Сколько целых решений имеет неравенство |2x − 3| ≤ 5?",
+  "options": [
+   "4",
+   "6",
+   "7",
+   "5"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "−5 ≤ 2x − 3 ≤ 5, то есть −1 ≤ x ≤ 4. Целые решения: −1, 0, 1, 2, 3, 4 — всего 6.",
+  "points": 1,
+  "translation_group": "e2ac5e19-364f-5b25-b558-d964fd2e91ab"
+ },
+ {
+  "id": "d2387158-1008-532e-b150-179a0a326494",
+  "subject_id": "mathematics",
+  "topic_id": "math_algebra",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "How many integer solutions does |2x − 3| ≤ 5 have?",
+  "options": [
+   "4",
+   "6",
+   "7",
+   "5"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "−5 ≤ 2x − 3 ≤ 5 gives −1 ≤ x ≤ 4. The integers are −1, 0, 1, 2, 3, 4: six in all.",
+  "points": 1,
+  "translation_group": "e2ac5e19-364f-5b25-b558-d964fd2e91ab"
+ },
+ {
+  "id": "fed42f24-a1cb-5e74-8994-bb76af916bf4",
+  "subject_id": "mathematics",
+  "topic_id": "math_geometry",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Конус табанының радиусы 3 см, жасаушысы 5 см. Конустың көлемін табыңыз.",
+  "options": [
+   "15 π см³",
+   "36 π см³",
+   "45 π см³",
+   "12 π см³"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Биіктігі h = √(5² − 3²) = 4 см. V = πr²h/3 = π·9·4/3 = 12π см³. 15π – бүйір бетінің ауданы.",
+  "points": 1,
+  "translation_group": "f4433b39-47a2-528e-ad47-514e37c9fcaf"
+ },
+ {
+  "id": "f0c82c15-ba6a-59a6-9a00-27b724f65a02",
+  "subject_id": "mathematics",
+  "topic_id": "math_geometry",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Радиус основания конуса 3 см, образующая 5 см. Найдите объём конуса.",
+  "options": [
+   "15 π см³",
+   "36 π см³",
+   "45 π см³",
+   "12 π см³"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "Высота h = √(5² − 3²) = 4 см. V = πr²h/3 = π·9·4/3 = 12π см³. 15π — площадь боковой поверхности.",
+  "points": 1,
+  "translation_group": "f4433b39-47a2-528e-ad47-514e37c9fcaf"
+ },
+ {
+  "id": "5acf96c9-8fd1-5497-84bd-bb062d0b6302",
+  "subject_id": "mathematics",
+  "topic_id": "math_geometry",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "A cone has base radius 3 cm and slant height 5 cm. Find its volume.",
+  "options": [
+   "15 π cm³",
+   "36 π cm³",
+   "45 π cm³",
+   "12 π cm³"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "The height is √(5² − 3²) = 4 cm, so V = πr²h/3 = π·9·4/3 = 12π cm³. 15π is the lateral area.",
+  "points": 1,
+  "translation_group": "f4433b39-47a2-528e-ad47-514e37c9fcaf"
+ },
+ {
+  "id": "5434c77b-7d88-5923-85e3-8a3744db9cd9",
+  "subject_id": "mathematics",
+  "topic_id": "math_functions",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "y = x² − 4x + 1 функциясының графигіне абсциссасы x₀ = 3 нүктесінде жүргізілген жанаманың теңдеуін жазыңыз.",
+  "options": [
+   "y = 2x + 4",
+   "y = 2x − 8",
+   "y = −2x + 4",
+   "y = 2x − 2"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "f(3) = 9 − 12 + 1 = −2, f′(x) = 2x − 4, f′(3) = 2. Жанама: y = −2 + 2(x − 3) = 2x − 8.",
+  "points": 1,
+  "translation_group": "2cf2a01e-673d-5c2a-afbe-3d7abd29c2fd"
+ },
+ {
+  "id": "0dc8439e-498a-5b87-995d-8b64f625f5fa",
+  "subject_id": "mathematics",
+  "topic_id": "math_functions",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Составьте уравнение касательной к графику функции y = x² − 4x + 1 в точке с абсциссой x₀ = 3.",
+  "options": [
+   "y = 2x + 4",
+   "y = 2x − 8",
+   "y = −2x + 4",
+   "y = 2x − 2"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "f(3) = 9 − 12 + 1 = −2, f′(x) = 2x − 4, f′(3) = 2. Касательная: y = −2 + 2(x − 3) = 2x − 8.",
+  "points": 1,
+  "translation_group": "2cf2a01e-673d-5c2a-afbe-3d7abd29c2fd"
+ },
+ {
+  "id": "4ae8f195-e7a8-506c-954a-e6bcd9918bed",
+  "subject_id": "mathematics",
+  "topic_id": "math_functions",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Find the equation of the tangent to y = x² − 4x + 1 at x₀ = 3.",
+  "options": [
+   "y = 2x + 4",
+   "y = 2x − 8",
+   "y = −2x + 4",
+   "y = 2x − 2"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "f(3) = 9 − 12 + 1 = −2, f′(x) = 2x − 4, f′(3) = 2. The tangent is y = −2 + 2(x − 3) = 2x − 8.",
+  "points": 1,
+  "translation_group": "2cf2a01e-673d-5c2a-afbe-3d7abd29c2fd"
+ },
+ {
+  "id": "a78503d9-1919-5150-a917-367b3e182f17",
+  "subject_id": "mathematics",
+  "topic_id": "math_geometry",
+  "lang": "kk",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Трапецияның ауданы 40 см², биіктігі 5 см, бір табаны 6 см. Екінші табанын табыңыз.",
+  "options": [
+   "16 см",
+   "8 см",
+   "2 см",
+   "10 см"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "S = (a + b)/2 · h, сондықтан a + b = 2·40/5 = 16 см, екінші табан 16 − 6 = 10 см.",
+  "points": 1,
+  "translation_group": "7abb3b65-74ac-58dc-b98c-3b95eee7f9c9"
+ },
+ {
+  "id": "8541afcd-10a6-50c7-85c5-b9b86f232cff",
+  "subject_id": "mathematics",
+  "topic_id": "math_geometry",
+  "lang": "ru",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "Площадь трапеции 40 см², высота 5 см, одно из оснований 6 см. Найдите второе основание.",
+  "options": [
+   "16 см",
+   "8 см",
+   "2 см",
+   "10 см"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "S = (a + b)/2 · h, значит a + b = 2·40/5 = 16 см, второе основание 16 − 6 = 10 см.",
+  "points": 1,
+  "translation_group": "7abb3b65-74ac-58dc-b98c-3b95eee7f9c9"
+ },
+ {
+  "id": "a84f120b-ad90-51f0-bf17-f770d6faf5aa",
+  "subject_id": "mathematics",
+  "topic_id": "math_geometry",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "A trapezium has area 40 cm², height 5 cm and one base of 6 cm. Find the other base.",
+  "options": [
+   "16 cm",
+   "8 cm",
+   "2 cm",
+   "10 cm"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "S = (a + b)/2 · h, so a + b = 2·40/5 = 16 cm and the other base is 16 − 6 = 10 cm.",
+  "points": 1,
+  "translation_group": "7abb3b65-74ac-58dc-b98c-3b95eee7f9c9"
+ },
+ {
+  "id": "1582ae7a-8128-5f29-9458-62e33956705a",
+  "subject_id": "mathematics",
+  "topic_id": "math_algebra",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "√(2x + 3) = x теңдеуін шешіңіз.",
+  "options": [
+   "−1 және 3",
+   "3",
+   "түбірі жоқ",
+   "−1"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "x ≥ 0 болғанда квадраттаймыз: x² − 2x − 3 = 0, x = 3 немесе x = −1. x = −1 шартқа сай емес, сондықтан түбір – 3.",
+  "points": 1,
+  "translation_group": "3f5471bf-2797-534e-bbf3-31da3f1b2bf4"
+ },
+ {
+  "id": "81fae860-1ad1-59b3-89a6-33697b7fa2b2",
+  "subject_id": "mathematics",
+  "topic_id": "math_algebra",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Решите уравнение √(2x + 3) = x.",
+  "options": [
+   "−1 и 3",
+   "3",
+   "нет корней",
+   "−1"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "При x ≥ 0 возводим в квадрат: x² − 2x − 3 = 0, x = 3 или x = −1. x = −1 не подходит, корень один — 3.",
+  "points": 1,
+  "translation_group": "3f5471bf-2797-534e-bbf3-31da3f1b2bf4"
+ },
+ {
+  "id": "61a1c91b-3d30-50f3-9303-c086d9293834",
+  "subject_id": "mathematics",
+  "topic_id": "math_algebra",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Solve √(2x + 3) = x.",
+  "options": [
+   "−1 and 3",
+   "3",
+   "no roots",
+   "−1"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "For x ≥ 0, squaring gives x² − 2x − 3 = 0, so x = 3 or x = −1. The value −1 is extraneous, so the only root is 3.",
+  "points": 1,
+  "translation_group": "3f5471bf-2797-534e-bbf3-31da3f1b2bf4"
+ },
+ {
+  "id": "8ae02e44-774d-5ee5-9cf4-baee74bb88f8",
+  "subject_id": "mathematics",
+  "topic_id": "math_algebra",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "1, 2, 3, 4, 5 цифрларынан цифрлары қайталанбайтын неше үш таңбалы сан құрауға болады?",
+  "options": [
+   "20",
+   "60",
+   "125",
+   "10"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Реті маңызды, қайталау жоқ: A₅³ = 5·4·3 = 60. Қайталауға рұқсат болса, 5³ = 125 болар еді.",
+  "points": 1,
+  "translation_group": "f875b2ef-9816-513c-be90-bc160eb4084b"
+ },
+ {
+  "id": "32da7ddc-9914-516f-ba57-412acc1279ee",
+  "subject_id": "mathematics",
+  "topic_id": "math_algebra",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Сколько трёхзначных чисел с различными цифрами можно составить из цифр 1, 2, 3, 4, 5?",
+  "options": [
+   "20",
+   "60",
+   "125",
+   "10"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Порядок важен, повторений нет: A₅³ = 5·4·3 = 60. С повторениями было бы 5³ = 125.",
+  "points": 1,
+  "translation_group": "f875b2ef-9816-513c-be90-bc160eb4084b"
+ },
+ {
+  "id": "389ae3a5-106a-59eb-9a61-88bd80187fba",
+  "subject_id": "mathematics",
+  "topic_id": "math_algebra",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "How many three-digit numbers with distinct digits can be formed from 1, 2, 3, 4, 5?",
+  "options": [
+   "20",
+   "60",
+   "125",
+   "10"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Order matters and digits do not repeat: 5·4·3 = 60. With repetition allowed there would be 5³ = 125.",
+  "points": 1,
+  "translation_group": "f875b2ef-9816-513c-be90-bc160eb4084b"
+ },
+ {
+  "id": "826784ca-ef57-5e01-b853-3625e71f469c",
+  "subject_id": "mathematics",
+  "topic_id": "math_geometry",
+  "lang": "kk",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "a(2; −1) және b(k; 4) векторлары k-ның қандай мәнінде перпендикуляр болады?",
+  "options": [
+   "−2",
+   "2",
+   "8",
+   "−8"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Перпендикуляр векторлардың скаляр көбейтіндісі нөлге тең: 2k − 4 = 0, k = 2. k = −8 болса, векторлар коллинеар.",
+  "points": 1,
+  "translation_group": "dce881bc-df2f-5b0b-b9c6-6a114a2b6b38"
+ },
+ {
+  "id": "c3481987-599d-5ece-84d3-c9ae70cbe767",
+  "subject_id": "mathematics",
+  "topic_id": "math_geometry",
+  "lang": "ru",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "При каком значении k векторы a(2; −1) и b(k; 4) перпендикулярны?",
+  "options": [
+   "−2",
+   "2",
+   "8",
+   "−8"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Скалярное произведение перпендикулярных векторов равно нулю: 2k − 4 = 0, k = 2. При k = −8 векторы коллинеарны.",
+  "points": 1,
+  "translation_group": "dce881bc-df2f-5b0b-b9c6-6a114a2b6b38"
+ },
+ {
+  "id": "0ee650cd-0636-57ed-8375-96ab8a0c9c7e",
+  "subject_id": "mathematics",
+  "topic_id": "math_geometry",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "For which k are the vectors a(2; −1) and b(k; 4) perpendicular?",
+  "options": [
+   "−2",
+   "2",
+   "8",
+   "−8"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "The dot product must be zero: 2k − 4 = 0, so k = 2. For k = −8 the vectors are parallel.",
+  "points": 1,
+  "translation_group": "dce881bc-df2f-5b0b-b9c6-6a114a2b6b38"
+ },
+ {
+  "id": "8ed107f6-3126-5688-bf18-83839c7fcdd4",
+  "subject_id": "mathematics",
+  "topic_id": "math_functions",
+  "lang": "kk",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "f(x) = x³ − 6x² + 9x функциясының кему аралығын табыңыз.",
+  "options": [
+   "(0; 3)",
+   "(3; +∞)",
+   "(−∞; 1)",
+   "(1; 3)"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "f′(x) = 3x² − 12x + 9 = 3(x − 1)(x − 3). Туынды (1; 3) аралығында теріс, сондықтан функция осында кемиді.",
+  "points": 1,
+  "translation_group": "ac9822cc-034b-5c41-8c1d-6f95a34db22e"
+ },
+ {
+  "id": "6a3f7fd2-7f15-5b69-8330-0cda35eee619",
+  "subject_id": "mathematics",
+  "topic_id": "math_functions",
+  "lang": "ru",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Найдите промежуток убывания функции f(x) = x³ − 6x² + 9x.",
+  "options": [
+   "(0; 3)",
+   "(3; +∞)",
+   "(−∞; 1)",
+   "(1; 3)"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "f′(x) = 3x² − 12x + 9 = 3(x − 1)(x − 3). Производная отрицательна на (1; 3), там функция убывает.",
+  "points": 1,
+  "translation_group": "ac9822cc-034b-5c41-8c1d-6f95a34db22e"
+ },
+ {
+  "id": "abd378e0-1e3f-59bb-b5b9-4d9c3794beb3",
+  "subject_id": "mathematics",
+  "topic_id": "math_functions",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Find the interval on which f(x) = x³ − 6x² + 9x is decreasing.",
+  "options": [
+   "(0; 3)",
+   "(3; +∞)",
+   "(−∞; 1)",
+   "(1; 3)"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "f′(x) = 3x² − 12x + 9 = 3(x − 1)(x − 3). The derivative is negative on (1; 3), so f decreases there.",
+  "points": 1,
+  "translation_group": "ac9822cc-034b-5c41-8c1d-6f95a34db22e"
  }
 ]

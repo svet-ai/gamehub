@@ -463,5 +463,299 @@
   "explanation": "\"Reluctant\" means not wanting to do something, i.e. unwilling. \"Eager\" is its opposite; \"careless\" and \"curious\" have different meanings.",
   "points": 1,
   "translation_group": "5ba140d0-b13a-55bd-b238-bc18388d856b"
+ },
+ {
+  "id": "f810ecd2-34ad-5dba-b6a4-099be898c935",
+  "subject_id": "english",
+  "topic_id": "eng_grammar",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "There isn't ___ milk left in the fridge.",
+  "options": [
+   "many",
+   "much",
+   "several",
+   "a few"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "“Milk” is uncountable, so “much” is used in negatives. “Many”, “a few” and “several” go with countable nouns.",
+  "points": 1,
+  "translation_group": "95b39bb9-2e59-549d-913c-9a4f0680075e"
+ },
+ {
+  "id": "6f96326b-706b-512e-8f7a-cd045df13819",
+  "subject_id": "english",
+  "topic_id": "eng_grammar",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "My brother enjoys ___ old radios.",
+  "options": [
+   "repair",
+   "repaired",
+   "repairing",
+   "to repair"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "“Enjoy” is followed by the -ing form: enjoy repairing.",
+  "points": 1,
+  "translation_group": "1db11ac4-0a48-511f-a9b2-a31be58ebaa1"
+ },
+ {
+  "id": "28456b8d-6113-518e-8903-12db0203ee5e",
+  "subject_id": "english",
+  "topic_id": "eng_grammar",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "The scientist ___ discovered the vaccine received an award.",
+  "options": [
+   "whom",
+   "which",
+   "who",
+   "whose"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "“Who” is the subject of the relative clause and refers to a person. “Whom” is an object form and “whose” shows possession.",
+  "points": 1,
+  "translation_group": "44d48baa-ef5a-58bb-a768-6afbfbd60b15"
+ },
+ {
+  "id": "ccf3d32b-e6a5-591c-a85b-fbec0c20e0e5",
+  "subject_id": "english",
+  "topic_id": "eng_grammar",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "You've finished the report, ___?",
+  "options": [
+   "haven't you",
+   "don't you",
+   "aren't you",
+   "didn't you"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "“You've” is “you have” (present perfect), so the question tag is “haven't you”.",
+  "points": 1,
+  "translation_group": "8dff0afe-0d08-5470-a3a1-3be808bbc4b1"
+ },
+ {
+  "id": "45f4abe2-70bc-58f2-9afa-22659effd29c",
+  "subject_id": "english",
+  "topic_id": "eng_grammar",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "The lights are off and nobody answers. They ___ have gone out.",
+  "options": [
+   "can't",
+   "needn't",
+   "should",
+   "must"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "“Must have” + past participle expresses a confident conclusion about the past. “Can't have” would mean the opposite.",
+  "points": 1,
+  "translation_group": "f1d7bcef-adc9-5c06-a28c-4043fc3b84e9"
+ },
+ {
+  "id": "9e8d401f-0d19-5c54-b376-bb124367b31a",
+  "subject_id": "english",
+  "topic_id": "eng_grammar",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "I need to have my passport photo ___ before Friday.",
+  "options": [
+   "taking",
+   "taken",
+   "to take",
+   "take"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "The causative “have something done” uses the past participle: have a photo taken.",
+  "points": 1,
+  "translation_group": "23b9f2a4-1bda-5cfa-a8a6-f1a7cd39090e"
+ },
+ {
+  "id": "1e52dfbf-c076-5a8f-be69-0934ec944b9a",
+  "subject_id": "english",
+  "topic_id": "eng_grammar",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Not only ___ the race, but she also broke the record.",
+  "options": [
+   "won she",
+   "did she win",
+   "she won",
+   "she did win"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "When “not only” opens the sentence, the auxiliary comes before the subject: did she win.",
+  "points": 1,
+  "translation_group": "9ff9fed9-205b-5227-8095-9b8a74189c35"
+ },
+ {
+  "id": "afed92b7-f93d-5f63-bbbb-0de82a734e4a",
+  "subject_id": "english",
+  "topic_id": "eng_grammar",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "She is not used to ___ up so early.",
+  "options": [
+   "got",
+   "get",
+   "getting",
+   "have got"
+  ],
+  "correct": [
+   2
+  ],
+  "explanation": "In “be used to”, “to” is a preposition, so it takes the -ing form. “Used to get” describes a past habit.",
+  "points": 1,
+  "translation_group": "1e72b501-8c7e-5a6a-9bef-838050115e98"
+ },
+ {
+  "id": "9502cd84-20ab-55cb-ae7b-b0cd6b15b470",
+  "subject_id": "english",
+  "topic_id": "eng_vocabulary",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "The match was called off because of the storm. “Called off” means:",
+  "options": [
+   "delayed by an hour",
+   "cancelled",
+   "watched by many",
+   "announced"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "“Call off” means to cancel. To delay something is to “put it off”.",
+  "points": 1,
+  "translation_group": "e9e8600b-af51-5068-a32c-4c70f20f217d"
+ },
+ {
+  "id": "1e718a1f-b57c-540b-87b4-bdc6515fbfff",
+  "subject_id": "english",
+  "topic_id": "eng_vocabulary",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Choose the word that completes the sentence: “Could you ___ me a favour?”",
+  "options": [
+   "give",
+   "do",
+   "make",
+   "take"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "The fixed expression is “do someone a favour”.",
+  "points": 1,
+  "translation_group": "61a5050e-fa9d-5959-b6bb-9f3347deda84"
+ },
+ {
+  "id": "f025b18b-1f87-5b03-bae1-1ad17606d3c3",
+  "subject_id": "english",
+  "topic_id": "eng_vocabulary",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "The new evidence was so ___ that the jury agreed at once.",
+  "options": [
+   "convinced",
+   "convincingly",
+   "convince",
+   "convincing"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "An adjective describing the evidence is needed. “Convincing” describes what causes belief; “convinced” describes the person who believes.",
+  "points": 1,
+  "translation_group": "d6b736db-707c-5b96-a1f0-a2d319befd57"
+ },
+ {
+  "id": "11c6fe80-8796-510b-8a49-7a21b8b48ebc",
+  "subject_id": "english",
+  "topic_id": "eng_vocabulary",
+  "lang": "en",
+  "difficulty": "easy",
+  "kind": "single",
+  "text": "A person who designs buildings is called an ___.",
+  "options": [
+   "archaeologist",
+   "astronomer",
+   "accountant",
+   "architect"
+  ],
+  "correct": [
+   3
+  ],
+  "explanation": "An architect designs buildings. An archaeologist studies the past through remains, an accountant works with money, an astronomer studies space.",
+  "points": 1,
+  "translation_group": "f571f7d4-223a-5f9a-a831-8426ad623b03"
+ },
+ {
+  "id": "115a20cd-767a-5e2c-bf62-a0fe927782a4",
+  "subject_id": "english",
+  "topic_id": "eng_reading",
+  "lang": "en",
+  "difficulty": "medium",
+  "kind": "single",
+  "text": "Read: “The library will close at 3 p.m. on Thursday for staff training. Books due that day may be returned on Friday without a fine.” What can readers do?",
+  "options": [
+   "Pay the fine on Friday",
+   "Return Thursday's books a day later free of charge",
+   "Attend the training",
+   "Borrow books until 5 p.m. on Thursday"
+  ],
+  "correct": [
+   1
+  ],
+  "explanation": "Books due on Thursday may be returned on Friday “without a fine”, so the late return costs nothing.",
+  "points": 1,
+  "translation_group": "d8defb7a-bfaa-5784-b053-f96298ae91cd"
+ },
+ {
+  "id": "b7a3c169-9664-5bfd-89ae-46db5e8187a6",
+  "subject_id": "english",
+  "topic_id": "eng_reading",
+  "lang": "en",
+  "difficulty": "advanced",
+  "kind": "single",
+  "text": "Read: “Electric scooters were expected to replace short car trips. In our survey, however, most riders said they would otherwise have walked.” What does the survey suggest?",
+  "options": [
+   "Scooters mostly replaced walking, not driving",
+   "Scooters are safer than cars",
+   "Most riders own a car",
+   "Car trips fell sharply"
+  ],
+  "correct": [
+   0
+  ],
+  "explanation": "“However” signals a contrast with the expectation: riders would have walked, so few car trips were replaced.",
+  "points": 1,
+  "translation_group": "33006575-8f14-566c-b568-a0fa8d358675"
  }
 ]

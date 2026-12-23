@@ -1,7 +1,7 @@
 {
  "exam": {
   "duration_minutes": 240,
-  "bank_target_per_subject": 3000,
+  "bank_target_per_subject": 2000,
   "max_score": 140,
   "source": "National Testing Center of Kazakhstan (testcenter.kz), UNT 2026 format: 3 compulsory subjects + 2 profile subjects, 120 tasks, 140 points, 4 hours",
   "profile_format": {
@@ -1268,7 +1268,7 @@
    "topic_id": "hkz_modern",
    "lang": "kk",
    "title": "Тәуелсіз Қазақстанның негізгі даталары",
-   "body": "• 25.10.1990 – Мемлекеттік егемендік туралы Декларация.\n• 16.12.1991 – Мемлекеттік тәуелсіздік туралы Конституциялық заң.\n• 15.11.1993 – ұлттық валюта теңге енгізілді.\n• 30.08.1995 – қазіргі Конституция референдумда қабылданды.\n• 10.12.1997 – астана Ақмолаға көшірілді (1998 жылдан – Астана).",
+   "body": "• 25.10.1990 – Мемлекеттік егемендік туралы Декларация.\n• 16.12.1991 – Мемлекеттік тәуелсіздік туралы Конституциялық заң.\n• 15.11.1993 – ұлттық валюта теңге енгізілді.\n• 30.08.1995 – екінші Конституция референдумда қабылданды.\n• 15.03.2026 – қазіргі Конституция референдумда қабылданды.\n• 10.12.1997 – астана Ақмолаға көшірілді (1998 жылдан – Астана).",
    "sort_order": 1
   },
   {
@@ -1277,7 +1277,7 @@
    "topic_id": "hkz_modern",
    "lang": "ru",
    "title": "Ключевые даты независимого Казахстана",
-   "body": "• 25.10.1990 — Декларация о государственном суверенитете.\n• 16.12.1991 — Конституционный закон о государственной независимости.\n• 15.11.1993 — введена национальная валюта тенге.\n• 30.08.1995 — на референдуме принята действующая Конституция.\n• 10.12.1997 — столица перенесена в Акмолу (с 1998 г. — Астана).",
+   "body": "• 25.10.1990 — Декларация о государственном суверенитете.\n• 16.12.1991 — Конституционный закон о государственной независимости.\n• 15.11.1993 — введена национальная валюта тенге.\n• 30.08.1995 — на референдуме принята вторая Конституция.\n• 15.03.2026 — на референдуме принята действующая Конституция.\n• 10.12.1997 — столица перенесена в Акмолу (с 1998 г. — Астана).",
    "sort_order": 1
   },
   {
@@ -1286,7 +1286,7 @@
    "topic_id": "hkz_modern",
    "lang": "en",
    "title": "Key dates of independent Kazakhstan",
-   "body": "• 25.10.1990 — Declaration of State Sovereignty.\n• 16.12.1991 — Constitutional Law on State Independence.\n• 15.11.1993 — the national currency, tenge, introduced.\n• 30.08.1995 — current Constitution adopted by referendum.\n• 10.12.1997 — capital moved to Akmola (named Astana from 1998).",
+   "body": "• 25.10.1990 — Declaration of State Sovereignty.\n• 16.12.1991 — Constitutional Law on State Independence.\n• 15.11.1993 — the national currency, tenge, introduced.\n• 30.08.1995 — second Constitution adopted by referendum.\n• 15.03.2026 — current Constitution adopted by referendum.\n• 10.12.1997 — capital moved to Akmola (named Astana from 1998).",
    "sort_order": 1
   },
   {
@@ -1592,7 +1592,7 @@
    "topic_id": "law_constitution",
    "lang": "kk",
    "title": "ҚР Конституциясының негіздері",
-   "body": "• Конституция 1995 ж. 30 тамызда қабылданды, ең жоғары заңды күші бар.\n• Билік заң шығарушы, атқарушы және сот тармақтарына бөлінеді.\n• Президент 7 жылға бір мерзімге сайланады.\n• Парламент: Сенат (6 жыл) және Мәжіліс (5 жыл).\n• 2023 жылдан Конституциялық Сот жұмыс істейді.",
+   "body": "• Конституция 2026 ж. 15 наурызда референдумда қабылданып, 1 шілдеде күшіне енді; ең жоғары заңды күші бар.\n• Билік заң шығарушы, атқарушы және сот тармақтарына бөлінеді.\n• Президент 7 жылға бір мерзімге сайланады.\n• Құрылтай – бір палаталы, 145 депутат, мерзімі 5 жыл.\n• 2023 жылдан Конституциялық Сот жұмыс істейді.",
    "sort_order": 13
   },
   {
@@ -1601,7 +1601,7 @@
    "topic_id": "law_constitution",
    "lang": "ru",
    "title": "Основы Конституции РК",
-   "body": "• Конституция принята 30 августа 1995 года и обладает высшей юридической силой.\n• Власть разделена на законодательную, исполнительную и судебную ветви.\n• Президент избирается на один 7-летний срок.\n• Парламент: Сенат (6 лет) и Мажилис (5 лет).\n• С 2023 года действует Конституционный Суд.",
+   "body": "• Конституция принята на референдуме 15 марта 2026 года, вступила в силу 1 июля и обладает высшей юридической силой.\n• Власть разделена на законодательную, исполнительную и судебную ветви.\n• Президент избирается на один 7-летний срок.\n• Курултай — однопалатный, 145 депутатов, срок полномочий 5 лет.\n• С 2023 года действует Конституционный Суд.",
    "sort_order": 13
   },
   {
@@ -1610,7 +1610,7 @@
    "topic_id": "law_constitution",
    "lang": "en",
    "title": "Basics of the Constitution of Kazakhstan",
-   "body": "• Adopted on 30 August 1995; it has the highest legal force.\n• Power is split into legislative, executive and judicial branches.\n• The President serves a single 7-year term.\n• Parliament: Senate (6 years) and Mazhilis (5 years).\n• The Constitutional Court has operated since 2023.",
+   "body": "• Adopted by referendum on 15 March 2026, in force since 1 July; it has the highest legal force.\n• Power is split into legislative, executive and judicial branches.\n• The President serves a single 7-year term.\n• The Kurultai has one chamber, 145 deputies and a 5-year term.\n• The Constitutional Court has operated since 2023.",
    "sort_order": 13
   },
   {

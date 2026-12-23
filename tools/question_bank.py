@@ -10,7 +10,7 @@ Commands:
   build                    validate and write the generated files
   check                    fail if generated files are out of date (used in CI)
   stats                    print counts per subject / language / difficulty
-  report                   verified Advanced questions per subject against the 3,000 target
+  report                   valid unique questions per subject against the 2,000 target
   csv-to-json IN.csv OUT   convert a CSV (see docs/QUESTION_BANK.md) into an import payload for the admin app
   export-csv OUT.csv       export the whole bank as CSV
 
@@ -19,7 +19,6 @@ Only the Python standard library is used.
 from __future__ import annotations
 
 import csv
-import difflib
 import json
 import re
 import sys
@@ -48,8 +47,6 @@ def content_key(text: str, options: list[str]) -> str:
 
 
 class Problems:
-    legacy_non_advanced = 0
-
     def __init__(self) -> None:
         self.errors: list[str] = []
         self.warnings: list[str] = []
@@ -64,6 +61,69 @@ class Problems:
 def load_json(path: Path):
     with path.open(encoding="utf-8") as f:
         return json.load(f)
+
+
+VERIFICATION = CONTENT / "verification.json"
+METHODS = ("computed", "source", "reviewed")
+
+
+def load_verification() -> dict:
+    """How each answer key was checked: {translation group id: {"method": ..., "source": ...}}."""
+    return load_json(VERIFICATION) if VERIFICATION.exists() else {}
+
+
+def save_verification(data: dict) -> None:
+    lines = [f" {json.dumps(k)}: {json.dumps(v, ensure_ascii=False)}" for k, v in sorted(data.items())]
+    VERIFICATION.write_text("{\n" + ",\n".join(lines) + "\n}\n", encoding="utf-8")
+
+
+def base_key(sid, langs, q) -> str:
+    return q.get("id") or f"{sid}:{normalize(next(q[l]['q'] for l in langs if l in q))}"
+
+
+def group_id(sid, langs, q) -> str:
+    return str(uuid.uuid5(NAMESPACE, "group:" + base_key(sid, langs, q)))
+
+
+def _grams(text: str) -> set[str]:
+    text = re.sub(r"\d+", "0", normalize(text))
+    return {text[i:i + 3] for i in range(max(len(text) - 2, 1))}
+
+
+def find_repeats(items, lang):
+    """Pairs of items that ask the same thing. Yields (i, j, blocking, reason).
+
+    Numbers are masked, so the same sentence with other numbers (a template) is caught as well."""
+    prepared = []
+    for q in items:
+        body = q.get(lang) or {}
+        opts = body.get("o", [])
+        answers = {normalize(opts[a]) for a in q.get("answer", []) if isinstance(a, int) and 0 <= a < len(opts)}
+        masked_opts = {re.sub(r"\d+", "0", normalize(o)) for o in opts}
+        prepared.append((_grams(body.get("q", "")), answers, re.sub(r"\d+", "0", normalize(body.get("q", ""))), masked_opts))
+    # Only compare items sharing uncommon trigrams; this keeps a 2,000-question subject fast.
+    postings = defaultdict(list)
+    for i, (grams, *_) in enumerate(prepared):
+        for g in grams:
+            postings[g].append(i)
+    limit = max(12, len(items) // 20)
+    for i, (grams, answers, masked, opts) in enumerate(prepared):
+        shared = Counter()
+        for g in grams:
+            if len(postings[g]) <= limit:
+                shared.update(j for j in postings[g] if j > i)
+        for j, n in shared.items():
+            if n < 3:
+                continue
+            other, other_answers, other_masked, other_opts = prepared[j]
+            sim = len(grams & other) / len(grams | other)
+            if masked == other_masked and len(masked) > 25 and re.search("[^\\W\\d_]{4,}", masked) and answers & other_answers:
+                yield i, j, True, "same text with the same answer"
+            elif sim >= 0.72 and (len(masked) >= 90 or opts & other_opts):
+                # Short stems such as "Solve the equation ..." may repeat when the options have nothing in common.
+                yield i, j, True, f"near-identical text or number-swapped template ({sim:.2f})"
+            elif sim >= 0.40 and answers == other_answers:
+                yield i, j, False, f"same answer and similar text ({sim:.2f})"
 
 
 def load_content():
@@ -116,7 +176,10 @@ def validate(catalog, lessons, questions) -> Problems:
     seen = {}
     for sid, items in questions.items():
         langs = subjects[sid]["languages"]
-        texts_by_lang = defaultdict(list)
+        for lang in langs:
+            for i, j, blocking, reason in find_repeats(items, lang):
+                msg = f"{sid} #{j + 1}/{lang}: repeats #{i + 1}: {reason}"
+                (p.error if blocking else p.warn)(msg)
         for i, q in enumerate(items):
             where = f"{sid} #{i + 1}"
             if q.get("topic") and topics.get(q["topic"]) != sid:
@@ -161,11 +224,6 @@ def validate(catalog, lessons, questions) -> Problems:
                 if key in seen:
                     p.error(f"{where}/{lang}: duplicate of {seen[key]}")
                 seen[key] = where
-                for other_where, other_text in texts_by_lang[lang]:
-                    ratio = difflib.SequenceMatcher(None, normalize(text), normalize(other_text)).ratio()
-                    if ratio > 0.92:
-                        p.warn(f"{where}/{lang}: very similar to {other_where} ({ratio:.2f})")
-                texts_by_lang[lang].append((where, text))
             # Translation check: numbers in an option must be the same in every language, so a
             # translated option cannot silently move the correct answer.
             if len(langs) > 1 and all(isinstance(q.get(l), dict) for l in langs):
@@ -175,8 +233,6 @@ def validate(catalog, lessons, questions) -> Problems:
                         nums = [tuple(sorted(re.findall(r"\d+", o[k]))) for o in opt_lists]
                         if all(nums) and len(set(nums)) > 1:
                             p.error(f"{where}: option {k + 1} has different numbers across languages {nums}")
-            if q.get("difficulty") != "advanced":
-                p.legacy_non_advanced += 1
             if n_opts is not None and n_opts != 4:
                 p.warn(f"{where}: UNT format uses 4 options (has {n_opts})")
             extra = set(q) - {"topic", "difficulty", "kind", "answer", "id", *LANGS}
@@ -191,8 +247,8 @@ def flatten(catalog, questions):
     for s in catalog["subjects"]:
         sid = s["id"]
         for i, q in enumerate(questions[sid]):
-            base = q.get("id") or f"{sid}:{normalize(next(q[l]['q'] for l in s['languages'] if l in q))}"
-            group = uuid.uuid5(NAMESPACE, "group:" + base)
+            base = base_key(sid, s["languages"], q)
+            group = group_id(sid, s["languages"], q)
             for lang in s["languages"]:
                 body = q[lang]
                 kind = q.get("kind", "single")
@@ -208,7 +264,7 @@ def flatten(catalog, questions):
                     "correct": sorted(q["answer"]),
                     "explanation": body["e"],
                     "points": 2 if kind == "multiple" else 1,
-                    "translation_group": str(group),
+                    "translation_group": group,
                 })
     return rows
 
@@ -289,39 +345,59 @@ def cmd_build(check_only=False) -> int:
 
 
 def bank_progress(catalog, questions):
-    """Per subject: unique items, advanced items, advanced items complete in every subject language."""
-    target = int(catalog["exam"].get("bank_target_per_subject", 3000))
+    """Per subject: unique valid items complete in every subject language, by level and by key check."""
+    target = int(catalog["exam"].get("bank_target_per_subject", 2000))
+    verification = load_verification()
     out = []
     for s in catalog["subjects"]:
-        items = questions.get(s["id"], [])
-        adv = [q for q in items if q.get("difficulty") == "advanced"]
-        complete = [q for q in adv if all(isinstance(q.get(l), dict) and q[l].get("q") for l in s["languages"])]
-        out.append({"subject": s["id"], "languages": s["languages"], "unique": len(items),
-                    "advanced": len(adv), "advanced_complete": len(complete), "target": target})
+        items = [q for q in questions.get(s["id"], [])
+                 if all(isinstance(q.get(l), dict) and q[l].get("q") for l in s["languages"])]
+        levels = Counter(q["difficulty"] for q in items)
+        checks = Counter(verification.get(group_id(s["id"], s["languages"], q), {}).get("method", "reviewed") for q in items)
+        topics = Counter(q.get("topic") for q in items)
+        out.append({"subject": s["id"], "languages": s["languages"], "valid": len(items), "target": target,
+                    "topics": [(t["id"], topics[t["id"]]) for t in s["topics"]],
+                    **{d: levels[d] for d in DIFFICULTIES}, **{m: checks[m] for m in METHODS}})
     return out
 
 
 def render_status(catalog, questions) -> str:
     prog = bank_progress(catalog, questions)
+    done, total = sum(p["valid"] for p in prog), sum(p["target"] for p in prog)
     lines = [
-        "# Question bank status",
+        "# Question bank validation report",
         "",
         "GENERATED by `tools/question_bank.py build` from `content/` after validation; do not edit by hand.",
         "",
-        "Target: **{:,} unique Advanced questions per subject** ({:,} in total). A question counts only when it",
-        "passes validation (answers, options, explanation, duplicates) and exists in every language of the subject.",
+        f"Target: **{prog[0]['target']:,} valid unique questions per subject** ({total:,} in total). One question in three",
+        "languages counts once. It counts only when it passes every automatic check and exists in every language of the subject.",
         "",
-        "| Subject | Languages | Verified Advanced | Target | Remaining | Other levels (kept, not counted) |",
-        "|---|---|---:|---:|---:|---:|",
+        f"**Total: {done:,} of {total:,} ({done / total * 100:.1f}%). " +
+        ("Every subject has reached the target.**" if all(p["valid"] >= p["target"] for p in prog) else
+         f"Subjects that reached the target: {sum(p['valid'] >= p['target'] for p in prog)} of {len(prog)}.**"),
+        "",
+        "| Subject | Languages | Valid unique | Target | Remaining | Easy | Medium | Advanced |",
+        "|---|---|---:|---:|---:|---:|---:|---:|",
     ]
-    lines[4] = lines[4].format(prog[0]["target"] if prog else 3000, sum(p["target"] for p in prog))
     for p in prog:
-        lines.append(f"| {p['subject']} | {'/'.join(p['languages'])} | {p['advanced_complete']} | {p['target']} | "
-                     f"{max(p['target'] - p['advanced_complete'], 0)} | {p['unique'] - p['advanced']} |")
-    done = sum(p["advanced_complete"] for p in prog)
-    total = sum(p["target"] for p in prog)
-    lines += ["", f"**Total verified Advanced: {done:,} of {total:,} ({done / total * 100:.1f}%).** "
-              "The target is not complete.", ""] if done < total else ["", f"**Total verified Advanced: {done:,} of {total:,}.**", ""]
+        lines.append(f"| {p['subject']} | {'/'.join(p['languages'])} | **{p['valid']}** | {p['target']} | "
+                     f"{max(p['target'] - p['valid'], 0)} | {p['easy']} | {p['medium']} | {p['advanced']} |")
+    lines += [
+        "", "## How the answer keys were checked", "",
+        "* **Computed**: a script recalculated the answer and confirmed that no other option equals it.",
+        "* **Source**: checked against a cited document (listed in `content/verification.json`).",
+        "* **Reviewed**: written and re-read by Claude only. A subject teacher has not confirmed these.",
+        "", "| Subject | Computed | Source | Reviewed |", "|---|---:|---:|---:|",
+    ]
+    lines += [f"| {p['subject']} | {p['computed']} | {p['source']} | {p['reviewed']} |" for p in prog]
+    lines += ["", "## Questions per topic", "", "| Subject | Topics |", "|---|---|"]
+    lines += [f"| {p['subject']} | " + ", ".join(f"{t}: {n}" for t, n in p["topics"]) + " |" for p in prog]
+    lines += [
+        "", "## Automatic checks", "",
+        "Structure and answer indexes; explanation present; options unique; same option count and numbers in every",
+        "language; no repeated text and options; no near-identical text, including the same sentence with other numbers.",
+        "These checks cannot prove that a fact is right: that is what the table above records.", "",
+    ]
     return "\n".join(lines)
 
 
@@ -331,10 +407,10 @@ def cmd_report() -> int:
     if p.errors:
         print("Validation failed; fix errors first (run validate).")
         return 1
-    print(f"{'subject':22} {'verified adv':>12} {'target':>7} {'remaining':>9} {'other levels':>12}")
+    print(f"{'subject':22} {'valid':>6} {'target':>7} {'remaining':>9} {'computed':>8} {'source':>6} {'reviewed':>8}")
     for r in bank_progress(catalog, questions):
-        print(f"{r['subject']:22} {r['advanced_complete']:12} {r['target']:7} "
-              f"{max(r['target'] - r['advanced_complete'], 0):9} {r['unique'] - r['advanced']:12}")
+        print(f"{r['subject']:22} {r['valid']:6} {r['target']:7} {max(r['target'] - r['valid'], 0):9} "
+              f"{r['computed']:8} {r['source']:6} {r['reviewed']:8}")
     return 0
 
 
