@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>ELANPLAIR-UP: database setup</title>
+<style>
+  body { font-family: system-ui, sans-serif; background: #070B24; color: #E8EAF6; max-width: 640px; margin: 40px auto; padding: 0 16px; }
+  input, button { font-size: 16px; padding: 10px; border-radius: 8px; border: 1px solid #3949AB; width: 100%; box-sizing: border-box; }
+  input { background: #0E1440; color: #fff; }
+  button { background: linear-gradient(90deg, #7B3FF2, #2F80FF); color: #fff; border: 0; margin-top: 12px; cursor: pointer; }
+  pre { background: #0E1440; padding: 12px; border-radius: 8px; white-space: pre-wrap; word-break: break-word; }
+  .muted { color: #9FA8DA; font-size: 14px; }
+</style>
+</head>
+<body>
+<h1>ELANPLAIR-UP: database setup</h1>
+<p class="muted">Қазақша: орнату кілтін енгізіп, батырманы басыңыз. · Русский: введите ключ установки и нажмите кнопку. ·
+English: enter the install token from <code>api/_private/lib/config.php</code> and press the button.</p>
+<p class="muted">This makes a backup of the database, creates or updates the tables, creates the first
+administrator (if there is none) and imports the question bank. It is safe to run again after every update.</p>
+<input id="token" type="password" autocomplete="off" placeholder="install_token">
+<button id="go">Set up / update the database</button>
+<pre id="out"></pre>
+<script>
+document.getElementById('go').onclick = async () => {
+  const out = document.getElementById('out');
+  out.textContent = '...';
+  try {
+    const res = await fetch('system/install', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ token: document.getElementById('token').value })
+    });
+    const data = await res.json();
+    if (data.error) { out.textContent = 'Error: ' + data.error + (data.detail ? ' (' + data.detail + ')' : ''); return; }
+    const lines = [
+      'Migrations applied: ' + (data.migration.applied.join(', ') || 'none (up to date)'),
+      'Backup before migration: ' + (data.migration.backup ? 'yes' : 'not needed'),
+      'First administrator: ' + (data.admin.created ? 'created (change the password at the first sign-in)' : (data.admin.missing ? 'NOT created: set admin_username and admin_initial_password in config.php' : 'already exists')),
+      '', 'Questions in the database (unique / target):'
+    ];
+    for (const s of data.report) lines.push('  ' + s.subject_id + ': ' + s.unique_questions + ' / ' + s.target + ' (' + s.rows + ' rows)');
+    out.textContent = lines.join('\n');
+  } catch (e) {
+    out.textContent = 'Error: ' + e;
+  }
+};
+</script>
+</body>
+</html>

@@ -11,16 +11,23 @@
 #           WEB_DIR (build/web), APK_DIR (dist), DRY_RUN=1 (assemble only, no upload)
 set -euo pipefail
 
-need() { for v in "$@"; do [ -n "${!v:-}" ] || { echo "::error::Missing deployment setting $v (add it under Settings > Secrets and variables > Actions)"; exit 1; }; done; }
-need FTP_HOST FTP_PORT FTP_USER FTP_PASSWORD DEPLOY_DIR SITE_URL DB_HOST DB_NAME DB_USER DB_PASSWORD
+missing() { local m=""; for v in "$@"; do [ -n "${!v:-}" ] || m="$m $v"; done; echo "${m# }"; }
+summary() { echo "$*"; [ -n "${GITHUB_STEP_SUMMARY:-}" ] && echo "$*" >> "$GITHUB_STEP_SUMMARY" || true; }
+m="$(missing FTP_HOST FTP_PORT FTP_USER FTP_PASSWORD)"
+if [ -n "$m" ]; then
+  summary "### Deployment stopped: missing secrets: $m"
+  echo "::error::Missing deployment secrets: $m (Settings > Secrets and variables > Actions)"; exit 1
+fi
+rest="$(missing SITE_URL DEPLOY_DIR DB_HOST DB_NAME DB_USER DB_PASSWORD)"
 SITE_URL="${SITE_URL%/}"
-case "$SITE_URL" in https://*) ;; *) echo "::error::SITE_URL must start with https://"; exit 1 ;; esac
+if [ -n "$SITE_URL" ]; then
+  case "$SITE_URL" in https://*) ;; *) echo "::error::SITE_URL must start with https://"; exit 1 ;; esac
+fi
 WEB_DIR="${WEB_DIR:-build/web}"
 APK_DIR="${APK_DIR:-dist}"
 root="$(cd "$(dirname "$0")/../.." && pwd)"
 out="$(mktemp -d)"
 trap 'rm -rf "$out"' EXIT
-summary() { echo "$*"; [ -n "${GITHUB_STEP_SUMMARY:-}" ] && echo "$*" >> "$GITHUB_STEP_SUMMARY" || true; }
 
 # ---------------------------------------------------------------- 1. secure protocol only
 proto=""
@@ -43,7 +50,7 @@ if [ -z "$proto" ]; then
   echo "::error::The hosting does not support SFTP or FTPS on port $FTP_PORT. The password is never sent over plain FTP."
   exit 1
 fi
-summary "### Deployment to $SITE_URL over $proto"
+summary "### Hosting $FTP_HOST:$FTP_PORT: connection over $proto"
 
 lftp_tls=""
 if [ "$proto" = ftps ] || [ "$proto" = ftps-implicit ]; then
@@ -61,6 +68,40 @@ if [ "$proto" = ftps ] || [ "$proto" = ftps-implicit ]; then
       exit 1
     fi
   fi
+fi
+
+case "$proto" in
+  sftp)
+    mkdir -p ~/.ssh
+    if [ -n "${FTP_SSH_HOSTKEY:-}" ]; then echo "$FTP_SSH_HOSTKEY" >> ~/.ssh/known_hosts
+    else ssh-keyscan -p "$FTP_PORT" "$FTP_HOST" >> ~/.ssh/known_hosts 2>/dev/null; fi
+    url="sftp://$FTP_HOST:$FTP_PORT" ;;
+  ftps) url="ftp://$FTP_HOST:$FTP_PORT" ;;
+  ftps-implicit) url="ftps://$FTP_HOST:$FTP_PORT" ;;
+  *) url="" ;;
+esac
+settings="set net:max-retries 2; set net:timeout 60; set ftp:ssl-force true; set ftp:ssl-protect-data true; set ftp:ssl-protect-list true; $lftp_tls"
+lftp_run() { LFTP_PASSWORD="$FTP_PASSWORD" lftp --env-password -u "$FTP_USER" "$url" -e "$settings $1; bye"; }
+
+if [ -n "$url" ]; then
+  # Sign-in check and the folders on the hosting (to find the website folder).
+  if ! listing="$(lftp_run 'cls -1 --classify' 2>&1)"; then
+    summary "Sign-in or listing failed: \`$(echo "$listing" | tail -n 3 | tr '\n' ' ')\`"
+    echo "::error::Could not sign in to the hosting: $(echo "$listing" | tail -n 3 | tr '\n' ' ')"; exit 1
+  fi
+  summary "Signed in. Folders at the top level: \`$(echo "$listing" | tr '\n' ' ')\`"
+  if [ -z "${DEPLOY_DIR:-}" ] && echo "$listing" | grep -qx 'public_html/'; then
+    DEPLOY_DIR=public_html; summary "Website folder: public_html (found automatically)"
+    rest="$(missing SITE_URL DEPLOY_DIR DB_HOST DB_NAME DB_USER DB_PASSWORD)"
+  fi
+  if [ -n "${DEPLOY_DIR:-}" ]; then
+    sub="$(lftp_run "cls -1 --classify '${DEPLOY_DIR%/}'" 2>&1 | head -n 60 || true)"
+    summary "Contents of ${DEPLOY_DIR}: \`$(echo "$sub" | tr '\n' ' ')\`"
+  fi
+fi
+if [ -n "$rest" ]; then
+  summary "### Deployment stopped before uploading: missing settings: $rest"
+  echo "::error::Missing deployment settings: $rest (Settings > Secrets and variables > Actions)"; exit 1
 fi
 
 # ---------------------------------------------------------------- 2. assemble the site
@@ -94,27 +135,7 @@ printf 'Require all denied\nDeny from all\n' > "$out/site/api/_private/backups/.
 mkdir -p "$out/web"
 cp -r "$WEB_DIR"/. "$out/web/"
 # Single-page app: unknown paths load index.html; the API and real files are served as they are.
-cat > "$out/web/.htaccess" <<'HT'
-Options -Indexes
-<IfModule mod_rewrite.c>
-  RewriteEngine On
-  RewriteRule ^api/ - [L]
-  RewriteCond %{REQUEST_FILENAME} !-f
-  RewriteCond %{REQUEST_FILENAME} !-d
-  RewriteRule ^ index.html [L]
-</IfModule>
-<IfModule mod_headers.c>
-  <FilesMatch "(index\.html|flutter_service_worker\.js|version\.json)$">
-    Header set Cache-Control "no-cache"
-  </FilesMatch>
-  Header always set X-Content-Type-Options "nosniff"
-  Header always set Referrer-Policy "strict-origin-when-cross-origin"
-</IfModule>
-<IfModule mod_mime.c>
-  AddType application/vnd.android.package-archive .apk
-  AddType application/wasm .wasm
-</IfModule>
-HT
+cp "$root/server/web.htaccess" "$out/web/.htaccess"
 
 apk="$(ls "$APK_DIR"/*.apk 2>/dev/null | head -n1 || true)"
 if [ -n "$apk" ]; then
@@ -136,16 +157,6 @@ if [ "${DRY_RUN:-}" = 1 ]; then
 fi
 
 # ---------------------------------------------------------------- 3. upload (never deletes)
-case "$proto" in
-  sftp)
-    mkdir -p ~/.ssh
-    if [ -n "${FTP_SSH_HOSTKEY:-}" ]; then echo "$FTP_SSH_HOSTKEY" >> ~/.ssh/known_hosts
-    else ssh-keyscan -p "$FTP_PORT" "$FTP_HOST" >> ~/.ssh/known_hosts 2>/dev/null; fi
-    url="sftp://$FTP_HOST:$FTP_PORT" ;;
-  ftps) url="ftp://$FTP_HOST:$FTP_PORT" ;;
-  ftps-implicit) url="ftps://$FTP_HOST:$FTP_PORT" ;;
-esac
-settings="set net:max-retries 3; set net:timeout 60; set ftp:ssl-force true; set ftp:ssl-protect-data true; set ftp:ssl-protect-list true; $lftp_tls"
 upload() { # $1 local dir, $2 remote dir
   LFTP_PASSWORD="$FTP_PASSWORD" lftp --env-password -u "$FTP_USER" "$url" -e \
     "$settings mkdir -p -f '$2'; mirror -R --no-perms --parallel=4 --verbose=1 '$1' '$2'; bye"

@@ -113,7 +113,7 @@ final class System
     {
         $token = (string)Config::get('install_token', '');
         $given = (string)($in['token'] ?? ($_SERVER['HTTP_X_INSTALL_TOKEN'] ?? ''));
-        if (strlen($token) < 24 || !hash_equals($token, $given)) {
+        if (strlen($token) < 24 || str_contains($token, 'change-me') || !hash_equals($token, $given)) {
             throw new ApiError('err_ADMIN_ONLY', 403);
         }
         return self::runInstall();
