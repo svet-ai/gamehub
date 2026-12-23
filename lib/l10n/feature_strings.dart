@@ -491,4 +491,11 @@ const Map<String, Map<String, String>> featureStrings = {
   'cat_lanthanide': {'kk': 'Лантаноидтар', 'ru': 'Лантаноиды', 'en': 'Lanthanides'},
   'cat_actinide': {'kk': 'Актиноидтар', 'ru': 'Актиноиды', 'en': 'Actinides'},
   'cat_unknown': {'kk': 'Қасиеттері зерттелмеген', 'ru': 'Свойства не изучены', 'en': 'Properties unknown'},
+
+  // ---------------- online version ----------------
+  'request_status_password': {
+    'kk': 'Сұраныстағы құпиясөз',
+    'ru': 'Пароль из заявки',
+    'en': 'Password from the request',
+  },
 };

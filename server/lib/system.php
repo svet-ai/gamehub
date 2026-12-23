@@ -132,6 +132,7 @@ final class System
             'import' => $import === null ? null : array_map(fn($r) => [
                 'subject_id' => $r['subject_id'], 'file_items' => $r['file_items'], 'imported' => $r['imported'],
                 'kept_admin_edit' => $r['kept_admin_edit'], 'invalid' => count($r['invalid']), 'duplicates' => count($r['duplicates']),
+                'disabled_stale' => $r['disabled_stale'] ?? 0,
                 'problems' => array_slice([...$r['invalid'], ...$r['duplicates']], 0, 20),
             ], $import),
             'report' => Questions::report(),

@@ -78,12 +78,13 @@ final class Auth
         if ($token === null) {
             throw new ApiError('err_UNAUTHENTICATED', 401);
         }
-        $s = Db::one(
-            'SELECT * FROM sessions WHERE token_hash = ? AND ended_at IS NULL AND expires_at > ?',
-            [hash('sha256', $token), db_now()]
-        );
-        if ($s === null) {
+        $s = Db::one('SELECT * FROM sessions WHERE token_hash = ?', [hash('sha256', $token)]);
+        if ($s === null || $s['expires_at'] <= db_now()) {
             throw new ApiError('err_session_expired', 401);
+        }
+        if ($s['ended_at'] !== null) {
+            // Tell the device why, so it can show "blocked" instead of a generic message.
+            throw $s['end_reason'] === 'blocked' ? new ApiError('err_blocked', 403) : new ApiError('err_session_expired', 401);
         }
         $u = self::userById($s['user_id']);
         if ($u === null) {

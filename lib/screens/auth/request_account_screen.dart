@@ -27,6 +27,7 @@ class _RequestAccountScreenState extends State<RequestAccountScreen> {
   final _contact = TextEditingController();
   final _message = TextEditingController();
   final _statusName = TextEditingController();
+  final _statusPassword = TextEditingController();
   bool _busy = false;
   bool _obscure = true;
   String? _error;
@@ -36,7 +37,7 @@ class _RequestAccountScreenState extends State<RequestAccountScreen> {
 
   @override
   void dispose() {
-    for (final c in [_fullName, _username, _password, _password2, _school, _grade, _contact, _message, _statusName]) {
+    for (final c in [_fullName, _username, _password, _password2, _school, _grade, _contact, _message, _statusName, _statusPassword]) {
       c.dispose();
     }
     super.dispose();
@@ -66,12 +67,18 @@ class _RequestAccountScreenState extends State<RequestAccountScreen> {
     }
   }
 
-  void _checkStatus() {
-    final r = AppScope.read(context).requests.latestFor(_statusName.text);
-    setState(() {
-      _status = r == null ? null : AccountRequests.publicRequest(r);
-      _statusChecked = true;
-    });
+  Future<void> _checkStatus() async {
+    final requests = AppScope.read(context).requests;
+    try {
+      final r = await requests.status(_statusName.text, _statusPassword.text);
+      if (!mounted) return;
+      setState(() {
+        _status = r == null ? null : AccountRequests.publicRequest(r);
+        _statusChecked = true;
+      });
+    } catch (e) {
+      if (mounted) showSnack(context, context.tr.error(e), error: true);
+    }
   }
 
   @override
@@ -228,6 +235,15 @@ class _RequestAccountScreenState extends State<RequestAccountScreen> {
                     FilledButton(onPressed: _checkStatus, child: Text(t('check'))),
                   ],
                 ),
+                if (AppScope.of(context).online) ...[
+                  const SizedBox(height: 8),
+                  TextField(
+                    controller: _statusPassword,
+                    obscureText: true,
+                    onSubmitted: (_) => _checkStatus(),
+                    decoration: InputDecoration(labelText: t('request_status_password'), isDense: true),
+                  ),
+                ],
                 if (_statusChecked) ...[
                   const SizedBox(height: 12),
                   if (_status == null)

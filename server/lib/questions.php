@@ -153,6 +153,7 @@ final class Questions
             $admin = array_flip(array_column(Db::all("SELECT id FROM questions WHERE source = 'admin'"), 'id'));
             $deleted = array_flip(array_column(Db::all('SELECT id FROM question_deletions'), 'id'));
             $report = [];
+            $inFiles = [];
             foreach ($subjects as $sid) {
                 $file = $bankDir . "/questions/$sid.json";
                 $items = is_file($file) ? json_dec((string)file_get_contents($file)) : [];
@@ -174,6 +175,7 @@ final class Questions
                         continue;
                     }
                     $keys[$dup] = $q['id'];
+                    $inFiles[$q['id']] = true;
                     if (isset($admin[$q['id']])) {
                         $r['kept_admin_edit']++;
                         continue;
@@ -186,11 +188,31 @@ final class Questions
                         $r['duplicates'][] = ['index' => $idx + 1, 'same_as' => $clash];
                         continue;
                     }
-                    self::upsertRow($q, 0, 'bundled');
+                    $prevRow = Db::one('SELECT is_active, revision FROM questions WHERE id = ?', [$q['id']]);
+                    // A row that devices saw switched off needs a new revision to come back.
+                    $rev = ($prevRow !== null && (int)$prevRow['revision'] > 0 && !(int)$prevRow['is_active']) ? self::nextRevision() : 0;
+                    self::upsertRow($q, $rev, 'bundled');
                     $r['imported']++;
                 }
                 $report[] = $r;
             }
+            // Bundled questions that are no longer in the files (rewritten or removed) are switched
+            // off, not deleted, so saved results that point at them stay readable. Devices get the
+            // change through questions/changes.
+            $stale = array_values(array_filter(
+                array_column(Db::all("SELECT id FROM questions WHERE source = 'bundled' AND is_active = 1"), 'id'),
+                fn($id) => !isset($inFiles[$id])
+            ));
+            if ($stale !== []) {
+                $rev = self::nextRevision();
+                foreach (array_chunk($stale, 500) as $chunk) {
+                    Db::run(
+                        'UPDATE questions SET is_active = 0, revision = ?, updated_at = ? WHERE id IN (' . implode(',', array_fill(0, count($chunk), '?')) . ')',
+                        [$rev, db_now(), ...$chunk]
+                    );
+                }
+            }
+            $report[] = ['subject_id' => '_all', 'file_items' => 0, 'imported' => 0, 'kept_admin_edit' => 0, 'invalid' => [], 'duplicates' => [], 'disabled_stale' => count($stale)];
             return $report;
         });
     }
@@ -199,7 +221,9 @@ final class Questions
     public static function report(): array
     {
         $out = [];
-        foreach (self::subjectIds() as $sid) {
+        foreach (Db::all('SELECT id, data FROM subjects ORDER BY sort_order') as $subject) {
+            $sid = $subject['id'];
+            $langs = json_dec($subject['data'])['languages'] ?? LANGS;
             $rows = Db::all('SELECT lang, difficulty, translation_group, id FROM questions WHERE subject_id = ? AND is_active = 1', [$sid]);
             $groups = [];
             $byLang = ['kk' => 0, 'ru' => 0, 'en' => 0];
@@ -209,16 +233,18 @@ final class Questions
                 $byLang[$r['lang']]++;
                 $byDiff[$r['difficulty']]++;
             }
-            $complete = count(array_filter($groups, fn($g) => count($g) === 3));
+            $complete = count(array_filter($groups, fn($g) => count(array_intersect(array_keys($g), $langs)) === count($langs)));
             $out[] = [
                 'subject_id' => $sid,
                 'rows' => count($rows),
                 'unique_questions' => count($groups),
-                'in_all_three_languages' => $complete,
+                'languages' => $langs,
+                'complete' => $complete,
+                'missing_translation' => count($groups) - $complete,
                 'by_lang' => $byLang,
                 'by_difficulty' => $byDiff,
                 'target' => 2000,
-                'meets_target' => count($groups) >= 2000,
+                'meets_target' => $complete >= 2000,
             ];
         }
         return $out;

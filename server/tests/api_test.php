@@ -90,11 +90,25 @@ check($r['status'] === 200, 'install runs: ' . json_encode($r['body']));
 check(($r['body']['migration']['applied'] ?? []) === ['001_init'], 'migration 001 applied');
 check(($r['body']['admin']['created'] ?? false) === true, 'first admin created');
 $imported = array_sum(array_column($r['body']['import'] ?? [], 'imported'));
+$stale = array_sum(array_column($r['body']['import'] ?? [], 'disabled_stale'));
 $fileItems = array_sum(array_column($r['body']['import'] ?? [], 'file_items'));
 check($imported > 0 && $imported === $fileItems, "all bundled questions imported ($imported of $fileItems)");
 $again = call('system/install', ['token' => $installToken]);
 check(($again['body']['migration']['applied'] ?? null) === [] && ($again['body']['admin']['created'] ?? true) === false, 'install is idempotent');
 check((int)$pdo->query('SELECT COUNT(*) FROM questions')->fetchColumn() === $imported, 'question rows not duplicated by a second install');
+check($stale === 0, 'nothing disabled on a fresh install');
+// A bundled question that disappears from the files is switched off (not deleted) and devices hear about it.
+$gone = $pdo->query("SELECT id FROM questions WHERE subject_id = 'law' LIMIT 1")->fetchColumn();
+$lawFile = "$site/api/_private/bank/questions/law.json";
+$lawItems = json_decode(file_get_contents($lawFile), true);
+file_put_contents($lawFile, json_encode(array_values(array_filter($lawItems, fn($q) => $q['id'] !== $gone)), JSON_UNESCAPED_UNICODE));
+$r3 = call('system/install', ['token' => $installToken]);
+check(array_sum(array_column($r3['body']['import'] ?? [], 'disabled_stale')) === 1, 'question removed from the files is disabled');
+check((int)$pdo->query("SELECT is_active FROM questions WHERE id = '$gone'")->fetchColumn() === 0, 'disabled, row kept');
+file_put_contents($lawFile, json_encode($lawItems, JSON_UNESCAPED_UNICODE));
+call('system/install', ['token' => $installToken]);
+check((int)$pdo->query("SELECT is_active FROM questions WHERE id = '$gone'")->fetchColumn() === 1, 'question back in the files is active again');
+$imported -= 0;
 
 // ---- admin login, forced password change ----
 $r = call('auth/login', ['username' => 'head_admin', 'password' => 'first1', 'device' => 'test', 'platform' => 'web']);
@@ -179,7 +193,8 @@ check(call('notifications/list', null, $tb, 'GET')['body']['notifications'][0]['
 
 // ---- questions ----
 $changes = call('questions/changes', ['since' => 0], $ta)['body'];
-check($changes['items'] === [] && $changes['deleted'] === [], 'bundled questions are not downloaded again');
+check(count($changes['items']) === 1 && $changes['items'][0]['id'] === $gone && $changes['deleted'] === [], 'bundled questions are not downloaded again (only the re-activated one)');
+$base = $changes['revision'];
 $q = ['subject_id' => 'physics', 'topic_id' => null, 'lang' => 'en', 'difficulty' => 'advanced', 'kind' => 'single',
     'text' => 'Which quantity is measured in henries in the SI system?', 'options' => ['Inductance', 'Capacitance', 'Resistance', 'Charge'],
     'correct' => [0], 'explanation' => 'The henry (H) is the SI unit of inductance: 1 H = 1 V·s/A.', 'points' => 1];
@@ -189,7 +204,7 @@ $newId = $r['body']['question']['id'] ?? '';
 check(call('admin/question_save', ['question' => $q + ['options' => ['Charge', 'Inductance', 'Capacitance', 'Resistance']], 'is_new' => true], $admin)['body']['error'] === 'err_duplicate_question', 'duplicate question refused (option order ignored)');
 check(call('admin/question_save', ['question' => ['subject_id' => 'physics', 'lang' => 'en', 'text' => 'x', 'options' => ['a'], 'correct' => [3], 'explanation' => ''], 'is_new' => true], $admin)['body']['error'] === 'err_VALIDATION', 'invalid question refused');
 check(call('admin/question_save', ['question' => $q, 'is_new' => true], $ta)['status'] === 403, 'student cannot add questions');
-$changes = call('questions/changes', ['since' => 0], $tb)['body'];
+$changes = call('questions/changes', ['since' => $base], $tb)['body'];
 check(count($changes['items']) === 1 && $changes['items'][0]['id'] === $newId, 'new question reaches the devices');
 call('admin/question_delete', ['id' => $newId], $admin);
 $changes2 = call('questions/changes', ['since' => $changes['revision']], $tb)['body'];
@@ -197,7 +212,7 @@ check($changes2['deleted'] === [$newId], 'deleted question removed on the device
 $imp = call('admin/questions_import', ['items' => [$q, $q, ['text' => 'bad']], 'dry_run' => true], $admin)['body'];
 check($imp['inserted'] === 1 && count($imp['duplicates']) === 1 && count($imp['invalid']) === 1, 'import validation report');
 $report = call('admin/bank_report', null, $admin, 'GET')['body']['subjects'];
-check(count($report) === 16 && array_sum(array_column($report, 'rows')) === $imported, 'bank report counts real rows');
+check(count($report) === 16 && array_sum(array_column($report, 'rows')) === $imported, 'bank report counts real active rows');
 
 // ---- migration of an offline device backup (PBKDF2 hashes) ----
 $salt = random_bytes(16);
@@ -221,7 +236,7 @@ check(count(call('sync/pull', [], $ta)['body']['docs']['attempts']['data']) === 
 
 // ---- blocking, deletion, lockout ----
 check(call('admin/user_block', ['user_id' => $studentId, 'blocked' => true], $admin)['status'] === 200, 'admin blocks the student');
-check(call('auth/me', null, $ta, 'GET')['status'] === 401, 'blocked student signed out everywhere');
+check(call('auth/me', null, $ta, 'GET')['body']['error'] === 'err_blocked', 'blocked student signed out everywhere');
 check(call('auth/login', ['username' => 'aru_student', 'password' => 'Student2026'])['body']['error'] === 'err_blocked', 'blocked student cannot sign in');
 $me = call('auth/me', null, $admin, 'GET')['body']['profile']['id'];
 check(call('admin/user_delete', ['user_id' => $me], $admin)['body']['error'] === 'err_CANNOT_DELETE_SELF', 'admin cannot delete itself');
