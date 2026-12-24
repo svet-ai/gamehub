@@ -74,6 +74,19 @@ run once for the administrator and the questions.)
   If it does, your hosting ignores `.htaccess`; contact the hosting support.
 - Sign in as the administrator, change the temporary password, open the admin panel.
 
+### After the first administrator sign-in
+
+- In `config.php`, empty `admin_initial_password` (set it to `''`). It is used only once, when no
+  administrator exists, and is never needed again.
+- Change `install_token` to a new random value. You only need it again to run the install page
+  after a website update.
+- In the admin panel, give a second trusted person the administrator role (Accounts > account >
+  Role), so the panel stays reachable if one password is lost. The server never lets you remove
+  or block the last administrator.
+- There is no public sign-up and no way to become an administrator from the website or the app:
+  only an administrator can create accounts or change roles, and the server checks this on every
+  request.
+
 ## Android app
 
 The Android app connects to this website when it is built with your address:
