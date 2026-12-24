@@ -8,7 +8,7 @@ import 'auth_service.dart' show AppError;
 
 /// Where the online API is. Set at build time:
 ///   flutter build apk --dart-define=API_BASE_URL=https://example.kz/api
-///   flutter build web --dart-define=API_BASE_URL=/api
+///   flutter build web --dart-define=API_BASE_URL=api
 /// When it is empty the app works fully on the device, as before (and in tests).
 class ApiConfig {
   static const baseUrl = String.fromEnvironment('API_BASE_URL');
@@ -18,8 +18,8 @@ class ApiConfig {
 
   static bool get enabled => baseUrl.isNotEmpty;
 
-  /// The API base as an absolute https address (a relative base like `/api` is resolved
-  /// against the website's own address).
+  /// The API base as an absolute address. A relative base like `api` is resolved against the
+  /// page's own address, so the website works at the domain root and in a subfolder alike.
   static Uri? resolve([String? base]) {
     final b = base ?? baseUrl;
     if (b.isEmpty) return null;
@@ -41,12 +41,15 @@ class ApiConfig {
 /// `err_network`, so callers can keep working offline and retry later.
 class ApiClient {
   ApiClient(this.base, {http.Client? client, this.timeout = const Duration(seconds: 30)})
-    : _http = client ?? http.Client() {
-    final insecure = base.scheme != 'https' && !_isLocal(base.host);
-    if (insecure) throw ArgumentError('The API must use https');
-  }
+    : _http = client ?? http.Client(),
+      insecure = base.scheme != 'https' && !_isLocal(base.host);
 
   final Uri base;
+
+  /// True when the API is not on https (and not a local test server). Such a client never
+  /// sends anything, so passwords and tokens cannot travel unencrypted; every call fails with
+  /// `err_https_required`, and the app still starts and shows that message on the login screen.
+  final bool insecure;
   final http.Client _http;
   final Duration timeout;
 
@@ -56,6 +59,7 @@ class ApiClient {
   static bool _isLocal(String host) => host == 'localhost' || host == '127.0.0.1' || host == '10.0.2.2';
 
   Future<Map<String, dynamic>> post(String route, [Map<String, dynamic>? body, Duration? timeoutOverride]) async {
+    if (insecure) throw const AppError('err_https_required');
     final uri = base.resolve(route);
     final http.Response res;
     try {

@@ -88,3 +88,14 @@ The Android app connects to this website when it is built with your address:
 - The API refuses plain `http://`; use HTTPS.
 - `install.html` does nothing without the `install_token`; you can change the token in
   `config.php` at any time.
+
+## If the page stays dark blue
+
+- The site now loads its files relative to its own address, so it works both at the domain root
+  and in a subfolder (for example `https://example.kz/elan/`). Older packages only worked at the
+  domain root and showed just the dark background anywhere else.
+- If a file is missing, the page now says so and names the file (for example `main.dart.js`).
+  Upload that file again; a large file that was cut off during upload is the usual cause.
+- Open the site with `https://`. Over plain `http://` the page opens but signing in is refused,
+  because passwords must never travel unencrypted.
+- After uploading a new version, refresh the page with Ctrl+F5 (or clear the browser cache).

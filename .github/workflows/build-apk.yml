@@ -355,7 +355,7 @@ jobs:
         run: |
           flutter pub get
           # Self-contained (no CDN), talks to the API on the same site.
-          flutter build web --release --no-web-resources-cdn --no-wasm-dry-run --dart-define=API_BASE_URL=/api
+          flutter build web --release --no-web-resources-cdn --no-wasm-dry-run --dart-define=API_BASE_URL=api
 
       - uses: actions/upload-artifact@v5
         with:

@@ -2,19 +2,11 @@
 <html>
 <head>
   <!--
-    If you are serving your web app in a path other than the root, change the
-    href value below to reflect the base path you are serving from.
-
-    The path provided below has to start and end with a slash "/" in order for
-    it to work correctly.
-
-    For more details:
-    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
-
-    This is a placeholder for base href that will be replaced by the value of
-    the `--base-href` argument provided to `flutter build`.
+    No <base href>: every file (flutter_bootstrap.js, main.dart.js, assets, canvaskit) and the
+    API (`api/`) load relative to this page, so the site works both at the domain root and in a
+    subfolder of the hosting. A fixed base of "/" made the browser look for the files at the
+    domain root, which showed only the dark background when the site sat in a subfolder.
   -->
-  <base href="$FLUTTER_BASE_HREF">
 
   <meta charset="UTF-8">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
@@ -46,15 +38,46 @@
   <title>ELANPLAIR-UP</title>
   <link rel="manifest" href="manifest.json">
 </head>
-<body style="background:#070B24">
-  <!--
-    You can customize the "flutter_bootstrap.js" script.
-    This is useful to provide a custom configuration to the Flutter loader
-    or to give the user feedback during the initialization process.
-
-    For more details:
-    * https://docs.flutter.dev/platform-integration/web/initialization
-  -->
+<body style="background:#070B24;margin:0">
+  <!-- Shown until the app draws its first frame; replaced by a clear message if it cannot load. -->
+  <div id="boot" style="position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:Roboto,Arial,sans-serif;color:#9AA3C7;text-align:center;padding:24px">
+    <img src="icons/Icon-192.png" alt="" width="88" height="88" style="border-radius:26px" onerror="this.style.display='none'">
+    <div style="margin-top:18px;font-size:26px;font-weight:800;font-style:italic;color:#fff;letter-spacing:.5px">ELANPLAIR-UP</div>
+    <div id="boot-msg" style="margin-top:14px;font-size:14px">Жүктелуде… / Загрузка… / Loading…</div>
+  </div>
+  <script>
+    (function () {
+      var done = false;
+      function fail(detail) {
+        if (done) return;
+        var m = document.getElementById('boot-msg');
+        if (!m) return;
+        m.style.color = '#FF8FA3';
+        m.innerHTML = 'Сайт жүктелмеді. Барлық файлдар хостингке жүктелгенін тексеріңіз.<br>' +
+          'Сайт не загрузился. Проверьте, что все файлы загружены на хостинг.<br>' +
+          'The site could not load. Check that every file was uploaded to the hosting.' +
+          '<div style="margin-top:10px;font-size:12px;color:#9AA3C7;word-break:break-all"></div>';
+        m.lastChild.textContent = detail || '';
+      }
+      window.__bootFail = fail;
+      window.addEventListener('flutter-first-frame', function () {
+        done = true;
+        var b = document.getElementById('boot');
+        if (b) b.remove();
+      });
+      // A file that fails to load (404, wrong path) reports here instead of leaving a blank page.
+      window.addEventListener('error', function (e) {
+        var t = e.target;
+        if (t && t.tagName === 'SCRIPT') fail('Missing: ' + t.src);
+        else if (t && t !== window) return; // an icon or font is not fatal
+        else if (e.message) fail(e.message);
+      }, true);
+      window.addEventListener('unhandledrejection', function (e) {
+        fail(String(e.reason && (e.reason.message || e.reason)));
+      });
+      setTimeout(function () { if (!done) fail('Timeout: the app did not start in 60 s'); }, 60000);
+    })();
+  </script>
   <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>

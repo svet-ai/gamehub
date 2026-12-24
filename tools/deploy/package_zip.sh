@@ -7,7 +7,7 @@ zip_out="$(realpath -m "${1:?output zip}")"
 work="$(mktemp -d)"; trap 'rm -rf "$work"' EXIT
 pkg="$work/ELANPLAIR-UP-WEBSITE"
 cd "$root"
-flutter build web --release --no-web-resources-cdn --no-wasm-dry-run --dart-define=API_BASE_URL=/api >/dev/null
+flutter build web --release --no-web-resources-cdn --no-wasm-dry-run --dart-define=API_BASE_URL=api >/dev/null
 mkdir -p "$pkg/public_html" "$pkg/database"
 cp -r build/web/. "$pkg/public_html/"
 rm -f "$pkg/public_html/.last_build_id" "$pkg/public_html"/*.map

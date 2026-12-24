@@ -2,8 +2,11 @@ Options -Indexes
 <IfModule mod_rewrite.c>
   RewriteEngine On
   RewriteRule ^api/ - [L]
+  # Unknown page addresses open the app. Missing files (.js, .wasm, .json, images) stay a real
+  # 404, so an incomplete upload is visible instead of silently returning index.html.
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{REQUEST_URI} !\.[A-Za-z0-9]+$
   RewriteRule ^ index.html [L]
 </IfModule>
 <IfModule mod_headers.c>
